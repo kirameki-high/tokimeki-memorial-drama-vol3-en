@@ -4,8 +4,8 @@
 ARTICLES = [
 dict(n=1, files=(0x639, 0x640, 0x641), paras=[
 "\"Amazing! Kirameki High's Mermaid Princess\"\n"
-"Nozomi Kiyokawa (Class 3-G) of the swim team, who has won tournament after {tournemant|tournament} since joining Kirameki High, never skips her morning roadwork. She starts at 4 a.m. and runs nearly {50 kg|50 km} in about three hours. Amazingly, she also swims {20 kHz|20 km} a day at club practice. The swim team runs a special program just for her, and no matter how hard it gets, she never complains, {they s|they say}",
-"Her speed is truly beyond high-school level, but she isn't full of herself. \"I swim because I love it,\" she says with a slightly {shark|shy} grin that belongs to an ordinary girl, with no hint of her grueling training. Training she keeps up because she loves it clearly shows in her {resolts|results}. Just the other day she set a national record in the individual {meddle|medley}, and her shining records are just too many {tae|to} count.",
+"Nozomi Kiyokawa (Class 3-G) of the swim team, who has won tournament after {tournemant|tournament} since joining Kirameki High, never skips her morning run. She starts at 4 a.m. and runs nearly {50 kg|50 km} in about three hours. Amazingly, she also swims {20 kHz|20 km} a day at club practice. The swim team runs a special program just for her, and no matter how hard it gets, she never complains, {they s|they say}",
+"Her speed is truly beyond high-school level, but she isn't full of herself. \"I swim because I love it,\" she says with a slightly {shark|shy} grin that belongs to an ordinary girl, with no hint of her grueling training. She keeps training every day because she loves it, and it clearly shows in her {resolts|results}. Just the other day she set a national record in the individual {meddle|medley}, and her shining records are just too many {tae|to} count.",
 "After graduation, Kiyokawa-san is set to join a corporate team. She will surely keep setting records and {pulll|pull} Japan's swimming world along with her. Go for it, {Kiyomizu-san|Kiyokawa-san}!",
 ]),
 dict(n=2, files=(0x636, 0x637, 0x638), paras=[
