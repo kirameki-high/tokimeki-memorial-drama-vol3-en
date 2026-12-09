@@ -1,0 +1,409 @@
+disc	file	index	kind	speaker	bytes	japanese	voice_text	voice_note
+1	GAME00.SZ	127	fixed		21	Tomorrow 〜Only You〜		
+1	GAME02.SZ	101	dialogue	You	25	3着セットで1000円くらい?		
+1	GAME02.SZ	104	fixed		16	3000円くらいかな		
+1	GAME02.SZ	105	dialogue	You	18	3000円くらいかな。		
+1	GAME02.SZ	184	dialogue	You	23	106か…初めて入ったよ。		
+1	GAME02.SZ	395	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME02.SZ	951	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME03.SZ	542	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME03.SZ	857	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME03.SZ	1208	dialogue	You	14	7月7日だっけ。		
+1	GAME03.SZ	1216	dialogue	You	16	10月17日だっけ。		
+1	GAME03.SZ	1218	dialogue	You	15	5月16日だっけ。		
+1	GAME03.SZ	1226	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+1	GAME05.SZ	358	dialogue	You	16	SFばかりだな…。		
+1	GAME05.SZ	579	dialogue	You	55	3年間も通ってて、俺がやってきたことってなんなんだろう。		
+1	GAME06.SZ	598	dialogue	You	49	3年間で図書室の本の三分の一を読破か…すごいな…。		
+1	GAME06.SZ	619	dialogue	You	48	2年C組か…（清川さんに教えてあげたら喜ぶかもな）		
+1	GAME07.SZ	200	dialogue	You	78	2、3週間って…ダメなんです!マラソン大会は明日なんです!明日、走りたいんです!		
+1	GAME07.SZ	409	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME07.SZ	962	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME09.SZ	418	fixed		9	A型かな?		
+1	GAME09.SZ	419	fixed		9	B型かな?		
+1	GAME09.SZ	420	fixed		10	AB型かな?		
+1	GAME09.SZ	426	dialogue	You	59	G組か…そういえばA組からJ組まで何人いるんだろう、この学年。		
+1	GAME09.SZ	434	dialogue	Nozomi	51	3年間机を並べた友達と離れるのは、やっぱり辛いな…。	{3392}{0290}?{5681}{5292}{c781}{3981}{1f90}{c990}{ca81}{2892}{1481}{4c81}{4b81}{2e81}{2fd0}{0281}{44c1}{2381}{3181}{4a91}{2281}{0481}{2ad5}{5dd0}{0300}	
+1	GAME09.SZ	966	fixed		9	A型かな?		
+1	GAME09.SZ	967	fixed		9	B型かな?		
+1	GAME09.SZ	968	fixed		10	AB型かな?		
+1	GAME09.SZ	974	dialogue	You	59	G組か…そういえばA組からJ組まで何人いるんだろう、この学年。		
+1	GAME09.SZ	982	dialogue	Nozomi	51	3年間机を並べた友達と離れるのは、やっぱり辛いな…。	{3392}{0290}?{5681}{5292}{c781}{3981}{1f90}{c990}{ca81}{2892}{1481}{4c81}{4b81}{2e81}{2fd0}{0281}{44c1}{2381}{3181}{4a91}{2281}{0481}{2ad5}{5dd0}{0300}	
+1	GAME0A.SZ	559	dialogue	You	14	7月7日だっけ。		
+1	GAME0A.SZ	560	dialogue	You	16	10月17日だっけ。		
+1	GAME0A.SZ	561	dialogue	You	15	5月16日だっけ。		
+1	GAME0A.SZ	567	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+1	GAME0A.SZ	986	dialogue	You	12	11年連続!?		
+1	GAME0A.SZ	1116	dialogue	You	37	O型って、おおらかだって聞いたけど…。		
+1	GAME0B.SZ	402	dialogue	You	39	A型って、マジメでコツコツ型なんだっけ。		
+1	GAME0C.SZ	660	dialogue	You	12	11年連続!?		
+1	GAME0C.SZ	796	dialogue	You	37	O型って、おおらかだって聞いたけど…。		
+1	GAME0D.SZ	394	dialogue	You	38	11月15日生まれってことはサソリ座だね。		
+1	GAME0D.SZ	403	dialogue	You	43	O型の人って心がおおらかだって聞いたけど…。		
+1	GAME0E.SZ	55	dialogue	You	25	3着セットで1000円くらい?		
+1	GAME0E.SZ	58	fixed		16	3000円くらいかな		
+1	GAME0E.SZ	59	dialogue	You	18	3000円くらいかな。		
+1	GAME0E.SZ	140	dialogue	You	23	106か…初めて入ったよ。		
+1	GAME0F.SZ	142	dialogue	You	25	3着セットで1000円くらい?		
+1	GAME0F.SZ	145	fixed		16	3000円くらいかな		
+1	GAME0F.SZ	146	dialogue	You	18	3000円くらいかな。		
+1	GAME0F.SZ	225	dialogue	You	23	106か…初めて入ったよ。		
+1	GAME0F.SZ	433	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME0F.SZ	986	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME10.SZ	3	dialogue	Ayako	28	Hey you. そこで何してるの?	{4865}{7920}{796f}{752e}{2081}{1d81}{1381}{2790}{5081}{1781}{2681}{4b81}{2ec0}{3f00}	
+1	GAME10.SZ	13	dialogue	Ayako	67	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?	{5761}{6f2e}{2082}{0282}{0482}{2982}{4b81}{2b81}{2ac1}{2381}{1f81}{3f81}{1f81}{04d0}{0341}{6c6c}{2072}{6967}{6874}{2e20}いいわよ。 / えー、何が聞きたいの?	
+1	GAME10.SZ	21	dialogue	Ayako	73	Ah…,yes. そうね…。言われてみるまで気づかなかったけど、確かにそうかも。	{4168}…{2c59}{6573}{2e20}そうね…。 / 言われてみるまで気がつかなかったけど、確かにそうかも。	
+1	GAME10.SZ	49	dialogue	Ayako	103	You go fight! 頑張って!何があったのかは知らないけど…思いっきり悩んでみるのもきっと悪い事じゃないわ。	{596f}{75c0}{7f67}{6fc0}{7f66}{6967}{6874}! / がんばって! / 何があったのかは知らないけど…思いきり悩んでみるのも、きっと悪いことじゃないわ。	
+1	GAME10.SZ	57	dialogue	Ayako	56	Uhm...なかなかいい顔になったわよ。モデルにしたいくらい。	なかなかいい顔になったわよ。モデルにしたいくらい。	
+1	GAME10.SZ	296	dialogue	You	31	2年の教室にでも行ってみるか…。		
+1	GAME10.SZ	459	dialogue	You	15	2年生の教室だ。		
+1	GAME10.SZ	524	dialogue	Ayako	24	you're a liar. ウソよ。	{596f}{7527}{7265}{2061}{206c}{6961}{722e}{2082}{0682}{1d81}{48d0}{0300}	
+1	GAME10.SZ	549	dialogue	Ayako	18	really…本当に…?	{5265}{616c}{6c79}…本当に…?	
+1	GAME11.SZ	112	fixed		21	Tomorrow 〜Only You〜		
+1	GAME11.SZ	171	dialogue	You	25	3着セットで1000円くらい?		
+1	GAME11.SZ	174	fixed		16	3000円くらいかな		
+1	GAME11.SZ	175	dialogue	You	18	3000円くらいかな。		
+1	GAME11.SZ	255	dialogue	You	23	106か…初めて入ったよ。		
+1	GAME11.SZ	467	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME11.SZ	1022	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME12.SZ	273	dialogue	You	25	3着セットで1000円くらい?		
+1	GAME12.SZ	276	fixed		16	3000円くらいかな		
+1	GAME12.SZ	277	dialogue	You	18	3000円くらいかな。		
+1	GAME12.SZ	357	dialogue	You	23	106か…初めて入ったよ。		
+1	GAME12.SZ	567	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME12.SZ	1119	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME16.SZ	364	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME16.SZ	678	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME16.SZ	1031	dialogue	You	14	7月7日だっけ。		
+1	GAME16.SZ	1039	dialogue	You	16	10月17日だっけ。		
+1	GAME16.SZ	1041	dialogue	You	15	5月16日だっけ。		
+1	GAME16.SZ	1049	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+1	GAME17.SZ	448	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。	{3130}年も前の話だもん。憶えてないよね。	
+1	GAME17.SZ	762	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。	{4190}{4181}{2e81}{1d81}{0681}{0481}{0681}{2881}{1381}{4dd0}{0290}{7081}{2f90}{5290}?{0d81}{2081}{2ad0}{0300}	
+1	GAME17.SZ	1113	dialogue	You	14	7月7日だっけ。		
+1	GAME17.SZ	1121	dialogue	You	16	10月17日だっけ。		
+1	GAME17.SZ	1123	dialogue	You	15	5月16日だっけ。		
+1	GAME17.SZ	1131	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+1	GAME1C.SZ	40	dialogue	You	13	J組の教室だ。		
+1	GAME1C.SZ	370	fixed		7	A型かな		
+1	GAME1C.SZ	371	dialogue	You	9	A型かな。		
+1	GAME1C.SZ	375	fixed		7	B型かな		
+1	GAME1C.SZ	376	dialogue	You	9	B型かな。		
+1	GAME1C.SZ	380	fixed		7	O型かな		
+1	GAME1C.SZ	381	dialogue	You	9	O型かな。		
+1	GAME1C.SZ	386	fixed		7	A型だよ		
+1	GAME1C.SZ	387	fixed		7	B型だよ		
+1	GAME1C.SZ	388	fixed		22	A型でもB型でもなくて…		
+1	GAME1C.SZ	389	dialogue	You	9	A型だよ。		
+1	GAME1C.SZ	393	dialogue	You	9	B型だよ。		
+1	GAME1C.SZ	395	fixed		7	O型だよ		
+1	GAME1C.SZ	396	fixed		8	AB型だよ		
+1	GAME1C.SZ	397	dialogue	You	9	O型だよ。		
+1	GAME1C.SZ	400	dialogue	You	10	AB型だよ。		
+1	GAME1D.SZ	9	dialogue	You	9	J組だ…。		
+1	GAME1E.SZ	74	dialogue	You	55	J組か…。今まで気づかなかったのは教室離れてたせいかな。		
+1	GAME1E.SZ	93	dialogue	You	9	IJUIN…。		
+1	GAME1F.SZ	494	fixed		7	A型かな		
+1	GAME1F.SZ	495	dialogue	You	9	A型かな。		
+1	GAME1F.SZ	499	fixed		7	B型かな		
+1	GAME1F.SZ	500	dialogue	You	9	B型かな。		
+1	GAME1F.SZ	504	fixed		7	O型かな		
+1	GAME1F.SZ	505	dialogue	You	9	O型かな。		
+1	GAME1F.SZ	510	fixed		7	A型だよ		
+1	GAME1F.SZ	511	fixed		7	B型だよ		
+1	GAME1F.SZ	512	fixed		22	A型でもB型でもなくて…		
+1	GAME1F.SZ	513	dialogue	You	9	A型だよ。		
+1	GAME1F.SZ	517	dialogue	You	9	B型だよ。		
+1	GAME1F.SZ	519	fixed		7	O型だよ		
+1	GAME1F.SZ	520	fixed		8	AB型だよ		
+1	GAME1F.SZ	521	dialogue	You	9	O型だよ。		
+1	GAME1F.SZ	524	dialogue	You	10	AB型だよ。		
+1	GAME1F.SZ	1244	fixed		7	A型かな		
+1	GAME1F.SZ	1245	dialogue	You	9	A型かな。		
+1	GAME1F.SZ	1249	fixed		7	B型かな		
+1	GAME1F.SZ	1250	dialogue	You	9	B型かな。		
+1	GAME1F.SZ	1254	fixed		7	O型かな		
+1	GAME1F.SZ	1255	dialogue	You	9	O型かな。		
+1	GAME1F.SZ	1260	fixed		7	A型だよ		
+1	GAME1F.SZ	1261	fixed		7	B型だよ		
+1	GAME1F.SZ	1262	fixed		22	A型でもB型でもなくて…		
+1	GAME1F.SZ	1263	dialogue	You	9	A型だよ。		
+1	GAME1F.SZ	1267	dialogue	You	9	B型だよ。		
+1	GAME1F.SZ	1269	fixed		7	O型だよ		
+1	GAME1F.SZ	1270	fixed		8	AB型だよ		
+1	GAME1F.SZ	1271	dialogue	You	9	O型だよ。		
+1	GAME1F.SZ	1274	dialogue	You	10	AB型だよ。		
+1	GAME20.SZ	419	fixed		7	A型かな		
+1	GAME20.SZ	420	dialogue	You	9	A型かな。		
+1	GAME20.SZ	424	fixed		7	B型かな		
+1	GAME20.SZ	425	dialogue	You	9	B型かな。		
+1	GAME20.SZ	429	fixed		7	O型かな		
+1	GAME20.SZ	430	dialogue	You	9	O型かな。		
+1	GAME20.SZ	435	fixed		7	A型だよ		
+1	GAME20.SZ	436	fixed		7	B型だよ		
+1	GAME20.SZ	437	fixed		22	A型でもB型でもなくて…		
+1	GAME20.SZ	438	dialogue	You	9	A型だよ。		
+1	GAME20.SZ	442	dialogue	You	9	B型だよ。		
+1	GAME20.SZ	444	fixed		7	O型だよ		
+1	GAME20.SZ	445	fixed		8	AB型だよ		
+1	GAME20.SZ	446	dialogue	You	9	O型だよ。		
+1	GAME20.SZ	449	dialogue	You	10	AB型だよ。		
+1	GAME21.SZ	566	fixed		7	A型かな		
+1	GAME21.SZ	567	dialogue	You	9	A型かな。		
+1	GAME21.SZ	571	fixed		7	B型かな		
+1	GAME21.SZ	572	dialogue	You	9	B型かな。		
+1	GAME21.SZ	576	fixed		7	O型かな		
+1	GAME21.SZ	577	dialogue	You	9	O型かな。		
+1	GAME21.SZ	582	fixed		7	A型だよ		
+1	GAME21.SZ	583	fixed		7	B型だよ		
+1	GAME21.SZ	584	fixed		22	A型でもB型でもなくて…		
+1	GAME21.SZ	585	dialogue	You	9	A型だよ。		
+1	GAME21.SZ	589	dialogue	You	9	B型だよ。		
+1	GAME21.SZ	591	fixed		7	O型だよ		
+1	GAME21.SZ	592	fixed		8	AB型だよ		
+1	GAME21.SZ	593	dialogue	You	9	O型だよ。		
+1	GAME21.SZ	596	dialogue	You	10	AB型だよ。		
+1	GAME22.SZ	32	dialogue	You	20	10センチのびてたよ!		
+1	GAME22.SZ	96	dialogue	You	59	1年生のときは、おれたちぴったりせの高さ同じだったんだよね。		
+1	GAME22.SZ	100	dialogue	You	43	1年生のときは、せの高さ同じだったんだよね。		
+1	GAME22.SZ	123	dialogue	You	31	2年生の算数ってむずかしいよね。		
+1	GAME22.SZ	343	dialogue	You	18	18さいになったら…		
+1	GAME22.SZ	394	dialogue	You	26	18さい…10年も先なんだ…。		
+1	GAME2D.SZ	360	fixed		7	A型かな		
+1	GAME2D.SZ	361	dialogue	You	9	A型かな。		
+1	GAME2D.SZ	365	fixed		7	B型かな		
+1	GAME2D.SZ	366	dialogue	You	9	B型かな。		
+1	GAME2D.SZ	370	fixed		7	O型かな		
+1	GAME2D.SZ	371	dialogue	You	9	O型かな。		
+1	GAME2D.SZ	376	fixed		7	A型だよ		
+1	GAME2D.SZ	377	fixed		7	B型だよ		
+1	GAME2D.SZ	378	fixed		22	A型でもB型でもなくて…		
+1	GAME2D.SZ	379	dialogue	You	9	A型だよ。		
+1	GAME2D.SZ	383	dialogue	You	9	B型だよ。		
+1	GAME2D.SZ	385	fixed		7	O型だよ		
+1	GAME2D.SZ	386	fixed		8	AB型だよ		
+1	GAME2D.SZ	387	dialogue	You	9	O型だよ。		
+1	GAME2D.SZ	390	dialogue	You	10	AB型だよ。		
+1	GAME2D.SZ	1244	fixed		7	A型かな		
+1	GAME2D.SZ	1245	dialogue	You	9	A型かな。		
+1	GAME2D.SZ	1249	fixed		7	B型かな		
+1	GAME2D.SZ	1250	dialogue	You	9	B型かな。		
+1	GAME2D.SZ	1254	fixed		7	O型かな		
+1	GAME2D.SZ	1255	dialogue	You	9	O型かな。		
+1	GAME2D.SZ	1260	fixed		7	A型だよ		
+1	GAME2D.SZ	1261	fixed		7	B型だよ		
+1	GAME2D.SZ	1262	fixed		22	A型でもB型でもなくて…		
+1	GAME2D.SZ	1263	dialogue	You	9	A型だよ。		
+1	GAME2D.SZ	1267	dialogue	You	9	B型だよ。		
+1	GAME2D.SZ	1269	fixed		7	O型だよ		
+1	GAME2D.SZ	1270	fixed		8	AB型だよ		
+1	GAME2D.SZ	1271	dialogue	You	9	O型だよ。		
+1	GAME2D.SZ	1274	dialogue	You	10	AB型だよ。		
+1	GAME2E.SZ	453	dialogue	You	14	7月7日だっけ。		
+1	GAME2E.SZ	454	dialogue	You	16	10月17日だっけ。		
+1	GAME2E.SZ	455	dialogue	You	15	5月16日だっけ。		
+1	GAME2E.SZ	461	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+2	GAME00.SZ	127	fixed		21	Tomorrow 〜Only You〜		
+2	GAME02.SZ	101	dialogue	You	25	3着セットで1000円くらい?		
+2	GAME02.SZ	104	fixed		16	3000円くらいかな		
+2	GAME02.SZ	105	dialogue	You	18	3000円くらいかな。		
+2	GAME02.SZ	184	dialogue	You	23	106か…初めて入ったよ。		
+2	GAME02.SZ	395	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。		
+2	GAME02.SZ	951	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME03.SZ	542	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。		
+2	GAME03.SZ	857	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME03.SZ	1208	dialogue	You	14	7月7日だっけ。		
+2	GAME03.SZ	1216	dialogue	You	16	10月17日だっけ。		
+2	GAME03.SZ	1218	dialogue	You	15	5月16日だっけ。		
+2	GAME03.SZ	1226	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+2	GAME05.SZ	358	dialogue	You	16	SFばかりだな…。		
+2	GAME05.SZ	579	dialogue	You	55	3年間も通ってて、俺がやってきたことってなんなんだろう。		
+2	GAME06.SZ	598	dialogue	You	49	3年間で図書室の本の三分の一を読破か…すごいな…。		
+2	GAME06.SZ	619	dialogue	You	48	2年C組か…（清川さんに教えてあげたら喜ぶかもな）		
+2	GAME07.SZ	200	dialogue	You	78	2、3週間って…ダメなんです!マラソン大会は明日なんです!明日、走りたいんです!		
+2	GAME07.SZ	409	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。		
+2	GAME07.SZ	962	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME09.SZ	418	fixed		9	A型かな?		
+2	GAME09.SZ	419	fixed		9	B型かな?		
+2	GAME09.SZ	420	fixed		10	AB型かな?		
+2	GAME09.SZ	426	dialogue	You	59	G組か…そういえばA組からJ組まで何人いるんだろう、この学年。		
+2	GAME09.SZ	434	dialogue	Nozomi	51	3年間机を並べた友達と離れるのは、やっぱり辛いな…。		
+2	GAME09.SZ	966	fixed		9	A型かな?		
+2	GAME09.SZ	967	fixed		9	B型かな?		
+2	GAME09.SZ	968	fixed		10	AB型かな?		
+2	GAME09.SZ	974	dialogue	You	59	G組か…そういえばA組からJ組まで何人いるんだろう、この学年。		
+2	GAME09.SZ	982	dialogue	Nozomi	51	3年間机を並べた友達と離れるのは、やっぱり辛いな…。		
+2	GAME0A.SZ	559	dialogue	You	14	7月7日だっけ。		
+2	GAME0A.SZ	560	dialogue	You	16	10月17日だっけ。		
+2	GAME0A.SZ	561	dialogue	You	15	5月16日だっけ。		
+2	GAME0A.SZ	567	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+2	GAME0A.SZ	986	dialogue	You	12	11年連続!?		
+2	GAME0A.SZ	1116	dialogue	You	37	O型って、おおらかだって聞いたけど…。		
+2	GAME0B.SZ	402	dialogue	You	39	A型って、マジメでコツコツ型なんだっけ。		
+2	GAME0C.SZ	660	dialogue	You	12	11年連続!?		
+2	GAME0C.SZ	796	dialogue	You	37	O型って、おおらかだって聞いたけど…。		
+2	GAME0D.SZ	394	dialogue	You	38	11月15日生まれってことはサソリ座だね。		
+2	GAME0D.SZ	403	dialogue	You	43	O型の人って心がおおらかだって聞いたけど…。		
+2	GAME0E.SZ	55	dialogue	You	25	3着セットで1000円くらい?		
+2	GAME0E.SZ	58	fixed		16	3000円くらいかな		
+2	GAME0E.SZ	59	dialogue	You	18	3000円くらいかな。		
+2	GAME0E.SZ	140	dialogue	You	23	106か…初めて入ったよ。		
+2	GAME0F.SZ	142	dialogue	You	25	3着セットで1000円くらい?		
+2	GAME0F.SZ	145	fixed		16	3000円くらいかな		
+2	GAME0F.SZ	146	dialogue	You	18	3000円くらいかな。		
+2	GAME0F.SZ	225	dialogue	You	23	106か…初めて入ったよ。		
+2	GAME0F.SZ	433	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。		
+2	GAME0F.SZ	986	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME10.SZ	3	dialogue	Ayako	28	Hey you. そこで何してるの?		
+2	GAME10.SZ	13	dialogue	Ayako	67	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?		
+2	GAME10.SZ	21	dialogue	Ayako	73	Ah…,yes. そうね…。言われてみるまで気づかなかったけど、確かにそうかも。		
+2	GAME10.SZ	49	dialogue	Ayako	103	You go fight! 頑張って!何があったのかは知らないけど…思いっきり悩んでみるのもきっと悪い事じゃないわ。		
+2	GAME10.SZ	57	dialogue	Ayako	56	Uhm...なかなかいい顔になったわよ。モデルにしたいくらい。		
+2	GAME10.SZ	296	dialogue	You	31	2年の教室にでも行ってみるか…。		
+2	GAME10.SZ	459	dialogue	You	15	2年生の教室だ。		
+2	GAME10.SZ	524	dialogue	Ayako	24	you're a liar. ウソよ。		
+2	GAME10.SZ	549	dialogue	Ayako	18	really…本当に…?		
+2	GAME11.SZ	112	fixed		21	Tomorrow 〜Only You〜		
+2	GAME11.SZ	171	dialogue	You	25	3着セットで1000円くらい?		
+2	GAME11.SZ	174	fixed		16	3000円くらいかな		
+2	GAME11.SZ	175	dialogue	You	18	3000円くらいかな。		
+2	GAME11.SZ	255	dialogue	You	23	106か…初めて入ったよ。		
+2	GAME11.SZ	467	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。		
+2	GAME11.SZ	1022	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME12.SZ	273	dialogue	You	25	3着セットで1000円くらい?		
+2	GAME12.SZ	276	fixed		16	3000円くらいかな		
+2	GAME12.SZ	277	dialogue	You	18	3000円くらいかな。		
+2	GAME12.SZ	357	dialogue	You	23	106か…初めて入ったよ。		
+2	GAME12.SZ	567	dialogue	Shiori	36	10年も前の話だもん。憶えてないよね。		
+2	GAME12.SZ	1119	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME16.SZ	364	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。		
+2	GAME16.SZ	678	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME16.SZ	1031	dialogue	You	14	7月7日だっけ。		
+2	GAME16.SZ	1039	dialogue	You	16	10月17日だっけ。		
+2	GAME16.SZ	1041	dialogue	You	15	5月16日だっけ。		
+2	GAME16.SZ	1049	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+2	GAME17.SZ	448	dialogue	Shiori	34	10年前の話だもん。憶えてないよね。		
+2	GAME17.SZ	762	dialogue	Shiori	37	A組のそういうところ、私は大好きだな。		
+2	GAME17.SZ	1113	dialogue	You	14	7月7日だっけ。		
+2	GAME17.SZ	1121	dialogue	You	16	10月17日だっけ。		
+2	GAME17.SZ	1123	dialogue	You	15	5月16日だっけ。		
+2	GAME17.SZ	1131	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		
+2	GAME1C.SZ	40	dialogue	You	13	J組の教室だ。		
+2	GAME1C.SZ	370	fixed		7	A型かな		
+2	GAME1C.SZ	371	dialogue	You	9	A型かな。		
+2	GAME1C.SZ	375	fixed		7	B型かな		
+2	GAME1C.SZ	376	dialogue	You	9	B型かな。		
+2	GAME1C.SZ	380	fixed		7	O型かな		
+2	GAME1C.SZ	381	dialogue	You	9	O型かな。		
+2	GAME1C.SZ	386	fixed		7	A型だよ		
+2	GAME1C.SZ	387	fixed		7	B型だよ		
+2	GAME1C.SZ	388	fixed		22	A型でもB型でもなくて…		
+2	GAME1C.SZ	389	dialogue	You	9	A型だよ。		
+2	GAME1C.SZ	393	dialogue	You	9	B型だよ。		
+2	GAME1C.SZ	395	fixed		7	O型だよ		
+2	GAME1C.SZ	396	fixed		8	AB型だよ		
+2	GAME1C.SZ	397	dialogue	You	9	O型だよ。		
+2	GAME1C.SZ	400	dialogue	You	10	AB型だよ。		
+2	GAME1D.SZ	9	dialogue	You	9	J組だ…。		
+2	GAME1E.SZ	74	dialogue	You	55	J組か…。今まで気づかなかったのは教室離れてたせいかな。		
+2	GAME1E.SZ	93	dialogue	You	9	IJUIN…。		
+2	GAME1F.SZ	494	fixed		7	A型かな		
+2	GAME1F.SZ	495	dialogue	You	9	A型かな。		
+2	GAME1F.SZ	499	fixed		7	B型かな		
+2	GAME1F.SZ	500	dialogue	You	9	B型かな。		
+2	GAME1F.SZ	504	fixed		7	O型かな		
+2	GAME1F.SZ	505	dialogue	You	9	O型かな。		
+2	GAME1F.SZ	510	fixed		7	A型だよ		
+2	GAME1F.SZ	511	fixed		7	B型だよ		
+2	GAME1F.SZ	512	fixed		22	A型でもB型でもなくて…		
+2	GAME1F.SZ	513	dialogue	You	9	A型だよ。		
+2	GAME1F.SZ	517	dialogue	You	9	B型だよ。		
+2	GAME1F.SZ	519	fixed		7	O型だよ		
+2	GAME1F.SZ	520	fixed		8	AB型だよ		
+2	GAME1F.SZ	521	dialogue	You	9	O型だよ。		
+2	GAME1F.SZ	524	dialogue	You	10	AB型だよ。		
+2	GAME1F.SZ	1244	fixed		7	A型かな		
+2	GAME1F.SZ	1245	dialogue	You	9	A型かな。		
+2	GAME1F.SZ	1249	fixed		7	B型かな		
+2	GAME1F.SZ	1250	dialogue	You	9	B型かな。		
+2	GAME1F.SZ	1254	fixed		7	O型かな		
+2	GAME1F.SZ	1255	dialogue	You	9	O型かな。		
+2	GAME1F.SZ	1260	fixed		7	A型だよ		
+2	GAME1F.SZ	1261	fixed		7	B型だよ		
+2	GAME1F.SZ	1262	fixed		22	A型でもB型でもなくて…		
+2	GAME1F.SZ	1263	dialogue	You	9	A型だよ。		
+2	GAME1F.SZ	1267	dialogue	You	9	B型だよ。		
+2	GAME1F.SZ	1269	fixed		7	O型だよ		
+2	GAME1F.SZ	1270	fixed		8	AB型だよ		
+2	GAME1F.SZ	1271	dialogue	You	9	O型だよ。		
+2	GAME1F.SZ	1274	dialogue	You	10	AB型だよ。		
+2	GAME20.SZ	419	fixed		7	A型かな		
+2	GAME20.SZ	420	dialogue	You	9	A型かな。		
+2	GAME20.SZ	424	fixed		7	B型かな		
+2	GAME20.SZ	425	dialogue	You	9	B型かな。		
+2	GAME20.SZ	429	fixed		7	O型かな		
+2	GAME20.SZ	430	dialogue	You	9	O型かな。		
+2	GAME20.SZ	435	fixed		7	A型だよ		
+2	GAME20.SZ	436	fixed		7	B型だよ		
+2	GAME20.SZ	437	fixed		22	A型でもB型でもなくて…		
+2	GAME20.SZ	438	dialogue	You	9	A型だよ。		
+2	GAME20.SZ	442	dialogue	You	9	B型だよ。		
+2	GAME20.SZ	444	fixed		7	O型だよ		
+2	GAME20.SZ	445	fixed		8	AB型だよ		
+2	GAME20.SZ	446	dialogue	You	9	O型だよ。		
+2	GAME20.SZ	449	dialogue	You	10	AB型だよ。		
+2	GAME21.SZ	566	fixed		7	A型かな		
+2	GAME21.SZ	567	dialogue	You	9	A型かな。		
+2	GAME21.SZ	571	fixed		7	B型かな		
+2	GAME21.SZ	572	dialogue	You	9	B型かな。		
+2	GAME21.SZ	576	fixed		7	O型かな		
+2	GAME21.SZ	577	dialogue	You	9	O型かな。		
+2	GAME21.SZ	582	fixed		7	A型だよ		
+2	GAME21.SZ	583	fixed		7	B型だよ		
+2	GAME21.SZ	584	fixed		22	A型でもB型でもなくて…		
+2	GAME21.SZ	585	dialogue	You	9	A型だよ。		
+2	GAME21.SZ	589	dialogue	You	9	B型だよ。		
+2	GAME21.SZ	591	fixed		7	O型だよ		
+2	GAME21.SZ	592	fixed		8	AB型だよ		
+2	GAME21.SZ	593	dialogue	You	9	O型だよ。		
+2	GAME21.SZ	596	dialogue	You	10	AB型だよ。		
+2	GAME22.SZ	32	dialogue	You	20	10センチのびてたよ!		
+2	GAME22.SZ	96	dialogue	You	59	1年生のときは、おれたちぴったりせの高さ同じだったんだよね。		
+2	GAME22.SZ	100	dialogue	You	43	1年生のときは、せの高さ同じだったんだよね。		
+2	GAME22.SZ	123	dialogue	You	31	2年生の算数ってむずかしいよね。		
+2	GAME22.SZ	343	dialogue	You	18	18さいになったら…		
+2	GAME22.SZ	394	dialogue	You	26	18さい…10年も先なんだ…。		
+2	GAME2D.SZ	360	fixed		7	A型かな		
+2	GAME2D.SZ	361	dialogue	You	9	A型かな。		
+2	GAME2D.SZ	365	fixed		7	B型かな		
+2	GAME2D.SZ	366	dialogue	You	9	B型かな。		
+2	GAME2D.SZ	370	fixed		7	O型かな		
+2	GAME2D.SZ	371	dialogue	You	9	O型かな。		
+2	GAME2D.SZ	376	fixed		7	A型だよ		
+2	GAME2D.SZ	377	fixed		7	B型だよ		
+2	GAME2D.SZ	378	fixed		22	A型でもB型でもなくて…		
+2	GAME2D.SZ	379	dialogue	You	9	A型だよ。		
+2	GAME2D.SZ	383	dialogue	You	9	B型だよ。		
+2	GAME2D.SZ	385	fixed		7	O型だよ		
+2	GAME2D.SZ	386	fixed		8	AB型だよ		
+2	GAME2D.SZ	387	dialogue	You	9	O型だよ。		
+2	GAME2D.SZ	390	dialogue	You	10	AB型だよ。		
+2	GAME2D.SZ	1244	fixed		7	A型かな		
+2	GAME2D.SZ	1245	dialogue	You	9	A型かな。		
+2	GAME2D.SZ	1249	fixed		7	B型かな		
+2	GAME2D.SZ	1250	dialogue	You	9	B型かな。		
+2	GAME2D.SZ	1254	fixed		7	O型かな		
+2	GAME2D.SZ	1255	dialogue	You	9	O型かな。		
+2	GAME2D.SZ	1260	fixed		7	A型だよ		
+2	GAME2D.SZ	1261	fixed		7	B型だよ		
+2	GAME2D.SZ	1262	fixed		22	A型でもB型でもなくて…		
+2	GAME2D.SZ	1263	dialogue	You	9	A型だよ。		
+2	GAME2D.SZ	1267	dialogue	You	9	B型だよ。		
+2	GAME2D.SZ	1269	fixed		7	O型だよ		
+2	GAME2D.SZ	1270	fixed		8	AB型だよ		
+2	GAME2D.SZ	1271	dialogue	You	9	O型だよ。		
+2	GAME2D.SZ	1274	dialogue	You	10	AB型だよ。		
+2	GAME2E.SZ	453	dialogue	You	14	7月7日だっけ。		
+2	GAME2E.SZ	454	dialogue	You	16	10月17日だっけ。		
+2	GAME2E.SZ	455	dialogue	You	15	5月16日だっけ。		
+2	GAME2E.SZ	461	dialogue	You	57	O型の人の性格って、のびのびしていて、大らかだって言うね。		

@@ -1,0 +1,23 @@
+# Never commit game data
+*.bin
+*.iso
+*.cue
+*.img
+*.chd
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.xdelta
+*.yss
+*.DPK
+*.SZ
+*.XDT
+*.PAK
+*.MSP
+*.RGB
+*.TIM
+*.MDB
+*.png
+__pycache__/
+*.pyc

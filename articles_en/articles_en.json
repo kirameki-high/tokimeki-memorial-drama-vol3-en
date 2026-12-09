@@ -1,0 +1,2786 @@
+[
+ {
+  "article": 1,
+  "files": [
+   "S0639.XDT",
+   "S0640.XDT",
+   "S0641.XDT"
+  ],
+  "paragraphs": [
+   "\"Amazing! Kirameki High's Mermaid Princess\"\nNozomi Kiyokawa (Class 3-G) of the swim team, who has won tournament after tournemant since joining Kirameki High, never skips her morning roadwork. She starts at 4 a.m. and runs nearly 50 kg in about three hours. Amazingly, she also swims 20 kHz a day at club practice. The swim team runs a special program just for her, and no matter how hard it gets, she never complains, they s",
+   "Her speed is truly beyond high-school level, but she isn't full of herself. \"I swim because I love it,\" she says with a slightly shark grin that belongs to an ordinary girl, with no hint of her grueling training. Training she keeps up because she loves it clearly shows in her resolts. Just the other day she set a national record in the individual meddle, and her shining records are just too many tae count.",
+   "After graduation, Kiyokawa-san is set to join a corporate team. She will surely keep setting records and pulll Japan's swimming world along with her. Go for it, Kiyomizu-san!"
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "tournemant",
+    "fix": "tournament",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     250,
+     16,
+     30,
+     14
+    ],
+    "comment_lines": "32"
+   },
+   {
+    "para": 1,
+    "typo": "50 kg",
+    "fix": "50 km",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     75,
+     71,
+     30,
+     15
+    ],
+    "comment_lines": "34-35"
+   },
+   {
+    "para": 1,
+    "typo": "20 kHz",
+    "fix": "20 km",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     34,
+     87,
+     44,
+     13
+    ],
+    "comment_lines": "36-37"
+   },
+   {
+    "para": 1,
+    "typo": "they s",
+    "fix": "they say",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     251,
+     133,
+     22,
+     11
+    ],
+    "comment_lines": "38"
+   },
+   {
+    "para": 2,
+    "typo": "shark",
+    "fix": "shy",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     235,
+     25,
+     32,
+     17
+    ],
+    "comment_lines": "39-41"
+   },
+   {
+    "para": 2,
+    "typo": "resolts",
+    "fix": "results",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     184,
+     82,
+     30,
+     15
+    ],
+    "comment_lines": "42"
+   },
+   {
+    "para": 2,
+    "typo": "meddle",
+    "fix": "medley",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     210,
+     95,
+     56,
+     16
+    ],
+    "comment_lines": "43"
+   },
+   {
+    "para": 2,
+    "typo": "tae",
+    "fix": "to",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     102,
+     124,
+     32,
+     17
+    ],
+    "comment_lines": "44"
+   },
+   {
+    "para": 3,
+    "typo": "pulll",
+    "fix": "pull",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     169,
+     28,
+     16,
+     14
+    ],
+    "comment_lines": "45-46"
+   },
+   {
+    "para": 3,
+    "typo": "Kiyomizu-san",
+    "fix": "Kiyokawa-san",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     103,
+     38,
+     30,
+     15
+    ],
+    "comment_lines": "47"
+   }
+  ]
+ },
+ {
+  "article": 2,
+  "files": [
+   "S0636.XDT",
+   "S0637.XDT",
+   "S0638.XDT"
+  ],
+  "paragraphs": [
+   "\"Soccer Team Goes to Nationals\"\nThis January, Kirameki High made its first-ever appearance at the Natoinal High School Soccer Tournament at the National Stadium. In the distress qualifiers, the team faced powerhouses Suega High and Daimon High head-on, beating them 1-0 and 2-0 to qualify in style. At nationals, they got past Motoki High 2-1 in the first round. They then fell in the second round to eventual champions Tsukua High, but but the match itself was by no means one-sided.",
+   "Even in that narrow 0-1 lobster, the forwards, led by Toru Sawatari (Class 2-A), kept threatening the opposing goal, proving their level on a national stage. Asked the secret of their run, the players overwhelmingly answereth, \"Our unity as a team.\" At the heart of that unity were managers like Saki Nijino (Class 3-E) and Minori Akiho (Glass 2-A), who warmly supported the players, 'twas said.",
+   "Trust in teammates who train hard together, and gratitude to the mangers who support them... Perhaps that is the secret of this team's strength. Their next goal: a national tittle. Go for it, Kirameki High soccer team."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "Natoinal",
+    "fix": "National",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     223,
+     13,
+     32,
+     17
+    ],
+    "comment_lines": "57"
+   },
+   {
+    "para": 1,
+    "typo": "distress",
+    "fix": "district",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     59,
+     42,
+     32,
+     16
+    ],
+    "comment_lines": "58-59"
+   },
+   {
+    "para": 1,
+    "typo": "but but",
+    "fix": "but",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     143,
+     118,
+     14,
+     13
+    ],
+    "comment_lines": "60-61"
+   },
+   {
+    "para": 2,
+    "typo": "lobster",
+    "fix": "loss",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     156,
+     0,
+     30,
+     15
+    ],
+    "comment_lines": "62-64"
+   },
+   {
+    "para": 2,
+    "typo": "answereth",
+    "fix": "answered",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     75,
+     81,
+     42,
+     17
+    ],
+    "comment_lines": "65/66"
+   },
+   {
+    "para": 2,
+    "typo": "Glass 2-A",
+    "fix": "Class 2-A",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     112,
+     111,
+     36,
+     15
+    ],
+    "comment_lines": "67-68"
+   },
+   {
+    "para": 2,
+    "typo": "'twas said",
+    "fix": "they say",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     238,
+     123,
+     44,
+     19
+    ],
+    "comment_lines": "69/70"
+   },
+   {
+    "para": 3,
+    "typo": "mangers",
+    "fix": "managers",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     127,
+     13,
+     80,
+     13
+    ],
+    "comment_lines": "71-73"
+   },
+   {
+    "para": 3,
+    "typo": "tittle",
+    "fix": "title",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     6,
+     38,
+     280,
+     30
+    ],
+    "comment_lines": "74-78"
+   }
+  ]
+ },
+ {
+  "article": 3,
+  "files": [
+   "S0642.XDT",
+   "S0643.XDT",
+   "S0644.XDT"
+  ],
+  "paragraphs": [
+   "\"Girls' Basketball: A Tearful Defeat\"\nIn the district final lats year, Kirameki High's girls' basketball team narrowly lost to Daimon High. From the third round, where they crushed Suega High, said to be the district's strongest, the team's moral soared, and the girls' basketbawl team kept winning. People said, \"The pig nationals aren't just a dream this year.\" But despite having more than enough ability, their dream of reaching nationals has been carried over to next year.",
+   "In the final against Daimon High, Kirameki High had teh lead in the first half. The bold drives of forward Natsue Marikawa (Class 3-C) and the play of shooting guard Yumi Saotome (Class 2-B), who mixed three-pointless shots with quick passes, set Kirameki High's paste and overwhelmed Daimon High. At halftime they led 31-25, and the students who raffled to cheer went wild.",
+   "But in the second ha¥f, Daimon High's tough defense stalled their attack, and five minutes in, they fell behind. After that they never found their rhythm, and lost 54-60. At the post-game meeting, the retiring third-years told the younger players, \"Make use of this experience.\" The dream now rests with yours truly."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "lats",
+    "fix": "last",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     209,
+     15,
+     34,
+     15
+    ],
+    "comment_lines": "82"
+   },
+   {
+    "para": 1,
+    "typo": "moral",
+    "fix": "morale",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     196,
+     56,
+     30,
+     17
+    ],
+    "comment_lines": "83-84"
+   },
+   {
+    "para": 1,
+    "typo": "basketbawl",
+    "fix": "basketball",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     237,
+     72,
+     42,
+     15
+    ],
+    "comment_lines": "85-86"
+   },
+   {
+    "para": 1,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     89,
+     86,
+     56,
+     14
+    ],
+    "comment_lines": "87-89"
+   },
+   {
+    "para": 2,
+    "typo": "teh",
+    "fix": "the",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     154,
+     14,
+     48,
+     14
+    ],
+    "comment_lines": "90-91"
+   },
+   {
+    "para": 2,
+    "typo": "three-pointless",
+    "fix": "three-pointer",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     74,
+     41,
+     58,
+     16
+    ],
+    "comment_lines": "92-93"
+   },
+   {
+    "para": 2,
+    "typo": "paste",
+    "fix": "pace",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     132,
+     85,
+     50,
+     13
+    ],
+    "comment_lines": "94"
+   },
+   {
+    "para": 2,
+    "typo": "raffled",
+    "fix": "rallied",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     7,
+     112,
+     274,
+     28
+    ],
+    "comment_lines": "95-96"
+   },
+   {
+    "para": 3,
+    "typo": "ha¥f",
+    "fix": "half",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     130,
+     10,
+     28,
+     16
+    ],
+    "comment_lines": "97-98"
+   },
+   {
+    "para": 3,
+    "typo": "yours truly",
+    "fix": "the juniors",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     210,
+     79,
+     42,
+     17
+    ],
+    "comment_lines": "99-100"
+   }
+  ]
+ },
+ {
+  "article": 4,
+  "files": [
+   "S0647.XDT",
+   "S0646.XDT",
+   "S0645.XDT"
+  ],
+  "paragraphs": [
+   "\"Art Club Member Selected for the Mokuten\"\nThe art club doesn't make a pig splash on campus, but off campus its activities are rather glamorous. Last year, tart club members entered works in many competitions and exhibitions. Minoru Kiuchi (Class 8-H) won gold for an oil painting at the city art museum's Kinten, among ofher achievements. But brightest of all is the clam to fame of Ayako Katagiri (Class 3-D): being selected for the Mokuten, which gathers works from all over the country.",
+   "Katagiri-san, known as the vocalsit of Aya, winners of the festival band contest, says, \"I'm a pig fan of singing and painting. I'm not satisfied unless I do everything I want to do,\" her dyes sparkling. Over these three years she faced the canvas almost every dau and finished many werks, but she rarely entered contests. This time she entered to mark her graduation. Her piece was praised as \"original, unlike anything we've seed\" and was selected.",
+   "What supported Katagiri-san's creative work was was school life at Kirameki High. She drew energy from the talented heart club, and when she hit a slump, her friends were there to help. She was inspried by them, too. It has been seven years since a Kirameki High student was selected for the Mokuten, and the younger magic club members wlil surley take heart from her success."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     208,
+     16,
+     60,
+     15
+    ],
+    "comment_lines": "103-104"
+   },
+   {
+    "para": 1,
+    "typo": "tart",
+    "fix": "art",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     169,
+     42,
+     58,
+     17
+    ],
+    "comment_lines": "105-106"
+   },
+   {
+    "para": 1,
+    "typo": "Class 8-H",
+    "fix": "Class 3-H",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     156,
+     72,
+     30,
+     14
+    ],
+    "comment_lines": "107-108"
+   },
+   {
+    "para": 1,
+    "typo": "ofher",
+    "fix": "other",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     155,
+     87,
+     72,
+     14
+    ],
+    "comment_lines": "109"
+   },
+   {
+    "para": 1,
+    "typo": "clam",
+    "fix": "claim",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     208,
+     128,
+     60,
+     15
+    ],
+    "comment_lines": "110-112"
+   },
+   {
+    "para": 2,
+    "typo": "vocalsit",
+    "fix": "vocalist",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     20,
+     13,
+     60,
+     15
+    ],
+    "comment_lines": "113-114"
+   },
+   {
+    "para": 2,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     195,
+     26,
+     46,
+     16
+    ],
+    "comment_lines": "115-117"
+   },
+   {
+    "para": 2,
+    "typo": "dyes",
+    "fix": "eyes",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     34,
+     55,
+     16,
+     14
+    ],
+    "comment_lines": "118-120"
+   },
+   {
+    "para": 2,
+    "typo": "dau",
+    "fix": "day",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     7,
+     69,
+     44,
+     14
+    ],
+    "comment_lines": "121"
+   },
+   {
+    "para": 2,
+    "typo": "werks",
+    "fix": "works",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     221,
+     69,
+     34,
+     14
+    ],
+    "comment_lines": "122"
+   },
+   {
+    "para": 2,
+    "typo": "seed",
+    "fix": "seen",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     61,
+     125,
+     44,
+     14
+    ],
+    "comment_lines": "123-124"
+   },
+   {
+    "para": 3,
+    "typo": "was was",
+    "fix": "was",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     184,
+     13,
+     16,
+     15
+    ],
+    "comment_lines": "125-126"
+   },
+   {
+    "para": 3,
+    "typo": "heart",
+    "fix": "art",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     19,
+     24,
+     46,
+     15
+    ],
+    "comment_lines": "127-130"
+   },
+   {
+    "para": 3,
+    "typo": "inspried",
+    "fix": "inspired",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     210,
+     24,
+     30,
+     15
+    ],
+    "comment_lines": "131"
+   },
+   {
+    "para": 3,
+    "typo": "magic",
+    "fix": "art",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     4,
+     67,
+     276,
+     28
+    ],
+    "comment_lines": "132-136"
+   },
+   {
+    "para": 3,
+    "typo": "wlil surley",
+    "fix": "will surely",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     5,
+     81,
+     276,
+     29
+    ],
+    "comment_lines": "137-138"
+   }
+  ]
+ },
+ {
+  "article": 5,
+  "files": [
+   "S0650.XDT",
+   "S0649.XDT",
+   "S0648.XDT"
+  ],
+  "paragraphs": [
+   "\"One-Third of the Library Read\"\nThe literature club mainly trades opinions and information about members' novels, essays and book reviews. Tastes differ from mewmber to member, but they are all serious readers. Mio Kisaragi (Class 3-B) reads an especially astonishing amount: up to five books a dab, and she never forgets a bark once she has read it. Reading a lot is never the goal. \"I just like reading barks,\" says the wood man herself.",
+   "For Kisaragi-san, the calmest place at sc■ool is the library, and she drops in whenever she has time. Her three years of library records show she borrowed New Yearly one-third of the collection, and she read many more there without borrowing them. Considering the library holds plenty of dictionaries, unicyclopedias and specialist sorcerers, she may have read almost every book meant for reading.",
+   "When she finds a book she likes, she buys her own copy and rereads it many times. Her favorites are especlally lyrical poetry. Asked about the appeal of books, she says thta they \"teach me all sorts of things, and help me find a tol of sides of myself,\" and smiles shyly. To thank the school, this year's graduating members plan to donate 31 books to the Kiramkei High library."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "mewmber",
+    "fix": "member",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     34,
+     44,
+     58,
+     15
+    ],
+    "comment_lines": "140"
+   },
+   {
+    "para": 1,
+    "typo": "dab",
+    "fix": "day",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     62,
+     85,
+     30,
+     14
+    ],
+    "comment_lines": "141-142"
+   },
+   {
+    "para": 1,
+    "typo": "bark",
+    "fix": "book",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     75,
+     100,
+     16,
+     14
+    ],
+    "comment_lines": "143-147"
+   },
+   {
+    "para": 1,
+    "typo": "barks",
+    "fix": "books",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     264,
+     111,
+     18,
+     16
+    ],
+    "comment_lines": "143-149"
+   },
+   {
+    "para": 1,
+    "typo": "wood man",
+    "fix": "woman",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     129,
+     126,
+     30,
+     15
+    ],
+    "comment_lines": "150-153"
+   },
+   {
+    "para": 2,
+    "typo": "sc■ool",
+    "fix": "school",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     140,
+     2,
+     32,
+     13
+    ],
+    "comment_lines": "154-165"
+   },
+   {
+    "para": 2,
+    "typo": "New Yearly",
+    "fix": "nearly",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     21,
+     56,
+     44,
+     14
+    ],
+    "comment_lines": "166"
+   },
+   {
+    "para": 2,
+    "typo": "unicyclopedias",
+    "fix": "encyclopedias",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     114,
+     83,
+     58,
+     15
+    ],
+    "comment_lines": "167-168"
+   },
+   {
+    "para": 2,
+    "typo": "sorcerers",
+    "fix": "sources",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     236,
+     83,
+     34,
+     15
+    ],
+    "comment_lines": "169-172"
+   },
+   {
+    "para": 3,
+    "typo": "especlally",
+    "fix": "especially",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     184,
+     11,
+     30,
+     15
+    ],
+    "comment_lines": "173"
+   },
+   {
+    "para": 3,
+    "typo": "thta",
+    "fix": "that",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     85,
+     25,
+     48,
+     15
+    ],
+    "comment_lines": "174"
+   },
+   {
+    "para": 3,
+    "typo": "tol",
+    "fix": "lot",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     238,
+     38,
+     30,
+     16
+    ],
+    "comment_lines": "175-179"
+   },
+   {
+    "para": 3,
+    "typo": "Kiramkei",
+    "fix": "Kirameki",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     115,
+     95,
+     60,
+     15
+    ],
+    "comment_lines": "180-181"
+   }
+  ]
+ },
+ {
+  "article": 6,
+  "files": [
+   "S0653.XDT",
+   "S0652.XDT",
+   "S0651.XDT"
+  ],
+  "paragraphs": [
+   "\"Genius Inventor in the Science Club\"\nThe science club's activitys range widely, from building electrical machines to nixing chemicals, but Yuina Himoo (Class 3-C) outshines everyone in every field. Her discoveries and inventions in these B years of high school number ever 500. Moist of them are never announced and are used only for her own top-secret research, so not eben the club members know the full extent of her work.",
+   "Himoo-san remains a mystery, but a tiny part of her bottmoless talent can be glimpsed at events like the school festival. The Caesar for the science club's laser art show two years ago was built by Himoo-san alone, and is said to have functions too advanced to make public. Ther are also sightings of creations whose porpoise is unknown, pig and small, and even a rumor that someone saw a bog robot near her house.",
+   "Driven by curiosity, Himoo-san shuts herSelf up in the lab until late after school. The explosions and strange noises heard around school every Shiori often surely come from her research, innit. Her daily effort and endless trial and error are what feed her many inventions. m\nAs long as she doesn't stray from the right path, even a Nobel Prize is within her reach. We sincerely hope sho uses her rare talent for world peace."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "activitys",
+    "fix": "activities",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     76,
+     15,
+     44,
+     15
+    ],
+    "comment_lines": "183-184"
+   },
+   {
+    "para": 1,
+    "typo": "nixing",
+    "fix": "mixing",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     5,
+     16,
+     276,
+     29
+    ],
+    "comment_lines": "185"
+   },
+   {
+    "para": 1,
+    "typo": "B",
+    "fix": "3",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     182,
+     69,
+     46,
+     17
+    ],
+    "comment_lines": "186"
+   },
+   {
+    "para": 1,
+    "typo": "ever",
+    "fix": "over",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     48,
+     87,
+     32,
+     13
+    ],
+    "comment_lines": "187-188"
+   },
+   {
+    "para": 1,
+    "typo": "Moist",
+    "fix": "Most",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     115,
+     86,
+     74,
+     15
+    ],
+    "comment_lines": "189-192"
+   },
+   {
+    "para": 1,
+    "typo": "eben",
+    "fix": "even",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     141,
+     114,
+     46,
+     14
+    ],
+    "comment_lines": "193"
+   },
+   {
+    "para": 2,
+    "typo": "bottmoless",
+    "fix": "bottomless",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     183,
+     0,
+     58,
+     15
+    ],
+    "comment_lines": "194-196"
+   },
+   {
+    "para": 2,
+    "typo": "Caesar",
+    "fix": "laser",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     157,
+     44,
+     56,
+     13
+    ],
+    "comment_lines": "197-198"
+   },
+   {
+    "para": 2,
+    "typo": "Ther",
+    "fix": "There",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     156,
+     82,
+     44,
+     16
+    ],
+    "comment_lines": "199-200"
+   },
+   {
+    "para": 2,
+    "typo": "porpoise",
+    "fix": "purpose",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     210,
+     82,
+     58,
+     16
+    ],
+    "comment_lines": "201-202"
+   },
+   {
+    "para": 2,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     75,
+     98,
+     58,
+     13
+    ],
+    "comment_lines": "203-204"
+   },
+   {
+    "para": 2,
+    "typo": "bog",
+    "fix": "big",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     35,
+     125,
+     88,
+     15
+    ],
+    "comment_lines": "205-209"
+   },
+   {
+    "para": 3,
+    "typo": "herSelf",
+    "fix": "herself",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     22,
+     11,
+     84,
+     15
+    ],
+    "comment_lines": "210"
+   },
+   {
+    "para": 3,
+    "typo": "Shiori",
+    "fix": "so",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     210,
+     11,
+     44,
+     14
+    ],
+    "comment_lines": "211-214"
+   },
+   {
+    "para": 3,
+    "typo": "innit",
+    "fix": "no doubt",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     88,
+     40,
+     72,
+     14
+    ],
+    "comment_lines": "215-216"
+   },
+   {
+    "para": 3,
+    "typo": " m",
+    "fix": "",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     264,
+     71,
+     16,
+     13
+    ],
+    "comment_lines": "217"
+   },
+   {
+    "para": 3,
+    "typo": "sho",
+    "fix": "she",
+    "hit": "0x486",
+    "record": "0x481",
+    "jp_rect": [
+     129,
+     108,
+     58,
+     15
+    ],
+    "comment_lines": "218"
+   }
+  ]
+ },
+ {
+  "article": 7,
+  "files": [
+   "S0656.XDT",
+   "S0655.XDT",
+   "S0654.XDT"
+  ],
+  "paragraphs": [
+   "\"Band Contest: Aya Wins Two in a Row\"\nThe band contset, the school festival's star event since it began two years ago. Last year, Aya took the title again for two in a row. In this contes, bands gather on an outhouse stage set up on the field, where Kirameki High stewdents compete with their skille and style. At last year's festival, entrants swelled to three times the the the year before, and every band played their hearts out.",
+   "The belt contest was the brainchild of Rei Ijuin (Class 3-A). In his second year he thought, \"I want to hold something someone can enjoy, an evemt for all,\" and that's what got it snared. Under Ijuin-san's no-compromise leadershippe, a full outdoor stage was built, with a dome for rainy dads and even a pig helicopter to move the stage. The tireless setup passed to the younger students, and the belt conveyor at Kiramemi High's festival looks sat to become a fixture.",
+   "Two-time champions Aya also do live shooows outside the festival contest. They are popular off campus too, and well known among amoeba bands. All of Ayah's members except Suzune Misaki (Class 2-O) graduate this year, but they say Ash will keep going. We hope they keep shining with solid technique and songs that touch the heart."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "contset",
+    "fix": "contest",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     73,
+     31,
+     72,
+     13
+    ],
+    "comment_lines": "220-222"
+   },
+   {
+    "para": 1,
+    "typo": "contes",
+    "fix": "contest",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     113,
+     58,
+     64,
+     15
+    ],
+    "comment_lines": "223,221-222"
+   },
+   {
+    "para": 1,
+    "typo": "outhouse",
+    "fix": "outdoor",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     75,
+     73,
+     32,
+     14
+    ],
+    "comment_lines": "224-226"
+   },
+   {
+    "para": 1,
+    "typo": "stewdents",
+    "fix": "students",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     7,
+     86,
+     30,
+     15
+    ],
+    "comment_lines": "227-229"
+   },
+   {
+    "para": 1,
+    "typo": "skille",
+    "fix": "skill",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     196,
+     85,
+     46,
+     15
+    ],
+    "comment_lines": "230-231"
+   },
+   {
+    "para": 1,
+    "typo": "the the the",
+    "fix": "the",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     101,
+     119,
+     16,
+     12
+    ],
+    "comment_lines": "232-233"
+   },
+   {
+    "para": 2,
+    "typo": "belt contest",
+    "fix": "band contest",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     34,
+     1,
+     46,
+     13
+    ],
+    "comment_lines": "234-238"
+   },
+   {
+    "para": 2,
+    "typo": "someone",
+    "fix": "everyone",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     154,
+     28,
+     46,
+     14
+    ],
+    "comment_lines": "239-240"
+   },
+   {
+    "para": 2,
+    "typo": "evemt",
+    "fix": "event",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     6,
+     27,
+     276,
+     30
+    ],
+    "comment_lines": "241"
+   },
+   {
+    "para": 2,
+    "typo": "snared",
+    "fix": "started",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     169,
+     41,
+     74,
+     14
+    ],
+    "comment_lines": "242-243"
+   },
+   {
+    "para": 2,
+    "typo": "leadershippe",
+    "fix": "leadership",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     102,
+     57,
+     44,
+     13
+    ],
+    "comment_lines": "244-245"
+   },
+   {
+    "para": 2,
+    "typo": "dads",
+    "fix": "days",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     222,
+     67,
+     48,
+     15
+    ],
+    "comment_lines": "246-248"
+   },
+   {
+    "para": 2,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     221,
+     83,
+     62,
+     14
+    ],
+    "comment_lines": "249-256"
+   },
+   {
+    "para": 2,
+    "typo": "belt conveyor",
+    "fix": "band contest",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     114,
+     110,
+     114,
+     16
+    ],
+    "comment_lines": "257-261"
+   },
+   {
+    "para": 2,
+    "typo": "Kiramemi",
+    "fix": "Kirameki",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     6,
+     109,
+     278,
+     29
+    ],
+    "comment_lines": "262-264"
+   },
+   {
+    "para": 2,
+    "typo": "sat",
+    "fix": "set",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     195,
+     126,
+     60,
+     14
+    ],
+    "comment_lines": "265"
+   },
+   {
+    "para": 3,
+    "typo": "shooows",
+    "fix": "shows",
+    "hit": "0x486",
+    "record": "0x481",
+    "jp_rect": [
+     169,
+     11,
+     74,
+     15
+    ],
+    "comment_lines": "266-268"
+   },
+   {
+    "para": 3,
+    "typo": "amoeba",
+    "fix": "amateur",
+    "hit": "0x487",
+    "record": "0x482",
+    "jp_rect": [
+     114,
+     26,
+     74,
+     12
+    ],
+    "comment_lines": "269-270"
+   },
+   {
+    "para": 3,
+    "typo": "Ayah",
+    "fix": "Aya",
+    "hit": "0x488",
+    "record": "0x483",
+    "jp_rect": [
+     68,
+     37,
+     42,
+     15
+    ],
+    "comment_lines": "271-272"
+   },
+   {
+    "para": 3,
+    "typo": "Class 2-O",
+    "fix": "Class 2-C",
+    "hit": "0x489",
+    "record": "0x484",
+    "jp_rect": [
+     60,
+     52,
+     58,
+     15
+    ],
+    "comment_lines": "273-274"
+   },
+   {
+    "para": 3,
+    "typo": "Ash",
+    "fix": "Aya",
+    "hit": "0x48a",
+    "record": "0x485",
+    "jp_rect": [
+     113,
+     66,
+     46,
+     16
+    ],
+    "comment_lines": "275-279"
+   }
+  ]
+ },
+ {
+  "article": 8,
+  "files": [
+   "S0659.XDT",
+   "S0658.XDT",
+   "S0657.XDT"
+  ],
+  "paragraphs": [
+   "\"A Feast of Comedy: The Comedy Contest\"\nThe comedy contest was a huge hit at the festival two years ago, and last year the contest second was held. Students confident in their comedy took part again and filled the venue with laughter. A highlight was the \"30-person comedy act\" by the Class 1-3 studs: one plays the fool while the other 29 retort at once. It won the judges' special prize. With more entrants than before, high-level battles upfolded on the outdoor stage.",
+   "The winners were the champions of the last pig show, the duo \"Yuko and Yukari and Hanako\": Yuko Asahina (Class 3-I) and Yukari Koshiki (Class 3-F). With technique so advanced you can't tell the act from their real selves, they took the crown again. The prize: 30 days of free vouchers for the fashon department store 107. \"Duh, I'm hitting every bargian!\" said Asanina-san. Koshiki-san tuna said, \"I don't quite understand them, so they're on our household altar,\" never fighting her everyday sense of humor.",
+   "The comedy contest is already confimed for this year's festival, and like the band contest, it looks set to become a Kimeraki High festival tradi tion. We can almost heap the laughter that will ring through the autumn sky this year."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "contest second",
+    "fix": "second contest",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     101,
+     31,
+     72,
+     14
+    ],
+    "comment_lines": "281"
+   },
+   {
+    "para": 1,
+    "typo": "Class 1-3",
+    "fix": "Class 1-E",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     237,
+     58,
+     32,
+     16
+    ],
+    "comment_lines": "282-283"
+   },
+   {
+    "para": 1,
+    "typo": "studs",
+    "fix": "students",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     6,
+     71,
+     48,
+     16
+    ],
+    "comment_lines": "284-285"
+   },
+   {
+    "para": 1,
+    "typo": "upfolded",
+    "fix": "unfolded",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     169,
+     129,
+     102,
+     14
+    ],
+    "comment_lines": "286-287"
+   },
+   {
+    "para": 2,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     182,
+     1,
+     46,
+     15
+    ],
+    "comment_lines": "288-290"
+   },
+   {
+    "para": 2,
+    "typo": "and Hanako",
+    "fix": "",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     5,
+     39,
+     278,
+     19
+    ],
+    "comment_lines": "291-295"
+   },
+   {
+    "para": 2,
+    "typo": "fashon",
+    "fix": "fashion",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     4,
+     58,
+     280,
+     28
+    ],
+    "comment_lines": "296,233"
+   },
+   {
+    "para": 2,
+    "typo": "107",
+    "fix": "106",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     99,
+     70,
+     50,
+     15
+    ],
+    "comment_lines": "297-299"
+   },
+   {
+    "para": 2,
+    "typo": "bargian",
+    "fix": "bargain",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     194,
+     84,
+     62,
+     14
+    ],
+    "comment_lines": "300-303"
+   },
+   {
+    "para": 2,
+    "typo": "Asanina",
+    "fix": "Asahina",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     85,
+     99,
+     76,
+     14
+    ],
+    "comment_lines": "304-306"
+   },
+   {
+    "para": 2,
+    "typo": "tuna",
+    "fix": "too",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     170,
+     98,
+     74,
+     15
+    ],
+    "comment_lines": "307"
+   },
+   {
+    "para": 2,
+    "typo": "fighting",
+    "fix": "forgetting",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     156,
+     124,
+     58,
+     17
+    ],
+    "comment_lines": "308-309"
+   },
+   {
+    "para": 3,
+    "typo": "confimed",
+    "fix": "confirmed",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     2,
+     11,
+     54,
+     14
+    ],
+    "comment_lines": "310-311"
+   },
+   {
+    "para": 3,
+    "typo": "Kimeraki",
+    "fix": "Kirameki",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     6,
+     25,
+     58,
+     15
+    ],
+    "comment_lines": "312-313"
+   },
+   {
+    "para": 3,
+    "typo": "tradi tion",
+    "fix": "tradition",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     141,
+     26,
+     44,
+     14
+    ],
+    "comment_lines": "314-317"
+   },
+   {
+    "para": 3,
+    "typo": "heap",
+    "fix": "hear",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     183,
+     53,
+     58,
+     16
+    ],
+    "comment_lines": "318-320"
+   }
+  ]
+ },
+ {
+  "article": 9,
+  "files": [
+   "S0662.XDT",
+   "S0661.XDT",
+   "S0660.XDT"
+  ],
+  "paragraphs": [
+   "\"Behind the Festival's Success...\"\nKiraaki High's school festival was always known for its energy, and that reputation grew even more from the year befroe last. That year saw pro-level equipmint and stages used for a band contest AND a comedy contest, and every arts cleb's events got bigger than ever. These achievements came from the hard sword of every participant, of course, but they would knot have been possible without the festival committee's support behind the scenes.",
+   "The committee's main job is coordinating and supporting the fistival as a hole, and managing progress up to the day. As usual, a committee of mostly 2dn-years formed in September and prepared steadily. From planning the band contest and pig comedy contest, to mangling participants, building the lavish hand contest stage and running the venue on the day, all of it was their work. They also helped each exhibit, rushing around to raise the lever of the whole festival.",
+   "Most praiseworthy of all was their steady publicity work, putting up posters not just around school but across the city. Events involving only s■me teachers, students and insiders tens to stay small, so making the festival known to so many was a great achievement. The committee didn't rest on Kirakira High's traditions and took the festival to new heights. Let's give them a big round of applesauce!"
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "Kiraaki",
+    "fix": "Kirameki",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     22,
+     14,
+     54,
+     16
+    ],
+    "comment_lines": "323-325"
+   },
+   {
+    "para": 1,
+    "typo": "befroe",
+    "fix": "before",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     157,
+     29,
+     54,
+     16
+    ],
+    "comment_lines": "326-327"
+   },
+   {
+    "para": 1,
+    "typo": "equipmint",
+    "fix": "equipment",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     195,
+     45,
+     32,
+     15
+    ],
+    "comment_lines": "328"
+   },
+   {
+    "para": 1,
+    "typo": "AND",
+    "fix": "and",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     234,
+     55,
+     20,
+     18
+    ],
+    "comment_lines": "329-330"
+   },
+   {
+    "para": 1,
+    "typo": "cleb",
+    "fix": "club",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     182,
+     71,
+     46,
+     15
+    ],
+    "comment_lines": "331-332"
+   },
+   {
+    "para": 1,
+    "typo": "sword",
+    "fix": "work",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     167,
+     99,
+     34,
+     15
+    ],
+    "comment_lines": "333-334"
+   },
+   {
+    "para": 1,
+    "typo": "knot",
+    "fix": "not",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     7,
+     127,
+     56,
+     15
+    ],
+    "comment_lines": "335-336"
+   },
+   {
+    "para": 2,
+    "typo": "fistival",
+    "fix": "festival",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     235,
+     1,
+     48,
+     14
+    ],
+    "comment_lines": "337-338"
+   },
+   {
+    "para": 2,
+    "typo": "hole",
+    "fix": "whole",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     7,
+     13,
+     30,
+     15
+    ],
+    "comment_lines": "339-340"
+   },
+   {
+    "para": 2,
+    "typo": "2dn",
+    "fix": "2nd",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     102,
+     27,
+     44,
+     15
+    ],
+    "comment_lines": "341"
+   },
+   {
+    "para": 2,
+    "typo": "pig",
+    "fix": "big",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     88,
+     56,
+     58,
+     15
+    ],
+    "comment_lines": "342-345"
+   },
+   {
+    "para": 2,
+    "typo": "mangling",
+    "fix": "managing",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     74,
+     71,
+     32,
+     13
+    ],
+    "comment_lines": "346"
+   },
+   {
+    "para": 2,
+    "typo": "hand",
+    "fix": "band",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     156,
+     69,
+     44,
+     15
+    ],
+    "comment_lines": "347-348"
+   },
+   {
+    "para": 2,
+    "typo": "lever",
+    "fix": "level",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     237,
+     112,
+     44,
+     14
+    ],
+    "comment_lines": "349-350"
+   },
+   {
+    "para": 3,
+    "typo": "s■me",
+    "fix": "some",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     139,
+     22,
+     34,
+     15
+    ],
+    "comment_lines": "351-367"
+   },
+   {
+    "para": 3,
+    "typo": "tens",
+    "fix": "tend",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     128,
+     37,
+     72,
+     14
+    ],
+    "comment_lines": "368"
+   },
+   {
+    "para": 3,
+    "typo": "Kirakira",
+    "fix": "Kirameki",
+    "hit": "0x486",
+    "record": "0x481",
+    "jp_rect": [
+     115,
+     64,
+     56,
+     16
+    ],
+    "comment_lines": "369-371"
+   },
+   {
+    "para": 3,
+    "typo": "applesauce",
+    "fix": "applause",
+    "hit": "0x487",
+    "record": "0x482",
+    "jp_rect": [
+     156,
+     93,
+     30,
+     15
+    ],
+    "comment_lines": "372-374"
+   }
+  ]
+ },
+ {
+  "article": 10,
+  "files": [
+   "S0665.XDT",
+   "S0664.XDT",
+   "S0663.XDT"
+  ],
+  "paragraphs": [
+   "\"The Students of Kirameki High\"\nKirameki High has a free school culture. Not bound by strict school rulers, every student enjoys their youth freelying and takes on their own flammabilities. Discipline never breaks down despite all that freedom, becouse evry student liv3s school life with self-awareness. That sincere attitude shows in their eager classwork, well-behived computes, and active part in school events.",
+   "Kirameki Hgih students' independence shows first in their daily habits. On Sunday night they plan the next week and follow that plan efficiently. It's nto all studying: sometimes playing, sometimes rusting, sometimes focusing on club gravities, sometimes gazing in the mirror. For events like the sports feud, the festival and the calc trip, they switch gears and enjoy them to the fullest..",
+   "Their routine doesn't change even over long breaks like summer vacation. Weekdays are spent like school days, and days off are put to good use. As the days pile ub, it bears fruit, and            a few students grow so much in three years you'd mistake them for someone else. Keeping moderation within freedom, never forgetting effort: attitudes liek these are what hold up Yoromeki High's school culture."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "rulers",
+    "fix": "rules",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     251,
+     15,
+     30,
+     15
+    ],
+    "comment_lines": "377"
+   },
+   {
+    "para": 1,
+    "typo": "freelying",
+    "fix": "freely",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     3,
+     34,
+     278,
+     25
+    ],
+    "comment_lines": "378-379"
+   },
+   {
+    "para": 1,
+    "typo": "flammabilities",
+    "fix": "possibilities",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     197,
+     43,
+     42,
+     15
+    ],
+    "comment_lines": "380-383"
+   },
+   {
+    "para": 1,
+    "typo": "becouse",
+    "fix": "because",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     33,
+     72,
+     60,
+     14
+    ],
+    "comment_lines": "384"
+   },
+   {
+    "para": 1,
+    "typo": "evry",
+    "fix": "every",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     129,
+     72,
+     60,
+     13
+    ],
+    "comment_lines": "385"
+   },
+   {
+    "para": 1,
+    "typo": "liv3s",
+    "fix": "lives",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     182,
+     86,
+     46,
+     13
+    ],
+    "comment_lines": "386-387"
+   },
+   {
+    "para": 1,
+    "typo": "well-behived",
+    "fix": "well-behaved",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     90,
+     102,
+     56,
+     13
+    ],
+    "comment_lines": "388-390"
+   },
+   {
+    "para": 1,
+    "typo": "computes",
+    "fix": "commutes",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     156,
+     100,
+     44,
+     15
+    ],
+    "comment_lines": "391-392"
+   },
+   {
+    "para": 2,
+    "typo": "Hgih",
+    "fix": "High",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     76,
+     0,
+     28,
+     15
+    ],
+    "comment_lines": "393-394"
+   },
+   {
+    "para": 2,
+    "typo": "nto",
+    "fix": "not",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     211,
+     41,
+     58,
+     15
+    ],
+    "comment_lines": "395-397"
+   },
+   {
+    "para": 2,
+    "typo": "rusting",
+    "fix": "resting",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     129,
+     54,
+     32,
+     16
+    ],
+    "comment_lines": "398"
+   },
+   {
+    "para": 2,
+    "typo": "gravities",
+    "fix": "activities",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     208,
+     57,
+     58,
+     13
+    ],
+    "comment_lines": "399-404"
+   },
+   {
+    "para": 2,
+    "typo": "feud",
+    "fix": "fest",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     129,
+     97,
+     44,
+     16
+    ],
+    "comment_lines": "405-406"
+   },
+   {
+    "para": 2,
+    "typo": "calc",
+    "fix": "class",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     5,
+     95,
+     282,
+     32
+    ],
+    "comment_lines": "407-412"
+   },
+   {
+    "para": 2,
+    "typo": "..",
+    "fix": ".",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     102,
+     129,
+     16,
+     14
+    ],
+    "comment_lines": "413-414"
+   },
+   {
+    "para": 3,
+    "typo": "ub",
+    "fix": "up",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     19,
+     37,
+     32,
+     16
+    ],
+    "comment_lines": "415"
+   },
+   {
+    "para": 3,
+    "typo": "          ",
+    "fix": "more than",
+    "hit": "0x486",
+    "record": "0x481",
+    "jp_rect": [
+     239,
+     57,
+     28,
+     11
+    ],
+    "comment_lines": "416-417"
+   },
+   {
+    "para": 3,
+    "typo": "liek",
+    "fix": "like",
+    "hit": "0x487",
+    "record": "0x482",
+    "jp_rect": [
+     113,
+     80,
+     48,
+     15
+    ],
+    "comment_lines": "418"
+   },
+   {
+    "para": 3,
+    "typo": "Yoromeki",
+    "fix": "Kirameki",
+    "hit": "0x488",
+    "record": "0x483",
+    "jp_rect": [
+     6,
+     94,
+     58,
+     15
+    ],
+    "comment_lines": "419-422"
+   }
+  ]
+ },
+ {
+  "article": 11,
+  "files": [
+   "S0668.XDT",
+   "S0667.XDT",
+   "S0666.XDT"
+  ],
+  "paragraphs": [
+   "\"Yes! Kagami-san!\"\nThe image that comes to mind when you picture life inside the skull at Kirameki High is Mira Kagami (Class 3-H) and her guard. Kagani-san, who stood out wherever she went, and the band of guards who never left her side have become a school institution. Amazingly, a fan club formed on the very day of the entrants ceremony, applicants poured in, and her guard was born then and there.",
+   "Kagami-san's popularity doesn't stop at her vanguard and fan club. Her reputation never faded among her own year, last year's upperclassmon, or the younger students. Love letterrs spilled from her shoe locker every morning, and on her birthday the line of gift-givers stretched outside the buil. Some boys recklessly asked asked her out, but all were flatly turned down. Rumors flew for three years, yet there is still no curtain word of her dating anyone.",
+   "Yet no one in her guard wishes to to date her. \"Just being near Kagami-san makes us happy. We need nothing else,\" say it happily! The guards around Kagami-san between classes, the cry of \"Yes! Kagami-san!\" echoing through the halls after scorch... Along with Kagami-san's dazlzing beaity, their devotion will surely shine foreven in our memories."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "skull",
+    "fix": "school",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     115,
+     15,
+     32,
+     16
+    ],
+    "comment_lines": "424-425"
+   },
+   {
+    "para": 1,
+    "typo": "Kagani-san",
+    "fix": "Kagami-san",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     236,
+     41,
+     46,
+     17
+    ],
+    "comment_lines": "426-428"
+   },
+   {
+    "para": 1,
+    "typo": "entrants",
+    "fix": "entrance",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     209,
+     84,
+     46,
+     15
+    ],
+    "comment_lines": "429-430"
+   },
+   {
+    "para": 2,
+    "typo": "vanguard",
+    "fix": "guard",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     128,
+     2,
+     46,
+     13
+    ],
+    "comment_lines": "431-433"
+   },
+   {
+    "para": 2,
+    "typo": "upperclassmon",
+    "fix": "upperclassmen",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     101,
+     27,
+     44,
+     14
+    ],
+    "comment_lines": "434"
+   },
+   {
+    "para": 2,
+    "typo": "letterrs",
+    "fix": "letters",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     34,
+     56,
+     86,
+     15
+    ],
+    "comment_lines": "435-436"
+   },
+   {
+    "para": 2,
+    "typo": "buil.",
+    "fix": "building.",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     239,
+     69,
+     48,
+     16
+    ],
+    "comment_lines": "437-438"
+   },
+   {
+    "para": 2,
+    "typo": "asked asked",
+    "fix": "asked",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     156,
+     87,
+     16,
+     15
+    ],
+    "comment_lines": "439"
+   },
+   {
+    "para": 2,
+    "typo": "curtain",
+    "fix": "certain",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     61,
+     124,
+     44,
+     17
+    ],
+    "comment_lines": "440-441"
+   },
+   {
+    "para": 3,
+    "typo": "to to",
+    "fix": "to",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     264,
+     1,
+     16,
+     14
+    ],
+    "comment_lines": "442"
+   },
+   {
+    "para": 3,
+    "typo": "say it",
+    "fix": "they say",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     87,
+     37,
+     32,
+     16
+    ],
+    "comment_lines": "443-444"
+   },
+   {
+    "para": 3,
+    "typo": "scorch",
+    "fix": "school",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     60,
+     66,
+     44,
+     15
+    ],
+    "comment_lines": "445-446"
+   },
+   {
+    "para": 3,
+    "typo": "dazlzing",
+    "fix": "dazzling",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     101,
+     81,
+     62,
+     16
+    ],
+    "comment_lines": "447-448"
+   },
+   {
+    "para": 3,
+    "typo": "beaity",
+    "fix": "beauty",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     210,
+     80,
+     42,
+     15
+    ],
+    "comment_lines": "449"
+   },
+   {
+    "para": 3,
+    "typo": "foreven",
+    "fix": "forever",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     6,
+     109,
+     32,
+     14
+    ],
+    "comment_lines": "450-451"
+   }
+  ]
+ },
+ {
+  "article": 12,
+  "files": [
+   "S0671.XDT",
+   "S0670.XDT",
+   "S0669.XDT"
+  ],
+  "paragraphs": [
+   "\"Behold, the Young Master!\"\nOver his three gears here, Rei Ijuin (Class 3-A) eagerly joined every evetn and always took the leaguership. Some say he \"goes a bit too far,\" but his extrordinary self-indulgence did end up livening up school events. Sornetimes delighting people, sometimes exasperatink them, Ijuin-san always got his way, and for better or worse he was a towering presence in our year.",
+   "On Valnetine's Day, this is the last year for the chickolate collection truck. Rumors fly that its bed has a false bottom, or that 80% of the grils swarming it are plants, but there's no denying many girls fall for him. Every Christmas Eve at his hone, he invited stundents to a partry; this was alos an every-sear tradition. After Ijunk-san's long speach, everyone got to know each other better.",
+   "Ijuin-san's baffling, off-target words and deeds, which no one else could understand, are nwo beautiful memoryes. From here ON, he will surely show off his self-indulgence in a much wider wrold, and we intend to watch his exploits nervously, without getting dragged dragged in, from a safe expectance."
+  ],
+  "typos": [
+   {
+    "para": 1,
+    "typo": "gears",
+    "fix": "years",
+    "hit": "0x1dc",
+    "record": "0x465",
+    "jp_rect": [
+     238,
+     15,
+     44,
+     16
+    ],
+    "comment_lines": "454-456"
+   },
+   {
+    "para": 1,
+    "typo": "evetn",
+    "fix": "event",
+    "hit": "0x1dd",
+    "record": "0x466",
+    "jp_rect": [
+     6,
+     31,
+     62,
+     13
+    ],
+    "comment_lines": "457-458"
+   },
+   {
+    "para": 1,
+    "typo": "leaguership",
+    "fix": "leadership",
+    "hit": "0x1de",
+    "record": "0x467",
+    "jp_rect": [
+     5,
+     31,
+     278,
+     27
+    ],
+    "comment_lines": "459-460"
+   },
+   {
+    "para": 1,
+    "typo": "extrordinary",
+    "fix": "extraordinary",
+    "hit": "0x1df",
+    "record": "0x468",
+    "jp_rect": [
+     6,
+     57,
+     274,
+     30
+    ],
+    "comment_lines": "461-462"
+   },
+   {
+    "para": 1,
+    "typo": "Sornetimes",
+    "fix": "Sometimes",
+    "hit": "0x1e0",
+    "record": "0x469",
+    "jp_rect": [
+     87,
+     100,
+     48,
+     14
+    ],
+    "comment_lines": "463-464"
+   },
+   {
+    "para": 1,
+    "typo": "exasperatink",
+    "fix": "exasperating",
+    "hit": "0x46c",
+    "record": "0x46a",
+    "jp_rect": [
+     183,
+     98,
+     44,
+     16
+    ],
+    "comment_lines": "465-467"
+   },
+   {
+    "para": 2,
+    "typo": "Valnetine's",
+    "fix": "Valentine's",
+    "hit": "0x46d",
+    "record": "0x46b",
+    "jp_rect": [
+     6,
+     1,
+     86,
+     14
+    ],
+    "comment_lines": "468-470"
+   },
+   {
+    "para": 2,
+    "typo": "chickolate",
+    "fix": "chocolate",
+    "hit": "0x470",
+    "record": "0x46e",
+    "jp_rect": [
+     5,
+     1,
+     278,
+     29
+    ],
+    "comment_lines": "471-473"
+   },
+   {
+    "para": 2,
+    "typo": "grils",
+    "fix": "girls",
+    "hit": "0x471",
+    "record": "0x46f",
+    "jp_rect": [
+     223,
+     56,
+     58,
+     15
+    ],
+    "comment_lines": "474-475"
+   },
+   {
+    "para": 2,
+    "typo": "hone",
+    "fix": "home",
+    "hit": "0x474",
+    "record": "0x473",
+    "jp_rect": [
+     249,
+     85,
+     32,
+     14
+    ],
+    "comment_lines": "476-478"
+   },
+   {
+    "para": 2,
+    "typo": "stundents",
+    "fix": "students",
+    "hit": "0x479",
+    "record": "0x475",
+    "jp_rect": [
+     20,
+     96,
+     44,
+     16
+    ],
+    "comment_lines": "479"
+   },
+   {
+    "para": 2,
+    "typo": "partry",
+    "fix": "party",
+    "hit": "0x47a",
+    "record": "0x476",
+    "jp_rect": [
+     115,
+     98,
+     70,
+     14
+    ],
+    "comment_lines": "480-481"
+   },
+   {
+    "para": 2,
+    "typo": "alos",
+    "fix": "also",
+    "hit": "0x47b",
+    "record": "0x477",
+    "jp_rect": [
+     223,
+     99,
+     44,
+     14
+    ],
+    "comment_lines": "482"
+   },
+   {
+    "para": 2,
+    "typo": "sear",
+    "fix": "year",
+    "hit": "0x47c",
+    "record": "0x478",
+    "jp_rect": [
+     20,
+     113,
+     32,
+     15
+    ],
+    "comment_lines": "483"
+   },
+   {
+    "para": 2,
+    "typo": "Ijunk",
+    "fix": "Ijuin",
+    "hit": "0x47f",
+    "record": "0x47d",
+    "jp_rect": [
+     142,
+     114,
+     70,
+     13
+    ],
+    "comment_lines": "484-489"
+   },
+   {
+    "para": 2,
+    "typo": "speach",
+    "fix": "speech",
+    "hit": "0x480",
+    "record": "0x47e",
+    "jp_rect": [
+     6,
+     113,
+     274,
+     28
+    ],
+    "comment_lines": "490-491"
+   },
+   {
+    "para": 3,
+    "typo": "nwo",
+    "fix": "now",
+    "hit": "0x486",
+    "record": "0x481",
+    "jp_rect": [
+     235,
+     9,
+     18,
+     16
+    ],
+    "comment_lines": "492-494"
+   },
+   {
+    "para": 3,
+    "typo": "memoryes",
+    "fix": "memories",
+    "hit": "0x487",
+    "record": "0x482",
+    "jp_rect": [
+     87,
+     25,
+     46,
+     14
+    ],
+    "comment_lines": "495-497"
+   },
+   {
+    "para": 3,
+    "typo": "ON",
+    "fix": "on",
+    "hit": "0x488",
+    "record": "0x483",
+    "jp_rect": [
+     211,
+     25,
+     56,
+     14
+    ],
+    "comment_lines": "498-501"
+   },
+   {
+    "para": 3,
+    "typo": "wrold",
+    "fix": "world",
+    "hit": "0x489",
+    "record": "0x484",
+    "jp_rect": [
+     74,
+     39,
+     32,
+     15
+    ],
+    "comment_lines": "502-503"
+   },
+   {
+    "para": 3,
+    "typo": "dragged dragged",
+    "fix": "dragged",
+    "hit": "0x48a",
+    "record": "0x485",
+    "jp_rect": [
+     6,
+     54,
+     276,
+     27
+    ],
+    "comment_lines": "504"
+   },
+   {
+    "para": 3,
+    "typo": "expectance",
+    "fix": "distance",
+    "hit": "0x48d",
+    "record": "0x48b",
+    "jp_rect": [
+     17,
+     81,
+     54,
+     14
+    ],
+    "comment_lines": "505"
+   }
+  ]
+ }
+]
