@@ -16,11 +16,17 @@ from wrap import wrap, px
 
 MAX_SZ = 101900   # largest GAMExx.SZ proven to load (note 08)
 TEXT_OP = re.compile(rb'\xc0[\x6a\x6b\x6e]\xe3..(..)', re.S)
+MENU_OP = re.compile(rb'\x9f\x00\x13.(..)\x09', re.S)
 ALIASES = {'{SURNAME}': '#高見#', '{NAME}': '#公人#'}
 def ALIASES_APPLY(text):
     """Voice subtitles are plain ASCII; name variables are not supported there yet (reported, not dropped)."""
     for k, v in ALIASES.items(): text = text.replace(k, v)
     if VAR.search(text): raise ValueError('name variable in a voiced line')
+    # raw script control codes mean nothing in a clip's subtitle and would show as "{f7}":
+    # {f7} (page wait) becomes a page break, the rest (e.g. {40}{81} drawl marks) are dropped
+    text = text.replace('{f7}', '||')
+    text = re.sub(r'\{[0-9a-fA-F]{2}\}', '', text)
+    if '{' in text or '}' in text: raise ValueError('braces in a voiced line: %r' % text[:40])
     return text
 
 VAR = re.compile(r'#[^#\s]{1,8}#')
@@ -61,6 +67,11 @@ def rebuild(data, english):
     w2i = {(o + 1) // 2: i for i, o in enumerate(offs) if strings[i]}
     fields = {}                     # string index -> list of code positions of its W field
     for m in TEXT_OP.finditer(code):
+        w = int.from_bytes(m.group(1), 'big')
+        if w in w2i: fields.setdefault(w2i[w], []).append(m.start(1))
+    # option lists built in the bytecode (the Options screen's cursor-speed list in GAME00):
+    # 9f 00 13 <k> <u16 W> 09, one per option; these lines can move like text lines
+    for m in MENU_OP.finditer(code):
         w = int.from_bytes(m.group(1), 'big')
         if w in w2i: fields.setdefault(w2i[w], []).append(m.start(1))
     # other commands that take a line position: c0 00 W (letters), c0 51 W (file names), c0 71 W W.. (choices)

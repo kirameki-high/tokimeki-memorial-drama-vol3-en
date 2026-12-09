@@ -123,7 +123,7 @@ The conventions used for this translation. Keep to them, or change them consiste
 | Romanization | Hepburn, **no macrons, no doubled vowels**: Ijuin (not Ijuuin), Yuko (not Yuuko), Kirameki. Exception: established spelling **Himoo** (紐緒) keeps its "oo". |
 | Player name | `#高見##公人#` is the player's family + given name variables (default 高見公人, read **たかみ なおと, Naoto Takami**: confirmed by Japanese Wikipedia's Tokimeki Memorial character list and Niconico Pedia; TV Tropes also gives "Naoto Takami"). Never hard-code the default. In English write given name only where a Japanese line uses the given name (`#公人#`), family name where it uses `#高見#`. Keep the `#...#` markers exactly. |
 | Nickname variable | `#館林さん#` (164 lines) is **whatever the player chose to call Miharu**. Treat it as a name slot: never add an honorific or article around it. See 3.2. |
-| Honorifics | **Decided (Craig, Dec 7): keep them.** Use -san / -kun / -chan / senpai as in the Japanese, lowercase and hyphenated (Fujisaki-san, Yumi-chan, Nijino-senpai, bare "senpai" when 先輩 stands alone). Characters who use bare names keep bare names. No "Mr./Miss" substitutes. |
+| Honorifics | **Decided (Craig, Dec 7): keep them.** Use -san / -kun / -chan / senpai as in the Japanese, lowercase and hyphenated as suffixes (Fujisaki-san, Yumi-chan, Nijino-senpai). **Bare 先輩 used as a name or form of address is capitalized "Senpai"** for every character ("Hey, Senpai.", decided by Craig, Dec 9); as an ordinary noun it stays lowercase ("my senpai", "a reliable senpai"). Characters who use bare names keep bare names. No "Mr./Miss" substitutes. |
 | Narration and thoughts | Lines wrapped in （ ） are the protagonist's inner voice. Keep the parentheses; translate in first person, present tense, casual: `（卒業式も晴れるといいな）` → `(Hope it's sunny for the graduation ceremony too.)` |
 | Trailing `{n}` | `{n}` at the end of a line is the game's trailing pause/ellipsis feel (…). Render as "..." in English when the Japanese clearly trails off; keep the `{n}` code itself where the reinsertion tool needs it. |
 | Quotes | 「」 → "double quotes"; 『』 → 'single quotes' inside dialogue, *or* double quotes for titles. Article and book titles in the anthology: double quotes. |
@@ -207,6 +207,7 @@ The conventions used for this translation. Keep to them, or change them consiste
 | 卒業文集 / 文集委員 | **graduation anthology** / **anthology committee** | Collection of student essays; "yearbook" is wrong (no photos). |
 | 校正ゲーム | **Proofreading game** | Deliberate typos, see section 2. |
 | マラソン / フルマラソン | **marathon / full marathon** | |
+| ロードワーク | **(morning) run, running** | Never "roadwork" (a boxing term English readers take for a typo). Rewrite each line so it reads naturally: "I go running every morning", "her morning run". |
 | 実業団 | **corporate team** | Company-sponsored athletics team (a runner's post-graduation plan). |
 | 末賀高校 | **Suega High** | Rival school with a strong soccer club (Japanese Wikipedia). No source found that prints the furigana; "Suega" follows TV Tropes' English character pages (medium confidence). Also 大門高校 **Daimon High**. |
 | 中央公園 | **Central Park** (or "the central park") | |
@@ -230,7 +231,7 @@ Game, Swimming Game, Ski Game, Soccer Game, Guitar Game (song 「日曜の雨の
 | Japanese feature | English rendering |
 |---|---|
 | Female sentence endings (〜わ, 〜の, 〜よね) | No special markers; carry femininity through word choice and tone, not "~" or "desu". |
-| Self-reference by name (Yumi) | Keep third person: "Yumi made this for you, senpai!" |
+| Self-reference by name (Yumi) | Keep third person: "Yumi made this for you, Senpai!" |
 | Male rough speech (Yoshio, Nozomi's boyishness) | Contractions, clipped phrasing, light slang; no profanity unless the Japanese has it. |
 | Ojou-sama speech (Yukari, Mira's ですわ) | Formal, elaborate English ("Oh my, how dreadful."). |
 | Stammer 「わ、私」 | "I-I". Keep at most one per line. |

@@ -500,7 +500,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 499	元気だな、お前は…。	You've got energy, don't you...	Yoshio	1	元気だな、お前は…。	1/GAME03.SZ@0x220fc
 500	俺と滑るのか? / ま、いいけどな…。	You're skiing with me?||Well, fine...	Yoshio	3	俺と滑って楽しいのか?ま、いいけどな…	1/GAME03.SZ@0x24899
 501	コースはどれにするんだ?	Which course are we doing?	Yoshio	3	コースはどれにするんだ?	1/GAME03.SZ@0x1fb7e
-502	うん!先輩も張り切ってますね!	Yeah! You're really fired up, senpai!	Yumi	1	うん!先輩も張り切ってますね!	1/GAME03.SZ@0x9f25
+502	うん!先輩も張り切ってますね!	Yeah! You're really fired up, Senpai!	Yumi	1	うん!先輩も張り切ってますね!	1/GAME03.SZ@0x9f25
 503	うん、ジャンジャン滑りましょう!	Yeah, let's ski tons!	Yumi	1	うん、ジャンジャン滑りましょう!	1/GAME03.SZ@0x5b38
 504	コースはどうしますか?	Which course should we take?	Yumi	2	コースはどれにしますか?	1/GAME03.SZ@0x1eb5d
 505	ふふふ。張り切ってるのね。	You're really into it.	Shiori	1	ふふふ。張り切ってるのね。	1/GAME03.SZ@0xa510
@@ -552,7 +552,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 551	は?何言ってんだ、お前?	Huh? What are you talking about?	Yoshio	1	は?何言ってんだ、お前?	1/GAME03.SZ@0x8540
 552	お前なぁ。つくんなら、もうちょっとマシなウソつけよ。	Dude, if you're gonna lie, at least make it a better one.	Yoshio	1	お前な、つくんなら、もうちょっとマシなウソつけよ。	1/GAME03.SZ@0x4153
 553	どこ行ってたんですか?	Where'd you go?	Yumi	1	どこ行ってたんですか?	1/GAME03.SZ@0x5bce
-554	遅いですよ、先輩。	You're late, senpai.	Yumi	1	遅いですよ先輩。	1/GAME03.SZ@0x1c1ff
+554	遅いですよ、先輩。	You're late, Senpai.	Yumi	1	遅いですよ先輩。	1/GAME03.SZ@0x1c1ff
 555	好雄君は? / お、お待たせ〜。 / なんとか…たどり着いた。	Where's Yoshio-kun?||S-sorry I'm laaate...||I somehow... made it.	Shiori	1	好雄君は?	1/GAME03.SZ@0x18af5
 556	お兄ちゃん、遅いよー。 / うるさいな。 / あんまり遅いから、優美達、さっきナンパされちゃったんだよ。 / ねえ、藤崎先輩。 / あ、うん…。	Big bro, you're laaate!||Shut up.||You took so long that some guy hit on us just now.||Right, Fujisaki-senpai?||Oh, yes...	Yumi	1	お兄ちゃん遅いよ。	1/GAME03.SZ@0x18482
 557	な、なに! / {b00d}二人ともかわいいね。どう?|一緒に滑らない?』 / なーんて言われちゃった。 / んぐぐぐぐ…! / どう?お兄ちゃん。優美だって捨てたもんじゃないんだから。 / ど、どこだ!その野郎は今どこにいる! / お兄ちゃんと来てますって言ったら、どっか行っちゃった。 / ゆ、許さん…!	Wh-what!||"You two are cute. How about|skiing with me?"||That's what he said.||Nnngh...!||See, big bro? Yumi's not so bad after all.||Wh-where is he! Where's that jerk now!||When Yumi said she came with her big brother, he took off.||I-I'll never forgive him...!	Yoshio	1	な、なに!	1/GAME03.SZ@0x22345
@@ -642,7 +642,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 641	今日はどんどん滑りましょう。	Let's ski lots today.	Yumi	3	今日はどんどん滑りましょう	1/GAME03.SZ@0x1ed1c
 642	優美、毎日だってスキーやりたいのになぁ。	Yumi wishes she could ski every day...	Yumi	6	優美、毎日だってスキーやりたいのになぁ	1/GAME03.SZ@0xa1ae
 643	わぁ。そしたら、毎日スキーと雪合戦、やり放題ですね。	Wow. Then Yumi could ski and have snowball fights every day as much as she wants.	Yumi	3	わぁ。そしたら、毎日スキーと雪合戦、やり放題ですね	1/GAME03.SZ@0x5e32
-644	先輩だってそうでしょ?	So do you, right, senpai?	Yumi	3	先輩だってそうでしょ?	1/GAME03.SZ@0x1c373
+644	先輩だってそうでしょ?	So do you, right, Senpai?	Yumi	3	先輩だってそうでしょ?	1/GAME03.SZ@0x1c373
 645	テルテル坊主を作るくらいなんだから。	You even made a teru-teru bozu for good weather.	Yumi	3	テルテル坊主を作るくらいなんだから	1/GAME03.SZ@0x1866a
 646	うん。もう、最高です。	Yeah. It's the best.	Yumi	6	うん。もう、最高です。	1/GAME03.SZ@0x14aca
 647	そう…。メグと同じだね…。	I see... Same as Meg...	Shiori	3	そう…。メグと同じだね…。	1/GAME03.SZ@0x2282d
@@ -677,8 +677,8 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 676	優美はいつでも元気です。	Yumi's always full of energy.	Yumi	5	優美はいつでも元気です。	1/GAME03.SZ@0x596f
 677	うん。ありがとうございます。	Okay. Thank you.	Yumi	11	うん。ありがとうございます。	1/GAME03.SZ@0x1bee1
 678	先輩がくれた料理の本があるから、このままコックさんにもなれちゃいそう。	With the cookbook you gave Yumi, she might even become a chef.	Yumi	5	先輩がくれた料理の本があるから、このままコックさんにもなれちゃいそう。	1/GAME03.SZ@0x18157
-679	先輩、ありがとうございます。優美、すっごくうれしいです。	Thank you, senpai. Yumi's super happy.	Yumi	5	先輩、ありがとうございます。優美、すっごく嬉しいです。	1/GAME03.SZ@0x234ec
-680	優美、がんばりますね。 / お兄ちゃんにも先輩にも、おいしい料理食べさせてあげるんだから。	Yumi's gonna work hard.||Yumi's gonna make tasty food for big bro and for you, senpai.	Yumi	5	優美、頑張りますね。お兄ちゃんにも先輩にも、美味しい料理食べさせてあげるんだから。	1/GAME03.SZ@0x20e49
+679	先輩、ありがとうございます。優美、すっごくうれしいです。	Thank you, Senpai. Yumi's super happy.	Yumi	5	先輩、ありがとうございます。優美、すっごく嬉しいです。	1/GAME03.SZ@0x234ec
+680	優美、がんばりますね。 / お兄ちゃんにも先輩にも、おいしい料理食べさせてあげるんだから。	Yumi's gonna work hard.||Yumi's gonna make tasty food for big bro and for you, Senpai.	Yumi	5	優美、頑張りますね。お兄ちゃんにも先輩にも、美味しい料理食べさせてあげるんだから。	1/GAME03.SZ@0x20e49
 681	すっごくわかりやすいです。	It's super easy to understand.	Yumi	10	すっごくわかりやすいです。	1/GAME03.SZ@0x1e977
 682	ううん。写真が多いし、字が少ないから。	Nope. It's got lots of pictures and not many words.	Yumi	5	ううん。写真が多いし、字が少ないから。	1/GAME03.SZ@0x9c7c
 683	お兄ちゃんたら、直接渡してくれればいいのに。なんであんな面倒くさいことしたのかな。	Big bro should've just handed it to Yumi. Why'd he do something so complicated?	Yumi	5	お兄ちゃんたら、直接渡してくれればいいのに。なんであんな面倒くさいことしたのかな。	1/GAME03.SZ@0x5858
@@ -689,12 +689,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 688	え?そうなんですか?	Huh? Really?	Yumi	6	え?そうなんですか?	1/GAME03.SZ@0x25bcb
 689	えへへー。優美、{3393}{8382}{17c2}{45d0}{0682}{2881}{2b81}{2f91}{5692}{e281}{0c81}{0281}{4b81}{5381}{2781}{19d0}{0300} / 今年は優美のシュートでインターハイに出るんだ。	Yumi's really confident about her three-pointers.||This year Yumi's gonna shoot us into the national championships.	Yumi	5	へへー。優美、3点シュートには自信があるんです。今年は優美のシュートでインターハイに出るんだ。	1/GAME03.SZ@0x2353e
 690	優美、がんばるよ。	Yumi'll do her best.	Yumi	5	優美、頑張るよ。	1/GAME03.SZ@0x20e8a
-691	うん。とっても楽しいよ。先輩はバスケ好き?	Yep. It's super fun. Do you like basketball, senpai?	Yumi	5	うん。とっても楽しいよ。先輩はバスケ好き?	1/GAME03.SZ@0x1e9b5
+691	うん。とっても楽しいよ。先輩はバスケ好き?	Yep. It's super fun. Do you like basketball, Senpai?	Yumi	5	うん。とっても楽しいよ。先輩はバスケ好き?	1/GAME03.SZ@0x1e9b5
 692	本当ですか?	Really?	Megumi,Nozomi,Yumi	7	本当ですか?	1/GAME03.SZ@0x9cc1
-693	さすが先輩、わかってますね! / 今度、優美の試合見に来てくださいね。	You really get it, senpai!||Come watch one of Yumi's games sometime.	Yumi	5	さすが先輩、わかってますね!今度、優美の試合見に来てくださいね。	1/GAME03.SZ@0x58a6
+693	さすが先輩、わかってますね! / 今度、優美の試合見に来てくださいね。	You really get it, Senpai!||Come watch one of Yumi's games sometime.	Yumi	5	さすが先輩、わかってますね!今度、優美の試合見に来てくださいね。	1/GAME03.SZ@0x58a6
 694	ぶー…。優美は大好きなのに、そんなふうに言わなくても…。	Boo... Yumi loves it, you don't have to say it like that...	Yumi	5	ぶー…。優美は大好きなのに、そんな風に言わなくても…。	1/GAME03.SZ@0x1be14
 695	バスケの見所はね、ゴール下の競り合いでしょ、すばやいパス回しでしょ、 / それから{3393}{8382}{17c2}{45d0}{0682}{2881}{4292}{4d81}{2192}{ed81}{1181}{5292}{0990}{6c81}{1981}{4b81}{5381}{2781}{1981}{48d0}{0300}	The highlights of basketball are the battles under the basket, the quick passing,||and three-pointers can decide the whole game too.	Yumi	5	バスケの見所はね、ゴール下の競り合いでしょ、すばやいパス回しでしょ、それから3点シュートも勝ち負けを左右するんですよ。	1/GAME03.SZ@0x18073
-696	今度ゆっくり先輩にも教えてあげますね。	Yumi'll teach you all about it sometime, senpai.	Yumi	5	今度ゆっくり先輩にも教えてあげますね。	1/GAME03.SZ@0x1475e
+696	今度ゆっくり先輩にも教えてあげますね。	Yumi'll teach you all about it sometime, Senpai.	Yumi	5	今度ゆっくり先輩にも教えてあげますね。	1/GAME03.SZ@0x1475e
 697	うん。とっても面白いですよ。	Yep. It's super fun.	Yumi	5	うん。とっても面白いですよ。	1/GAME03.SZ@0x11fa2
 698	だって、去年のバレンタインデーなんか、お兄ちゃん一日中ブーブー言ってるんだもん。 / もう、うるさくって。	Well, last Valentine's Day big bro grumbled all day long.||It was so annoying.	Yumi	5	だって、去年のバレンタインデーなんか、お兄ちゃん、一日中ブーブー言ってるんだもん。もう、うるさくって。	1/GAME03.SZ@0x11fd1
 699	本当に困ったお兄ちゃんです。	He's such a troublesome big brother.	Yumi	5	本当に困ったお兄ちゃんです。	1/GAME03.SZ@0x25b62
@@ -732,7 +732,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 731	もうちょっと伸びてほしいんだけどな…。	Yumi wishes she'd grow a little more...	Yumi	5	もうちょっと伸びてほしいんだけどな…。	1/GAME03.SZ@0x20f0b
 732	…大人のレディーにそういうこと聞くのって失礼なんですよ。	...It's rude to ask a grown-up lady something like that.	Yumi	5	…大人のレディーにそういうこと聞くのって失礼なんですよ。	1/GAME03.SZ@0x1ea6c
 733	ヒミツです。	It's a secret.	Yumi	10	ヒミツです。	1/GAME03.SZ@0x9d96
-734	先輩って、結構しつこいんだ…。	You're pretty persistent, senpai...	Yumi	10	先輩って、結構しつこいんだ…。	1/GAME03.SZ@0x59a2
+734	先輩って、結構しつこいんだ…。	You're pretty persistent, Senpai...	Yumi	10	先輩って、結構しつこいんだ…。	1/GAME03.SZ@0x59a2
 735	えっ、なんでそんなこと聞くんですか…。	Huh, why are you asking that...?	Yumi	5	えっ、何でそんなこと聞くんですか…。	1/GAME03.SZ@0x1c07b
 736	絶対にヒミツです。誰にも言ったことがないんだから。	It's top secret. Yumi's never told anyone.	Yumi	5	絶対にヒミツです。誰にも言ったことがないんだから。	1/GAME03.SZ@0x1834c
 737	{3592}{5431}{3690}{3a81}{2781}{19d0}{0300}	May 16th.	Yumi	5	5月16日です。	1/GAME03.SZ@0x1492e
@@ -743,7 +743,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 742	えー、ヒドイなぁ。優美の誕生日なんか、どうでもいいんでしょ?	Aww, that's mean. You don't care about Yumi's birthday at all, do you?	Yumi	10	えー。ヒドイなぁ。優美の誕生日なんか、どうでもいいんでしょ?	1/GAME03.SZ@0x1eaa1
 743	教えてあげません。	Yumi's not telling.	Yumi	10	教えてあげません。	1/GAME03.SZ@0x9dd3
 744	やったー。ジュースだジュース。 / 先輩、優美の誕生日は{3592}{5431}{3690}{3a81}{2781}{19d0}{0391}{4b91}{4c81}{2b90}{4c81}{2a81}{0481}{2781}{0f81}{2081}{1581}{0481}{2dc0}{3f00}	Yay! Juice, juice!||Senpai, Yumi's birthday is May 16th. Don't ever forget it, okay?	Yumi	10	やったー。ジュースだジュース。先輩、優美の誕生日は5月16日です。絶対に忘れないで下さいね?	1/GAME03.SZ@0x1b4ed
-745	ピンポーン!大正解。 / 先輩、優美の誕生日覚えてくれたんですね。うれしいなあ。	Ding ding ding! Correct!||You remembered Yumi's birthday, senpai. Yumi's so happy.	Yumi	5	ピンポーン!大正解。先輩、優美の誕生日憶えてくれたんですね。うれしいなあ。	1/GAME03.SZ@0x175a7
+745	ピンポーン!大正解。 / 先輩、優美の誕生日覚えてくれたんですね。うれしいなあ。	Ding ding ding! Correct!||You remembered Yumi's birthday, Senpai. Yumi's so happy.	Yumi	5	ピンポーン!大正解。先輩、優美の誕生日憶えてくれたんですね。うれしいなあ。	1/GAME03.SZ@0x175a7
 746	そうです。忘れないでくださいね。	That's right. Don't forget it, okay?	Yumi	5	そうです。忘れないでくださいね。	1/GAME03.SZ@0x14010
 747	{4f91}{7981}{2781}{19d0}{0300}	Type O.	Minori,Yumi	7	O型です。	1/GAME03.SZ@0x1190d
 748	優美はどうですか?	How about Yumi?	Yumi	5	優美はどうですか?	1/GAME03.SZ@0x25466
@@ -752,13 +752,13 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 751	プロレス観戦だよ。だって燃えてくるんだもん。	Watching pro wrestling! It gets Yumi all fired up.	Yumi	5	プロレス観戦だよ。だって燃えてくるんだもん。	1/GAME03.SZ@0x1e2ff
 752	そんなことないもん!プロレスの技がどんなにキクか、体験してみますか?	No way! Want to find out for yourself how much wrestling moves hurt?	Yumi	5	そんなことないもん!プロレスの技がどんなにキクか、体験してみますか?	1/GAME03.SZ@0x9209
 753	じゃあ、インチキじゃないって認めてください。	Then admit it's not fake.	Yumi	5	じゃあ、インチキじゃないって認めてください。	1/GAME03.SZ@0x4de8
-754	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	You too, senpai? Then let's have a move research session sometime.	Yumi	5	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	1/GAME03.SZ@0x1b5a0
-755	そう。優美が新技の研究をして、先輩がそれを受けるの。	Yep. Yumi works on new moves, and you take them, senpai.	Yumi	5	そう。優美が新技の研究をして、先輩がそれを受けるの。	1/GAME03.SZ@0x17670
+754	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	You too, Senpai? Then let's have a move research session sometime.	Yumi	5	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	1/GAME03.SZ@0x1b5a0
+755	そう。優美が新技の研究をして、先輩がそれを受けるの。	Yep. Yumi works on new moves, and you take them, Senpai.	Yumi	5	そう。優美が新技の研究をして、先輩がそれを受けるの。	1/GAME03.SZ@0x17670
 756	えっ、どうしてですか?	Huh? Why not?	Yumi	5	えっ、どうしてですか?	1/GAME03.SZ@0x14103
 757	へえ…。そうなんですか。わかりました。	Huh... Is that so? Okay, got it.	Yumi	5	へえ…。そうなんですか。わかりました。	1/GAME03.SZ@0x1192f
 758	優美もこれからお兄ちゃんに技をかけるときは、お布団を敷いてからにします。	From now on, when Yumi does moves on big bro, she'll lay out a futon first.	Yumi	5	優美もこれからお兄ちゃんに技をかけるときはお布団を敷いてからにします。	1/GAME03.SZ@0x25483
 759	よく、お兄ちゃん相手に技の研究をしてますよ。	Yumi practices moves on big bro a lot.	Yumi	5	よく、お兄ちゃん相手に技の研究をしてますよ。	1/GAME03.SZ@0x22e82
-760	先輩達が卒業したら、学校つまんないなあ。 / 優美も卒業しちゃおっかな…。	School will be boring after you senpai graduate.||Maybe Yumi'll graduate too...	Yumi	5	先輩達が卒業したら、学校、つまんないなあ。優美も、卒業しちゃおうかな…。	1/GAME03.SZ@0x1e32e
+760	先輩達が卒業したら、学校つまんないなあ。 / 優美も卒業しちゃおっかな…。	School will be boring after you guys graduate, Senpai.||Maybe Yumi'll graduate too...	Yumi	5	先輩達が卒業したら、学校、つまんないなあ。優美も、卒業しちゃおうかな…。	1/GAME03.SZ@0x1e32e
 761	えー、寂しいこと言わないでくださいよ。優美、悲しくなっちゃう。	Aww, don't say such sad things. Yumi's gonna get sad.	Yumi	5	えー、淋しいこと言わないでくださいよ。優美、悲しくなっちゃう。	1/GAME03.SZ@0x9277
 762	先輩、何か問題起こして留年しちゃうっていうのはどうですか?	Senpai, how about you cause some trouble and get held back a year?	Yumi	5	先輩、何か問題起こして留年しちゃうっていうのはどうですか?	1/GAME03.SZ@0x4e54
 763	先輩、卒業してもときどき遊びに来てくださいね?	Senpai, come visit sometimes even after you graduate, okay?	Yumi	5	先輩、卒業してもときどき遊びに来てくださいね?	1/GAME03.SZ@0x1b453
@@ -831,11 +831,11 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 830	い、いえ、なんでもないんです。 / また、あとで来てみます。 / それじゃ…。	N-no, it's nothing. I'll come back later. Bye...	Megumi	1	い、いえ、何でもないんです。また後で来てみます。それじゃ…	1/GAME04.SZ@0xbbda
 831	ハイ、これ。チョコレート。	Here you go. Chocolate.	Yumi	2	はい、これ。チョコレート	1/GAME04.SZ@0x1864b
 832	いつも、お兄ちゃんの相手してくれてるお礼ですよ。	It's a thank-you for always putting up with big bro.	Yumi	2	いつもお兄ちゃんの相手してくれてるお礼ですよ	1/GAME04.SZ@0x14ab2
-833	あーあ、でも先輩ももうすぐ卒業なんですよね。	Aww, but you're graduating soon too, senpai.	Yumi	2	あーあ、でも先輩ももうすぐ卒業なんですよね	1/GAME04.SZ@0x12282
+833	あーあ、でも先輩ももうすぐ卒業なんですよね。	Aww, but you're graduating soon too, Senpai.	Yumi	2	あーあ、でも先輩ももうすぐ卒業なんですよね	1/GAME04.SZ@0x12282
 834	なんだか、寂しくなるな。 / お兄ちゃんや先輩のいない学校なんて、ミルクのかかってないイチゴみたいだよ。	It's gonna get kinda lonely. School without big bro and you will be like strawberries with no milk on them.	Yumi	2	何だか淋しくなるな。お兄ちゃんや先輩のいない学校なんてミルクのかかってないイチゴみたいだよ	1/GAME04.SZ@0x25e48
-835	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って。 / あ、あと、おまけでお兄ちゃんも。	Hey, senpai, let's go somewhere fun before you graduate. We'll invite Fujisaki-senpai too... Oh, and big bro as a bonus.	Yumi	2	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って…あ、あとおまけでお兄ちゃんも	1/GAME04.SZ@0x23805
+835	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って。 / あ、あと、おまけでお兄ちゃんも。	Hey, Senpai. Let's go somewhere fun before you graduate. We'll invite Fujisaki-senpai too... Oh, and big bro as a bonus.	Yumi	2	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って…あ、あとおまけでお兄ちゃんも	1/GAME04.SZ@0x23805
 836	優美、スキーに行きたいなぁ。 / 今年はまだ一度も行ってないんだもん。	Yumi wants to go skiing. She hasn't gone even once this year.	Yumi	2	優美、スキーに行きたいんだ。今年はまだ一度も行ってないんだもん	1/GAME04.SZ@0x210ba
-837	ねえ、いいでしょう、先輩?	Hey, it's okay, right, senpai?	Yumi	2	ねえ、いいでしょう、先輩?	1/GAME04.SZ@0x1eca7
+837	ねえ、いいでしょう、先輩?	Hey, it's okay, right, Senpai?	Yumi	2	ねえ、いいでしょう、先輩?	1/GAME04.SZ@0x1eca7
 838	やったー!約束だよ。 / あ、いけない。部活始まってる時間だ。 / それじゃあね。バイバーイ。	Yaaay! It's a promise. Oh no, club practice already started. See ya! Bye-bye!	Yumi	1	やったー!約束だよ。あ、いけない。部活始まってる時間だ。それじゃあね。バイバーイ	1/GAME04.SZ@0xa0c1
 839	今日は昨日買った本もあるし、|がんばろうね。	We've got the book I bought yesterday, so let's do our best today.	Shiori	1	今日は昨日買った本もあるし頑張ろうね。	1/GAME04.SZ@0x1b20a
 840	昨日はどうしたの?待ってたのに…。	What happened yesterday? I was waiting for you...	Shiori	1	昨日はどうしたの?待ってたのに…	1/GAME04.SZ@0x8e9d
@@ -919,9 +919,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 918	あっ。先輩、ちょっといいですか?	Ah. Senpai, do you have a minute?	Yumi	1	あっ。先輩、ちょっといいですか?	1/GAME04.SZ@0x11d6e
 919	あのね、今日も料理の特訓してたんですけど、ハンバーグがすっごくおいしくできたの。	So, Yumi was doing her cooking training again today, and her hamburger steak came out super yummy.	Yumi	1	あのね、今日も料理の特訓してたんですけど、ハンバーグがすっごくおいしくできたの。	1/GAME04.SZ@0x258e0
 920	先輩、調理室まで一緒に来てください。先輩にも食べてもらいたいから。	Senpai, come to the home ec room with me. Yumi wants you to try some too.	Yumi	1	先輩、調理室まで一緒に来て下さい。先輩にも食べてもらいたいから。	1/GAME04.SZ@0x2325f
-921	あ、先輩。	Oh, senpai.	Minori,Yumi	6	あっ、先輩。	1/GAME04.SZ@0x129ba
+921	あ、先輩。	Oh, Senpai.	Minori,Yumi	6	あっ、先輩。	1/GAME04.SZ@0x129ba
 922	ハイ。優美にムリヤリ連れてこられて。もう、腕が取れるかと思っちゃった。	Yep. Yumi dragged me here. I thought my arm was gonna come off!	Minori	1	はい。優美にムリヤリつれてこられて。もう、腕とれるかと思っちゃった。	1/GAME04.SZ@0x1033b
-923	さあさ、先輩も食べて食べて。みのりもビックリするよ。	Come on, senpai, eat, eat! Even Minori was surprised.	Yumi	1	さあさ、先輩も食べて食べて。みのりもビックリするよ。	1/GAME04.SZ@0x20c04
+923	さあさ、先輩も食べて食べて。みのりもビックリするよ。	Come on, Senpai, eat, eat! Even Minori was surprised.	Yumi	1	さあさ、先輩も食べて食べて。みのりもビックリするよ。	1/GAME04.SZ@0x20c04
 924	…。 / あ、このハンバーグ、おーいしーい。腕上げたじゃない、優美。	Oh, this hamburger steak is sooo good. You've gotten better, Yumi!	Minori	1	あ、このハンバーグ、おーいしーい。腕上げたじゃない、優美。	1/GAME04.SZ@0x1f2e1
 925	もう完璧なんじゃない?	Isn't it perfect now?	Minori	1	もう完璧なんじゃない?	1/GAME04.SZ@0x1cdc8
 926	もう、料理なら優美にまかせてよ。これでお兄ちゃんも認めてくれるかな?	Leave the cooking to Yumi! Do you think big bro will finally accept it now?	Yumi	1	もう、料理なら優美にまかせてよ。これでお兄ちゃんも認めてくれるかな?	1/GAME04.SZ@0x1e72d
@@ -933,7 +933,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 932	オホン。いやあ、なんか調理室から変な臭いがしてくるなと思ってな。 / おい優美、いい加減料理なんてあきらめたらどうだ。	Ahem. Well, I just thought there was a weird smell coming from the home ec room. Hey, Yumi, why don't you give up on cooking already?	Yoshio	1	オホン。いやあ。なんか調理室から変な臭いがしてくるなと思ってな。おい優美、いいかげん料理なんて諦めたらどうだ。	1/GAME04.SZ@0x133d0
 933	ふんだ。お兄ちゃんこそ、ビックリして腰抜かさないでよ。 / 優美、すっごくうまくなったんだから。 / 先輩。今日はカレーライス、行きますよ。	Hmph. Big bro, don't you fall over in shock! Yumi's gotten super good. Senpai, today we're doing curry rice, okay?	Yumi	1	ふんだ。お兄ちゃんこそ、ビックリして腰抜かさないでよ?優美、すっごくうまくなったんだから。先輩。今日は、カレーライス、行きますよ?	1/GAME04.SZ@0x9905
 934	どうしても作りたいんです。	Yumi really wants to make it.	Yumi	1	どうしても作りたいんです。	1/GAME04.SZ@0x5410
-935	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	If you teach her, senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	1	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	1/GAME04.SZ@0x1ba0d
+935	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	If you teach her, Senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	1	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	1/GAME04.SZ@0x1ba0d
 936	そこの二人、何ヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	What are you two whispering about? Hurry up and let me taste it.	Yoshio	1	そこの二人、なにヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	1/GAME04.SZ@0x10d8d
 937	よーし、見てなよ。先輩、お願いします!	Alright, just watch! Senpai, please!	Yumi	1	よーし、見てなよ。先輩、お願いします!	1/GAME04.SZ@0x17c5e
 938	むむ。むむむむむ。	Hmm. Hmmmmm.	Yoshio	1	むむ。むむむむむ。	1/GAME04.SZ@0x24924
@@ -983,21 +983,21 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 982	思いやり、か。 / それなら二人とも最初から思いやり、ありましたよね。 / 私達って、いろいろ手伝ったわりには無駄なことしてたのかも…。	Caring, huh. Then they both cared from the start. Maybe all our helping was for nothing...	Minori	1	思いやり、か。それなら二人とも最初から思いやり、ありましたよね。私達って、いろいろ手伝った割には無駄なことしてたのかも…。	1/GAME04.SZ@0x1f309
 983	そうですね…あ!	True... Ah!	Minori	1	ふふ。そうですね…あ!	1/GAME04.SZ@0x1cdd5
 984	いっけない!もうサッカー部の練習始まる時間だ。 / 先輩、失礼します!!	Oh no! Soccer practice is about to start. Senpai, gotta go!!	Minori	1	いっけない。もうサッカー部の練習始まる時間だ。先輩、失礼します!!	1/GAME04.SZ@0x7220
-985	あの…先輩?	Um... senpai?	Minori	1	あの…先輩?	1/GAME04.SZ@0x732a
+985	あの…先輩?	Um... Senpai?	Minori	1	あの…先輩?	1/GAME04.SZ@0x732a
 986	先輩、どうもすいませんでした…。先輩に当たっても仕方ないのに。	Senpai, I'm really sorry about yesterday... There was no point taking it out on you.	Minori	1	先輩、昨日はどうもすみませんでした…。先輩に当たっても仕方ないのに。	1/GAME04.SZ@0x2fb6
 987	違うんです。 / こんなこと頼める筋じゃないんですけど、手伝ってほしいんです。お弁当作り。	No, that's not it. I know I have no right to ask, but I need your help. Making the lunches.	Minori	1	違うんです。こんな事頼める筋じゃないんですけど、手伝ってほしいんです。お弁当づくり。	1/GAME04.SZ@0x192cf
 988	今日、卒業記念対抗試合の日なんです。 / でも…もうちょっとで試合終わっちゃって… / 後輩の子とかやっぱり来なくて… / でも、私なんとかやりとげたいんです!…それで…。	Today's the graduation commemorative match. But... the game's almost over... and the underclassmen didn't come after all... But I really want to see it through! ...So...	Minori	1	今日、卒業記念対抗試合の日なんです。でも…もうちょっとで試合終わっちゃって…後輩の子とかやっぱり来なくて…でも、私なんとかやりとげたいんです!…それで…。	1/GAME04.SZ@0x15402
 989	ありがとうございます!!	Thank you so much!!	Minori	1	ありがとうございます!!	1/GAME04.SZ@0x12a45
 990	ハイ!	Yes!	Minori,Tomomi	4	はい!	1/GAME04.SZ@0x103db
-991	さ、先輩! / それじゃあ、料理はもうできてますから、盛り付けの方お願いしていいですか!?	Okay, senpai! The food's all made, so could you help me pack it into the boxes!?	Minori	1	さ、先輩!それじゃあ、料理はもうできてますから、盛りつけの方お願いしていいですか!?	1/GAME04.SZ@0x2408b
+991	さ、先輩! / それじゃあ、料理はもうできてますから、盛り付けの方お願いしていいですか!?	Okay, Senpai! The food's all made, so could you help me pack it into the boxes!?	Minori	1	さ、先輩!それじゃあ、料理はもうできてますから、盛りつけの方お願いしていいですか!?	1/GAME04.SZ@0x2408b
 992	やった!!先輩、ありがとうございました!	We did it!! Senpai, thank you so much!	Minori	1	やった!!先輩、ありがとうございました!	1/GAME04.SZ@0x218b9
-993	先輩のおかげです。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	It's all thanks to you, senpai. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	1	先輩のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	1/GAME04.SZ@0x1f390
+993	先輩のおかげです。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	It's all thanks to you, Senpai. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	1	先輩のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	1/GAME04.SZ@0x1f390
 994	そんなことないです。私なんて…まだまだです。	That's not true. I'm... still not there.	Minori	1	そんなことないです。私なんて…まだまだです。	1/GAME04.SZ@0x1ce21
 995	先輩…。	Senpai...	Minori	3	先輩…。	1/GAME04.SZ@0x192f8
 996	そうよ。みのりちゃん。	That's right, Minori-chan.	Saki	1	そうよ。みのりちゃん。	1/GAME04.SZ@0x49a0
 997	虹野先輩…。	Nijino-senpai...	Minori	1	虹野先輩…。	1/GAME04.SZ@0x1544f
 998	みのりちゃん、このお弁当…ありがとう。 / 安心して卒業できるよ…もう私の手伝いなんかいらないね。	Minori-chan, these lunches... Thank you, Minori-chan. I can graduate without worrying... You don't need my help anymore.	Saki	1	みのりちゃん、このお弁当…ありがとう、みのりちゃん。安心して卒業できるよ……もう私の手伝いなんか要らないね。	1/GAME04.SZ@0x1ff2
-999	虹野…先輩…。	Nijino... senpai...	Minori	1	虹野…先輩…。	1/GAME04.SZ@0x12a53
+999	虹野…先輩…。	Nijino... Senpai...	Minori	1	虹野…先輩…。	1/GAME04.SZ@0x12a53
 1000	虹野先輩… / 虹野せんぱーい…!!	Nijino-senpai... Nijino-senpaaai...!!	Minori	1	虹野先輩…虹野せんぱーい…!!	1/GAME04.SZ@0x103e4
 1001	私、いつも迷惑ばっかりかけて… / だから…虹野先輩みたいになりたくて、 / 少しでも虹野先輩に追いつこうとして、それで…それで…。	I always caused you so much trouble... so... I wanted to be like you, I tried to catch up to you even a little, and... and...	Minori	1	私、いつも迷惑ばっかりかけて…だから…虹野先輩みたいになりたくて、少しでも虹野先輩に追いつこうとして、それで…それで…。	1/GAME04.SZ@0x240ad
 1002	そんな、追いつくだなんて。 / みのりちゃんはもうサッカー部のマネージャーとして、立派にやっていけるじゃない。 / それに、みのりちゃんがいたお陰で私だってがんばれたんだし。	C-catch up? Come on. You can already do a great job as the soccer team's manager.||And besides, it's thanks to you that I could keep trying too.	Saki	1	そ、そんな追いつくだなんて。みのりちゃんはもうサッカー部のマネージャーとして立派にやっていけるじゃない。	1/GAME04.SZ@0x9ab
@@ -1023,7 +1023,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1022	…うん!わかった。じゃ、これ一緒に運んで?	...Okay! Got it. Then help me carry these?	Minori	1	…うん!わかった。じゃ、これ一緒に運んで?	1/GAME04.SZ@0x193ae
 1023	うわっ!秋穂せんぱい、ホントに作っちゃったんですね。	Whoa! Akiho-senpai, you really made them all!	Tomomi	1	うわっ!秋穂先輩、ホントに作っちゃったんですね。	1/GAME04.SZ@0x1e284
 1024	今度は、手伝ってもらうわよ?	This time, you're helping, okay?	Minori	1	今度は、手伝ってもらうわよ?	1/GAME04.SZ@0x154f1
-1025	それじゃ行きましょうか。 / あ、先輩… / 虹野先輩も… / ありがとうございました。あとは私達だけでやります。	Let's go, then. Oh, senpai... and Nijino-senpai too. Thank you so much. We'll handle the rest ourselves.	Minori	1	それじゃ行きましょうか。あ、先輩…虹野先輩も。ありがとうございました。後は私たちだけでやります。	1/GAME04.SZ@0x12ae7
+1025	それじゃ行きましょうか。 / あ、先輩… / 虹野先輩も… / ありがとうございました。あとは私達だけでやります。	Let's go, then. Oh, Senpai... and Nijino-senpai too. Thank you so much. We'll handle the rest ourselves.	Minori	1	それじゃ行きましょうか。あ、先輩…虹野先輩も。ありがとうございました。後は私たちだけでやります。	1/GAME04.SZ@0x12ae7
 1026	がんばってね。	Good luck.	Saki,Shiori	3	ふふ…頑張ってね。	1/GAME04.SZ@0x170a6
 1027	ありがとうございました!	Thank you so much!	Minori	1	ありがとうございました!	1/GAME04.SZ@0x1046d
 1028	あ、あの…どうもありがとう。	Oh, um. Thank you so much.	Saki	1	あ、あの。どうもありがとう。	1/GAME04.SZ@0x8d64
@@ -1599,50 +1599,50 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1598	また、一緒に走ろうな?	Let's run together again, okay?	Nozomi	1	また、一緒に走ろうな?	1/GAME08.SZ@0x1586c
 1599	もし、よかったらだけどさ…。	If you want to, that is...	Nozomi	1	もし、良かったらだけどさ…。	1/GAME08.SZ@0x79a7
 1600	よかった…。 / うん。それじゃ、帰ろう?	Great...||Okay. Let's head home, then.	Nozomi	1	よかった…。うん。それじゃ、帰ろう?	1/GAME08.SZ@0x35f7
-1601	あ、先輩。今、お帰りですか?	Oh, senpai. Are you heading home now?	Minori,Yumi	1	あ、先輩。今、お帰りですか?	1/GAME08.SZ@0x1b770
-1602	あ、先輩。今、お帰りですか。	Oh, senpai. Are you heading home now?	Minori,Yumi	1	あ、先輩。今、お帰りですか?	1/GAME08.SZ@0x10ff8
+1601	あ、先輩。今、お帰りですか?	Oh, Senpai. Are you heading home now?	Minori,Yumi	1	あ、先輩。今、お帰りですか?	1/GAME08.SZ@0x1b770
+1602	あ、先輩。今、お帰りですか。	Oh, Senpai. Are you heading home now?	Minori,Yumi	1	あ、先輩。今、お帰りですか?	1/GAME08.SZ@0x10ff8
 1603	うん。一緒に帰りましょう。	Yeah. Let's walk home together.	Yumi	1	うん。一緒に帰りましょう。	1/GAME08.SZ@0x17891
 1604	大丈夫です。これくらい。	Yumi's fine. This is nothing.	Yumi	1	大丈夫です。これくらい。	1/GAME08.SZ@0x11aea
 1605	本当ですか?優美、うれしいなぁ。	Really? Yumi's so happy!	Yumi	1	本当ですか?優美、うれしいなぁ。	1/GAME08.SZ@0x22fa0
-1606	先輩とみのりのお陰です。ありがとうございました。	It's thanks to you and Minori, senpai. Thank you so much.	Yumi	1	先輩とみのりのお陰です。ありがとうございました。	1/GAME08.SZ@0x2092d
-1607	あーあ、こうして先輩と帰ることもなくなっちゃうんですね。	Aww, Yumi won't get to walk home with you like this anymore, senpai.	Yumi	1	あーあ、こうして先輩と帰ることも無くなっちゃうんですね。	1/GAME08.SZ@0x1e454
+1606	先輩とみのりのお陰です。ありがとうございました。	It's thanks to you and Minori, Senpai. Thank you so much.	Yumi	1	先輩とみのりのお陰です。ありがとうございました。	1/GAME08.SZ@0x2092d
+1607	あーあ、こうして先輩と帰ることもなくなっちゃうんですね。	Aww, Yumi won't get to walk home with you like this anymore, Senpai.	Yumi	1	あーあ、こうして先輩と帰ることも無くなっちゃうんですね。	1/GAME08.SZ@0x1e454
 1608	バスケ部の先輩もいなくなっちゃうし、なんだか学校がガランとしちゃうな…。	The basketball seniors are leaving too... The school's gonna feel kind of empty...	Yumi	1	バスケ部の先輩もいなくなっちゃうし、何だか学校がガランとしちゃうな…。	1/GAME08.SZ@0x94fe
 1609	うん。それは楽しみだけど…。	Yeah. That'll be fun, but...	Yumi	1	うん。それは楽しみだけど…。	1/GAME08.SZ@0x5055
 1610	お兄ちゃんがいるからですか?	Because big bro's around?	Yumi	1	お兄ちゃんがいるからですか?	1/GAME08.SZ@0x1b6dd
 1611	ううん。なんでもないです。	No. It's nothing.	Yumi	1	ううん。何でもないです。	1/GAME08.SZ@0x177c2
 1612	先輩。	Senpai.	Minori,Misaki,Yumi	3	先輩。	1/GAME08.SZ@0x141d9
 1613	優美、子供っぽくって、すぐ怒ったり、すぐ泣いたりして、 / この{3292}{0290}?{0290}延閥{2b81}{0481}{2481}{4292}{7b92}{7c81}{3081}{0b81}{4a81}{0b81}{1181}{2681}{0d81}{3e81}{1781}{1fd0}{0300}	Yumi's childish and gets mad and cries so easily...||Yumi's caused you nothing but trouble these two years.	Yumi	1	優美、子供っぽくて、すぐ怒ったり、すぐ泣いたりして、この2年間、先輩にいつも迷惑ばかりかけてきました。	1/GAME08.SZ@0x11a21
-1614	でも、そんな優美に先輩はいっつも優しくしてくれて… / 本当に、その… / ありがとうございました。	But you were always so nice to Yumi anyway, senpai...||Really, um...||Thank you so much.	Yumi	1	でも、そんな優美に先輩はいっつも優しくしてくれて…本当に、その…ありがとうございました。	1/GAME08.SZ@0x2553a
-1615	あの…先輩。	Um... senpai.	Yumi	1	あの…先輩。	1/GAME08.SZ@0x22f1a
+1614	でも、そんな優美に先輩はいっつも優しくしてくれて… / 本当に、その… / ありがとうございました。	But you were always so nice to Yumi anyway, Senpai...||Really, um...||Thank you so much.	Yumi	1	でも、そんな優美に先輩はいっつも優しくしてくれて…本当に、その…ありがとうございました。	1/GAME08.SZ@0x2553a
+1615	あの…先輩。	Um... Senpai.	Yumi	1	あの…先輩。	1/GAME08.SZ@0x22f1a
 1616	これからも、お兄ちゃん共々、よろしくお願いします。	Please keep looking after Yumi, and big bro too.	Yumi	1	これからも、お兄ちゃん共々、よろしくお願いします。	1/GAME08.SZ@0x20898
 1617	ふう、よかった。ちゃんと言えた。	Phew, good. Yumi said it right.	Yumi	1	ふう、良かった。ちゃんと言えた。	1/GAME08.SZ@0x1e3c8
 1618	あ、もうこんな時間だ。優美、もう帰らないと。	Oh, look at the time. Yumi has to get home.	Yumi	1	あ、もうこんな時間だ。優美、もう帰らないと。	1/GAME08.SZ@0x9402
 1619	私達、これからも仲良しですよね。	We'll always be good friends, right?	Yumi	1	私たち、これからも仲良しですよね。	1/GAME08.SZ@0x4f48
-1620	うん!それじゃあね。先輩。	Okay! See you, senpai.	Yumi	1	うん!それじゃあね。先輩。	1/GAME08.SZ@0x1b708
+1620	うん!それじゃあね。先輩。	Okay! See you, Senpai.	Yumi	1	うん!それじゃあね。先輩。	1/GAME08.SZ@0x1b708
 1621	ええ、いいですよ。一緒に帰りましょう。	Sure. Let's walk home together.	Minori	1	ええ、いいですよ。一緒に帰りましょう。	1/GAME08.SZ@0x24b3e
 1622	それじゃ、さよなら!	Okay, bye!	Minori	1	それじゃ、さよなら!	1/GAME08.SZ@0x224d0
 1623	先輩?例の話ですけど…。	Senpai? About, you know, that thing...	Minori	1	先輩?例の話ですけど…。	1/GAME08.SZ@0x12914
 1624	絶対みんなには内緒にしてくださいね?	You absolutely have to keep it a secret from everyone, okay?	Minori	1	絶対みんなには内緒にしてくださいね?	1/GAME08.SZ@0x1027d
-1625	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	You're a funny one, senpai.||I've never told anyone about this before.	Minori	1	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	1/GAME08.SZ@0x23f2a
+1625	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	You're a funny one, Senpai.||I've never told anyone about this before.	Minori	1	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	1/GAME08.SZ@0x23f2a
 1626	先輩、{b00d}彩』っていうバンドのこと知ってます?	Senpai, do you know the band called "Aya"?	Minori	1	先輩、『彩』っていうバンドの事知ってます?	1/GAME08.SZ@0x2178d
-1627	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, senpai.	Minori	1	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	1/GAME08.SZ@0x1f21e
+1627	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, Senpai.	Minori	1	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	1/GAME08.SZ@0x1f21e
 1628	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in her case she's so lovey-dovey herself, it'd just feel silly to tell her.	Minori	1	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	1/GAME08.SZ@0x1cd17
 1629	ひがんでますねー。	Ooh, jealous!	Minori	1	ひがんでますねー。	1/GAME08.SZ@0x70f3
 1630	先輩。 / この前の先輩、格好よかったですよ。	Senpai.||You looked really cool the other day.	Minori	1	先輩。あのときの先輩、すごく格好良かったですよ?	1/GAME08.SZ@0x1365e
-1631	あ、そっか…。やっぱり訂正。先輩、ちょびっとだけ格好よかったですよ。	Oh, right... I take it back. You looked a teeny bit cool, senpai.	Minori	1	ふふ。それもそうですね…。先輩、ちょびっとだけ格好良かったですよ。	1/GAME08.SZ@0x1100d
+1631	あ、そっか…。やっぱり訂正。先輩、ちょびっとだけ格好よかったですよ。	Oh, right... I take it back. You looked a teeny bit cool, Senpai.	Minori	1	ふふ。それもそうですね…。先輩、ちょびっとだけ格好良かったですよ。	1/GAME08.SZ@0x1100d
 1632	そうですね…。 / でもマネージャー業の方はあんまり状況は変わらないみたいです。	Yeah...||But the manager work hasn't really changed much.	Minori	1	そうですね…。でもマネージャー業の方はあまり状況は変わらないみたいです。	1/GAME08.SZ@0x24b52
 1633	だって、結局教え込むのに時間がすごくかかるし、 / マネージャーの仕事はいくらやっても減らないんですから。	Teaching her everything takes forever in the end,||and no matter how much manager work you do, it never gets smaller.	Minori	1	だって結局教え込むのに時間がすごくかかるし、マネージャーの仕事はいくらやっても減らないんですから。	1/GAME08.SZ@0x224dc
 1634	そうですか?	Do I?	Minori	3	そうですか?	1/GAME08.SZ@0x1fde9
 1635	…そうかもしれませんね。	...Maybe I am.	Minori	1	…そうかも、しれませんね。	1/GAME08.SZ@0x1d94d
 1636	ともみちゃんも、あれからはすごくやる気を出してくれるから。	Tomomi-chan's been really motivated since then, too.	Minori	1	ともみちゃんも、あれからはすごくやる気を出してくれるから。	1/GAME08.SZ@0x84de
-1637	ハイ。ありがとうございます、先輩。	I will. Thank you, senpai.	Minori	1	はい。ありがとうございます、先輩。	1/GAME08.SZ@0x410c
+1637	ハイ。ありがとうございます、先輩。	I will. Thank you, Senpai.	Minori	1	はい。ありがとうございます、先輩。	1/GAME08.SZ@0x410c
 1638	はい…。なんだか実感湧かないです。 / もう、ホントに誰も頼れないんですよね。	Yeah... It doesn't feel real yet.||I really won't have anyone to lean on anymore.	Minori	1	はい…。なんだか実感わかないです。もう、ホントに誰も頼れないんですよね。	1/GAME08.SZ@0x1905c
 1639	先輩?部外者なのに、いろいろ迷惑かけてどうもすいませんでした。 / お弁当作りとかも手伝わせちゃって…。 / 私、先輩がいなかったら、きっと今でもまだ悩んでて、 / きっと、そのまま卒業しちゃってたと思うんです。	Senpai? You're not even in the club, and I caused you so much trouble. I'm really sorry.||I even got you helping make bento...||If it weren't for you, I'm sure I'd still be agonizing,||and I'd have just let it go until graduation.	Minori	1	先輩?部外者なのに、いろいろ迷惑かけてどうもすいませんでした。お弁当づくりとかも手伝わせちゃって…。私、先輩がいなかったら、きっと今でもまだ悩んでて、きっと、そのまま卒業しちゃってたと思んです。	1/GAME08.SZ@0x15107
 1640	ううん。きっとそう。ホント感謝してます。	No. I'm sure of it. I'm really grateful.	Minori	1	ううん。きっとそう。ホント感謝してます。	1/GAME08.SZ@0x128d5
-1641	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" senpai...||And you too, of course...	Minori	1	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	1/GAME08.SZ@0x101c8
+1641	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" Senpai...||And you too, of course...	Minori	1	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	1/GAME08.SZ@0x101c8
 1642	そうですね。 / 他にもクラスメートやクラブの仲間や先生や… / いっぱいいっぱい、いろんな人に出会えて本当にうれしかった。 / 私、このきらめき高校ですごしたこと、一生忘れないと思う。	That's right.||And my classmates, my club friends, the teachers...||I met so, so many people, and I'm really happy.||I'll never forget my time here at Kirameki High.	Minori	1	ふふ…そうですね。他にもクラスメートやクラブの仲間や先生や…一杯一杯いろんな人に出会えて、本当に嬉しかった。私、このきらめき高校で過ごしたこと、一生忘れないと思う。	1/GAME08.SZ@0x23e7c
-1643	先輩は違うんですか?	Wasn't it the same for you, senpai?	Minori	1	先輩は違うんですか?	1/GAME08.SZ@0x21743
-1644	そんなことありませんよ。 / 先輩だってきっと素敵な{3392}{0290}?{20c1}{2381}{1f81}{2f81}{1a81}{2781}{19c0}{2100}	That's not true.||I'm sure your three years were wonderful too, senpai.	Minori	1	…。そんなことありえませんよ。先輩だってきっと素敵な3年間だったはずです	1/GAME08.SZ@0x1ccbc
+1643	先輩は違うんですか?	Wasn't it the same for you, Senpai?	Minori	1	先輩は違うんですか?	1/GAME08.SZ@0x21743
+1644	そんなことありませんよ。 / 先輩だってきっと素敵な{3392}{0290}?{20c1}{2381}{1f81}{2f81}{1a81}{2781}{19c0}{2100}	That's not true.||I'm sure your three years were wonderful too, Senpai.	Minori	1	…。そんなことありえませんよ。先輩だってきっと素敵な3年間だったはずです	1/GAME08.SZ@0x1ccbc
 1645	先輩…卒業を前にして、今寂しくないんですか?	Senpai... Aren't you sad, now that graduation's coming?	Minori	1	先輩…卒業を前にして、今寂しくないんですか?	1/GAME08.SZ@0x70a5
 1646	でしょう? / だったら…やっぱり先輩にとってもこの学校は素敵なとこだったんですよ。 / 素敵だったから…寂しいんですよ。	See?||Then... this school must have been a wonderful place for you too.||You're sad because it was wonderful.	Minori	1	でしょう?だったら…やっぱり先輩にとってもこの学校は素敵なとこだったんですよ。素敵だったから…寂しいんです。	1/GAME08.SZ@0x2de5
 1647	そりゃ、新聞に載るような大きな事件とかはなかったかもしれないけど、それは私だって同じです。 / 誰だって同じなんです。 / 先輩、そんな寂しいこと言わないでください。 / …私も… / 私だって、いるじゃないですか…。	Okay, maybe nothing big enough to make the newspaper happened, but that's the same for me.||It's the same for everyone.||Senpai, please don't say such sad things.||...I'm...||I'm here too, aren't I...?	Minori	1	そりゃ新聞に載るような大きな事件とかはなかったかもしれないけど、それは私だって同じです。誰だって同じです。先輩、そんな寂しいこと言わないでください。…私も…私だって、いるじゃないですか…。	1/GAME08.SZ@0x19082
@@ -1651,7 +1651,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1650	私こそ…偉そうなこと言って、ごめんなさい…。 / …おほん…先輩。それじゃ私、帰ります。	I'm the one who should be sorry... for being so preachy...||...Ahem... Senpai. Well, I'm heading home.	Minori	1	私こそ…偉そうなこといって、ごめんなさい…。…オホン。先輩。それじゃ私帰ります。	1/GAME08.SZ@0x10223
 1651	先輩?いつでもサッカー部の方遊びに来てくださいね?待ってますから。	Senpai? Come visit the soccer club anytime, okay? We'll be waiting.	Minori	1	先輩?いつでもサッカー部の方遊びに来てくださいね?待っていますから。	1/GAME08.SZ@0x23ee2
 1652	あ、そうだ。それから、卒業式が終わったら、ちゃんと結果報告しましょうね?	Oh, right. And after the graduation ceremony, let's both report how it went, okay?	Minori	1	あ、そうだ。それから、卒業式が終わったら、ちゃんと結果報告しましょうね?	1/GAME08.SZ@0x21752
-1653	それじゃ、先輩。バイバイ!	Well, bye, senpai!	Minori	1	それじゃ、先輩。バイバイ!	1/GAME08.SZ@0x1f1f4
+1653	それじゃ、先輩。バイバイ!	Well, bye, Senpai!	Minori	1	それじゃ、先輩。バイバイ!	1/GAME08.SZ@0x1f1f4
 1654	悪い悪い。待たせちゃったね。	Sorry, sorry. Kept you waiting.	Nozomi	2	悪い悪い。待たせちゃったね。	1/GAME09.SZ@0x3568
 1655	うん。ちゃんと水泳部員で掃除してるからね。	Oh. The swim team cleans it properly.	Nozomi	1	うん。ちゃんと水泳部員で掃除してるからね。	1/GAME09.SZ@0x17a
 1656	みんなで一斉にやればそうでもないよ。 / 自分達が使うものだから大事にしないとな。	Not really, if we all do it at once.||It's ours to use, so we've got to take care of it.	Nozomi	1	みんなで一斉にやればそうでもないよ。自分たちが使うものだから大事にしないとな。	1/GAME09.SZ@0xed9b
@@ -1995,16 +1995,16 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1994	あ、みのりを呼ぶんですね。みのりー。	Oh, you're calling Minori? Minoriii!	Yumi	1	あ、みのりを呼ぶんですね。みのりー。	1/GAME0A.SZ@0x2121d
 1995	先輩、呼びましたか?	Senpai, did you call me?	Minori	1	先輩。呼びましたか?	1/GAME0A.SZ@0x2f23
 1996	優美ですか? / 優美ー。呼んでるよー。	Yumi?||Yumiii! He's calling you!	Minori	1	優美ですか?優美ー。呼んでるよー。	1/GAME0A.SZ@0x19261
-1997	はーい。なんですか?先輩。	Coming! What is it, senpai?	Yumi	1	はーい。何ですか?先輩。	1/GAME0A.SZ@0x1eda6
+1997	はーい。なんですか?先輩。	Coming! What is it, Senpai?	Yumi	1	はーい。何ですか?先輩。	1/GAME0A.SZ@0x1eda6
 1998	着きました。	We're here.	Yumi	3	つきました。	1/GAME0A.SZ@0x1e3b0
 1999	調理室ですよ。	This is the home ec room.	Yumi	1	調理室ですよ。	1/GAME0A.SZ@0x93e2
-2000	こんにちは、先輩。	Hello, senpai.	Minori	5	こんにちは、先輩。	1/GAME0A.SZ@0x21d6f
-2001	あ、先輩。来てくれたんですね。	Oh, senpai. You came!	Yumi	3	あ、先輩。来てくれたんですね。	1/GAME0A.SZ@0x4f05
-2002	あ、先輩。こんにちは。	Oh, senpai. Hello.	Minori,Yumi	5	あ、先輩。こんにちは。	1/GAME0A.SZ@0x1b823
-2003	あ、先輩。戻ってきたんですね。	Oh, senpai. You came back.	Yumi	2	あ、先輩。戻ってきたんですね。	1/GAME0A.SZ@0x17991
-2004	あ、先輩。優美に会いたくて戻ってきたんですね?	Oh, senpai. You came back because you wanted to see Yumi, right?	Yumi	2	あ、先輩。優美に会いたくて戻ってきたんですね?	1/GAME0A.SZ@0x142e2
+2000	こんにちは、先輩。	Hello, Senpai.	Minori	5	こんにちは、先輩。	1/GAME0A.SZ@0x21d6f
+2001	あ、先輩。来てくれたんですね。	Oh, Senpai. You came!	Yumi	3	あ、先輩。来てくれたんですね。	1/GAME0A.SZ@0x4f05
+2002	あ、先輩。こんにちは。	Oh, Senpai. Hello.	Minori,Yumi	5	あ、先輩。こんにちは。	1/GAME0A.SZ@0x1b823
+2003	あ、先輩。戻ってきたんですね。	Oh, Senpai. You came back.	Yumi	2	あ、先輩。戻ってきたんですね。	1/GAME0A.SZ@0x17991
+2004	あ、先輩。優美に会いたくて戻ってきたんですね?	Oh, Senpai. You came back because you wanted to see Yumi, right?	Yumi	2	あ、先輩。優美に会いたくて戻ってきたんですね?	1/GAME0A.SZ@0x142e2
 2005	あ、優美、そろそろバスケ部の方に行かないと。	Oh, Yumi has to get to basketball practice soon.	Yumi	1	あ、優美、そろそろバスケ部の方に行かないと。	1/GAME0A.SZ@0x11b95
-2006	ゴメンね。先輩。せっかく来てくれたのに。	Sorry, senpai. Even though you came all this way.	Yumi	1	ゴメンね。先輩。せっかく来てくれたのに。	1/GAME0A.SZ@0x256ab
+2006	ゴメンね。先輩。せっかく来てくれたのに。	Sorry, Senpai. Even though you came all this way.	Yumi	1	ゴメンね。先輩。せっかく来てくれたのに。	1/GAME0A.SZ@0x256ab
 2007	うん。バイバイ。	Okay. Bye-bye.	Yumi	5	うん。バイバイ。	1/GAME0A.SZ@0x2301d
 2008	あ、私もそろそろ部室に行かないと。	Oh, I need to get to the club room soon too.	Minori	5	あ、私もそろそろ部室に行かないと	1/GAME0A.SZ@0x1a5e1
 2009	ハイ、失礼します。	Okay, excuse me.	Minori	9	はい、失礼します。	1/GAME0A.SZ@0x10876
@@ -2017,7 +2017,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2016	あ、文集作業ですね。がんばってください。	Oh, the anthology work. Good luck.	Yumi	4	あ、文集作業ですね。頑張って下さい。	1/GAME0A.SZ@0x2305c
 2017	先輩、遅刻はいけませんよ。	Senpai, you shouldn't be late.	Yumi	2	先輩、遅刻はいけませんよ。	1/GAME0A.SZ@0x20a0e
 2018	あれ、どこかに行くんですか?	Huh, are you going somewhere?	Yumi	2	あれ、どこかに行くんですか?	1/GAME0A.SZ@0x1e524
-2019	そうですか。がんばってくださいね、先輩。	Okay. Good luck, senpai.	Yumi	2	そうですか。頑張って下さいね、先輩。	1/GAME0A.SZ@0x962c
+2019	そうですか。がんばってくださいね、先輩。	Okay. Good luck, Senpai.	Yumi	2	そうですか。頑張って下さいね、先輩。	1/GAME0A.SZ@0x962c
 2020	文集作業、ってなんですか?	Anthology work? What's that?	Yumi	2	文集作業、って何ですか?	1/GAME0A.SZ@0x209c3
 2021	へえ。そうなんですか。	Oh, really?	Minori,Yumi	3	へえ。そうなんですか。	1/GAME0A.SZ@0x1e4ec
 2022	うん。がんばってくださいね。	Okay. Good luck.	Yumi	2	うん。頑張ってくださいね。	1/GAME0A.SZ@0x95e5
@@ -2033,16 +2033,16 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2032	何考えてんだ、あのバカ…。	What's that idiot thinking...	Yoshio	1	何考えてんだ、あのバカ…。	1/GAME0A.SZ@0x10d7d
 2033	いや、こっちの話だ。 / 俺はもう行くぜ。じゃあな…。	Nah, never mind.||I'm outta here. See ya...	Yoshio	1	いや、こっちの話だ。俺はもう行くぜ。じゃあな…。	1/GAME0A.SZ@0x2490a
 2034	まったく、兄貴に隠し事すること自体けしからん…。	Hiding stuff from her big brother in the first place. Outrageous...	Yoshio	1	まったく、兄貴に隠しごとすること自体けしからん…。	1/GAME0A.SZ@0x22172
-2035	あれ?先輩じゃないですか。	Huh? Isn't that senpai?	Minori	1	あれ?先輩じゃないですか。	1/GAME0A.SZ@0x153de
+2035	あれ?先輩じゃないですか。	Huh? Senpai, is that you?	Minori	1	あれ?先輩じゃないですか。	1/GAME0A.SZ@0x153de
 2036	今先輩と話してたの、ひょっとして…優美のお兄さん!?	The person you were just talking to... was that Yumi's brother!?	Minori	1	今先輩と話してたの、ひょっとして…優美のお兄さん!?	1/GAME0A.SZ@0x12a17
 2037	そうかな?じゃありません。どうなんですか。ハッキリしてください。	Don't "was it" me. Was it or wasn't it? Make it clear.	Minori	1	そうかな?じゃありません。どうなんですか。ハッキリして下さい。	1/GAME0A.SZ@0x103ae
 2038	バレちゃったんですか?	Did he find out?	Minori	1	バレちゃったんですか?	1/GAME0A.SZ@0x24070
 2039	そんな…まずいじゃないですか。	No way... That's bad!	Minori	1	そんな…まずいじゃないですか。	1/GAME0A.SZ@0x21897
 2040	みのりー?	Minoriii?	Yumi	1	みのりー?	1/GAME0A.SZ@0x259f3
 2041	とにかく、優美にはこのこと絶対ナイショですよ。	Anyway, absolutely do not tell Yumi about this.	Minori	1	とにかく、優美にはこのこと絶対ナイショですよ。	1/GAME0A.SZ@0x1f36a
-2042	あ、先輩…。	Oh, senpai...	Yumi	1	あ、先輩…。	1/GAME0A.SZ@0x2331c
+2042	あ、先輩…。	Oh, Senpai...	Yumi	1	あ、先輩…。	1/GAME0A.SZ@0x2331c
 2043	…なんでもないです。	...It's nothing.	Yumi	1	…何でもないです。	1/GAME0A.SZ@0x20cc3
-2044	あ、先輩。来てたんですか。	Oh, senpai. You're here.	Minori	1	あ、先輩。来てたんですか。	1/GAME0A.SZ@0x1d9f4
+2044	あ、先輩。来てたんですか。	Oh, Senpai. You're here.	Minori	1	あ、先輩。来てたんですか。	1/GAME0A.SZ@0x1d9f4
 2045	あー、それが…。	Ugh, well...	Minori	1	うー。それが…。	1/GAME0A.SZ@0x12a07
 2046	優美なんですけど…。ご機嫌斜めっていうか、ちょっと注意力が散漫みたいなんです。	It's Yumi... She's in a bad mood, or rather, she seems kind of distracted.	Minori	1	優美なんですけど…。ご機嫌斜めっていうか、ちょっと注意力が散漫みたいなんです。	1/GAME0A.SZ@0x10386
 2047	あんまり料理の方が順調じゃないから、イライラしてるみたいで…。	The cooking isn't going very well, so she seems frustrated...	Minori	1	あんまり料理の方が順調じゃないからイライラしてるみたいで…。	1/GAME0A.SZ@0x1cdf8
@@ -2056,7 +2056,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2055	大体優美、料理なんて向いてないもん。	Besides, Yumi's just not cut out for cooking.	Yumi	1	大体優美、料理なんて向いてないもん。	1/GAME0A.SZ@0x1bb3e
 2056	そんな…ちょ、ちょっと優美。 / 先輩からも何か言ってやってくださいよ!!	But... h-hey, Yumi.||Senpai, say something to her too!!	Minori	1	そんな…ちょ、ちょっと優美。先輩からも何か言ってやって下さいよ!!	1/GAME0A.SZ@0x1fe16
 2057	あ、優美!!……行っちゃった。	Ah, Yumi!! ...She left.	Minori	1	あ、優美!!……行っちゃった。	1/GAME0A.SZ@0x1d95c
-2058	そんなこと…。先輩は間違ってなかったと思います。	No way... I don't think you were wrong, senpai.	Minori	1	そんなこと…。先輩は間違ってなかったと思います。	1/GAME0A.SZ@0x2f45
+2058	そんなこと…。先輩は間違ってなかったと思います。	No way... I don't think you were wrong, Senpai.	Minori	1	そんなこと…。先輩は間違ってなかったと思います。	1/GAME0A.SZ@0x2f45
 2059	優美だって、きっとわかってくれますよ。 / 私、ちょっと呼んで…あ!	I'm sure Yumi will understand.||I'll go call her... Oh!	Minori	1	優美だって、きっとわかってくれますよ。私、ちょっと呼んで…あ!	1/GAME0A.SZ@0x1927c
 2060	あ、優美?あの、えっと。	Oh, Yumi? Um, well...	Minori	1	あ、優美?あの、えっと。	1/GAME0A.SZ@0x15330
 2061	保健室行ったら高橋先生がいなかったの。 / みのり、一緒に来て手当てしてくれる?	I went to the nurse's office but Takahashi-sensei wasn't there.||Minori, will you come with me and patch me up?	Yumi	1	保健室行ったら高橋先生いなかったの。みのり、一緒に来て手当てしてくれる?	1/GAME0A.SZ@0x144ec
@@ -2067,13 +2067,13 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2066	…その、御迷惑おかけして、ごめんなさいでした。それだけ。	...Um, sorry for all the trouble. That's all.	Yumi	1	…その、御迷惑おかけして、ごめんなさいでした。それだけ。	1/GAME0A.SZ@0x23216
 2067	優美、何してるの?	Yumi, what are you doing?	Minori	1	優美、何してるの?	1/GAME0A.SZ@0x1035d
 2068	じゃ、すぐ戻りますから。	Okay, we'll be right back.	Yumi	1	じゃ、すぐ戻りますから。	1/GAME0A.SZ@0x20bd2
-2069	あ、先輩。お待たせしました。	Oh, senpai. Sorry to keep you waiting.	Minori	1	あ、先輩。お待たせしました。	1/GAME0A.SZ@0x2404d
+2069	あ、先輩。お待たせしました。	Oh, Senpai. Sorry to keep you waiting.	Minori	1	あ、先輩。お待たせしました。	1/GAME0A.SZ@0x2404d
 2070	ハイ。たいしたことなかったから、消毒してバンソーコーをはっただけで済みました。	Yes. It wasn't serious, so we just disinfected it and put on a bandage.	Minori	1	はい。大したことなかったから、消毒してバンソーコーを貼っただけで済みました。	1/GAME0A.SZ@0x21852
-2071	ハイ。あの…先輩。この後も、お願いできますか?	Yes. Um... senpai. Will you keep helping after this?	Yumi	1	はい。あの…先輩。この後も、お願いできますか?	1/GAME0A.SZ@0x1e6db
+2071	ハイ。あの…先輩。この後も、お願いできますか?	Yes. Um... Senpai. Will you keep helping after this?	Yumi	1	はい。あの…先輩。この後も、お願いできますか?	1/GAME0A.SZ@0x1e6db
 2072	ハイ。	Okay.	Minori,Yumi	5	はい。	1/GAME0A.SZ@0x98d3
-2073	あ、先輩!ありがとうございます!!優美、がんばっちゃうんだからぁ。	Oh, senpai! Thank you so much!! Yumi's gonna work super hard!	Yumi	1	あ、先輩!有り難うございます!!優美、頑張っちゃうんだからぁ。	1/GAME0A.SZ@0x53ae
-2074	先輩も、憎いことしますよね。 / ちょっとキザな感じだけど…許しちゃうかな?	You sure know how to be sweet, senpai.||It's a little corny... but I guess I'll forgive you?	Minori	1	ふふ。先輩も、憎いことしますよね。ちょっとキザなかんじだけど…許しちゃうかな?	1/GAME0A.SZ@0x13687
-2075	またー、しらばっくれて。 / この本置いといてくれたの、先輩なんでしょう?	Oh, come on, playing dumb.||You're the one who left this book for us, right, senpai?	Yumi	1	またー、しらばっくれて。この本置いといてくれたの、先輩なんでしょう?	1/GAME0A.SZ@0x1bba4
+2073	あ、先輩!ありがとうございます!!優美、がんばっちゃうんだからぁ。	Oh, Senpai! Thank you so much!! Yumi's gonna work super hard!	Yumi	1	あ、先輩!有り難うございます!!優美、頑張っちゃうんだからぁ。	1/GAME0A.SZ@0x53ae
+2074	先輩も、憎いことしますよね。 / ちょっとキザな感じだけど…許しちゃうかな?	You sure know how to be sweet, Senpai.||It's a little corny... but I guess I'll forgive you?	Minori	1	ふふ。先輩も、憎いことしますよね。ちょっとキザなかんじだけど…許しちゃうかな?	1/GAME0A.SZ@0x13687
+2075	またー、しらばっくれて。 / この本置いといてくれたの、先輩なんでしょう?	Oh, come on, playing dumb.||You're the one who left this book for us, right, Senpai?	Yumi	1	またー、しらばっくれて。この本置いといてくれたの、先輩なんでしょう?	1/GAME0A.SZ@0x1bba4
 2076	置き手紙まで{b00d}がんばれ』だって。優美、張り切っちゃいますからね。	Even the note says "Hang in there". Yumi's totally fired up now.	Yumi	1	置き手紙まで『頑張れ』だって。優美、張り切っちゃいますからね。	1/GAME0A.SZ@0x17d93
 2077	アイアイ、サー!	Aye aye, sir!	Yumi	2	アイアイ、サー!	1/GAME0A.SZ@0x1453d
 2078	先輩、あの料理の本、本当は先輩じゃないんでしょ。	Senpai, you're not really the one who left that cookbook, are you?	Minori	1	先輩、あの料理の本、本当は先輩じゃないんでしょ。	1/GAME0A.SZ@0x24b9a
@@ -2097,9 +2097,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2096	優美、久しぶりだから張り切っちゃうよ。	It's been a while for Yumi, so Yumi's all fired up!	Yumi	2	優美、久しぶりだから張り切っちゃうよ	1/GAME0A.SZ@0x1231a
 2097	一緒に競争しましょうね。	Let's race each other!	Yumi	2	一緒に競争しましょうね	1/GAME0A.SZ@0x25eea
 2098	優美、楽しみだなぁ。	Yumi can't wait!	Yumi	2	優美、楽しみだなぁ。	1/GAME0A.SZ@0x238a0
-2099	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	Yep. Yumi's gonna practice until she can cook properly all by herself, even without your help, senpai.	Yumi	2	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	1/GAME0A.SZ@0x14811
+2099	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	Yep. Yumi's gonna practice until she can cook properly all by herself, even without your help, Senpai.	Yumi	2	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	1/GAME0A.SZ@0x14811
 2100	お兄ちゃんには、上手になるまで味見してもらいます。	Big bro's gonna taste-test until Yumi gets good.	Yumi	2	お兄ちゃんには上手になるまで味見してもらいます。	1/GAME0A.SZ@0x1201f
-2101	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	When Yumi can cook properly by herself, you can try it too, senpai.	Yumi	4	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	1/GAME0A.SZ@0x25b98
+2101	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	When Yumi can cook properly by herself, you can try it too, Senpai.	Yumi	4	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	1/GAME0A.SZ@0x25b98
 2102	遠慮なく食べてくださいね。優美の手作りなんだから。	Go ahead and eat it. Yumi made it by hand.	Yumi	2	遠慮なく食べて下さいね。優美の手作りなんだから。	1/GAME0A.SZ@0x17f58
 2103	いいんです。優美に好きな人ができたときの予行演習ですから。	It's fine. It's practice for when Yumi has someone she likes.	Yumi	2	いいんです。優美に好きな人ができたときの予行演習ですから。	1/GAME0A.SZ@0x146c8
 2104	えっと、お兄ちゃんかな。	Um, big bro, I guess.	Yumi	2	えっと、お兄ちゃんかな。	1/GAME0A.SZ@0x11ef4
@@ -2124,7 +2124,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2123	うん。ここにいてもあまり面白くないから。さようなら。	Yep. It's not much fun being here. Bye.	Yumi	2	うん。ここにいてもあまり面白くないから。さようなら。	1/GAME0A.SZ@0x2072c
 2124	ホントですか?やったー。 / じゃあ、早速始めましょう。さあ、フライパンを持ってください。	Really? Yay!||Then let's get started right away. Here, hold the frying pan.	Yumi	4	ホントですか?やったー。じゃあ、早速始めましょう。さあ、フライパンを持ってください。	1/GAME0A.SZ@0x145ce
 2125	ちょ、ちょっと、優美。	H-hey, Yumi.	Minori	2	ちょ、ちょっと、優美。	1/GAME0A.SZ@0x136d4
-2126	だからあ。先輩がお手本を見せてくれれば、優美はちゃーんと覚えますから。 / それじゃ、説明しますね。	I'm saying, if you show Yumi how to do it, senpai, Yumi'll learn it properly.||Okay, I'll explain.	Yumi	2	だからあ。先輩がお手本を見せてくれれば優美はちゃんと憶えますから。それじゃ、説明しますね。	1/GAME0A.SZ@0x11e42
+2126	だからあ。先輩がお手本を見せてくれれば、優美はちゃーんと覚えますから。 / それじゃ、説明しますね。	I'm saying, if you show Yumi how to do it, Senpai, Yumi'll learn it properly.||Okay, I'll explain.	Yumi	2	だからあ。先輩がお手本を見せてくれれば優美はちゃんと憶えますから。それじゃ、説明しますね。	1/GAME0A.SZ@0x11e42
 2127	何か、私についてます?	Is something on me?	Minori	2	何か、私についてます?	1/GAME0A.SZ@0x1325e
 2128	ありがとうございます。	Thank you.	Mie,Minori,Misaki,Yukari	10	ありがとうございます。	1/GAME0A.SZ@0x10bf1
 2129	でも、普通女の子に向かって簡単にそんなこと言いませんよ。	But normally you don't just say stuff like that to a girl.	Minori	2	でも、普通女の子に向かって簡単にそんなこと言いませんよ	1/GAME0A.SZ@0x2478b
@@ -2134,11 +2134,11 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2133	だって、失礼じゃないですか。女の子のこと、ジロジロ見るのって。	Well, it's rude to stare at a girl.	Minori	2	だって、失礼じゃないですか。女の子のこと、ジロジロ見るのって。	1/GAME0A.SZ@0x7dfd
 2134	あーっ!先輩、またなんかジロジロ見てる。	Ah! Senpai, you're staring again.	Minori	2	あーっ!先輩、またなんかジロジロ見てる。	1/GAME0A.SZ@0x3ac1
 2135	先輩?私の頭、気になります?	Senpai? Something about my head?	Minori	2	先輩?私の頭、気になります?	1/GAME0A.SZ@0x19feb
-2136	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	Hmm. You say that so easily, senpai. Doesn't sound like you mean it.	Minori	2	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	1/GAME0A.SZ@0x15fc6
+2136	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	Hmm. You say that so easily, Senpai. Doesn't sound like you mean it.	Minori	2	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	1/GAME0A.SZ@0x15fc6
 2137	それって、ほめてるんですか?	Is that supposed to be a compliment?	Minori	2	それって、ほめてるんですか?	1/GAME0A.SZ@0x13276
 2138	私の髪がどうかしました?	Something wrong with my hair?	Minori	2	私の髪がどうかしました?	1/GAME0A.SZ@0x10c13
 2139	一応お礼だけ言っておきます。ありがとうございました。	I'll just say thanks, for the record. Thank you.	Minori	2	一応お礼だけ言っておきます。ありがとうございました。	1/GAME0A.SZ@0x247ca
-2140	変な先輩。	You're weird, senpai.	Minori	2	変な先輩。	1/GAME0A.SZ@0x1fac1
+2140	変な先輩。	You're weird, Senpai.	Minori	2	変な先輩。	1/GAME0A.SZ@0x1fac1
 2141	どうしました?	What is it?	Minori	4	どうしました?	1/GAME0A.SZ@0x15598
 2142	あ、はい…どうですか?	Oh, yes... What do you think?	Minori	2	あ、はい…どうですか?	1/GAME0A.SZ@0x12bb4
 2143	よかった。 / 実はみんなに言われてみんなに聞いてるんです。 / ずいぶん長い間{b00d}バッテン』してましたしね。	Good.||Actually, everyone's been saying something, so I've been asking everyone.||I wore the "X" for a really long time, after all.	Minori	2	よかった。ふふ…実はみんなに言われてみんなに聞いてるんです。ずいぶん長い間「バッテン」してましたしね。	1/GAME0A.SZ@0x10552
@@ -2156,35 +2156,35 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2155	そうですね。マネージャーの仕事って、掃除や洗濯とかもありますから。	That's right. Manager work includes cleaning and laundry too.	Minori	2	そうですね。マネージャーの仕事って、掃除や洗濯とかもありますから。	1/GAME0A.SZ@0x7e52
 2156	そんなとこです。	Something like that.	Minori	2	そんなとこです。	1/GAME0A.SZ@0x3b13
 2157	どうしたんですか?	What's up?	Mie,Minori,Yumi	8	どうしたんですか?	1/GAME0A.SZ@0x19eed
-2158	ふうん、先輩、ジャージが好きなんですか?	Hmm, do you like tracksuits, senpai?	Minori	2	ふうん。先輩、ジャージが好きなんですか?	1/GAME0A.SZ@0x15f1d
+2158	ふうん、先輩、ジャージが好きなんですか?	Hmm, do you like tracksuits, Senpai?	Minori	2	ふうん。先輩、ジャージが好きなんですか?	1/GAME0A.SZ@0x15f1d
 2159	別に。みんなと同じです。	Not really. It's the same as everyone else's.	Minori	2	べつに。みんなと同じです。	1/GAME0A.SZ@0x13216
 2160	先輩?あちこち見て、どうかしたんですか?	Senpai? What's with you, looking all over the place?	Minori	2	先輩?あちこち見て、どうかしたんですか?	1/GAME0A.SZ@0x19743
 2161	先輩、退屈なんですか?別に引き止めてる訳じゃありませんよ。	Senpai, are you bored? I'm not keeping you here, you know.	Minori	2	先輩。退屈なんですか?別にひきとめてるわけじゃありませんよ?	1/GAME0A.SZ@0x12de3
 2162	まだわかりません。 / …でも、何も言わないのはイヤだから、なんとかしようと思います。	I don't know yet.||...But I don't want to say nothing, so I'm going to do something about it.	Minori	2	まだわかりません。…でも、何も言わないのはイヤだから、何とかしようと思います。	1/GAME0A.SZ@0x19134
-2163	先輩もがんばってくださいよ、ね?	You do your best too, senpai, okay?	Minori	2	先輩も頑張ってくださいよ、ね?	1/GAME0A.SZ@0x152a0
-2164	ハイ。次は先輩の番ですよ?	Yes. Next it's your turn, senpai.	Minori	2	ハイ。次は先輩の番ですよ?	1/GAME0A.SZ@0x1292a
+2163	先輩もがんばってくださいよ、ね?	You do your best too, Senpai, okay?	Minori	2	先輩も頑張ってくださいよ、ね?	1/GAME0A.SZ@0x152a0
+2164	ハイ。次は先輩の番ですよ?	Yes. Next it's your turn, Senpai.	Minori	2	ハイ。次は先輩の番ですよ?	1/GAME0A.SZ@0x1292a
 2165	この前の冬休みに…突然にね。	Over winter break... all of a sudden.	Minori	2	つい先日…突然にね。	1/GAME0A.SZ@0x1f298
 2166	みたいです。	Seems like it.	Minori	2	みたいです。	1/GAME0A.SZ@0x1cda6
 2167	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Aya" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	2	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	1/GAME0A.SZ@0x7149
 2168	{3292}{0281}{2b81}{2ac1}{2381}{26d5}{5d82}{0f82}{4982}{3681}{2881}{0b81}{1981}{1481}{0f90}{5290}閥{2b81}{2ac1}{2381}{2681}{0d81}{1f81}{5381}{2081}{1181}{29d0}{0200} / 何かっていえば相談にのってもらってたな。	When I became a second-year... club stuff got really hard,||and whenever anything came up, he'd hear me out.	Minori	2	2年になって…クラブとかすごく大変になってきたんだけど何かって言えば相談にのってもらってたな。	1/GAME0A.SZ@0x2ec1
-2169	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	Once, I said "You're graduating this year, aren't you, senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	2	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	1/GAME0A.SZ@0x191fa
+2169	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	Once, I said "You're graduating this year, aren't you, Senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	2	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	1/GAME0A.SZ@0x191fa
 2170	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	It's not fair... Disappearing halfway like that.	Minori	2	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	1/GAME0A.SZ@0x152de
-2171	ええ…好きな人がまだそばにいる先輩がうらやましいです。	Yes... I envy you, senpai, with the person you like still close by.	Minori	2	ええ…好きな人がまだ偶にいる先輩が羨ましいです。	1/GAME0A.SZ@0x12981
+2171	ええ…好きな人がまだそばにいる先輩がうらやましいです。	Yes... I envy you, Senpai, with the person you like still close by.	Minori	2	ええ…好きな人がまだ偶にいる先輩が羨ましいです。	1/GAME0A.SZ@0x12981
 2172	それはそうなんですけど…。今のままの私じゃ…ダメですよ。	That's true, but... the way I am now... it's no good.	Minori	2	それはそうなんですけど…。今のままの私じゃ…ダメですよ。	1/GAME0A.SZ@0x102f8
 2173	だって…自分に自信が持てないから…。 / 私が虹野先輩みたいに素敵な女性だったら、 / 卒業式の日には、ひきずってでも連れてくるんですけどね。	Because... I can't believe in myself...||If I were a wonderful woman like Nijino-senpai,||I'd drag him back here on graduation day if I had to.	Minori	2	だって…自分に自信がもてないですから…。ふふ…私が虹野先輩みたいに素敵な女性だったら、卒業式の日には、ひきずってでも連れてくるんですけどね…。	1/GAME0A.SZ@0x23fe3
 2174	本当は…わかってるんです。 / 転校したから告白できないなんて、言い訳にすぎないって…それは…わかってるんです。	Honestly... I know.||Saying I can't confess because he transferred is just an excuse... I... I know that.	Minori	2	本当は…わかってるんです。転校したから告白できないなんて言い訳にすぎないって…それは…わかってるんです。	1/GAME0A.SZ@0x2181a
 2175	でも…せめて卒業の日まで待っててほしかった。 / それまでには変われるかもしれないって…思ってたから。	But... I wanted him to at least wait until graduation day.||Because I thought... maybe I could change by then.	Minori	2	でも…せめて卒業の日まで待っててほしかった。それまでには変われるかもしれないって…思ってたから。	1/GAME0A.SZ@0x1f2ad
 2176	変われないうちに、行っちゃった…。	He left before I could change...	Minori	2	ふふ…変われないうちに、行っちゃった…。	1/GAME0A.SZ@0x1cdb0
-2177	ありがとうございます。先輩、優しいですね。	Thank you. You're kind, senpai.	Minori	2	ありがとうございます。先輩、優しいですね。	1/GAME0A.SZ@0x2eef
+2177	ありがとうございます。先輩、優しいですね。	Thank you. You're kind, Senpai.	Minori	2	ありがとうございます。先輩、優しいですね。	1/GAME0A.SZ@0x2eef
 2178	え?…そうでしたっけ?	Huh? ...Was I?	Minori	2	え?…そうでしたっけ?	1/GAME0A.SZ@0x12cfc
-2179	せ、先輩の気のせいですよ。	Y-you must be imagining it, senpai.	Minori	2	せ、先輩の気のせいですよ。	1/GAME0A.SZ@0x105cf
+2179	せ、先輩の気のせいですよ。	Y-you must be imagining it, Senpai.	Minori	2	せ、先輩の気のせいですよ。	1/GAME0A.SZ@0x105cf
 2180	そうです!	You are!	Minori	2	そうです!	1/GAME0A.SZ@0x2431b
 2181	先輩、しつこいですね!	Senpai, you're so persistent!	Minori	2	先輩、しつっこいですね!	1/GAME0A.SZ@0x21b05
-2182	別にいいですけどね。先輩になら。 / そのかわり絶対誰にも言っちゃダメですよ?	Well, I don't mind. For you, senpai.||But you absolutely can't tell anyone, okay?	Minori	2	別にいいですけどね。先輩になら。そのかわり絶対誰にも言っちゃダメですよ?	1/GAME0A.SZ@0x1d0f1
+2182	別にいいですけどね。先輩になら。 / そのかわり絶対誰にも言っちゃダメですよ?	Well, I don't mind. For you, Senpai.||But you absolutely can't tell anyone, okay?	Minori	2	別にいいですけどね。先輩になら。そのかわり絶対誰にも言っちゃダメですよ?	1/GAME0A.SZ@0x1d0f1
 2183	私ね…今好きな人がいるんです。	You see... there's someone I like right now.	Minori	2	私ね…今好きな人がいるんです。	1/GAME0A.SZ@0x7575
 2184	ちゃかさないでください。	Don't tease me.	Minori	2	ちゃかさないでください。	1/GAME0A.SZ@0x31ec
 2185	ううん…たぶん知らない人。	No... Probably someone you don't know.	Minori	2	ううん…たぶん知らない人。	1/GAME0A.SZ@0x12d0b
-2186	先輩、よく覚えてますねえ。	You've got a good memory, senpai.	Minori	2	先輩、よく覚えてますねえ。	1/GAME0A.SZ@0x105e3
+2186	先輩、よく覚えてますねえ。	You've got a good memory, Senpai.	Minori	2	先輩、よく覚えてますねえ。	1/GAME0A.SZ@0x105e3
 2187	私ね、告白できないんです。	You see, I can't confess.	Minori	2	私ね、告白できないんです。	1/GAME0A.SZ@0x24325
 2188	だって…。 / 先輩は…{b00d}伝説の樹』で告白してくれそうな人、いるんですか?	Because...||Senpai... do you have someone who might confess to you under the Legendary Tree?	Minori	2	だって…。先輩は…「伝説の樹」で告白してくれそうな人、いるんですか?	1/GAME0A.SZ@0x21b17
 2189	ってことは可能性はあるってことですよね。	So that means there's a chance, right?	Minori	2	てことは可能性はあるって事ですよね。	1/GAME0A.SZ@0x1f55b
@@ -2194,8 +2194,8 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2193	ちょっと前に転校しちゃったんです。 / わざわざこんな時期になってから転校なんてしなくていいのに… / もう少しだけいてくれたらよかったのに…。	He transferred a little while ago.||He didn't have to transfer this late in the year...||If only he'd stayed just a little longer...	Minori	2	転校しちゃったんです。ちょっと前に。わざわざこんな時期になってから転校なんてしなくていいのに…もう少しだけいてくれたらよかったのに…。	1/GAME0A.SZ@0x191bb
 2194	伝説の樹も効果ないですよねって…そういう意味です。	That's what I meant by the Legendary Tree not working.	Minori	2	伝説の樹も効果ないですよねって…そういう意味です。	1/GAME0A.SZ@0x152c7
 2195	そうですね。 / 別に卒業のときじゃなくたって…構わないですよね。	It is.||It doesn't have to be at graduation... does it?	Minori	2	そうですね。別に卒業の時じゃなくたって…構わないですよね。	1/GAME0A.SZ@0x1295a
-2196	せめて先輩は、うまくいくといいですね。	I hope at least things work out for you, senpai.	Minori	2	せめて先輩は、うまくいくといいですね。	1/GAME0A.SZ@0x102e6
-2197	優しいですね、先輩。	You're kind, senpai.	Minori	2	ふふ…優しいですね、先輩。	1/GAME0A.SZ@0x23fce
+2196	せめて先輩は、うまくいくといいですね。	I hope at least things work out for you, Senpai.	Minori	2	せめて先輩は、うまくいくといいですね。	1/GAME0A.SZ@0x102e6
+2197	優しいですね、先輩。	You're kind, Senpai.	Minori	2	ふふ…優しいですね、先輩。	1/GAME0A.SZ@0x23fce
 2198	友達とかが浮き足立ってきてるの見るのは…ちょっと辛いですね。	Watching my friends get all giddy is... a little hard.	Minori	2	友達とかが浮き足立ってきてるの見るのは…ちょっと辛いですね。	1/GAME0A.SZ@0x217fc
 2199	そうですね。しかも各部員それぞれおかずをちょっとずつ変えてますから。それだけでも大変かも。	Yes. And I change the side dishes a little for each member, so that alone is a lot of work.	Minori	2	そうですね。しかも各部員それぞれおかずをちょっとずつかえてますから、それだけでも大変かも。	1/GAME0A.SZ@0x10b54
 2200	ほら、個人によって不足してる栄養素、伸ばしたい能力が違うじゃないですか? / 持久力、瞬発力、筋力… / それぞれの練習メニューなんかも考えて、 / 効果的にサポートできるメニューが必要なんじゃないのかな、って思ったんです。	Well, everyone's missing different nutrients and wants to build different abilities, right?||Endurance, explosive speed, strength...||I thought, considering everyone's training menu too,||we need meals that support them effectively.	Minori	2	ほら、個人によって不足している栄養素、伸ばしたい能力が違うじゃないですか。持久力、瞬発力、筋力…それぞれの練習メニューなんかも考えて、効果的にサポートできるメニューが必要なんじゃないのかな、って思ったんです。	1/GAME0A.SZ@0x246e6
@@ -2205,9 +2205,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2204	うーん。虹野先輩の場合、お弁当一つとっても、なんて言うか…思いがあふれてるんです。	Hmm. With Nijino-senpai, even just one bento is, how do I put it... overflowing with feeling.	Minori	2	うーん。虹野先輩の場合、お弁当一つとっても、なんて言うか…思いがあふれてるんです。	1/GAME0A.SZ@0x7d68
 2205	{b00d}がんばって』って。	"You can do it," it says.	Minori	2	『頑張って』って。	1/GAME0A.SZ@0x39f9
 2206	別にいいですよ、気を遣わなくても。	It's fine, you don't have to be polite.	Minori	2	別にいいですよ、気を遣わなくても。	1/GAME0A.SZ@0x19f32
-2207	先輩も、結構気を遣ってるんですね。お世辞なんて。	You're pretty considerate too, senpai. Flattery and all.	Minori	2	先輩も、結構気をつかってるんですね。お世辞なんて。	1/GAME0A.SZ@0x13239
+2207	先輩も、結構気を遣ってるんですね。お世辞なんて。	You're pretty considerate too, Senpai. Flattery and all.	Minori	2	先輩も、結構気をつかってるんですね。お世辞なんて。	1/GAME0A.SZ@0x13239
 2208	そんな不純な動機で入部しても、練習についていけないだけですよ。	If you join for impure reasons like that, you won't be able to keep up with practice.	Minori	2	そんな不純な動機で入部しても、練習についていけないだけですよ。	1/GAME0A.SZ@0x10ba8
-2209	大体先輩、もうすぐ卒業じゃないですか。	Besides, senpai, you're graduating soon.	Minori	2	大体先輩、もうすぐ卒業じゃないですか。	1/GAME0A.SZ@0x24764
+2209	大体先輩、もうすぐ卒業じゃないですか。	Besides, Senpai, you're graduating soon.	Minori	2	大体先輩、もうすぐ卒業じゃないですか。	1/GAME0A.SZ@0x24764
 2210	そういう冗談、あんまり面白くないですよ。	That kind of joke isn't very funny.	Minori	2	そういう冗談、あんまり面白くないですよ。	1/GAME0A.SZ@0x22003
 2211	そうですね。でも、虹野先輩もやってたことだし。	Yes. But Nijino-senpai did it too.	Minori	2	そうですね。でも、虹野先輩もやってたことだし。	1/GAME0A.SZ@0x1fa31
 2212	そうですね。簡単なことじゃないです。	Yes. It's not easy.	Minori	2	そうですね。簡単なことじゃないです。	1/GAME0A.SZ@0x1d58e
@@ -2223,14 +2223,14 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2222	そうですね。 / 一昨年ぐらいに今のコーチに変わったんですけど、結局はそれからメキメキと、って感じみたいです。 / まあ、私の同期の沢渡君とか、{3192}{0290}{5681}{2e92}{b593}{fc81}{2e90}延閥{2881}{0bd0}{0200} / 点が取れるいいエースがいたからっていうことも大きいですけどね。	Yes.||The coach changed to the current one two years ago or so, and from then on it just took off, it seems.||Well, it also helped a lot that we had good aces like Sawatari-kun from my year and the bench-warmer senpai a year above me||who could score goals.	Minori	2	そうですね。おととし位に今のコーチに変わったんですけど結局はそれからメキメキと、って感じみたいです。まあ、私の同期の沢渡君とか、一年上の補欠の先輩とか、点がとれるいいエースがいたからっていうことも大きいですけどね。	1/GAME0A.SZ@0x12bc6
 2223	ああ、あだ名です、私だけが使ってる。 / 私が入部したときに補欠だったんですよ。だから{b00d}補欠の先輩』。	Oh, it's a nickname. Only I use it.||He was on the bench when I joined the club. So, "bench-warmer senpai".	Minori	2	ああ、あだ名です、私の付けた。私が入部した時に補欠だったんですよ。だから『補欠の先輩』。	1/GAME0A.SZ@0x10586
 2224	そういえばそうですよね。 / もう卒業だっていうのに、最後まで{b00d}補欠の先輩』なんて…。	Now that you mention it, it is.||He's about to graduate and I'm still calling him "bench-warmer senpai" to the very end...	Minori	2	ふふ…そういえばそうですね。もう卒業だっていうのに、最後まで『補欠の先輩』なんて…ふふ。	1/GAME0A.SZ@0x242bd
-2225	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。 / 沢渡君と補欠の先輩の最後の試合なんです。 / 先輩も暇があったら見にきてくださいよ。	Oh, right. The soccer club's having a farewell match soon. Graduates against current students.||It's the last game for Sawatari-kun and the bench-warmer senpai.||Come watch if you have time, senpai.	Minori	2	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。沢渡君と補欠の先輩の最後の試合なんです。先輩も暇があったら見に来てくださいよ。	1/GAME0A.SZ@0x21a67
+2225	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。 / 沢渡君と補欠の先輩の最後の試合なんです。 / 先輩も暇があったら見にきてくださいよ。	Oh, right. The soccer club's having a farewell match soon. Graduates against current students.||It's the last game for Sawatari-kun and the bench-warmer senpai.||Come watch if you have time, Senpai.	Minori	2	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。沢渡君と補欠の先輩の最後の試合なんです。先輩も暇があったら見に来てくださいよ。	1/GAME0A.SZ@0x21a67
 2226	ええ。部員も増えたし、これからもっともっと強くなりますよ。	Yes. We have more members now, and we'll keep getting stronger and stronger.	Minori	2	ええ。部員も増えたし、これからもっともっと強くなりますよ。	1/GAME0A.SZ@0x1f515
 2227	ああ…卒業生チームが勝ちました。 / 延長戦までもつれ込んで、なかなかいい試合だったみたいですよ。	Oh... The graduates' team won.||It went into extra time. Sounds like it was a pretty good game.	Minori	2	ああ…卒業生チームが勝ちました。延長戦までもつれ込んで、なかなかいい試合だったみたいですよ。	1/GAME0A.SZ@0x70ff
 2228	でもみんな喜んでお弁当食べてくれましたし。だから、いいです。 / あ、試合自体はともみちゃんがビデオに乗ってくれてたんで、全部見ましたよ。	But everyone happily ate the bento. So it's fine.||Oh, and Tomomi-chan recorded the match on video, so I saw the whole thing.	Minori	2	でもみんな喜んでお弁当食べてくれましたし。だから、いいです。あ、試合自体はともみちゃんがビデオに乗ってくれてたんで、全部見ましたよ。	1/GAME0A.SZ@0x2e58
 2229	でもね…在校生のみんな、相当悔しかったみたいですよ? / 実力は在校生チームの方が断然上だって言われてましたし。 / 沢渡君なんて、泣いてたみたいです。グラウンドの砂つけてごまかしてましたけど。	But you know... the current students seemed really frustrated.||Everyone said the current team was way better.||Sawatari-kun even seemed to be crying. He hid it by rubbing dirt from the field on his face, though.	Minori	2	ふふ…でもね。在校生のみんな、相当悔しかったみたいですよ?実力は在校生チームの方が断然上だって言われてましたし。沢渡君なんて、泣いてたみたいです。グラウンドの砂つけてごまかしてましたけど。	1/GAME0A.SZ@0x1915d
 2230	そうかもしれませんね。	Maybe so.	Minori	2	ふふ…そうかもしれませんね。	1/GAME0A.SZ@0x152b3
 2231	ええ。やっぱり先輩達の方が一枚上手だったみたいですね。	Yes. I guess the senpai were a cut above after all.	Minori	2	ええ。やっぱり先輩達の方が一枚上手だったみたいですね。	1/GAME0A.SZ@0x1293e
-2232	先輩がいばることじゃないですけどね。	It's not like you get to brag about it, senpai.	Minori	2	先輩がいばることじゃないですけどね。	1/GAME0A.SZ@0x102d5
+2232	先輩がいばることじゃないですけどね。	It's not like you get to brag about it, Senpai.	Minori	2	先輩がいばることじゃないですけどね。	1/GAME0A.SZ@0x102d5
 2233	卒業生代表と在校生代表で、試合をするんです。 / 在校生が卒業生を送り出す、っていう意味で。 / どこのクラブでもやってる毎年の恒例行事みたいですよ?	The graduates and current students each send a team, and they play a match.||It's how the current students send off the graduates.||Every club does it. It's a yearly tradition.	Minori	2	卒業生代表と在校生代表で、試合をするんです。在校生が卒業生を送り出す、っていう意味で。どこのクラブでもやってる毎年の恒例行事みたいですよ?	1/GAME0A.SZ@0x10290
 2234	補欠の先輩と沢渡君が、それぞれのチームのエースストライカーなんです。 / ちょっと見物ですね。	The bench-warmer senpai and Sawatari-kun are each team's ace striker.||It should be something to see.	Minori	2	補欠の先輩と沢渡君が、それぞれのチームのエースストライカーなんです。ちょっと見物ですね。	1/GAME0A.SZ@0x23f52
 2235	もともと因縁のあった二人ですからね。 / いろいろ思うところあるかもしれない。	Those two have history.||They might have a lot on their minds.	Minori	2	もともと因縁のあった二人ですからね。いろいろ思うところあるかもしれない。	1/GAME0A.SZ@0x217a6
@@ -2241,7 +2241,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2240	今度の日曜日、ともみちゃんと遊びに行くんです。 / こういうのって、ちょっとうれしいですよね。	Tomomi-chan and I are going out this Sunday.||Things like that make me a little happy.	Minori	2	今度の日曜日ともみちゃんと遊びに行くんです。ふふ…こういうのってちょっと嬉しいですよね。	1/GAME0A.SZ@0x10258
 2241	ええ。 / …あの調子だから、マネージャーとして役に立つところまでもっていくの、大変そうですけどね。	Yes.||...The way she is, though, getting her to where she's useful as a manager looks like it'll be hard.	Minori	2	ええ。…あの調子だから、マネージャーとして役に立つところまでもっていくの、大変そうですけどね。	1/GAME0A.SZ@0x23f03
 2242	私はそんなことなかったはずです! / …たぶん。	I was not!||...Probably.	Minori	2	私はそんなことなかったはずです!…たぶん。	1/GAME0A.SZ@0x21776
-2243	先輩にもご迷惑をおかけしました。もう大丈夫です。	Sorry for all the trouble I caused you too, senpai. I'm fine now.	Minori	2	先輩にもご迷惑をおかけしました。もう大丈夫です。	1/GAME0A.SZ@0x1f206
+2243	先輩にもご迷惑をおかけしました。もう大丈夫です。	Sorry for all the trouble I caused you too, Senpai. I'm fine now.	Minori	2	先輩にもご迷惑をおかけしました。もう大丈夫です。	1/GAME0A.SZ@0x1f206
 2244	今年入ったマネージャーの後輩です。 / マネージャーは今年全部で両人も入ったんですけど、 / ともみちゃんはいい意味でも悪い意味でもムードメーカーで… / 今のところ悪い意味の方が多くってちょっと困ってます。	She's a younger manager who joined this year.||Four new managers joined this year,||and Tomomi-chan's a mood-maker, for better or worse...||Right now it's mostly for worse, so I'm a little troubled.	Minori	2	今年入ったマネージャーの後輩です。マネージャーは今年全部で4人も入ったんですけど、ともみちゃんはいい意味でも悪い意味でもムードメーカーで…今のところ悪い意味の方が多くってちょっと困ってます。	1/GAME0A.SZ@0x23f7b
 2245	そんなこと…ないと思うんですけど。 / なんかマネージャーっていうモノについて勘違いしてるとこあるみたいで…。	I don't... think so.||She just seems to have the wrong idea about what being a manager is...	Minori	2	そんな事…ないと思うんですけど。何かマネージャーっていうモノについて勘違いしてるとこあるみたいで…。	1/GAME0A.SZ@0x217c9
 2246	うん…。マネージャーのいいとこだけしようとしてるっていうか… / 世の中そんなに甘くないぞっていうか…。	Yeah... Like she only wants to do the fun parts of being a manager...||Like, life's not that easy, you know...	Minori	2	うん…マネージャーのいいとこだけ、しようとしてるっていうか…世の中そんなに甘くないぞっていうか…。	1/GAME0A.SZ@0x1f26a
@@ -2254,12 +2254,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2253	もうちょっとで、虹野先輩、卒業なんですね…。	Soon Nijino-senpai will be graduating...	Minori	2	もうちょっとで、虹野先輩、卒業なんですね……。	1/GAME0A.SZ@0x1d26a
 2254	{3392}{0290}?{4281}{0281}{2881}{21c1}{47c1}{2381}{2881}{2781}{0481}{2a81}{0f81}{2ac1}{2381}{21c1}{4381}{0681}{5381}{2781}{1981}{2dd5}{5dd0}{0300}	The third-years will be gone soon...	Minori	2	3年生もあとちょっとでいなくなっちゃうんですね…。	1/GAME0A.SZ@0x7876
 2255	ちょっとだけ。	Just a little.	Minori	2	ちょっとだけ。	1/GAME0A.SZ@0x3493
-2256	先輩、ずいぶんと簡単に言いますよね。	You make it sound so easy, senpai.	Minori	4	先輩、ずいぶんと簡単に言いますよね。	1/GAME0A.SZ@0x197ae
+2256	先輩、ずいぶんと簡単に言いますよね。	You make it sound so easy, Senpai.	Minori	4	先輩、ずいぶんと簡単に言いますよね。	1/GAME0A.SZ@0x197ae
 2257	そうですね…。それはわかってるんだけど…。	Right... I know that, but...	Minori	2	そうですね…。それはわかってるんだけど…。	1/GAME0A.SZ@0x158fb
 2258	でも私、本当にできるんでしょうか…。	But can I really do it...?	Minori	2	でも私、本当にできるんでしょうか…。	1/GAME0A.SZ@0x12e40
 2259	ハイ。私、がんばってみようと思います。	Yes. I'm going to give it my best.	Minori	2	はい。私、頑張ってみようと思います。	1/GAME0A.SZ@0x10752
-2260	先輩も進路決まってるんですよね。	Your plans after graduation are settled too, right, senpai?	Minori	2	先輩も進路決まってるんですよね。	1/GAME0A.SZ@0x24497
-2261	先輩、気楽でいいですよね。	Must be nice to have it so easy, senpai.	Minori	4	先輩、気楽でいいですよね。	1/GAME0A.SZ@0x21c98
+2260	先輩も進路決まってるんですよね。	Your plans after graduation are settled too, right, Senpai?	Minori	2	先輩も進路決まってるんですよね。	1/GAME0A.SZ@0x24497
+2261	先輩、気楽でいいですよね。	Must be nice to have it so easy, Senpai.	Minori	4	先輩、気楽でいいですよね。	1/GAME0A.SZ@0x21c98
 2262	私、本当にやっていけるんでしょうか…。	Can I really manage...?	Minori	2	私、本当にやっていけるんでしょうか…。	1/GAME0A.SZ@0x1f69f
 2263	私、がんばります。	I'll do my best.	Minori	2	私、頑張ります。	1/GAME0A.SZ@0x1d29e
 2264	虹野先輩がいなくなったせいで、サッカー部弱くなったなんて言われたくないもの。	I don't want people saying the soccer club got weak because Nijino-senpai left.	Minori	2	虹野先輩がいなくなったせいで、サッカー部弱くなったなんて言われたくないもの。	1/GAME0A.SZ@0x78b7
@@ -2281,9 +2281,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2280	わかってますけどね。 / ときどき、なんて不公平なんだろうって思いますよ。ああいう人を見てると。	I know.||Sometimes I think how unfair it is, looking at people like that.	Minori	2	わかってますけどね。時々、なんて不公平なんだろうって思いますよ。ああいう人を見てると。	1/GAME0A.SZ@0x24242
 2281	命でも救われたんですか?	Did he save your life or something?	Minori	2	命でも救われたんですか?	1/GAME0A.SZ@0x21a15
 2282	ふふふ…。 / 先輩、同じこと言ってますよ、向こうも。	Senpai, he says the same thing about you.	Minori	2	あはは…先輩、同じこと言ってますよ、向こうも。	1/GAME0A.SZ@0x1f4b7
-2283	ありがとうございます、先輩。慰めてくれて。	Thank you, senpai. For cheering me up.	Minori	2	ありがとうございます、先輩。慰めてくれて。	1/GAME0A.SZ@0x1d02d
+2283	ありがとうございます、先輩。慰めてくれて。	Thank you, Senpai. For cheering me up.	Minori	2	ありがとうございます、先輩。慰めてくれて。	1/GAME0A.SZ@0x1d02d
 2284	しかも私の大好きな先輩。 / 本当はそれが一番の問題なのかもしれませんね。	And she's the senior I love most.||Maybe that's actually the biggest problem.	Minori	2	しかも私の大好きな先輩。本当はそれが一番の問題なのかもしれませんね。	1/GAME0A.SZ@0x7446
-2285	去年までうちのエースストライカーだった人です。 / 今年卒業だから、先輩と同い年ですよね。	He was our ace striker until last year.||He's graduating this year, so he's the same age as you, senpai.	Minori	2	去年までうちのエースストライカーだった人です。今年卒業だから、先輩と同い年ですよね。	1/GAME0A.SZ@0x1d09f
+2285	去年までうちのエースストライカーだった人です。 / 今年卒業だから、先輩と同い年ですよね。	He was our ace striker until last year.||He's graduating this year, so he's the same age as you, Senpai.	Minori	2	去年までうちのエースストライカーだった人です。今年卒業だから、先輩と同い年ですよね。	1/GAME0A.SZ@0x1d09f
 2286	もともと力のある人だったんですよ。 / でも優しいから…人に優しすぎるから、ずっと貧乏くじ引いてたんだと思います。 / だから、先輩がエースになったのは…うん、当然なんです。 / …あ、そうそう。先輩、プロ入りしたんですよ?二軍ですけど。	He always had the talent.||But he's kind... too kind to everyone, so I think he always drew the short straw.||So him becoming the ace was... yeah, only natural.||...Oh, right. He went pro, you know? On the reserve squad, though.	Minori	2	元々力のある人だったんですよ。でも優しいから…人に優しすぎるから、ずっと貧乏くじ引いてたんだと思います。だから、先輩がエースになったのは…うん。当然なんです。…あ、そうそう。先輩、プロ入りしたんですよ?二軍ですけど。	1/GAME0A.SZ@0x74e6
 2287	昔の話です。 / ずーっと昔、好きだった人。	That's ancient history.||Someone I liked a long, long time ago.	Minori	2	昔の話です。ずーっと昔、好きだった人。	1/GAME0A.SZ@0x1555d
 2288	もちろん。 / …まあ今でも、好きだった頃のこと思い出して、胸の奥がムズムズするっていうか… / そんな気になることはありますけどね。それくらいです。	Of course.||...Well, even now, when I remember back when I liked him, it gets a little fluttery deep in my chest...||I do feel that way sometimes. That's all.	Minori	2	もちろん。…まあ今でも、好きだった頃の事思い出して胸の奥がムズムズするっていうか…そんな気になることはありますけどね。それくらいです。	1/GAME0A.SZ@0x104fc
@@ -2295,17 +2295,17 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2294	なんか子供っぽいし、すぐすねるし、変な冗談言うし… / しゃべらなければあれで結構沢渡君も二枚目なんですけどね。 / グラウンドまで沢渡君目当てで来てる女の子わりといますし。	He's kind of childish, sulks easily, tells weird jokes...||If he'd just keep his mouth shut, Sawatari-kun would actually be pretty good-looking.||Quite a few girls come to the field just to see him.	Minori	2	何か子供っぽいし、すぐすねるし、変な冗談言うし…喋らなければあれで結構沢渡くんも2枚目なんですけどね。グラウンドまで沢渡くん目当てで来てる女の子わりといますし。	1/GAME0A.SZ@0x3119
 2295	でも、ま、なんといっても一番変なのは女の子の趣味ですねえ、沢渡君の場合。	But, well, the weirdest thing about Sawatari-kun has got to be his taste in girls.	Minori	2	でも、ま、何といっても一番変なのは女の子の趣味ですねえ、沢渡君の場合。	1/GAME0A.SZ@0x193fb
 2296	そうじゃないですけど。 / …うん、まあ、いいです。	That's not it.||...Well, never mind.	Minori	2	ふふ、そうじゃないですけど。…うん、まあ、いいです。	1/GAME0A.SZ@0x1557a
-2297	忘れてください、先輩。	Forget it, senpai.	Minori	2	忘れてください、先輩。	1/GAME0A.SZ@0x12ba6
+2297	忘れてください、先輩。	Forget it, Senpai.	Minori	2	忘れてください、先輩。	1/GAME0A.SZ@0x12ba6
 2298	そうですね。悪人じゃないですね。	Yes. He's not a bad person.	Minori	2	そうですね。悪人じゃないですね。	1/GAME0A.SZ@0x1053f
 2299	いいですけど…何が聞きたいんですか?	Okay, but... what do you want to know?	Minori	2	いいですけど…何が聞きたいんですか?	1/GAME0A.SZ@0x24298
-2300	ええ!…どうして知ってるんですか、先輩!?	What! ...How do you know that, senpai!?	Minori	2	ええ!…どうして知ってるんですか、先輩!?	1/GAME0A.SZ@0x21a42
-2301	え?…ああっ!ひどい、先輩!	Huh? ...Oh no! That's mean, senpai!	Minori	2	え?…ああっ!ひどい、先輩!	1/GAME0A.SZ@0x1f4ea
+2300	ええ!…どうして知ってるんですか、先輩!?	What! ...How do you know that, Senpai!?	Minori	2	ええ!…どうして知ってるんですか、先輩!?	1/GAME0A.SZ@0x21a42
+2301	え?…ああっ!ひどい、先輩!	Huh? ...Oh no! That's mean, Senpai!	Minori	2	え?…ああっ!ひどい、先輩!	1/GAME0A.SZ@0x1f4ea
 2302	もう。内緒にしててくださいね。 / あれで彼、結構ナイーブな性格なんですから。	Geez. Please keep it a secret.||He's actually pretty sensitive, believe it or not.	Minori	2	もう。内緒にしててくださいね。あれで彼、結構ナイーブな性格なんですから。	1/GAME0A.SZ@0x1d066
 2303	そういうんじゃないんですけど…お友達でいましょうって。	It's not like that... I said let's stay friends.	Minori	2	そういうんじゃないですけど…お友達でいましょうって。	1/GAME0A.SZ@0x74b5
 2304	わかってますけど…仕方ないじゃないですか。そういうふうには見れなかったんだし。	I know, but... what could I do? I just couldn't see him that way.	Minori	2	わかってますけど…仕方ないじゃないですか。そういう風には見れなかったんだし。	1/GAME0A.SZ@0x3167
-2305	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	You should hurry and confess too, senpai. You're graduating soon, right?	Minori	2	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	1/GAME0A.SZ@0x193d0
+2305	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	You should hurry and confess too, Senpai. You're graduating soon, right?	Minori	2	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	1/GAME0A.SZ@0x193d0
 2306	ふふふ…。だまされた。	Gotcha.	Minori	2	ふふふ…。だまされた。	1/GAME0A.SZ@0x1554a
-2307	これでおあいこですね、先輩。	Now we're even, senpai.	Minori	2	これでおあいこですね、先輩。	1/GAME0A.SZ@0x12b40
+2307	これでおあいこですね、先輩。	Now we're even, Senpai.	Minori	2	これでおあいこですね、先輩。	1/GAME0A.SZ@0x12b40
 2308	全く、どこがいいんだか。女の子の趣味良くないですよね。	Honestly, what does he see in me? He has bad taste in girls.	Minori	2	全く、どこがいいんだか。女の子の趣味よくないですね。	1/GAME0A.SZ@0x104ac
 2309	慰めてくれなくてもいいですよ。自分のことは自分が一番よく知ってますから。	You don't have to comfort me. I know myself better than anyone.	Minori	2	慰めてくれなくてもいいですよ。自分の事は自分が一番よく知ってますから。	1/GAME0A.SZ@0x24220
 2310	すいませんでしたね。昔からこういう性格なんです。	Sorry about that. I've always been this way.	Minori	2	すいませんでしたね。昔からこういう性格なんです。	1/GAME0A.SZ@0x219f9
@@ -2317,12 +2317,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2316	なんでだろ? / どれもそれなりにこなせちゃうから真剣に立ち向かえない、っていうか…。	I wonder why?||I can do all of them well enough, so I never get serious about any, I guess...	Minori	2	なんでだろ?どれもそれなりにこなせちゃうから真剣に立ち向かえない、っていうか…。	1/GAME0A.SZ@0x1d129
 2317	好きなもの…。 / やっぱ編み物かな?	My favorite...||Knitting, I guess?	Minori	2	好きなものですか…。やっぱり編み物かな?	1/GAME0A.SZ@0x7600
 2318	なんでですか?	Why's that?	Minori	2	何でですか?	1/GAME0A.SZ@0x3242
-2319	大げさですね、先輩。	You're exaggerating, senpai.	Minori	2	大げさですね、先輩。	1/GAME0A.SZ@0x19674
+2319	大げさですね、先輩。	You're exaggerating, Senpai.	Minori	2	大げさですね、先輩。	1/GAME0A.SZ@0x19674
 2320	それって、あまり自慢にならないと思います。	I don't think that's much to brag about.	Minori	2	それって、あまり自慢にならないと思います。	1/GAME0A.SZ@0x157c3
 2321	どれだけ打ち込んでるか、じゃないでしょうか。	Isn't it about how much you put into them?	Minori	2	どれだけ打ち込んでるか、じゃないでしょうか。	1/GAME0A.SZ@0x12d5f
 2322	{3492}{5431}{3690}{3a81}{2781}{19d0}{0300}	April 16th.	Minori	2	4月16日です。	1/GAME0A.SZ@0x1063d
 2323	そうですね。 / 小学校の頃とか、同級生の男の子が子供っぽく思えたのはそのせいかもしれません。	Yes.||Maybe that's why the boys in my class seemed so childish in elementary school.	Minori	2	そうですね。小学校の頃とか、同級生の男の子とか子供っぽく思えたのはそのせいかもしれません。	1/GAME0A.SZ@0x24397
-2324	別にプレゼントはいりませんよ、先輩。	You don't need to get me a present, senpai.	Minori	4	別にプレゼントはいりませんよ、先輩。	1/GAME0A.SZ@0x21b9b
+2324	別にプレゼントはいりませんよ、先輩。	You don't need to get me a present, Senpai.	Minori	4	別にプレゼントはいりませんよ、先輩。	1/GAME0A.SZ@0x21b9b
 2325	でも、残念です。	But it's a shame.	Minori	2	でも、残念です。	1/GAME0A.SZ@0x1f5d8
 2326	だって、私の次の誕生日には虹野先輩は卒業しちゃってるんだもの。 / 一緒に誕生パーティしてもらえなくなるし。	Because by my next birthday, Nijino-senpai will have graduated.||She won't be able to throw me a birthday party anymore.	Minori	2	だって、私の次の誕生日には虹野先輩は卒業しちゃってるんだもの。一緒に誕生パーティしてもらえなくなるし。	1/GAME0A.SZ@0x1d18d
 2327	それもそうですね。	That's true.	Minori	2	…それもそうですね。	1/GAME0A.SZ@0x7757
@@ -2376,7 +2376,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2375	そうですね。なんだかんだ言っても、私が助けられることもあるし。	Yes. Whatever I say, sometimes she helps me out too.	Minori	2	そうですね。なんだかんだ言っても、私が助けられることもあるし。	1/GAME0A.SZ@0x24523
 2376	そうですね。お互い、放っておけない性格っていうか。	Yes. We're both the type who can't leave the other alone, I guess.	Minori	2	そうですね。お互い、放っておけない性格っていうか。	1/GAME0A.SZ@0x21d3d
 2377	今日のメニューは一人だと時間がかかるから、優美と分担して二人で作りましょう。	Today's menu takes a long time for one person, so let's split it up and make it together.	Yumi	1	今日のメニューはひとりだと時間がかかるから、優美と分担して二人で作りましょう。	1/GAME0A.SZ@0x2573a
-2378	レシピが2段の表示になるから、下の段を優美が作りますね。 / でも、優美は作り方がわからないから、先輩が指示を出してください。	The recipe shows in two rows, so Yumi will make the bottom row.||But Yumi doesn't know how to make it, so you give Yumi the instructions, senpai.	Yumi	1	レシピが2段の表示になるから、下の段を優美が作りますね。でも、優美は作り方が分からないから先輩が指示を出してください。	1/GAME0A.SZ@0x230a9
+2378	レシピが2段の表示になるから、下の段を優美が作りますね。 / でも、優美は作り方がわからないから、先輩が指示を出してください。	The recipe shows in two rows, so Yumi will make the bottom row.||But Yumi doesn't know how to make it, so you give Yumi the instructions, Senpai.	Yumi	1	レシピが2段の表示になるから、下の段を優美が作りますね。でも、優美は作り方が分からないから先輩が指示を出してください。	1/GAME0A.SZ@0x230a9
 2379	指示の出し方は、料理するときと同じです。	You give instructions the same way you cook.	Yumi	1	指示の出し方は、料理するときと同じです。	1/GAME0A.SZ@0x20a55
 2380	ちょっと複雑になりますけど、がんばってくださいね。	It gets a little complicated, but do your best.	Yumi	1	ちょっと複雑になりますけど、頑張ってくださいね。	1/GAME0A.SZ@0x1e567
 2381	最初の料理は、目玉焼きとお味噌汁です。	The first dishes are fried eggs and miso soup.	Yumi	1	最初の料理は、目玉焼きとお味噌汁です。	1/GAME0A.SZ@0x1438f
@@ -2681,7 +2681,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2680	説明は以上です。 / あの…私の説明、これでよかったでしょうか…。	That's all for the explanation.||Um... was my explanation okay...?	Megumi	1	説明は以上です。あの…私の説明、これでよかったでしょうか…。	1/GAME0B.SZ@0x184d6
 2681	…そ、それじゃ、やってみましょうか…。	...W-well then, shall we give it a try...?	Megumi	1	…そ、それじゃやってみましょうか…。	1/GAME0B.SZ@0x5af6
 2682	…え?…あ、はい、もう1回説明しますね。	...Huh? ...Oh, okay, I'll explain one more time.	Megumi	1	…え?…あ、はい、もう1回説明しますね。	1/GAME0B.SZ@0x9eda
-2683	あ、先輩。待っててくれたんですか。	Oh, senpai. Were you waiting for me?	Minori	2	あ、先輩。待っててくれたんですか。	1/GAME0C.SZ@0x79eb
+2683	あ、先輩。待っててくれたんですか。	Oh, Senpai. Were you waiting for me?	Minori	2	あ、先輩。待っててくれたんですか。	1/GAME0C.SZ@0x79eb
 2684	着替えてきました。	I'm changed.	Minori	1	着替えてきました。	1/GAME0C.SZ@0x362d
 2685	ええ、練習日和ですね…。	Yeah, perfect for practice...	Minori	1	ええ、練習日和ですね…。	1/GAME0C.SZ@0x1f60c
 2686	そろそろ暖かくなってきたから、今は部員のみんなも練習しやすい時期です。	It's getting warmer, so this is an easy time of year for the team to practice.	Minori	1	そろそろ暖かくなってきたから、今は部員のみんなも練習しやすい時期です。	1/GAME0C.SZ@0x1d1fb
@@ -2698,37 +2698,37 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2697	いろいろあって、私も出場することになっちゃって。	One thing led to another, and I ended up entering too.	Minori	1	色々あって、私も出場することになっちゃって。	1/GAME0C.SZ@0x21c25
 2698	それで、練習とか吹奏学部の部室でしてたんです。	So I practiced in the brass band's room.	Minori	1	それで、練習とか吹奏楽部の部室でしてたんです。	1/GAME0C.SZ@0x1f62a
 2699	別に興味があったわけじゃないんですけど…。 / ま、いっか。	It's not like I was into it or anything...||Oh well, whatever.	Minori	1	別に興味があったわけじゃないんですけど…。ま、いっか。	1/GAME0C.SZ@0x1d236
-2700	あ、先輩。こっちに来てたんですね。	Oh, senpai. So you came over here.	Minori	1	あ、先輩。こっちに来てたんですね。	1/GAME0C.SZ@0x15a4b
+2700	あ、先輩。こっちに来てたんですね。	Oh, Senpai. So you came over here.	Minori	1	あ、先輩。こっちに来てたんですね。	1/GAME0C.SZ@0x15a4b
 2701	一段落ついたんで、こっちに来ました。	Things settled down, so I came over here.	Minori	1	ひと段落ついたので、こっちに来ました。	1/GAME0C.SZ@0x12f4f
 2702	マネージャーの仕事もあるから。	I've got manager work too.	Minori	1	マネージャーの仕事もあるから。	1/GAME0C.SZ@0x1082d
 2703	さ、着きました。	Okay, we're here.	Minori	1	さ、つきました。	1/GAME0C.SZ@0x7828
 2704	着きました。部室前です。	Here we are. The clubroom.	Minori	1	つきました。部室前です。	1/GAME0C.SZ@0x19903
 2705	じゃ、着替えてきますね。	I'll go get changed, then.	Minori	1	じゃ、着替えてきますね。	1/GAME0C.SZ@0x3465
-2706	あ、先輩。また来たんですか。	Oh, senpai. You're here again?	Minori	1	あ、先輩。また来たんですか。	1/GAME0C.SZ@0x1f78a
-2707	また来たんですか。先輩もヒマなんですね。	You're here again? You must have a lot of free time, senpai.	Minori	1	また来たんですか。先輩もヒマなんですね。	1/GAME0C.SZ@0x1d360
+2706	あ、先輩。また来たんですか。	Oh, Senpai. You're here again?	Minori	1	あ、先輩。また来たんですか。	1/GAME0C.SZ@0x1f78a
+2707	また来たんですか。先輩もヒマなんですね。	You're here again? You must have a lot of free time, Senpai.	Minori	1	また来たんですか。先輩もヒマなんですね。	1/GAME0C.SZ@0x1d360
 2708	先輩、私マネージャーの仕事があるんで、失礼します。	Senpai, I've got manager work to do, so excuse me.	Minori	1	先輩、私マネージャーの仕事があるんで、失礼します。	1/GAME0C.SZ@0x199df
 2709	先輩?もう行くんですか?	Senpai? Leaving already?	Minori	1	先輩?もう行くんですか?	1/GAME0C.SZ@0x24583
-2710	また行くんですか?先輩落ち着きないですね。	Off again? You sure are restless, senpai.	Minori	1	また行くんですか?先輩、落ちつきないですね。	1/GAME0C.SZ@0x21e3c
-2711	そうですか。先輩、さよなら。	Okay. Bye, senpai.	Minori	1	そうですか。先輩、さよなら。	1/GAME0C.SZ@0x1f862
+2710	また行くんですか?先輩落ち着きないですね。	Off again? You sure are restless, Senpai.	Minori	1	また行くんですか?先輩、落ちつきないですね。	1/GAME0C.SZ@0x21e3c
+2711	そうですか。先輩、さよなら。	Okay. Bye, Senpai.	Minori	1	そうですか。先輩、さよなら。	1/GAME0C.SZ@0x1f862
 2712	それじゃ、失礼します。	Well then, excuse me.	Minori	1	それじゃ、失礼します。	1/GAME0C.SZ@0x1d38d
 2713	どこか行くんですか?	Are you going somewhere?	Minori	1	どこか行くんですか?	1/GAME0C.SZ@0x13603
 2714	文集作業ですか?	Anthology work?	Minori	1	文集作業、ですか?	1/GAME0C.SZ@0x10fa8
 2715	文集作業ですね。	It's anthology work, right?	Minori	2	文集作業ですよね。	1/GAME0C.SZ@0x1fdc0
 2716	へえ。先輩、ひょっとして、謝ってばっかりですか?	Huh. Senpai, are you always apologizing, by any chance?	Minori	1	へえ。先輩、ひょっとして、謝ってばっかりですか?	1/GAME0C.SZ@0x3675
 2717	遅刻とかそういうの、ちゃんとした方がいいですよ。	You should get a handle on being late and stuff.	Minori	1	遅刻とかそういうの、ちゃんとした方がいいですよ。	1/GAME0C.SZ@0x1a599
-2718	ひとごとながら、しっかりしてくださいね、先輩。	Not that it's any of my business, but get it together, senpai.	Minori	1	ひと事ながら、しっかりして下さいね、先輩。	1/GAME0C.SZ@0x16514
+2718	ひとごとながら、しっかりしてくださいね、先輩。	Not that it's any of my business, but get it together, Senpai.	Minori	1	ひと事ながら、しっかりして下さいね、先輩。	1/GAME0C.SZ@0x16514
 2719	がんばってくださいね。	Good luck.	Minori,Misaki	2	頑張って下さいね。	1/GAME0C.SZ@0x1d91b
 2720	秋穂せんぱーい!大変ですー!!	Akiho-senpaaai! We've got a problem!!	Girl A	1	秋穂せんぱーい!大変ですー!!	1/GAME0C.SZ@0x7e3
-2721	ええ、今度は何!?どうしたの? / あ。それじゃ、先輩。私まだいーっぱいすることがあるから。	Huh, what now?! What happened?||Oh. Well then, senpai. I've still got tooons of stuff to do.	Minori	1	ええ、今度は何!?どうしたの?…あ。それじゃ、先輩。私まだいーっぱいする事あるから。	1/GAME0C.SZ@0x15493
+2721	ええ、今度は何!?どうしたの? / あ。それじゃ、先輩。私まだいーっぱいすることがあるから。	Huh, what now?! What happened?||Oh. Well then, Senpai. I've still got tooons of stuff to do.	Minori	1	ええ、今度は何!?どうしたの?…あ。それじゃ、先輩。私まだいーっぱいする事あるから。	1/GAME0C.SZ@0x15493
 2722	失礼します!	Excuse me!	Minori	1	失礼します!	1/GAME0C.SZ@0x12a9c
 2723	あ、練習始まるみたいです。	Oh, looks like practice is starting.	Minori	1	あ、練習始まるみたいです。	1/GAME0C.SZ@0x841c
-2724	失礼します、先輩。	Excuse me, senpai.	Minori	1	失礼します、先輩。	1/GAME0C.SZ@0x4060
+2724	失礼します、先輩。	Excuse me, Senpai.	Minori	1	失礼します、先輩。	1/GAME0C.SZ@0x4060
 2725	…さて。これでユニフォームは洗い終わった、と。 / ふう。すごい量…。	...Okay. That's all the uniforms washed.||Phew. So many...	Minori	1	…さて。これでユニフォームは洗い終わった、と。ふう。すごい量…。	1/GAME0C.SZ@0x19388
 2726	秋穂せんぱーい!タオルの準備できました。	Akiho-senpaaai! The towels are ready.	Girl A	1	秋穂せんぱーい!タオルの準備できました。	1/GAME0C.SZ@0x4642
 2727	ありがと!それじゃグラウンドの方に持っていっておいて。	Thanks! Take them over to the field, then.	Minori	1	ありがと!それじゃグラウンドの方に持っていっておいて。	1/GAME0C.SZ@0x154d9
 2728	はい!	Okay!	Girl A,Mie,Mio,You	4	はい!	1/GAME0C.SZ@0x1e80
 2729	あ、そうだ。ゴールネット破れてたんだ。あれも今日のうちにやっちゃわないと…。	Oh, right. The goal net was torn. I need to fix that today too...	Minori	1	あ、そうだ。ゴールネット破れてたんだ。あれも今日のうちにやっちゃわないと…。	1/GAME0C.SZ@0x12ac3
-2730	あ、先輩。どうしたんですか?こんなところで。	Oh, senpai. What are you doing here?	Minori	1	あ、先輩。どうしたんですか?こんなところで。	1/GAME0C.SZ@0x10456
+2730	あ、先輩。どうしたんですか?こんなところで。	Oh, Senpai. What are you doing here?	Minori	1	あ、先輩。どうしたんですか?こんなところで。	1/GAME0C.SZ@0x10456
 2731	それは手伝ってくれるっていうことですね?	So you're saying you'll help out?	Minori	1	それは手伝ってくれるっていう事ですね?	1/GAME0C.SZ@0x241d3
 2732	冗談ですよ。 / 先輩に手伝ってもらったら余計な手間が増えちゃう。	Just kidding.||If you helped, you'd only make more work for me.	Minori	1	ふふ、冗談ですよ。先輩に手伝ってもらったら余計な手間が増えちゃう。	1/GAME0C.SZ@0x2193d
 2733	でも、忙しいのは本当です。 / 私が入った頃に比べたら、サッカー部も大所帯になりましたしねー。 / 本当はもっと優美の方手伝ってあげたいんですけど。	But I really am busy.||Compared to when I joined, the soccer club's gotten huge.||I really wish I could help Yumi out more, though.	Minori	1	ふふ…。でも、忙しいのは本当です。私が入った頃に比べたら、サッカー部も大所帯になりましたしねー。本当はもっと優美の方手伝ってあげたいんですけど。	1/GAME0C.SZ@0x1f429
@@ -2752,11 +2752,11 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2751	お。さすがはマネージャー。虹野先輩の伝統は脈々と受け継がれてるってことか? / ともみちゃん、将来いいお嫁さんになるぞ。	Oh. Now that's a manager.||Nijino-senpai's tradition lives on, huh? Tomomi-chan, you're gonna make a great wife someday.	Sawatari	1	お。さすがはマネージャー。虹野先輩の伝統は脈々と受け継がれてるってことか?ともみちゃん、将来いいお嫁さんになるぞ。	1/GAME0C.SZ@0x252ab
 2752	ええ。そうですかー? / 沢渡せんぱいにそう言ってもらえるとうれしいです。	Really? You think sooo?||It makes me so happy to hear that from you, Sawatari-senpai.	Tomomi	1	ええ。そうですかー?沢渡先輩にそういってもらえるとうれしいです。	1/GAME0C.SZ@0x176d3
 2753	そうか?はははは。	You think? Ha ha ha ha.	Sawatari	1	そうか?はははは。	1/GAME0C.SZ@0x22ccf
-2754	さわたりくん? / 私に何か用があったんじゃないの?	Sa{40}{81}wa{40}{81}ta{40}{81}ri{40}{81}-kun? Didn't you want something from me?	Minori	1	さ{40}{81}わ{40}{81}た{40}{81}り{40}{81}くん?私に何か用があったんじゃないの?	1/GAME0C.SZ@0x73ad
+2754	さわたりくん? / 私に何か用があったんじゃないの?	Sa-wa-ta-ri-kun? Didn't you want something from me?	Minori	1	さ{40}{81}わ{40}{81}た{40}{81}り{40}{81}くん?私に何か用があったんじゃないの?	1/GAME0C.SZ@0x73ad
 2755	あぁー、そうそう。 / 秋穂、悪いんだけどさ。この前大雨降ってボールがみんなどろどろなんだ。 / 暇なときでいいからさ。マネージャーの方で洗っといてくれないかな。	Oh, right, right, Akiho. Sorry to ask,||but with that heavy rain the other day, all the balls are covered in mud.||Whenever you've got time. Could the managers wash them for us?	Sawatari	1	あ、そうそう、秋穂。悪いんだけどさ。この前大雨降ってボールがみんなどろどろなんだ。暇な時でいいからさ。マネージャーの方で洗っといてくれないかな。	1/GAME0C.SZ@0x2056d
 2756	せんぱい!それなら、私がやりますよ! / 今ちょうどその話、してたとこなんです。	Senpai! I'll do it, then!||We were just talking about that.	Tomomi	1	先輩!それなら、私がやりますよ!今ちょうどその話、してたとこなんです。	1/GAME0C.SZ@0x14113
 2757	そうか!はは、ともみちゃんは気がきくなあ。	Really! Tomomi-chan, you're so thoughtful.	Sawatari	1	そうか!ともみちゃんは気がきくなあ。	1/GAME0C.SZ@0x1e164
-2758	まかせといてください! / さ、せんぱい。早く行きましょう? / 沢渡せんぱいのために作った特製スポーツドリンク、飲んでいってくださいよ!	Leave it to me!||Come on, senpai. Let's hurry, okay?||You have to drink the special sports drink I made for you, Sawatari-senpai!	Tomomi	1	ふふ、まかせといてください!さ、先輩。早く行きましょう?沢渡先輩のために作った特製スポーツドリンク飲んでいってくださいよ!	1/GAME0C.SZ@0x11948
+2758	まかせといてください! / さ、せんぱい。早く行きましょう? / 沢渡せんぱいのために作った特製スポーツドリンク、飲んでいってくださいよ!	Leave it to me!||Come on, Senpai. Let's hurry, okay?||You have to drink the special sports drink I made for you, Sawatari-senpai!	Tomomi	1	ふふ、まかせといてください!さ、先輩。早く行きましょう?沢渡先輩のために作った特製スポーツドリンク飲んでいってくださいよ!	1/GAME0C.SZ@0x11948
 2759	おお。じゃあ、秋穂、よろしくな。	Whoa. Well, Akiho. Thanks.	Sawatari	1	おお。じゃ、秋穂。よろしくな。	1/GAME0C.SZ@0x9010
 2760	はいはい。	Okay, okay.	Minori,You	1	はいはい。	1/GAME0C.SZ@0x3058
 2761	ふう。…ま、こういうわけです。 / 優美には手が空いたら行くからって、そう伝えといてください。	Phew. ...Well, that's how it is.||Tell Yumi I'll come help once I'm free.	Minori	1	ふう。…ま、こういうわけです。優美には手が空いたらいくから、ってそう伝えておいてください。	1/GAME0C.SZ@0x19352
@@ -2765,15 +2765,15 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2764	ありがとうございました、虹野先輩。	Thank you so much, Nijino-senpai.	Minori	1	ありがとうございました、虹野先輩。	1/GAME0C.SZ@0x1042e
 2765	あ、こんにちは。サッカー部にご用ですか?	Oh, hello. Do you need something from the soccer club?	Saki	1	あ、こんにちは。サッカー部にご用ですか?	1/GAME0C.SZ@0x2091
 2766	あ、はい。みのりちゃーん?どなたか来てるみたいよー。 / それじゃ、私はこれで。	Oh, okay. Minori-chaaan? Someone's here to see you.||Well, I'll be going now.	Saki	1	あっ、はい。みのりちゃーん?どなたか来てるみたいよー。それじゃ、私はこれで。	1/GAME0C.SZ@0xa1b
-2767	はーい!…あ、なんだ、先輩じゃないですか。	Coming! ...Oh, it's just you, senpai.	Minori	1	はーい!…あ、何だ、先輩じゃないですか。	1/GAME0C.SZ@0x24163
+2767	はーい!…あ、なんだ、先輩じゃないですか。	Coming! ...Oh, it's just you, Senpai.	Minori	1	はーい!…あ、何だ、先輩じゃないですか。	1/GAME0C.SZ@0x24163
 2768	だって…あ。ちょっと待って。先輩、これ持っててください。	Well... oh. Hold on. Senpai, hold this.	Minori	1	だって…あ。ちょっと待って。先輩、これ持っててください。	1/GAME0C.SZ@0x21905
-2769	そうですよ。だから今から洗濯するとこなんです。 / …あ、ほら先輩。動かないで。	Yep. That's why I'm about to wash them.||...Oh, hey, senpai. Don't move.	Minori	1	そうですよ。だから今から洗濯するとこなんです。…あ、ほら先輩。動かないで。	1/GAME0C.SZ@0x1f3e5
+2769	そうですよ。だから今から洗濯するとこなんです。 / …あ、ほら先輩。動かないで。	Yep. That's why I'm about to wash them.||...Oh, hey, Senpai. Don't move.	Minori	1	そうですよ。だから今から洗濯するとこなんです。…あ、ほら先輩。動かないで。	1/GAME0C.SZ@0x1f3e5
 2770	ん…ほら、脇の下のところ。ほころびてますよ。	Look, under your arm. The seam's coming apart.	Minori	1	ほら、脇の下のところ。ほころびてますよ。	1/GAME0C.SZ@0x1ceb8
-2771	あん、ほら先輩。動いちゃダメですってば。	Ah, come on, senpai. I told you not to move.	Minori	1	あん、ほら先輩。動いちゃダメですってば。	1/GAME0C.SZ@0x7337
+2771	あん、ほら先輩。動いちゃダメですってば。	Ah, come on, Senpai. I told you not to move.	Minori	1	あん、ほら先輩。動いちゃダメですってば。	1/GAME0C.SZ@0x7337
 2772	…ハイ。これでよし、っと。	...There. All done.	Minori	1	…はい。これでよし、っと。	1/GAME0C.SZ@0x2fd7
 2773	これでも一応サッカー部のマネージャーですからね。	I am the soccer club's manager, after all.	Minori	1	これでも一応サッカー部のマネージャーですからね。	1/GAME0C.SZ@0x154c5
 2774	そんな、私なんて。虹野先輩に比べたらまだまだです。	Oh, me? I'm nothing compared to Nijino-senpai.	Minori	1	そんな、私なんて。虹野先輩に比べたらまだまだです。	1/GAME0C.SZ@0x12aa7
-2775	さっき出ていった人です。 / 先輩見ませんでした?	The girl who just left.||Didn't you see her, senpai?	Minori	1	さっき出ていった人です。先輩見ませんでした?	1/GAME0C.SZ@0x1043f
+2775	さっき出ていった人です。 / 先輩見ませんでした?	The girl who just left.||Didn't you see her, Senpai?	Minori	1	さっき出ていった人です。先輩見ませんでした?	1/GAME0C.SZ@0x1043f
 2776	虹野沙希先輩。 / サッカー部の伝説的マネージャーにして運動部全体のアイドル。 / 優しくってよく気がついて女らしくて、料理なんてホントに上手で… / ついでに、私の先輩。	Saki Nijino-senpai.||The soccer club's legendary manager and idol of every sports club.||Kind, thoughtful, ladylike, and a seriously great cook...||Oh, and also my senpai.	Minori	1	虹野沙希先輩。サッカー部の伝説的マネージャーにして運動部全体のアイドル。やさしくってよく気がついて女らしくて料理なんてホント上手で…ついでに、私の先輩。	1/GAME0C.SZ@0x2417e
 2777	先輩?何鼻の下のばしてるんですか?	Senpai? What are you drooling over?	Minori	1	先輩?何鼻の下のばしてるんですか?	1/GAME0C.SZ@0x21924
 2778	言っておきますけど、虹野先輩はもう狙っても無駄ですよ。	Just so you know, Nijino-senpai's already taken. Don't bother trying.	Minori	1	言っておきますけど、虹野先輩はもう売約済みですから。狙っても無駄ですよ。	1/GAME0C.SZ@0x1f40b
@@ -2782,11 +2782,11 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2781	ともみちゃんも…ああ、この前の後輩の子ですけど、 / ともみちゃんも、虹野先輩の言うことだったらなんでもよく聞くんです。 / …私はダメ。なんか自信喪失。 / やっぱり私は虹野先輩にはなれないのかな…。	Tomomi-chan too... oh, she's the underclassman from the other day,||Tomomi-chan does anything Nijino-senpai tells her.||...But not me. I've kind of lost my confidence.||I guess I can never be like Nijino-senpai...	Minori	1	ともみちゃんも…ああ、この前の後輩の子ですけど、ともみちゃんも、虹野先輩の言うことだったら何でもよく聞くんです。…私はダメ。なんか自信喪失。やっぱり私は虹野先輩にはなれないのかな…。	1/GAME0C.SZ@0x2fe8
 2782	こんなことじゃ{b00d}伝説の樹』だって効果ないの当たり前…。	No wonder the "Legendary Tree" isn't working for me...	Minori	1	こんな事じゃ『伝説の樹』だって効果ないの当たり前…。	1/GAME0C.SZ@0x19303
 2783	あ!…いや…なんでも、ありません! / さ、さてと!もう!先輩、いつまで汚れた服持ってるんですか!	Ah! ...N-nothing! Never mind!||Well then! Geez! Senpai, how long are you going to hold those dirty clothes?!	Minori	1	あ!…いや…何でも、ありません!さ、さてと!もう!先輩、いつまで汚れた服持ってるんですか!	1/GAME0C.SZ@0x1545b
-2784	よいしょっと。それじゃ先輩!さよなら! / あ、そうそう。優美のことお願いしますね!	Hup. Well then, senpai! Bye!||Oh, right. Take care of Yumi for me!	Minori	1	よいしょっと。それじゃ先輩!さよなら!あ、そうそう。優美のことお願いしますね!	1/GAME0C.SZ@0x12a65
+2784	よいしょっと。それじゃ先輩!さよなら! / あ、そうそう。優美のことお願いしますね!	Hup. Well then, Senpai! Bye!||Oh, right. Take care of Yumi for me!	Minori	1	よいしょっと。それじゃ先輩!さよなら!あ、そうそう。優美のことお願いしますね!	1/GAME0C.SZ@0x12a65
 2785	そんなのおかしいと思います!	I think that's ridiculous!	Tomomi	1	そんなのおかしいと思います!	1/GAME0C.SZ@0x22e9b
 2786	どうして?ともみちゃんだって、みんなにがんばってほしいって思うでしょう?	Why? Don't you want everyone to do their best too, Tomomi-chan?	Minori	1	どうして?ともみちゃんだって、みんなにがんばってほしいって思うでしょう?	1/GAME0C.SZ@0x10402
 2787	だからって、どうして部員全部のお弁当を、私達マネージャーが作らなくちゃいけないんですか? / そんなこと、マネージャーの仕事じゃないと思います。	Even so, why do we managers have to make lunches for the entire team?||That's not a manager's job.	Tomomi	1	だからってどうして部員全部のお弁当を、私たちマネージャーが作らなくっちゃいけないんですか?そんなことマネージャーの仕事じゃないと思います。	1/GAME0C.SZ@0x207af
-2788	それはそうなんだけど…でもね / 大体先輩、何が目的でそんなことするんですか? / 誰かに気に入られたくて点数稼ぎしてるのはわかります。 / だったら、そんな回りくどいことしないで、その人のためだけに作ればいいじゃないですか!	That's true, but... listen.||What are you even doing this for, senpai?||I get that you're trying to score points with someone.||Then why not skip all this and just make lunch for that one person?!	Minori	1	それはそうなんだけど…でもね。	1/GAME0C.SZ@0x240f8
+2788	それはそうなんだけど…でもね / 大体先輩、何が目的でそんなことするんですか? / 誰かに気に入られたくて点数稼ぎしてるのはわかります。 / だったら、そんな回りくどいことしないで、その人のためだけに作ればいいじゃないですか!	That's true, but... listen.||What are you even doing this for, Senpai?||I get that you're trying to score points with someone.||Then why not skip all this and just make lunch for that one person?!	Minori	1	それはそうなんだけど…でもね。	1/GAME0C.SZ@0x240f8
 2789	先輩の点数稼ぎに私達まで巻き込むのはやめてください。 / 私は私で、沢渡せんぱいのために、いーっぱいお弁当を… / いいかげんにしなさい!!	Please stop dragging us into your brownie-point schemes.||I'm making tons of lunches for Sawatari-senpai on my own...||That's enough!!	Tomomi	1	先輩の点数稼ぎに私たちまで巻き込むのはやめてください。私は私で沢渡先輩のために、いーっぱいお弁当を…。	1/GAME0C.SZ@0x92e5
 2790	私は…私はあなたに、マネージャーの本当の楽しさを知ってほしいから言ってるの。 / 自分のためじゃなくて、誰かのために何かをすることの楽しさを知ってほしいから言ってるの!	I'm... I'm saying this because I want you to know the real joy of being a manager.||I want you to know the joy of doing something for someone else, not for yourself!	Minori	1	私は…私はあなたに、マネージャーの本当の楽しさを知ってほしいから言ってるの。自分のためじゃなくて、誰かのために何かをすることの楽しさを#知ってほしいから言ってるの!	1/GAME0C.SZ@0x1ce5b
 2791	…秋穂せんぱい…。	...Akiho-senpai...	Tomomi	1	…秋穂先輩…。	1/GAME0C.SZ@0x4e8c
@@ -2830,9 +2830,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2829	えー!そうだったんですか?なんだ、声かけてくれればよかったのにー。	What! Really? Aw, you should've called me!	Minori	1	えー!そうだったんですか?何だ、声かけてくれればよかったのにー。	1/GAME0C.SZ@0x1cf87
 2830	ごらんのとおり。 / でも、ちょっといい感じです。 / ともみちゃん、ようやくマネージャーやる気になってくれたみたいだし。	As you can see.||But it's going pretty well.||Tomomi-chan finally seems motivated to be a manager.	Minori	1	ごらんのとおり。ふふ…。でも、ちょっといい感じです。ともみちゃんもようやくマネージャーやる気になってくれたみたいだし。	1/GAME0C.SZ@0x73f4
 2831	ハイ!ともみちゃんもあれで案外かわいいとこあるんですよ。 / ちょっと表現の仕方が屈折してるんですけどね。	Yep! Tomomi-chan's actually kind of cute, you know?||She just has a twisted way of showing it.	Minori	1	はい!ともみちゃんもあれで案外かわいいとこあるんですよ?ちょっと表現の仕方が屈折してるんですけどね。	1/GAME0C.SZ@0x3062
-2832	なんですか?先輩。	What is it, senpai?	Minori	1	なんですか?先輩。	1/GAME0C.SZ@0x19485
-2833	ひっどーい、先輩!!	That's so mean, senpai!!	Minori	1	ひっどーい、先輩!!	1/GAME0C.SZ@0x155cd
-2834	でもね、先輩、私わかったんです。 / 今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうって、ずっとがんばってきたんです。 / でも、それって違うんですよね。私は私なんです。 / 私なりのやり方で、虹野先輩から私が教わった大切なこと、いっぱいいっぱい伝えていこうって、 / 今はそう思ってます。 / こんな簡単なことだったんですよね。私は私なんだって…。	But you know, senpai, I figured something out.||Until now, I've been aiming only for Nijino-senpai, trying so hard to be just like her.||But that's wrong. I'm me.||In my own way, I'm going to pass on all the important things Nijino-senpai taught me.||That's what I think now.||It was that simple. I'm me...	Minori	1	でもね、先輩、私わかったんです。今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうってずっと頑張ってきたんです。でも、それって違うんですよね。私は私なんです。私なりのやり方で、虹野先輩から私が教わった大切なこといっぱいいっぱい伝えていこうって、今はそう思ってます。ふふ…こんな簡単なことだったんですよね。私は私なんだって…。	1/GAME0C.SZ@0x12c29
+2832	なんですか?先輩。	What is it, Senpai?	Minori	1	なんですか?先輩。	1/GAME0C.SZ@0x19485
+2833	ひっどーい、先輩!!	That's so mean, Senpai!!	Minori	1	ひっどーい、先輩!!	1/GAME0C.SZ@0x155cd
+2834	でもね、先輩、私わかったんです。 / 今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうって、ずっとがんばってきたんです。 / でも、それって違うんですよね。私は私なんです。 / 私なりのやり方で、虹野先輩から私が教わった大切なこと、いっぱいいっぱい伝えていこうって、 / 今はそう思ってます。 / こんな簡単なことだったんですよね。私は私なんだって…。	But you know, Senpai, I figured something out.||Until now, I've been aiming only for Nijino-senpai, trying so hard to be just like her.||But that's wrong. I'm me.||In my own way, I'm going to pass on all the important things Nijino-senpai taught me.||That's what I think now.||It was that simple. I'm me...	Minori	1	でもね、先輩、私わかったんです。今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうってずっと頑張ってきたんです。でも、それって違うんですよね。私は私なんです。私なりのやり方で、虹野先輩から私が教わった大切なこといっぱいいっぱい伝えていこうって、今はそう思ってます。ふふ…こんな簡単なことだったんですよね。私は私なんだって…。	1/GAME0C.SZ@0x12c29
 2835	秋穂せんぱーい!	Akiho-senpaaai!	Tomomi	1	秋穂せんぱーい!	1/GAME0C.SZ@0x25442
 2836	なに、ともみちゃん。	What is it, Tomomi-chan?	Minori	1	何、ともみちゃん。	1/GAME0C.SZ@0x105b8
 2837	サッカーシューズ、どこに干せばいいですか?	Where should I hang the soccer cleats to dry?	Tomomi	1	サッカーシューズ、どこに干せばいいですか?	1/GAME0C.SZ@0x17516
@@ -2840,24 +2840,24 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2839	ハイ…。	Yes...	Tomomi	1	はい…。	1/GAME0C.SZ@0x22e3b
 2840	だめよ!サッカーシューズ水で洗っちゃ!	No! You can't wash soccer cleats in water!	Minori	1	だ、だめよ!サッカーシューズ水で洗っちゃ!	1/GAME0C.SZ@0x21ab0
 2841	とにかく今行くから。向こうで待ってて。	Anyway, I'm coming now. Wait over there.	Minori	1	とにかく今行くから。向こうで待ってて。	1/GAME0C.SZ@0x1f532
-2842	やれやれ。 / それじゃ先輩。	Good grief.||Well then, senpai.	Minori	1	やれやれ。…ふふ。それじゃ先輩。	1/GAME0C.SZ@0x1d0c8
+2842	やれやれ。 / それじゃ先輩。	Good grief.||Well then, Senpai.	Minori	1	やれやれ。…ふふ。それじゃ先輩。	1/GAME0C.SZ@0x1d0c8
 2843	先輩も。	You too.	Minori	1	先輩も。	1/GAME0C.SZ@0x7558
 2844	あ、そうそう。先輩、例の話…。	...Oh, right. Senpai, about that thing...	Minori	1	…あ、そうそう。先輩、例の話…。	1/GAME0C.SZ@0x31bc
-2845	シー!!先輩、声が大きい! / あのね、私告白します。それがやっぱり私のカラーだし。 / うじうじ悩んでると…なんか先輩みたい。	Shh!! Senpai, you're too loud!||Listen, I'm going to confess. That's just my style, after all.||Moping around worrying... that's more like you, senpai.	Minori	1	シー!!先輩、声が大きい!あのね、私告白します。それがやっぱり私のカラーだし。うじうじ悩んでると…なんか先輩みたい。	1/GAME0C.SZ@0x19492
-2846	ふふ…。 / それじゃ、また。うまくいったら連絡しますね。 / 先輩もください。	See you, then. I'll let you know if it works out.||You let me know too, senpai.	Minori	1	ふふ…それじゃ、また。うまくいったら連絡しますね。先輩も、ください。	1/GAME0C.SZ@0x155df
-2847	それじゃ、先輩!バイバイ!	Well then, senpai! Bye-bye!	Minori	1	それじゃ、先輩!バイバイ!	1/GAME0C.SZ@0x12cea
-2848	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	How are you?||It's already been three months since you transferred out of Kirameki High, senpai.	Minori	1	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	1/GAME0C.SZ@0x16918
-2849	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, senpai, I'm sure you're fine on that front.	Minori	1	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	1/GAME0C.SZ@0x168b0
+2845	シー!!先輩、声が大きい! / あのね、私告白します。それがやっぱり私のカラーだし。 / うじうじ悩んでると…なんか先輩みたい。	Shh!! Senpai, you're too loud!||Listen, I'm going to confess. That's just my style, after all.||Moping around worrying... that's more like you, Senpai.	Minori	1	シー!!先輩、声が大きい!あのね、私告白します。それがやっぱり私のカラーだし。うじうじ悩んでると…なんか先輩みたい。	1/GAME0C.SZ@0x19492
+2846	ふふ…。 / それじゃ、また。うまくいったら連絡しますね。 / 先輩もください。	See you, then. I'll let you know if it works out.||You let me know too, Senpai.	Minori	1	ふふ…それじゃ、また。うまくいったら連絡しますね。先輩も、ください。	1/GAME0C.SZ@0x155df
+2847	それじゃ、先輩!バイバイ!	Well then, Senpai! Bye-bye!	Minori	1	それじゃ、先輩!バイバイ!	1/GAME0C.SZ@0x12cea
+2848	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	How are you?||It's already been three months since you transferred out of Kirameki High, Senpai.	Minori	1	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	1/GAME0C.SZ@0x16918
+2849	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, Senpai, I'm sure you're fine on that front.	Minori	1	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	1/GAME0C.SZ@0x168b0
 2850	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Aya" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	1	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	1/GAME0C.SZ@0x137bc
 2851	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ? / でも…そんなの無理ですよね。 / 私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	Actually, this morning Yumi and I promised we wouldn't cry and would see everyone off with a smile.||But... that was impossible, wasn't it.||I bawled every time I saw someone today, and now my eyes are all red.	Minori	1	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ?でも…そんなの無理ですよね。私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	1/GAME0C.SZ@0x11177
-2852	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, senpai.	Minori	1	…本当は…この中に、先輩もいるはずだったんですよね。	1/GAME0C.SZ@0x24cbb
+2852	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, Senpai.	Minori	1	…本当は…この中に、先輩もいるはずだったんですよね。	1/GAME0C.SZ@0x24cbb
 2853	{33c2}{5692}{5490}{2b81}{2e82}{0f82}{4a82}{1982}{3e82}{1981}{2e90}{3ad0}{0300} / 先輩がいきなり転校するって言ったときは本当にビックリしました。 / ううん、ビックリしただけじゃなくて…すごく悲しかった。 / まるで私の一部が、先輩と一緒に遠くに行ってしまったみたいに…寂しくて、つらくて… / 自分でもどうしていいかわからなかった。	Three months ago, on Christmas Day.||When you suddenly said you were transferring, I was really shocked.||No, not just shocked... I was so sad.||Like part of me had gone far away with you... I was lonely and it hurt so much...||I didn't know what to do with myself.	Minori	1	3ヶ月前のクリスマスの日。先輩がいきなり転校するって言った時は本当にビックリしました。ううん、ビックリしただけじゃなくて…すごく悲しかった。まるで私の一部が先輩と一緒に遠くにいってしまったみたいに寂しくて、つらくて…自分でもどうしていいかわからなかった。	1/GAME0C.SZ@0x22648
-2854	…ずるいですよ、先輩。あんなに急にいなくなるなんて。 / あと{33c2}{5692}{5490}{64c1}{2381}{2681}{0f81}{4c81}{1f81}{49d5}{5d91}{8581}{1781}{2f90}{7081}{4291}{e481}{2e94}{3191}{b581}{0c81}{2781}{0d81}{1f81}{2e81}{2bd0}{0300} / あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。 / …ずるいですよ。	...That's not fair, senpai. Disappearing so suddenly like that.||If you'd waited three more months... I could have at least prepared myself.||I could have told you how I really felt, instead of putting on a brave face.||...It's not fair.	Minori	1	…ずるいですよ、先輩。あんなに急にいなくなるなんて。後3ヶ月待ってくれたら…少しは私も心の準備ができたのに。あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。…ずるいですよ。	1/GAME0C.SZ@0x1ff92
-2855	ごめんなさい。別に先輩に文句が言いたくて手紙書いた訳じゃないんです。 / …あのね、先輩。実は今日、一つだけ言いたいことがあって手紙を出しました。 / 本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。 / 仕方ないから、あの樹の葉っぱを{3192}{f4d0}{0290}{1992}{5681}{2b92}閥{4a81}{3e81}{19d0}{0300}	I'm sorry. I'm not writing this letter just to complain to you.||...You know, senpai, I'm actually sending this today because there's just one thing I want to tell you.||I wanted to say it at school on graduation day, but you weren't there anymore, were you?||So I'm sending you a leaf from that tree, too.	Minori	1	ふふ。ごめんなさい。別に先輩に文句がいいたくて手紙書いた訳じゃないんです。…あのね、先輩。実は今日は、一つだけ言いたい事があって手紙を出しました。本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。仕方ないから、あの樹の葉っぱを1枚、一緒に送ります。	1/GAME0C.SZ@0x1daf5
+2854	…ずるいですよ、先輩。あんなに急にいなくなるなんて。 / あと{33c2}{5692}{5490}{64c1}{2381}{2681}{0f81}{4c81}{1f81}{49d5}{5d91}{8581}{1781}{2f90}{7081}{4291}{e481}{2e94}{3191}{b581}{0c81}{2781}{0d81}{1f81}{2e81}{2bd0}{0300} / あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。 / …ずるいですよ。	...That's not fair, Senpai. Disappearing so suddenly like that.||If you'd waited three more months... I could have at least prepared myself.||I could have told you how I really felt, instead of putting on a brave face.||...It's not fair.	Minori	1	…ずるいですよ、先輩。あんなに急にいなくなるなんて。後3ヶ月待ってくれたら…少しは私も心の準備ができたのに。あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。…ずるいですよ。	1/GAME0C.SZ@0x1ff92
+2855	ごめんなさい。別に先輩に文句が言いたくて手紙書いた訳じゃないんです。 / …あのね、先輩。実は今日、一つだけ言いたいことがあって手紙を出しました。 / 本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。 / 仕方ないから、あの樹の葉っぱを{3192}{f4d0}{0290}{1992}{5681}{2b92}閥{4a81}{3e81}{19d0}{0300}	I'm sorry. I'm not writing this letter just to complain to you.||...You know, Senpai, I'm actually sending this today because there's just one thing I want to tell you.||I wanted to say it at school on graduation day, but you weren't there anymore, were you?||So I'm sending you a leaf from that tree, too.	Minori	1	ふふ。ごめんなさい。別に先輩に文句がいいたくて手紙書いた訳じゃないんです。…あのね、先輩。実は今日は、一つだけ言いたい事があって手紙を出しました。本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。仕方ないから、あの樹の葉っぱを1枚、一緒に送ります。	1/GAME0C.SZ@0x1daf5
 2856	…好きです。 / これからも…ずっと。	...I love you. Now, and... always.	Minori	1	…好きです。これからも…ずっと。	1/GAME0C.SZ@0x869e
-2857	言っちゃった。先輩、困ってるでしょう? / 私を放っぽって行っちゃった仕返しです。	I said it. You're flustered now, aren't you, senpai?||That's payback for running off and leaving me.	Minori	1	…ふふ、言っちゃった。先輩、困ってるでしょう?私をほっぽって行っちゃった仕返しです。ふふ。	1/GAME0C.SZ@0x428e
-2858	おほん…それじゃ先輩。突然こんなボイスレター送ってすいませんでした。 / どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして… / だから、こうして私の声をテープに録って送ることにしました。 / 先輩ももしよかったら…ボイスレターください。 / 別に、返事とかそういうものじゃなくていいんです。 / 今読んでる途中の本でも、教科書でも、電話帳でも…なんでもいいです。 / …悪いけど、他に好きなコがいるんだ…でも、いいです。 / 先輩の声が聞きたい…。	Ahem. Well then, senpai. Sorry for suddenly sending you a voice letter like this.||I really wanted to tell you today... but a letter or a phone call didn't feel quite right...||so I decided to record my voice on a tape and send it to you.||If you'd like, senpai... send me a voice letter too.||It doesn't have to be a reply or anything like that.||The book you're reading, a textbook, the phone book... anything is fine.||...Even "Sorry, but there's another girl I like"... that's okay too.||I just want to hear your voice...	Minori	1	オホン。それじゃ先輩。突然こんなボイスレター送ってすいませんでした。どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして…だからこうして私の声をテープに録って送ることにしました。先輩ももしよかったら…ボイスレターください。別に返事とかそういうものじゃなくていいんです。今読んでる途中の本でも、教科書でも、電話帳でも…何でもいいです。…悪いけど、他に好きなコがいるんだ…でも、いいです。先輩の声が聞きたい…。	1/GAME0C.SZ@0x1a806
-2859	それじゃ先輩。また送ります。 / いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。 / 私もマネージャーがんばります。	Well then, senpai. I'll send another one.||I'm sure things are tough... but do your best in your new place, senpai.||I'll do my best as manager too.	Minori	1	それじゃ先輩。また送ります。いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。私もマネージャーがんばります。	1/GAME0C.SZ@0x16944
+2857	言っちゃった。先輩、困ってるでしょう? / 私を放っぽって行っちゃった仕返しです。	I said it. You're flustered now, aren't you, Senpai?||That's payback for running off and leaving me.	Minori	1	…ふふ、言っちゃった。先輩、困ってるでしょう?私をほっぽって行っちゃった仕返しです。ふふ。	1/GAME0C.SZ@0x428e
+2858	おほん…それじゃ先輩。突然こんなボイスレター送ってすいませんでした。 / どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして… / だから、こうして私の声をテープに録って送ることにしました。 / 先輩ももしよかったら…ボイスレターください。 / 別に、返事とかそういうものじゃなくていいんです。 / 今読んでる途中の本でも、教科書でも、電話帳でも…なんでもいいです。 / …悪いけど、他に好きなコがいるんだ…でも、いいです。 / 先輩の声が聞きたい…。	Ahem. Well then, Senpai. Sorry for suddenly sending you a voice letter like this.||I really wanted to tell you today... but a letter or a phone call didn't feel quite right...||so I decided to record my voice on a tape and send it to you.||If you'd like, Senpai... send me a voice letter too.||It doesn't have to be a reply or anything like that.||The book you're reading, a textbook, the phone book... anything is fine.||...Even "Sorry, but there's another girl I like"... that's okay too.||I just want to hear your voice...	Minori	1	オホン。それじゃ先輩。突然こんなボイスレター送ってすいませんでした。どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして…だからこうして私の声をテープに録って送ることにしました。先輩ももしよかったら…ボイスレターください。別に返事とかそういうものじゃなくていいんです。今読んでる途中の本でも、教科書でも、電話帳でも…何でもいいです。…悪いけど、他に好きなコがいるんだ…でも、いいです。先輩の声が聞きたい…。	1/GAME0C.SZ@0x1a806
+2859	それじゃ先輩。また送ります。 / いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。 / 私もマネージャーがんばります。	Well then, Senpai. I'll send another one.||I'm sure things are tough... but do your best in your new place, Senpai.||I'll do my best as manager too.	Minori	1	それじゃ先輩。また送ります。いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。私もマネージャーがんばります。	1/GAME0C.SZ@0x16944
 2860	あ、そうそう。大切なこと忘れてました。 / 先輩。卒業おめでとうございます。 / それじゃ、また。	Oh, right. I almost forgot something important.||Senpai. Congratulations on graduating.||See you.	Minori	1	あ、そうそう。大切なこと忘れてました。先輩。卒業おめでとうございます。それじゃ、また。	1/GAME0C.SZ@0x13874
 2861	今から部室に行くところです。	I'm heading to the clubroom now.	Minori	1	今から部室に行くところです。	1/GAME0C.SZ@0x10fe9
 2862	別に構いませんよ。行きましょう。	Sure, I don't mind. Let's go.	Minori	1	別に構いませんよ。行きましょう。	1/GAME0C.SZ@0x224bc
@@ -2865,7 +2865,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2864	それじゃ、お弁当の作り方を説明しますね。	Okay, let me explain how to make the lunches.	Minori	2	それじゃ、お弁当の作り方を説明しますね。	1/GAME0C.SZ@0x110f8
 2865	これから私と先輩で、{3530}個のお弁当を作ります。	Now you and I are going to make 50 boxed lunches.	Minori	2	これから私と先輩で、50個のお弁当を作ります。	1/GAME0C.SZ@0x24c36
 2866	料理はもう作ってあるので、あとはその料理をお弁当箱に詰めるだけです。	The food's already cooked, so all that's left is packing it into the lunch boxes.	Minori	2	料理はもう作ってあるので、後はその料理をお弁当箱に詰めるだけです。	1/GAME0C.SZ@0x225de
-2867	先輩と私は逆の端から始めることにしましょうね。	Let's start from opposite ends, senpai.	Minori	2	先輩と私は逆の端から始めることにしましょうね。	1/GAME0C.SZ@0x1fed4
+2867	先輩と私は逆の端から始めることにしましょうね。	Let's start from opposite ends, Senpai.	Minori	2	先輩と私は逆の端から始めることにしましょうね。	1/GAME0C.SZ@0x1fed4
 2868	お弁当箱に料理を入れるには、料理に対応したボタンを押してください。	To put food in a lunch box, press the button that matches the food.	Minori	2	お弁当箱に料理を入れるには、料理に対応したボタンを押して下さい。	1/GAME0C.SZ@0x1da46
 2869	使用するボタンは、	The buttons you'll use are	Minori	2	使用するボタンは、	1/GAME0C.SZ@0x8616
 2870	コントローラの方向キー、	the controller's D-pad,	Minori	1	コントローラーの方向キー、	1/GAME0C.SZ@0x153ef
@@ -2877,11 +2877,11 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2876	{4c32}ボタン、	the L2 button,	Minori	1	L2ボタン、	1/GAME0C.SZ@0x1ce12
 2877	{5231}ボタン、	the R1 button,	Minori	1	R1ボタン、	1/GAME0C.SZ@0x7285
 2878	{5232}ボタンです。	and the R2 button.	Minori	1	R2ボタンです。	1/GAME0C.SZ@0x2f5e
-2879	先輩は私の指示通りに料理を詰めていってくださいね。	Pack the food just the way I tell you, okay, senpai?	Minori	2	先輩は私の指示通りに料理を詰めていって下さいね。	1/GAME0C.SZ@0x167a8
+2879	先輩は私の指示通りに料理を詰めていってくださいね。	Pack the food just the way I tell you, okay, Senpai?	Minori	2	先輩は私の指示通りに料理を詰めていって下さいね。	1/GAME0C.SZ@0x167a8
 2880	中に詰める料理はお弁当一つにつき三つ、 / お弁当箱の前に押すボタンが書いてあるので、その通りに押していってくださいね。	Each lunch gets three items,||and the buttons to press are written in front of each lunch box, so press them in that order.	Minori	2	中に詰める料理はお弁当1つにつき3つ、お弁当箱の前に押すボタンが書いてあるので、その通りに押していって下さいね。	1/GAME0C.SZ@0x136e3
 2881	七つお弁当を作ったら、内容をチェックして運びます。 / 間違っていた場合はそのお弁当はやり直しです。	After seven lunches, we'll check them and carry them out.||If one's wrong, you'll have to redo that lunch.	Minori	2	5つお弁当をつくったら、内容をチェックして運びます。間違っていた場合はそのお弁当はやり直しです。	1/GAME0C.SZ@0x1109d
 2882	慎重にすばやくお弁当を詰めていってくださいね。	Pack them carefully and quickly, okay?	Minori	2	慎重にすばやくお弁当を詰めていって下さいね。	1/GAME0C.SZ@0x24bff
-2883	もう時間がありません。先輩、よろしくお願いします。	We're out of time. I'm counting on you, senpai.	Minori	2	もう時間がありません。先輩、よろしくお願いします。	1/GAME0C.SZ@0x22594
+2883	もう時間がありません。先輩、よろしくお願いします。	We're out of time. I'm counting on you, Senpai.	Minori	2	もう時間がありません。先輩、よろしくお願いします。	1/GAME0C.SZ@0x22594
 2884	コントロールパッドの方向ボタン、	the Control Pad's D-pad,	Minori	1	コントロールパッドの方向ボタン、	1/GAME0C.SZ@0x150f4
 2885	Aボタン、	the A button,	Minori	1	Aボタン、	1/GAME0C.SZ@0x128c9
 2886	Bボタン、	the B button,	Minori	1	Bボタン、	1/GAME0C.SZ@0x101bc
@@ -2891,7 +2891,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2890	Zボタン、	the Z button,	Minori	1	Zボタン、	1/GAME0C.SZ@0x1ccaf
 2891	Lボタン、	the L button,	Minori	1	Lボタン、	1/GAME0C.SZ@0x7098
 2892	Rボタンです。	and the R button.	Minori	1	Rボタンです。	1/GAME0C.SZ@0x2dd9
-2893	それじゃあ、始めますよ。先輩。	Okay, let's start, senpai.	Minori	1	それじゃあ、始めますよ。先輩。	1/GAME0C.SZ@0x1febb
+2893	それじゃあ、始めますよ。先輩。	Okay, let's start, Senpai.	Minori	1	それじゃあ、始めますよ。先輩。	1/GAME0C.SZ@0x1febb
 2894	わかりました。もう一回説明します。	Got it. I'll explain one more time.	Minori	1	わかりました。もう1回説明します。	1/GAME0C.SZ@0x1da07
 2895	そうね。まあ、この私にはちょっと及ばないようだけど。	It is. Though it doesn't quite measure up to me.	Mira	1	そうね。まあ、この私にはちょっと及ばないようだけど。	1/GAME0D.SZ@0x252fe
 2896	いつもってわけじゃないわ。 / ただ、いつも男の子に追いかけられてると、一人になりたくなるときもあるのよ。	Not always.||But when boys are always chasing after me, sometimes I want to be alone.	Mira	1	いつもってわけじゃないわ。ただ、いつも男の子に追いかけられてると一人になりたくなる時もあるのよ。	1/GAME0D.SZ@0x1181e
@@ -3049,7 +3049,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3048	私との相性を調べるつもりね?	You plan to check our compatibility, don't you?	Mira	1	私との相性を調べるつもりね?	1/GAME0D.SZ@0x25472
 3049	…何が言いたいの?	...What are you trying to say?	Mira	2	私との相性を調べるつもりね?	1/GAME0D.SZ@0x207a4
 3050	やっぱり私との相性を調べようと思っているのね。	So you do plan to check our compatibility.	Mira	2	やっぱり私との相性を調べようと思っているのね。	1/GAME0D.SZ@0x1e318
-3051	照れなくてもよくってよ。男の子なら当然知っておきたいでしょうから。 / ほーほほほほ。	No need to be shy. Naturally, any boy would want to know.{f7}Oh-ho-ho-ho!	Mira	2	照れなくてもよくってよ。男の子なら当然知っておきたいでしょうから。{f7}おーほほほほ。	1/GAME0D.SZ@0x9236
+3051	照れなくてもよくってよ。男の子なら当然知っておきたいでしょうから。 / ほーほほほほ。	No need to be shy. Naturally, any boy would want to know.||Oh-ho-ho-ho!	Mira	2	照れなくてもよくってよ。男の子なら当然知っておきたいでしょうから。{f7}おーほほほほ。	1/GAME0D.SZ@0x9236
 3052	{4f91}{7981}{48d0}{0300}	Type O.	Mira	1	O型よ。	1/GAME0D.SZ@0x22e78
 3053	たしか{3136}{3782}{1b82}{5382}{2181}{48d0}{0300}	167 centimeters, I believe.	Mira	1	たしか167センチよ。	1/GAME0D.SZ@0x4e1b
 3054	モデルにしては小さいほうよ。 / ま、この美貌があるから問題にはならないけど。	It's on the short side for a model.||Well, with beauty like mine, it's no problem.	Mira	1	モデルにしては小さいほうよ。ま、この美貌があるから問題にはならないけど。	1/GAME0D.SZ@0x1b610
@@ -3296,12 +3296,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3295	あなたに出会えて…本当に…よかった…。	I'm so... so glad... I met you...	Saki	1	あなたに出会えて本当に良かった…	1/GAME10.SZ@0x8e33
 3296	どうしたんですか?こんなところで。 / もうすぐ卒業式始まるんじゃないですか?	What are you doing here?||Isn't the ceremony about to start?	Minori	1	どうしたんですか?こんなところで。もうすぐ卒業式始まるじゃないですか?	1/GAME10.SZ@0x1618b
 3297	ふーん…。その時間を使って感傷に浸りに来たんですね?思い出のグラウンドで。	Hmm... So you're using the time to get sentimental, huh? On your beloved old field.	Minori	1	ふーん…。その時間を使って感傷に浸りに来たんですね?思い出のグラウンドで。	1/GAME10.SZ@0x1335e
-3298	あ、この前の対抗試合、先輩すごかったですね。一人で{3282}{14d0}{0682}{4b81}{4290}{7881}{4181}{26d0}{0300}	Oh, you were amazing in the last match, senpai. Two goals all by yourself.	Minori	1	あ、この前の対抗試合、先輩すごかったですね。一人で2ゴールも決めて。	1/GAME10.SZ@0x10cfe
+3298	あ、この前の対抗試合、先輩すごかったですね。一人で{3282}{14d0}{0682}{4b81}{4290}{7881}{4181}{26d0}{0300}	Oh, you were amazing in the last match, Senpai. Two goals all by yourself.	Minori	1	あ、この前の対抗試合、先輩すごかったですね。一人で2ゴールも決めて。	1/GAME10.SZ@0x10cfe
 3299	ウソばっかり。まぐれじゃプロになれませんよ。	Liar. You don't go pro on luck.	Minori	1	ウソばっかり。まぐれじゃプロにはなれませんよ。	1/GAME10.SZ@0x248af
-3300	先輩、本当に努力してましたもんね。	You really did work hard, senpai.	Minori	1	先輩、本当に努力してましたもんね。	1/GAME10.SZ@0x2210e
+3300	先輩、本当に努力してましたもんね。	You really did work hard, Senpai.	Minori	1	先輩、本当に努力してましたもんね。	1/GAME10.SZ@0x2210e
 3301	自分で言わないでください。	Don't say that about yourself.	Minori	2	自分で言わないでください。	1/GAME10.SZ@0x1fb8a
 3302	ま、確かに先輩は努力はしてましたけどね。	Well, you did work hard, I'll give you that.	Minori	1	ま、確かに先輩は努力はしてましたけどね。	1/GAME10.SZ@0x1d68f
-3303	先輩の場合は才能って言うより、努力の結晶ですよ。	In your case it's less talent and more the fruit of hard work, senpai.	Minori	1	先輩の場合は才能って言うより、努力の結晶ですよ。	1/GAME10.SZ@0x3d58
+3303	先輩の場合は才能って言うより、努力の結晶ですよ。	In your case it's less talent and more the fruit of hard work, Senpai.	Minori	1	先輩の場合は才能って言うより、努力の結晶ですよ。	1/GAME10.SZ@0x3d58
 3304	例のボール磨きだって、結局{3392}{0290}?{4481}{4a90}{b481}{1781}{21c1}{43c1}{2381}{1f81}{5381}{2081}{0b81}{49d0}{0300}	You even kept up that ball polishing for all three years.	Minori	1	例のボール磨きだって、結局3年間やり通しちゃったんだから。	1/GAME10.SZ@0x1a2a9
 3305	きっと、先輩のそういうところが好きなんだろうな…。	I bet that's the side of you she fell for...	Minori	1	ふふ。きっと、先輩のそういうところが好きなんだろうな…。	1/GAME10.SZ@0x16207
 3306	なんでもありません。	Nothing.	Minori	1	何でもありません。	1/GAME10.SZ@0x13396
@@ -3317,7 +3317,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3316	ええ、いつも、ここで本を読んでいました。	Yes, I always read books here.	Mio	1	ええ、いつも、ここで本を読んでいましたから。	1/GAME10.SZ@0xf414
 3317	あ、沙希ちゃんから聞きました。 / プロのサッカー選手になるそうですね。おめでとうございます。	Oh, I heard from Saki-chan.||You're going to be a pro soccer player. Congratulations.	Mio	1	あ、沙希ちゃんから聞きました。プロのサッカー選手になるそうですね。おめでとうございます。	1/GAME10.SZ@0xdd04
 3318	ええ。一番手前の棚が世界の文学の棚ですね。私が一番お世話になった所です。 / あそこの本は、全部読んでしまいました。	Yes. The front shelf is world literature. That's the one I relied on most.||I've read every book on it.	Mio	1	ええ。一番手前の棚が世界の文学の棚ですね。私が一番お世話になったところです。あそこの本は、全部読んでしまいました。	1/GAME10.SZ@0xb2a9
-3319	その後ろが、日本文学の棚です。 / 文芸部に古典が大好きな子がいて、いつも、あの棚の辺りで本を探していましたね。 / そして、その後ろが歴史の棚。 /  / あまり人気が無かったんですけど、 / 最近よく{3192}{0290}?{2e90}{cd81}{2e90}{a881}{0cd0}{0290}{3b91}{ce81}{2e93}{6793}{6581}{2e90}{5e81}{5291}{b381}{4a81}{2b90}{6781}{4b81}{5381}{2781}{19d0}{0300} / ちょっとお友達になってしまいました…。	Behind it is the Japanese literature shelf.||There was a girl in the literature club who loved the classics, and she was always looking for books around that shelf.{f7}And behind that is the history shelf.||It wasn't very popular,||but lately a first-year boy keeps coming to borrow books on Chinese history.||We've become a bit of friends...	Mio	1	その後ろが、日本文学の棚です。文芸部に古典が大好きな子がいて、いつも、あの棚の辺りで本を探していましたね。{f7}そして、その後ろが歴史の棚。あまり人気が無かったんですけど、最近、よく1年生の男の子が、中国の歴史の本を借りに来るんです。ちょっとお友達になってしまいました…。	1/GAME10.SZ@0x1ac4b
+3319	その後ろが、日本文学の棚です。 / 文芸部に古典が大好きな子がいて、いつも、あの棚の辺りで本を探していましたね。 / そして、その後ろが歴史の棚。 /  / あまり人気が無かったんですけど、 / 最近よく{3192}{0290}?{2e90}{cd81}{2e90}{a881}{0cd0}{0290}{3b91}{ce81}{2e93}{6793}{6581}{2e90}{5e81}{5291}{b381}{4a81}{2b90}{6781}{4b81}{5381}{2781}{19d0}{0300} / ちょっとお友達になってしまいました…。	Behind it is the Japanese literature shelf.||There was a girl in the literature club who loved the classics, and she was always looking for books around that shelf.||And behind that is the history shelf.||It wasn't very popular,||but lately a first-year boy keeps coming to borrow books on Chinese history.||We've become a bit of friends...	Mio	1	その後ろが、日本文学の棚です。文芸部に古典が大好きな子がいて、いつも、あの棚の辺りで本を探していましたね。{f7}そして、その後ろが歴史の棚。あまり人気が無かったんですけど、最近、よく1年生の男の子が、中国の歴史の本を借りに来るんです。ちょっとお友達になってしまいました…。	1/GAME10.SZ@0x1ac4b
 3320	そして、その後ろがスポーツの棚。{b00d}サッカーの上達法』が置いてある場所です…。	And behind that is the sports shelf. Where "How to Improve at Soccer" is...	Mio	1	そして、その後ろがスポーツの棚。「サッカーの上達法」が置いてある場所です…。	1/GAME10.SZ@0x16cf2
 3321	どの棚も、どの机も、どの本も…、みんな、思い出に残っています…。	Every shelf, every desk, every book... they all hold memories...	Mio	1	どの棚も、どの机も、どの本も…、みんな、思い出に残ってます…。	1/GAME10.SZ@0x89a2
 3322	本当に…今日で、お別れなんですね…。	So today really is... goodbye...	Mio	1	本当に…今日で、お別れなんですね…。	1/GAME10.SZ@0x45e1
@@ -3361,17 +3361,17 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3360	以上二点が、肉体労供省長官の義務よ。 / いつ、いかなるときでも、この私の実験台として役立てるよう、準備をしていなさい。	Those two points are the duties of the Minister of Manual Labor.||Be ready to serve as my test subject at any time, under any circumstances.	Yuina	1	以上二点が肉体労供省長官の義務よ。いつ、いかなる時でも、この私の実験台として役立てるよう、準備をしていなさい。	1/GAME10.SZ@0xc84c
 3361	先輩、いよいよ卒業ですね。	Senpai, graduation's finally here.	Yumi	1	先輩、いよいよ卒業ですね。	1/GAME10.SZ@0x14bbe
 3362	でも、カッコいいなぁ、プロのサッカー選手になるなんて。 / お兄ちゃんとは、えらい違いですね。	But it's so cool, becoming a pro soccer player.||Totally different from big bro.	Yumi	1	でも、カッコいいなぁ、プロのサッカー選手になるなんて。お兄ちゃんとは、えらい違いですね。	1/GAME10.SZ@0x1237f
-3363	ううん。先輩なら、すぐに一軍になれますよ。 / なんてったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに、 / 立ち上がった人なんだから。	Nuh-uh. You'll make the first team in no time, senpai.||After all, you took a Yumi Bomber head-on, your neck got bent,||and you still got back up.	Yumi	1	ううん。先輩なら、すぐに一軍になれますよ。何てったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに立ち上がった人なんだから。	1/GAME10.SZ@0x25f80
+3363	ううん。先輩なら、すぐに一軍になれますよ。 / なんてったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに、 / 立ち上がった人なんだから。	Nuh-uh. You'll make the first team in no time, Senpai.||After all, you took a Yumi Bomber head-on, your neck got bent,||and you still got back up.	Yumi	1	ううん。先輩なら、すぐに一軍になれますよ。何てったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに立ち上がった人なんだから。	1/GAME10.SZ@0x25f80
 3364	先輩、有名になっても優美のこと忘れないでくださいね。	Senpai, don't forget about Yumi even when you're famous, okay?	Yumi	1	先輩、有名人になっても優美のこと忘れないでくださいね。	1/GAME10.SZ@0x2390f
 3365	優美も、来年こそは、バスケットでインターハイに出場するんだ。	Next year, Yumi's gonna make it to the national tournament in basketball for sure.	Yumi	1	優美も、来年こそは、バスケットでインターハイに出場するんだ。	1/GAME10.SZ@0x211ff
-3366	え?当たり前じゃないですか。何言ってるんですか、先輩?	Huh? Of course I do. What are you talking about, senpai?	Yumi	1	え?当たり前じゃないですか。何言ってるんですか、先輩?	1/GAME10.SZ@0x1ed86
+3366	え?当たり前じゃないですか。何言ってるんですか、先輩?	Huh? Of course I do. What are you talking about, Senpai?	Yumi	1	え?当たり前じゃないですか。何言ってるんですか、先輩?	1/GAME10.SZ@0x1ed86
 3367	うらやましい? / 優美、プロサッカー選手になれる方が、ずっとうらやましいけどな。	Jealous?||Yumi thinks getting to be a pro soccer player is way more enviable.	Yumi	1	うらやましい?優美、プロサッカー選手になれるほうが、ずっとうらやましいけどな。	1/GAME10.SZ@0xa23a
 3368	ふーん。	Hmm.	Yumi	1	ふーん。	1/GAME10.SZ@0x5ebb
 3369	先輩、いつまでもお兄ちゃんと仲良くしてあげてくださいね。	Senpai, please always stay friends with big bro, okay?	Yumi	1	先輩、いつまでもお兄ちゃんと仲良くしてあげてくださいね。	1/GAME10.SZ@0x187e9
 3370	だって、お兄ちゃんと仲良くしてくれれば、優美が先輩と会える確率も高くなるでしょ?	Because if you stay friends with big bro, Yumi has a better chance of seeing you, right?	Yumi	1	だって、お兄ちゃんと仲良くしてくれてれば、優美が先輩と会える確率も高くなるでしょ?	1/GAME10.SZ@0x14bd1
 3371	また、一緒に遊んでくださいね。絶対に。	Play with Yumi again sometime, okay? For sure.	Yumi	1	また、一緒に遊んでくださいね。絶対に。	1/GAME10.SZ@0x123ad
 3372	やったー!約束ですよ。	Yaaay! It's a promise.	Yumi	1	やったー!約束ですよ。	1/GAME10.SZ@0x25fc0
-3373	よかった。それじゃあね、先輩。	Yay. Bye, senpai.	Yumi	1	良かった。それじゃあね、先輩。	1/GAME10.SZ@0x2392c
+3373	よかった。それじゃあね、先輩。	Yay. Bye, Senpai.	Yumi	1	良かった。それじゃあね、先輩。	1/GAME10.SZ@0x2392c
 3374	{3392}{0281}{0bd5}{5d81}{2a81}{5381}{0b81}{02c1}{2381}{2881}{0481}{0690}?{20c1}{2381}{1f81}{2ad0}{0300}	Three years, huh... Went by in a flash.	Yoshio	1	3年か…何かあっと言う間だったな。	1/GAME10.SZ@0x8180
 3375	彼女もできないパッとしない{3392}{0290}?{20c1}{2381}{1f81}{1181}{29d0}{0291}{1c91}{1d90}{4c81}{1781}{0bc1}{2381}{1fc1}{2381}{2681}{1381}{2881}{2b81}{1781}{2881}{0f81}{0b81}{2ad0}{0300}	Three dull years without a girlfriend, but I guess I'll call them pretty fun.	Yoshio	1	彼女もできないパッとしない3年間だったけど、結構楽しかったってことにしとくかな。	1/GAME10.SZ@0x3e29
 3376	あ…お前は彼女のアテが無いわけでもないか…。	Ah... Not like you're completely without prospects, though...	Yoshio	1	あ…お前は彼女のアテが無いわけでもないか…。	1/GAME10.SZ@0x1a335
@@ -3408,7 +3408,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3407	…私は…大丈夫… / 大雑把な性格だし…自分で決めた留学だし…。	...I'm... fine...||I'm careless anyway... and studying abroad was my own decision...	Ayako	1	…私は大丈夫…大雑把な性格だし…自分で決めた留学だし…。	1/GAME10.SZ@0xa523
 3408	大丈夫なんだから…。	So I'm fine...	Ayako	1	大丈夫なんだから…。	1/GAME10.SZ@0x65b8
 3409	ホントよ…。 / ホントに…大丈夫なんだから…。	Really...||I'm really... fine...	Ayako	1	ホントよ…ホントに大丈夫なんだから…。	1/GAME10.SZ@0x29d4
-3410	あ…先輩…。	Oh... senpai...	Minori	1	あ…先輩…。	1/GAME10.SZ@0x160b9
+3410	あ…先輩…。	Oh... Senpai...	Minori	1	あ…先輩…。	1/GAME10.SZ@0x160b9
 3411	いえ…なんでもないです。	No... it's nothing.	Minori	1	いえ…なんでもないです。	1/GAME10.SZ@0x132e7
 3412	今、お別れのあいさつ…してきたんです。	I just... went and said goodbye.	Minori	1	今、お別れのあいさつ…してきたんです。	1/GAME10.SZ@0x2483a
 3413	ほら…前に話した{b00d}補欠の先輩』に…。	You know... to the "bench-warmer senpai" I told you about before...	Minori	1	ほら…前に話した『補欠の先輩』に…。	1/GAME10.SZ@0x220be
@@ -3417,14 +3417,14 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3416	わかってますよ…。	I know...	Minori	1	分かってますよ…。	1/GAME10.SZ@0x3c68
 3417	でも、そういうんじゃないんです。 / 未練とかそういうんじゃなくて… / 今までのこととかいろいろ思い出しちゃったんです。 / …それがなんか、思ったより{b00d}きたな』って感じで…。	But it's not like that.||It's not that I'm hung up on him...||I just started remembering everything up till now.||...And it kind of hit me harder than I expected...	Minori	1	でも、そういうんじゃないんです。未練とかそういうんじゃなくて…今までのこととか色々思い出しちゃったんです。…それが、何か、思ったより「きたな。」って感じで…。	1/GAME10.SZ@0x1a178
 3418	…私、今日は絶対に泣かないって自信あったんですよ。 / けど、あの人の顔見たら、なんかいろんなこと思い出しちゃって。 / 未練とかそういうんじゃないんですけど…変ですね。	...I was so sure I wouldn't cry today.||But when I saw his face, I started remembering all kinds of things.||It's not that I'm hung up on him... Weird, huh.	Minori	1	…わたし、今日は絶対に泣かないって自信、あったんですよ。けどあの人の顔見たら、なんか、いろんな事思い出しちゃって。未練とかそういんじゃないんですけど…変ですね。	1/GAME10.SZ@0x16108
-3419	一昨年の文化祭といい、先輩には私の弱いところ見られてばっかり。	First the school festival the year before last, and now this. You always see me at my weakest, senpai.	Minori	1	ふふ…。一昨年の文化祭といい、先輩には私の弱いところを見られてばかり。	1/GAME10.SZ@0x13309
+3419	一昨年の文化祭といい、先輩には私の弱いところ見られてばっかり。	First the school festival the year before last, and now this. You always see me at my weakest, Senpai.	Minori	1	ふふ…。一昨年の文化祭といい、先輩には私の弱いところを見られてばかり。	1/GAME10.SZ@0x13309
 3420	それで、やっぱり私のこと元気にしてくれる。	And you always end up cheering me up.	Minori	1	そして、やっぱり私のこと元気にしてくれる。	1/GAME10.SZ@0x10cca
-3421	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	Just having you listen cheers me up.||You're a strange one, senpai.	Minori	1	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	1/GAME10.SZ@0x2486f
+3421	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	Just having you listen cheers me up.||You're a strange one, Senpai.	Minori	1	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	1/GAME10.SZ@0x2486f
 3422	そうです。	That's right.	Minori	1	そうです。	1/GAME10.SZ@0x220f0
 3423	あ、いけない。期末試験のプリント…。私、もう行かないと。	Oh no, the final exam handouts... I have to go.	Minori	1	あ、いけない。期末試験のプリント…。私、もう行かないと。	1/GAME10.SZ@0x1fb60
-3424	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, senpai?	Minori	1	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	1/GAME10.SZ@0x801d
+3424	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, Senpai?	Minori	1	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	1/GAME10.SZ@0x801d
 3425	今度会うときには、私の最高に幸せなとこ、見せられるようになってますから。	Next time we meet, I'll be able to show you me at my absolute happiest.	Minori	1	今度会うときは、私の最高に幸せなとこ、見せられるようになってますから。	1/GAME10.SZ@0x3c9f
-3426	それじゃあね。先輩。	Bye then, senpai.	Minori	1	それじゃあね。先輩。	1/GAME10.SZ@0x1a0c7
+3426	それじゃあね。先輩。	Bye then, Senpai.	Minori	1	それじゃあね。先輩。	1/GAME10.SZ@0x1a0c7
 3427	ふふふ。まさか。 / 文芸部の資料を整理してたんです。後輩のみんなが困るといけませんから。	Of course not.||I was organizing the literature club's materials. I wouldn't want the underclassmen to have trouble.	Mio	1	ふふふ。まさか。文芸部の資料を整理してたんです。後輩のみんなが困るといけませんから。	1/GAME10.SZ@0x894c
 3428	そうですよ。忘れてしまったんですか?	That's right. Did you forget?	Mio	1	そうですよ。忘れてしまったんですか?	1/GAME10.SZ@0x45a0
 3429	きっと、{b00d}カルトマン』のときの印象が強いんですね。	It must be because "Cultman" made such an impression.	Mio	1	きっと、「カルトマン」のときの印象が強いんですね。	1/GAME10.SZ@0x1dc3
@@ -3444,10 +3444,10 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3443	いよいよ、今日ですね。卒業式。	It's finally today, isn't it? Graduation.	Misaki	1	いよいよ、今日ですね。卒業式。	1/GAME10.SZ@0x1930
 3444	盛り上がりましたもんね。	It was really exciting.	Misaki	1	ふふ。盛り上がりましたもんね。	1/GAME10.SZ@0x31f
 3445	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Aya" must be too...||I think that's what most people thought.	Misaki	1	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	1/GAME10.SZ@0xefb7
-3446	先輩にとっては、どうですか?	What about for you, senpai?	Misaki	1	先輩にとってはどうですか?	1/GAME10.SZ@0xd84c
-3447	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, senpai?	Misaki	1	先輩にとっても、彩子さんは大きな存在ですか?	1/GAME10.SZ@0xc29f
+3446	先輩にとっては、どうですか?	What about for you, Senpai?	Misaki	1	先輩にとってはどうですか?	1/GAME10.SZ@0xd84c
+3447	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, Senpai?	Misaki	1	先輩にとっても、彩子さんは大きな存在ですか?	1/GAME10.SZ@0xc29f
 3448	離ればなれになるの、辛いですね…。	Being apart will be hard, won't it...	Misaki	1	離ればなれになるの、辛いですね…。	1/GAME10.SZ@0xad08
-3449	私も…先輩を止めることが、できなかった…。	I couldn't stop you either, senpai...	Misaki	1	私も先輩を止めることが、出来なかった…。	1/GAME10.SZ@0x15cb4
+3449	私も…先輩を止めることが、できなかった…。	I couldn't stop you either, Senpai...	Misaki	1	私も先輩を止めることが、出来なかった…。	1/GAME10.SZ@0x15cb4
 3450	彩子さんとの…こと…。	With... Ayako-san...	Misaki	1	彩子さんとの…こと…。	1/GAME10.SZ@0x7bfb
 3451	冗談ですよ。あんな昔のこと、蒸し返すわけないじゃないですか。	Just kidding. Why would I bring up something from so long ago?	Misaki	1	冗談ですよ。あんな昔のこと、蒸し返すわけ無いじゃないですか。	1/GAME10.SZ@0x195a
 3452	もう思い出ですから…。	It's just a memory now...	Misaki	1	もう思い出ですから…。	1/GAME10.SZ@0x343
@@ -3460,12 +3460,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3459	…でも、うれしかったんです。そんなに想ってくれてたのかって…。	...I was happy, though. That he felt that strongly about me...	Misaki	1	…でも、嬉しかったんです。そんなに思ってくれてたのかって…。	1/GAME10.SZ@0x7b2c
 3460	それは、まだわかりません。 / でも…。	I don't know yet.||But...	Misaki	1	それは、まだ分かりません。でも…。	1/GAME10.SZ@0x37eb
 3461	日曜日が、すごく楽しみなんです。	I'm really looking forward to Sunday.	Misaki	1	日曜日が、すごく楽しみなんです。	1/GAME10.SZ@0x1834
-3462	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	Oh, senpai. You'd better head back or the ceremony will start.	Misaki	1	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	1/GAME10.SZ@0x293
+3462	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	Oh, Senpai. You'd better head back or the ceremony will start.	Misaki	1	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	1/GAME10.SZ@0x293
 3463	先輩。それじゃ、次の練習で会いましょうね。	Senpai, see you at the next practice, then.	Misaki	1	先輩、それじゃ、次の練習で会いましょうね?	1/GAME10.SZ@0xef54
 3464	電話で連絡…か…。	Call, huh...	Misaki	1	電話で連絡…か…。	1/GAME10.SZ@0xd7e7
 3465	もう、電話でしか連絡取れないんだな…って…。	I just thought... now we can only reach you by phone...	Misaki	1	もう、電話でしか連絡取れないんだな…って…。	1/GAME10.SZ@0xc228
-3466	なんて…グチを言っても仕方がないですね…。 / あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	Listen to me... There's no point complaining...||Oh, look, senpai, if you don't hurry you won't get to graduate.	Misaki	1	なんて…グチを言っても仕方がないですね…。あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	1/GAME10.SZ@0xac8a
-3467	さようなら…先輩。	Goodbye... senpai.	Misaki	1	さようなら…先輩。	1/GAME10.SZ@0x19b88
+3466	なんて…グチを言っても仕方がないですね…。 / あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	Listen to me... There's no point complaining...||Oh, look, Senpai, if you don't hurry you won't get to graduate.	Misaki	1	なんて…グチを言っても仕方がないですね…。あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	1/GAME10.SZ@0xac8a
+3467	さようなら…先輩。	Goodbye... Senpai.	Misaki	1	さようなら…先輩。	1/GAME10.SZ@0x19b88
 3468	卒業…おめでとうございます…。	Congratulations on graduating...	Misaki	1	卒業おめでとうございます…。	1/GAME10.SZ@0x15c45
 3469	あ、相方君!	Oh, Partner-kun!	Yuko	1	あ、相方君!	1/GAME10.SZ@0x28f4
 3470	ねえねえ、昨日の私達の前座どうだった?	Hey, hey, how was our opening act yesterday?	Yuko	1	ねえねえ、昨日の私たちの前座どうだった?	1/GAME10.SZ@0x1123
@@ -3750,7 +3750,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3749	そうだな。そろそろ帰ろうか。	Yeah. Let's do that.	Nozomi	1	そうだな。そうしよっか。	1/GAME14.SZ@0x1d51
 3750	ふわぁーあ。	*Yaaawn*.	Yoshio	1	ふわぁーあ（あくび）	1/GAME14.SZ@0x1304e
 3751	ああ、お前か…。早起きってのは気持ちがいいな…。	Oh, it's you. Getting up early feels great, huh.	Yoshio	1	おお、お前か。早起きは気持ちがいいな。	1/GAME14.SZ@0x108a6
-3752	しょうがないだろ。コーチがロードワークは朝しかダメだって言うんだから。	Can't be helped. The coach says roadwork's only in the morning.	Yoshio	1	しょうがないだろ、コーチがロードワークは朝しかダメだって言うんだから。	1/GAME14.SZ@0x24608
+3752	しょうがないだろ。コーチがロードワークは朝しかダメだって言うんだから。	Can't be helped. The coach says we can only go running in the morning.	Yoshio	1	しょうがないだろ、コーチがロードワークは朝しかダメだって言うんだから。	1/GAME14.SZ@0x24608
 3753	今にわかるよ。 / それより、ほら、マラソン大会の要項とゼッケン…お前の分だ。	You'll see. More importantly, here, the marathon info sheet and your race bib... this one's yours.	Yoshio	1	今に分かるよ。それより、ほれ、マラソン大会の要項とゼッケン…これ、お前の分だ。	1/GAME14.SZ@0x21e68
 3754	当たり前だろ。	Of course not.	Yoshio	1	当たり前だろ。	1/GAME14.SZ@0x1f884
 3755	おーい。	Heeey.	Nozomi	3	（OFF）おーい。	1/GAME14.SZ@0x66f
@@ -3759,7 +3759,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3758	えっと、君は…。	Um, and you are...	Nozomi	1	えっと、君は…。	1/GAME14.SZ@0x8488
 3759	私、清川望。よろしくな。	I'm Nozomi Kiyokawa. Nice to meet you.	Nozomi	1	私、清川望。よろしくな。	1/GAME14.SZ@0x40e4
 3760	そうさ、超高校級スイマーの清川望さんだ。 / その清川さんが俺達に直々にマラソンのコーチをしてくれるんだぜ。	That's right, Nozomi Kiyokawa, the swimmer who's too good for high school. And Kiyokawa-san herself is coaching us for the marathon.	Yoshio	1	そうさ、超高校級スイマーの清川望さんだ。その清川さんが俺達に直々にマラソンのコーチをしてくれるんだぜ。	1/GAME14.SZ@0x3746
-3761	コーチっていうか、一緒に走りたいと思ってさ。 / 毎朝、ロードワークしてるんだけど、一人で走るより大勢で走った方が楽しいから。	Not so much coaching, I just wanted to run with you. I do roadwork every morning, and running with a bunch of people is more fun than running alone, right?	Nozomi	1	コーチって言うか、一緒に走りたいと思ってさ。毎朝、ロードワークしてるんだけど一人で走るより大勢で走った方が楽しいだろ?	1/GAME14.SZ@0x1cd2
+3761	コーチっていうか、一緒に走りたいと思ってさ。 / 毎朝、ロードワークしてるんだけど、一人で走るより大勢で走った方が楽しいから。	Not so much coaching, I just wanted to run with you. I go running every morning, and running with a bunch of people is more fun than running alone, right?	Nozomi	1	コーチって言うか、一緒に走りたいと思ってさ。毎朝、ロードワークしてるんだけど一人で走るより大勢で走った方が楽しいだろ?	1/GAME14.SZ@0x1cd2
 3762	うん、卒業の記念になると思ってね。 / そうそう、卒業の記念だよ。	Yeah, I figured it'd be a nice way to remember graduation.||Yep, yep, to remember graduation.	Nozomi	1	ああ、卒業の記念になると思ってさ。	1/GAME14.SZ@0x5fb
 3763	よし。それじゃあ、早速走ろうぜ。	Okay, let's get running.	Nozomi	1	それじゃあ、早速、走ろうぜ。	1/GAME14.SZ@0xf274
 3764	見ろよ。あのサラサラのショートヘア。 / ちょっと男勝りだけど、そこがまたいいんだよな…。	Look at that silky short hair. She's a bit of a tomboy, but that's what makes her great...	Yoshio	1	見ろよ。あのサラサラのショートヘア。ちょっと男勝りだけど、そこがまたいいんだよな…。	1/GAME14.SZ@0x15b8a
@@ -3804,7 +3804,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3803	むふふふふ…。	Heh-heh-heh-heh...	Yoshio	1	むふふふふ…	1/GAME15.SZ@0x24594
 3804	失敬な!これを見ろ!	How rude! Look at this!	Yoshio	1	失敬な!これを見ろ!	1/GAME15.SZ@0x21e58
 3805	チョコレートだよ〜ん!	It's chocolaaate!	Yoshio	1	チョコレートだよ〜ん!	1/GAME15.SZ@0x1f875
-3806	しうぉりちゅわーん。	Shi{40}{81}o{40}{81}ri{40}{81}-chaaan.	Yoshio	1	し{40}{81}うぉ{40}{81}り{40}{81}ちゅわーん	1/GAME15.SZ@0x1d39a
+3806	しうぉりちゅわーん。	Shi-o-ri-chaaan.	Yoshio	1	し{40}{81}うぉ{40}{81}り{40}{81}ちゅわーん	1/GAME15.SZ@0x1d39a
 3807	おう。 / {b00d}はい、早乙女君の』ってな! / 藤崎さん、心なしか顔を赤く染めていたような気がしたなぁ。うん。なはは、なははははは。	Yep. "Here, this is yours, Saotome-kun," she said!||I could swear Fujisaki-san was blushing a little. Yeah. Heh-heh, heh-heh-heh-heh-heh.	Yoshio	1	おう。『はい、早乙女君の』ってな! 藤崎さん、心なしか顔を赤く染めてたような気がしたなぁ。うん。なは、なははははは	1/GAME15.SZ@0x7a4c
 3808	ぐ…ぎ…人の夢を…。 / そうさ…そうだよ。義理チョコだよ。だからどうした! / 俺はな、藤崎さんからチョコをもらえた…ただそれだけで…それだけで…。	Ngh... gh... crushing a guy's dreams...||Yeah, that's right... It's obligation chocolate. So what!||I got chocolate from Fujisaki-san... that's all, just that... *sniff*...	Yoshio	1	ぐ…。そうさ…そうだよ。義理チョコだよ。だからどうした!俺はな藤崎さんからチョコがもらえた…。ただそれだけで…それだけで…ぐす…	1/GAME15.SZ@0x369f
 3809	別に泣いてねぇよ。	I'm not crying.	Yoshio	1	（カラッと）別に泣いてねぇよ	1/GAME15.SZ@0x19a80
@@ -3898,12 +3898,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3897	さっき転んだときはびっくりしちゃった。	When you fell earlier, it gave me a scare.	Shiori	1	さっき転んだときはびっくりしちゃった。	1/GAME16.SZ@0x26171
 3898	あまりスピードは出しすぎないようにね。ケガしないようにしないと。	Don't go too fast, okay? You need to be careful not to get hurt.	Shiori	1	あまりスピードは出しすぎないようにね。ケガしないようにしないと。	1/GAME16.SZ@0x23b00
 3899	早く上に着かないかなー。	Hurry up and get to the top...	Yumi	1	早く上に着かないかなー。	1/GAME16.SZ@0x20f87
-3900	うん。優美、スキー大好きだよ。 / あ、でも、先輩には負けちゃうな。	Yep. Yumi loves skiing. Oh, but she can't beat you, senpai.	Yumi	1	うん。優美、スキー大好きだよ。あ、でも、先輩には負けちゃうな。	1/GAME16.SZ@0x1eb12
-3901	だって先輩、今日のスキーのた|めに、テルテル坊主まで作ったん|でしょ?	Well, senpai, you even made a teru-teru bozu for good weather for today's ski trip, right?	Yumi	1	だって、先輩、今日のスキーのためにテルテル坊主まで作ったんでしょ?	1/GAME16.SZ@0x9e95
+3900	うん。優美、スキー大好きだよ。 / あ、でも、先輩には負けちゃうな。	Yep. Yumi loves skiing. Oh, but she can't beat you, Senpai.	Yumi	1	うん。優美、スキー大好きだよ。あ、でも、先輩には負けちゃうな。	1/GAME16.SZ@0x1eb12
+3901	だって先輩、今日のスキーのた|めに、テルテル坊主まで作ったん|でしょ?	Well, Senpai, you even made a teru-teru bozu for good weather for today's ski trip, right?	Yumi	1	だって、先輩、今日のスキーのためにテルテル坊主まで作ったんでしょ?	1/GAME16.SZ@0x9e95
 3902	お兄ちゃんが言ってましたよ。 / あいつがムチャクチャ楽しみにしてるから、部活一日くらい休めって。	Big bro said so. "That guy's crazy excited about it, so skip club for one day."	Yumi	1	お兄ちゃんが言ってましたよ。あいつがムチャクチャ楽しみにしてるから、部活一日くらい休めって。	1/GAME16.SZ@0x5aa6
 3903	優美、あのときの約束忘れかけてたのに、 / 先輩がそんなに楽しみにしてるんじゃしょうがないなと思って。	Yumi had almost forgotten the promise, but if you were looking forward to it that much, she figured she had no choice.	Yumi	1	優美、あの時の約束忘れかけてたのに、先輩がそんなに楽しみにしてるんじゃしょうがないなと思って。	1/GAME16.SZ@0x1c12d
 3904	でも、よかった。卒業する前にみんなでこうして遊べて。	But I'm glad. We all got to have fun like this before you graduate.	Yumi	1	でも、良かった。卒業する前にみんなでこうして遊べて。	1/GAME16.SZ@0x14993
-3905	先輩のわがままのお陰ですね。	It's all thanks to your selfishness, senpai.	Yumi	1	先輩のわがままのお陰ですね。	1/GAME16.SZ@0x12180
+3905	先輩のわがままのお陰ですね。	It's all thanks to your selfishness, Senpai.	Yumi	1	先輩のわがままのお陰ですね。	1/GAME16.SZ@0x12180
 3906	今日は思いっきり楽しみましょうね?	Let's have tons of fun today, okay?	Yumi	1	今日は思いっきり楽しみましょうね?	1/GAME16.SZ@0x25d0e
 3907	あ、そろそろ着くみたいですよ。	Oh, looks like we're almost there.	Yumi	2	あ、そろそろ着くみたいですよ。	1/GAME16.SZ@0x236d3
 3908	あーあ、リフトってもっと速く動けばいいのに。	Aww, I wish the lift went faster.	Yumi	1	あーあ、リフトってもっと速く動けばいいのに。	1/GAME16.SZ@0x20f98
@@ -4052,9 +4052,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4051	やったー。えっとねー。	Yay. Let's seeee.	Yumi	1	やったー。えっとねー。	1/GAME17.SZ@0x9ff4
 4052	じゃあ、これ!	This one!	Yumi	1	じゃあ、これ!	1/GAME17.SZ@0x5c74
 4053	うん。カッコイイじゃないですか。	Yeah. Isn't it cool?	Yumi	3	うん。カッコイイじゃないですか。	1/GAME17.SZ@0x1c2fb
-4054	ハイ、じゃあ、半分は先輩のね。	Here, half are yours, senpai.	Yumi	2	はい、じゃあ、半分は先輩のね。	1/GAME17.SZ@0x237e3
+4054	ハイ、じゃあ、半分は先輩のね。	Here, half are yours, Senpai.	Yumi	2	はい、じゃあ、半分は先輩のね。	1/GAME17.SZ@0x237e3
 4055	あ、優美もそれがいいなって思ってたんだ。	Oh, Yumi was thinking that one would be nice too.	Yumi	2	優美もそれがいいなと思ってたんだ。	1/GAME17.SZ@0x25e11
-4056	ふうん、先輩、そういうのが好きなんですね。	Hmm, so you like that kind of thing, senpai.	Yumi	2	ふうん、先輩、そういうのが好きなんですね	1/GAME17.SZ@0x14a91
+4056	ふうん、先輩、そういうのが好きなんですね。	Hmm, so you like that kind of thing, Senpai.	Yumi	2	ふうん、先輩、そういうのが好きなんですね	1/GAME17.SZ@0x14a91
 4057	えー、これですか?	Ehh, this one?	Yumi	2	えー、これですか?	1/GAME17.SZ@0x12262
 4058	もういいじゃない。	That's enough, isn't it?	Shiori	2	もういいじゃない。	1/GAME17.SZ@0x1c8de
 4059	さっき栗林さんと乗ったからいいじゃない。	But you already took one with Kuribayashi-san.	Shiori	1	さっき栗林さんと	1/GAME17.SZ@0x262c3
@@ -4086,7 +4086,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4085	うーん…悔しいな…。	Hmm... that's frustrating...	Shiori	1	うーん…悔しい…。	1/GAME18.SZ@0x18c4c
 4086	やったな!おい!	You did it! Hey!	Yoshio	1	やったな!おい!	1/GAME18.SZ@0x1d610
 4087	じゃ、約束だからな!プールだ、プール! / あーあ。 / 優美ちゃん、ごめんね。	Okay, a promise is a promise! The pool, the pool!||Aww.||Sorry, Yumi-chan.	Yoshio	1	じゃ、約束だからな。プールに行こうぜ。	1/GAME18.SZ@0x7eb1
-4088	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, senpai.	Yumi	1	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	1/GAME18.SZ@0x18726
+4088	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, Senpai.	Yumi	1	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	1/GAME18.SZ@0x18726
 4089	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	I knew you'd come through.||Alright, let's head to the pool right away!||Yes. Now that it's decided, we'd better enjoy that too.||Shall we go, then?	Yoshio	1	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	1/GAME18.SZ@0x3b65
 4090	ふう…。	Phew...	Shiori	2	ふう…。	1/GAME18.SZ@0x262d6
 4091	やったー!さっすが藤崎先輩!	Yaaay! That's Fujisaki-senpai for you!	Yumi	2	やったー!さっすが藤崎先輩!	1/GAME18.SZ@0x1232f
@@ -4136,7 +4136,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4135	ふーん、ここまで来てマラソンか。ご苦労なヤツだな。	Huh, the marathon even here. You're a real trooper.	Yoshio	1	ふーん、ここまできてマラソンか。ご苦労なヤツだな。	1/GAME19.SZ@0x21f39
 4136	じゃ、俺は二人が来る前に行くぜ。二人には適当に言っておいてくれ。	Well, I'm off before those two get here. Make up something to tell them.	Yoshio	1	じゃ、俺は二人が来る前に行くぜ。二人には適当に言っておいてくれ。	1/GAME19.SZ@0x1f988
 4137	腹が痛くて休んでるとかなんとか言ってさ。 / じゃ、まかせたぜ。じゃあな。	Say I've got a stomachache and I'm resting or whatever. I'm counting on you. See ya.	Yoshio	1	腹が痛くて休んでるとかなんとか言ってさ。じゃ、まかせたぜ。じゃあな。	1/GAME19.SZ@0x1d4e1
-4138	どうですか?先輩?	How do I look, senpai?	Yumi	1	どうですか?先輩?	1/GAME19.SZ@0x12357
+4138	どうですか?先輩?	How do I look, Senpai?	Yumi	1	どうですか?先輩?	1/GAME19.SZ@0x12357
 4139	それじゃあ、早速遊びましょう。 / あれ、お兄ちゃんは? / 本当だ。 / 好雄君、まだ着替えてるの?	Okay, let's go have fun.||Huh, where's big bro?||You're right.||Is Yoshio-kun still changing?	Yumi	1	それじゃあ、早速遊びましょう。あれ、お兄ちゃんは?	1/GAME19.SZ@0x25f3d
 4140	え、そうなんですか? / 大丈夫なの?	Huh, really?	Yumi	1	え、そうなんですか?	1/GAME19.SZ@0x238d6
 4141	もう、お兄ちゃんったら言いだしっぺのくせに…。 / 仕方がないですね。私達だけで遊んでましょう。	Geez, big bro, and it was his idea... Oh well. Let's just have fun on our own.	Yumi	1	もう、お兄ちゃんったら言いだしっぺのくせに…。仕方がないですね。私たちだけで遊んでましょう。	1/GAME19.SZ@0x211b4
@@ -4145,7 +4145,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4144	そう…。 / 無理、しないでね。	I see... Don't push yourself.	Shiori	1	そう…。無理、しないでね。	1/GAME19.SZ@0x1cb3a
 4145	じゃあ、終わったら一緒に遊んでくださいね。	Then play with us when you're done, okay?	Yumi	1	じゃあ、終わったら一緒に遊んでくださいね。	1/GAME19.SZ@0x18762
 4146	それじゃあ、私達、この辺りで遊んでるから。	Well then, we'll be playing around here.	Shiori	1	それじゃあ、私たちこの辺りで遊んでるから。	1/GAME19.SZ@0x18e7a
-4147	先輩、がんばってくださいね。	Do your best, senpai!	Yumi	1	先輩、頑張ってくださいね	1/GAME19.SZ@0x1c3b1
+4147	先輩、がんばってくださいね。	Do your best, Senpai!	Yumi	1	先輩、頑張ってくださいね	1/GAME19.SZ@0x1c3b1
 4148	どこって…。 / この辺でずっとナンパさ。	Where? Picking up girls around here the whole time.	Yoshio	1	どこって、この辺でずっとナンパさ。	1/GAME19.SZ@0x3972
 4149	ここにいる女の子、全員声をかけたんだけどな…。	I talked to every single girl here...	Yoshio	1	ここにいる女の子、全部に声をかけたんだけどな…。	1/GAME19.SZ@0x1a01f
 4150	女子大生の壁は厚かった…。	College girls are a tough wall to crack...	Yoshio	1	女子大生の壁は厚かったってことだ…。	1/GAME19.SZ@0x15ff5
@@ -4302,17 +4302,17 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4301	練習疲れたときとか、ステージの端っこに腰かけて寝転がるの。 / 体育館中の音が頭に響いてきて、面白いんだよ。	When I'm tired from practice, I sit on the edge of the stage and lie back. All the sounds in the gym echo in my head, and it's fun.	Yumi	1	練習疲れたときとか、ステージの端っこに腰かけて寝転がるの。体育館中の音が頭に響いてきて、面白いんだよ。	1/GAME2E.SZ@0x20975
 4302	じゃ、そのときは大声で応援してあげますね。	Then I'll cheer for you really loud when it happens.	Yumi	1	じゃ、その時は大声で応援してあげますね。	1/GAME2E.SZ@0x1e4c1
 4303	先輩、床ばかり見て…お金でも落としたんですか?	Senpai, you keep staring at the floor... Did you drop some money?	Yumi	1	先輩、床ばかり見て…お金でも落としたんですか?	1/GAME2E.SZ@0x25676
-4304	ちょうどよかった。今から先輩のところに行こうと思ってたんですよ。	Perfect timing. I was just about to come see you, senpai.	Yumi	1	ちょうど良かった。今から先輩のところに行こうと思ってたんですよ	1/GAME2E.SZ@0x25e29
+4304	ちょうどよかった。今から先輩のところに行こうと思ってたんですよ。	Perfect timing. I was just about to come see you, Senpai.	Yumi	1	ちょうど良かった。今から先輩のところに行こうと思ってたんですよ	1/GAME2E.SZ@0x25e29
 4305	やったー!約束だよ。	Yaaay! It's a promise!	Yumi	1	やったー!約束だよ。	1/GAME2E.SZ@0x5d0c
 4306	体育館ですよ。	This is the gym.	Yumi	2	体育館ですよ。	1/GAME2E.SZ@0x17836
-4307	あっ、先輩。どうしたんですか?	Oh, senpai. What's up?	Yumi	1	あっ、先輩。どうしたんですか?	1/GAME2E.SZ@0x95a0
+4307	あっ、先輩。どうしたんですか?	Oh, Senpai. What's up?	Yumi	1	あっ、先輩。どうしたんですか?	1/GAME2E.SZ@0x95a0
 4308	そうなんですか。 / 優美は、あとでバスケ部の練習があるんです。	Oh, really. Yumi's got basketball practice later.	Yumi	1	そうなんですか。優美は、後でバスケ部の練習があるんです。	1/GAME2E.SZ@0x50fa
 4309	うん。{3392}{0290}?{2e90}延閥{0c93}?{1181}{1f93}{ff81}{5290}{2690}{2781}{2794}{4781}{4181}{2a81}{0fc1}{2381}{21c1}{4381}{2a81}{4981}{2a81}{0481}{2ed0}{0300}	Yep. We have to practice hard to fill the hole the third-year seniors left behind.	Yumi	1	うん。3年生の先輩が抜けた穴を練習で埋めなくっちゃならないの。	1/GAME2E.SZ@0x11ab2
-4310	あ、先輩。来たんですか。	Oh, senpai. You came.	Yumi	2	あ、先輩。来たんですか。	1/GAME2E.SZ@0x255d3
+4310	あ、先輩。来たんですか。	Oh, Senpai. You came.	Yumi	2	あ、先輩。来たんですか。	1/GAME2E.SZ@0x255d3
 4311	あ、こんにちは。	Oh, hello.	Yumi	2	あ、こんにちは。	1/GAME2E.SZ@0x22f65
-4312	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	Oh, senpai. Looks like practice is about to start. Yumi needs to get changed too.	Yumi	1	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	1/GAME2E.SZ@0x94a5
+4312	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	Oh, Senpai. Looks like practice is about to start. Yumi needs to get changed too.	Yumi	1	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	1/GAME2E.SZ@0x94a5
 4313	うん。それじゃあね。	Okay. See you.	You,Yumi	1	うん。それじゃあね。	1/GAME2E.SZ@0x500a
-4314	あ、先輩、こんにちは。	Oh, senpai, hello.	Yumi	1	あ、先輩、こんにちは。	1/GAME2E.SZ@0x2578e
+4314	あ、先輩、こんにちは。	Oh, Senpai, hello.	Yumi	1	あ、先輩、こんにちは。	1/GAME2E.SZ@0x2578e
 4315	ぜんっぜん。 / 優美が作った料理にゴチャゴチャ文句つけるもんだから、パワーボムかけちゃった。	Not at all. He kept complaining about the food Yumi made, so Yumi hit him with a power bomb.	Yumi	1	ぜんっぜん。優美が作った料理にゴチャゴチャ文句つけるもんだから、パワーボムかけちゃった。	1/GAME2E.SZ@0x2311e
 4316	調理室に行くところです。	I'm on my way to the home ec room.	Yumi	1	調理室に行くところです。	1/GAME2E.SZ@0x17802
 4317	じゃあ、優美と一緒に行きましょう。	Then let's go together with Yumi.	Yumi	4	じゃあ、優美と一緒に行きましょう。	1/GAME2E.SZ@0x141ec
@@ -4329,7 +4329,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4328	そうなんですか? / 私、{3292}{0281}{2e94}{1694}{1781}{3f81}{2e81}{4ac1}{2381}{2690}{cc81}{0481}{3e81}{19d0}{0381}{3f81}{2e81}{4ac1}{2381}{2692}{6481}{5381}{2781}{0f81}{2081}{1581}{04d0}{0300}	Oh, really. I'm Minori Akiho, a second-year. Please call me Minori.	Girl A	1	そうなんですか。私、2年の秋穂みのりって言います。みのりって呼んでください。	1/GAME2E.SZ@0x1f346
 4329	言っちゃってもいいのかな…どうせ見られちゃったし、同じか。 / 優美と料理の特訓をしてるんです。って言っても、ほとんど私が教えてる状態だけど。	Should I tell you... Well, you've already seen, so it doesn't matter. Yumi and I are doing cooking training. Though really, I'm mostly just teaching her.	Minori	1	言っちゃってもいいのかな…どうせ見られちゃったし、同じか。優美と、料理の特訓をしてるんです。と言っても、ほとんど私が教えてる状態だけど。	1/GAME2E.SZ@0x1fe5d
 4330	ちょっと、みのりー?何やってんのー?	Hey, Minoriii? What are you doing?	Yumi	1	ちょっと、みのりー?何やってんのー?	1/GAME2E.SZ@0x11dad
-4331	早くしないと固まっちゃう…あ、先輩。	If we don't hurry, it'll set... Oh, senpai.	Yumi	1	早くしないと固まっちゃ…あ、先輩。	1/GAME2E.SZ@0x25943
+4331	早くしないと固まっちゃう…あ、先輩。	If we don't hurry, it'll set... Oh, Senpai.	Yumi	1	早くしないと固まっちゃ…あ、先輩。	1/GAME2E.SZ@0x25943
 4332	あーあ。見られちゃった。恥ずかしいな。	Aww. You saw. How embarrassing.	Yumi	1	あーあ。見られちゃった。恥ずかしいな。	1/GAME2E.SZ@0x232b6
 4333	お兄ちゃん思いなんだよねー、|優美は。	Yumi really cares about her big brother, you know.	Minori	1	お兄ちゃん思いなんだよねー優美は。	1/GAME2E.SZ@0x1d9e2
 4334	あっ。もう、みのりぃー。ダメだったらぁ。	Hey! Geez, Minoriii. I told you not to.	Yumi	1	あっ。もう、みのりぃー。ダメだったらぁ。	1/GAME2E.SZ@0x20c73
@@ -4339,7 +4339,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4338	そこで、二人で考えたんです。おいしい料理作って、優美のお兄さんを驚かそうって。	So the two of us came up with a plan. We'd make something delicious and surprise Yumi's brother.	Minori	1	そこで、二人で考えたんです。美味しい料理作って、優美のお兄さんを驚かそうかと。	1/GAME2E.SZ@0x1a6bf
 4339	驚かすんだから、お兄ちゃんには内緒ですよ。	It's a surprise, so keep it a secret from big bro, okay?	Yumi	1	驚かすんだから、お兄ちゃんには内緒ですよ?	1/GAME2E.SZ@0x546b
 4340	お兄ちゃん、カレーライスが大好物なんです。	Big bro's favorite food is curry rice.	Yumi	1	お兄ちゃん、カレーライスが大好物なんです。	1/GAME2E.SZ@0x1bc67
-4341	あ!せ、先輩。	Ah! S-Senpai.	Minori	1	あ!せ、先輩。	1/GAME2E.SZ@0x1cde9
+4341	あ!せ、先輩。	Ah! S-senpai.	Minori	1	あ!せ、先輩。	1/GAME2E.SZ@0x1cde9
 4342	優美、お料理全ッ然ダメなんです。今もホットケーキがメチャクチャに…。 / カレーなんて優美にとっては高等料理なんですよ。	Yumi is completely hopeless at cooking. Even now, the pancakes turned into a disaster... For Yumi, curry is advanced cuisine.	Minori	1	優美、お料理全ッ然ダメなんです。今もホットケーキがメチャクチャに…カレーなんて優美にとっては高等料理なんですよ。	1/GAME2E.SZ@0x7243
 4343	だから、簡単な料理から練習してるんです。	So we're practicing with simple dishes first.	Minori	1	だから、簡単な料理から練習してるんです。	1/GAME2E.SZ@0x2f31
 4344	二人で何話してるの?	What are you two talking about?	Yumi	1	二人で何話してるの?	1/GAME2E.SZ@0x17ea3
@@ -4348,7 +4348,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4347	私に、何か用?	Do you need something from me?	Nozomi	1	私に、何か用?	1/GAME2F.SZ@0x156dd
 4348	やあ、私に用?	Hey, you need me for something?	Nozomi	1	やあ、私に用?	1/GAME2F.SZ@0x75bb
 4349	あ、もうこんな時間だ。	Oh, look at the time.	Nozomi,Yumi	3	あ、もうこんな時間だ。	1/GAME2F.SZ@0x3220
-4350	明日もロードワークだぜ。もう寝た方がいいよ。	We've got roadwork tomorrow too. You should get to bed.	Nozomi	1	明日もロードワークだぜ。もう寝た方がいいよ。	1/GAME2F.SZ@0x158d
+4350	明日もロードワークだぜ。もう寝た方がいいよ。	We're running again tomorrow morning. You should get to bed.	Nozomi	1	明日もロードワークだぜ。もう寝た方がいいよ。	1/GAME2F.SZ@0x158d
 4351	ずいぶんと長話しちゃったね。	We talked for quite a while.	Nozomi	1	ずいぶんと長話しちゃったね。	1/GAME2F.SZ@0x0
 4352	おっと、そろそろ筋トレ始めないと。	Whoops, I need to start my strength training.	Nozomi	1	おっと、そろそろ筋トレ始めないと。	1/GAME2F.SZ@0xeba8
 4353	うん。また明日。おやすみ。	Okay. See you tomorrow. Good night.	Nozomi	1	うん。また明日。お休み。	1/GAME2F.SZ@0x320c
@@ -4478,7 +4478,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4477	お兄ちゃんですか? / …お兄ちゃんなら今、寝転がって漫画を読みながらバカ笑いをしてます。	Big bro? ...Right now he's lying around reading manga and laughing like an idiot.	Yumi	1	お兄ちゃんですか?…お兄ちゃんなら今、寝転がって漫画を読みながらバカ笑いをしてます。	1/GAME30.SZ@0x205af
 4478	はーい。今行くー。	Coming! Be right there!	Yumi	1	はーい。今行くー。	1/GAME30.SZ@0x1e17e
 4479	お母さんが呼んでるから、もう行かないと。	My mom's calling me, so I have to go.	Yumi	1	お母さんが呼んでるからもう行かないと。	1/GAME30.SZ@0x903d
-4480	それじゃあ先輩。おやすみなさい。	Well then, senpai. Good night.	Yumi	1	それじゃあ先輩。お休みなさい。	1/GAME30.SZ@0x4c2c
+4480	それじゃあ先輩。おやすみなさい。	Well then, Senpai. Good night.	Yumi	1	それじゃあ先輩。お休みなさい。	1/GAME30.SZ@0x4c2c
 4481	へへー、優美、すごいでしょ。	Hehe, Yumi's amazing, right?	Yumi	1	へへー、優美、すごいでしょ。	1/GAME30.SZ@0x1b372
 4482	うん。お兄ちゃんは文句ばっかり言ってたみたいだけど。	Yep. Though big bro seemed to do nothing but complain.	Yumi	1	うん。お兄ちゃんは文句ばっかり言ってたみたいだけど。	1/GAME30.SZ@0x173c9
 4483	いいんです。気にしないでください。いきなり作るのが無理だったんですよ。	It's okay. Don't worry about it. Making it right off the bat was just too much.	Yumi	1	いいんです。気にしないでください。いきなり作るのが無理だったんですよ。	1/GAME30.SZ@0x13ee4
@@ -4506,56 +4506,56 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4505	あんなにやつあたりしやすい先輩は初めてだって。	She said you're the first senpai she could take things out on so easily.	Saki	1	あんなにやつあたりしやすい先輩は初めてだって。	1/GAME30.SZ@0x8c10
 4506	あ、もうこんなに話してたんだ。	Oh, we've been talking this long.	Saki	1	あ、もうこんなに話してたんだ。	1/GAME30.SZ@0x484d
 4507	はい、虹野です。ただ今出掛けております。ご用件のある方はメッセージをお願いします。	Hello, this is Nijino. I'm out right now. If you need something, please leave a message.	Saki	1	ハイ、虹野です。ただ今出掛けております。ご用件のある方はメッセージをお願いします。	1/GAME30.SZ@0xde76
-4508	あ、先輩。何か用ですか?	Oh, senpai. Do you need something?	Minori	1	あ、先輩。何か用ですか?	1/GAME30.SZ@0x40d1
-4509	なんだ。先輩ですか。	Oh. It's you, senpai.	Minori	1	なんだ。先輩ですか。	1/GAME30.SZ@0x1a514
+4508	あ、先輩。何か用ですか?	Oh, Senpai. Do you need something?	Minori	1	あ、先輩。何か用ですか?	1/GAME30.SZ@0x40d1
+4509	なんだ。先輩ですか。	Oh. It's you, Senpai.	Minori	1	なんだ。先輩ですか。	1/GAME30.SZ@0x1a514
 4510	私に用ですか?	Do you need me for something?	Minori	1	私に用ですか?	1/GAME30.SZ@0x164bc
-4511	あ、先輩。今日はなんですか。	Oh, senpai. What is it today?	Minori	1	あ、先輩。今日は、何ですか?	1/GAME30.SZ@0x13553
-4512	あ、先輩。こんばんは。	Oh, senpai. Good evening.	Minori	1	あ、先輩。こんばんは。	1/GAME30.SZ@0x10f5c
+4511	あ、先輩。今日はなんですか。	Oh, Senpai. What is it today?	Minori	1	あ、先輩。今日は、何ですか?	1/GAME30.SZ@0x13553
+4512	あ、先輩。こんばんは。	Oh, Senpai. Good evening.	Minori	1	あ、先輩。こんばんは。	1/GAME30.SZ@0x10f5c
 4513	今日は、何か用ですか?	Do you need something today?	Minori	1	今日は、何か用ですか?	1/GAME30.SZ@0x24ace
 4514	あ、もうこんな時間。	Oh, look at the time.	Minori,Shiori	5	あ、もうこんな時間。	1/GAME30.SZ@0x22337
-4515	さよなら、先輩。	Bye, senpai.	Minori	1	さようなら、先輩。	1/GAME30.SZ@0x1fd6c
+4515	さよなら、先輩。	Bye, Senpai.	Minori	1	さようなら、先輩。	1/GAME30.SZ@0x1fd6c
 4516	先輩?そろそろ切らなくちゃ。	Senpai? I need to hang up soon.	Minori	2	先輩?そろそろ切らなくちゃ。	1/GAME30.SZ@0x1d89c
 4517	失礼します。	Goodbye.	Minori	1	失礼します。	1/GAME30.SZ@0x8375
-4518	ハイ。さようなら、先輩。	Okay. Bye, senpai.	Minori	1	ハイ。さようなら、先輩。	1/GAME30.SZ@0x1a540
+4518	ハイ。さようなら、先輩。	Okay. Bye, Senpai.	Minori	1	ハイ。さようなら、先輩。	1/GAME30.SZ@0x1a540
 4519	別にいいです。	It's fine.	Minori	1	別にいいです。	1/GAME30.SZ@0x13566
-4520	おやすみなさい。先輩。	Good night, senpai.	Minori	2	お休みなさい。先輩。	1/GAME30.SZ@0x10f6d
-4521	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	You must have a lot of free time, senpai. I was busy today, you know. Washing uniforms, cleaning the clubroom, making sports drinks...	Minori	2	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	1/GAME30.SZ@0x1d8af
+4520	おやすみなさい。先輩。	Good night, Senpai.	Minori	2	お休みなさい。先輩。	1/GAME30.SZ@0x10f6d
+4521	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	You must have a lot of free time, Senpai. I was busy today, you know. Washing uniforms, cleaning the clubroom, making sports drinks...	Minori	2	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	1/GAME30.SZ@0x1d8af
 4522	いいですよ。私もちょうどヒマしてたところです。	That's fine. I was bored anyway.	Minori	2	いいですよ。私もちょうどヒマしてたところです。	1/GAME30.SZ@0x83af
-4523	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	Oh yeah, senpai, listen to this. At practice today...	Minori	2	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	1/GAME30.SZ@0x4015
+4523	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	Oh yeah, Senpai, listen to this. At practice today...	Minori	2	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	1/GAME30.SZ@0x4015
 4524	ふうん。ま、いいです。 / そうそう、今日帰りに寄ったケーキ屋さんでね…。	Hmm. Well, okay. Oh yeah, at the cake shop I stopped by on the way home today...	Minori	2	ふうん。ま、いいです。そうそう、今日帰りに寄ったケーキ屋さんでね…。	1/GAME30.SZ@0x1a45b
 4525	ふうん。先輩って、そうやって誰かれ構わず女の子に電話してるんですか?	Hmm. Senpai, do you just call any girl at all like this?	Minori	1	ふうん。先輩って、そうやって誰かれ構わず女の子に電話してるんですか?	1/GAME30.SZ@0x24adb
 4526	ま、いいですけどね。 / そうそう、優美が調理室でね…。	Well, whatever. Oh yeah, Yumi in the home ec room...	Minori	1	ま、いいですけどね。そうそう、優美が調理室でね…。	1/GAME30.SZ@0x223c6
 4527	別にいいですけど。 / 先輩、ヒマがあるんだったら優美の心配してあげてくださいね?	That's fine. Senpai, if you've got free time, worry about Yumi instead, okay?	Minori	1	別にいいですけど。先輩、ヒマがあるんだったら優美の心配してあげてくださいね?	1/GAME30.SZ@0x1fd84
-4528	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	That's fine. I was kind of wanting to talk with you a little anyway, senpai.	Minori	2	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたところですから。	1/GAME30.SZ@0x1ccf3
+4528	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	That's fine. I was kind of wanting to talk with you a little anyway, Senpai.	Minori	2	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたところですから。	1/GAME30.SZ@0x1ccf3
 4529	先輩。怒りますよ?	Senpai. I'm going to get mad, you know?	Minori	2	先輩。怒りますよ?	1/GAME30.SZ@0x70e0
 4530	別にいいですけどね。どうしたんですか?	That's fine. What's up?	Minori	2	別にいいですけどね。どうしたんですか?	1/GAME30.SZ@0x2e39
 4531	ふうん。それじゃ、私の話を聞いてくださいよ。ともみちゃんったらね…。	Hmm. Then listen to my story. So Tomomi-chan...	Minori	1	ふうん。それじゃ、私の話を聞いて下さいよ。ともみちゃんったらね…。	1/GAME30.SZ@0x1640a
-4532	先輩とこんなふうに話すようになるとは思いませんでしたね。	I never thought I'd end up talking with you like this, senpai.	Minori	1	ふふ。先輩とこんな風に話すようになるとは思いませんでしたね。	1/GAME30.SZ@0x134f1
+4532	先輩とこんなふうに話すようになるとは思いませんでしたね。	I never thought I'd end up talking with you like this, Senpai.	Minori	1	ふふ。先輩とこんな風に話すようになるとは思いませんでしたね。	1/GAME30.SZ@0x134f1
 4533	私って、年上と相性がいいのかな…。 / そうそう、今日虹野先輩がね…。	Maybe I just get along well with older people... Oh yeah, today Nijino-senpai...	Minori	1	私って、年上と相性がいいのかな…。そうそう、今日虹野先輩がね…。	1/GAME30.SZ@0x10f14
 4534	ただ今留守にしております。	I'm not home right now.	Minori	1	ただいま留守にしております。	1/GAME30.SZ@0x222e8
 4535	あ、そうそう。今日の話。ぜーっったい内緒ですからね?	Oh, right. What we talked about today is a total secret, okay?	Minori	1	あ、そうそう。今日の話、ぜーっったいナイショですからね?	1/GAME30.SZ@0x19114
-4536	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	Come to think of it, you never told me who you like, senpai.	Minori	1	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	1/GAME30.SZ@0x15286
+4536	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	Come to think of it, you never told me who you like, Senpai.	Minori	1	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	1/GAME30.SZ@0x15286
 4537	先輩、私だけずるい!さあ、さっさと白状しなさい!!	Senpai, it's not fair if it's only me! Come on, confess already!!	Minori	1	先輩、私だけずるい!さあ、さっさと白状しなさい!!	1/GAME30.SZ@0x15265
 4538	うーん。マネージャーが増えたのはいいんだけど…。	Hmm. It's nice to have another manager, but...	Minori	1	うーん。マネージャーが増えたのはいいんだけど…。	1/GAME30.SZ@0x1d831
 4539	先輩?ずいぶんと簡単に言いますね。 / マネージャーの仕事は、部員のスケジュール管理に始まって…。	Senpai? You make it sound so easy. A manager's job starts with managing the players' schedules...	Minori	1	先輩?ずいぶんと簡単に言いますね。マネージャーの仕事は、部員のスケジュール管理に始まって…。	1/GAME30.SZ@0x82f3
 4540	そんなことないです。	Not at all.	Minori	1	そんなことないです。	1/GAME30.SZ@0x3f30
 4541	別にお礼を言われるほどでもないです。いつもユニフォームをつくろってますから。	It's nothing to thank me for. I'm always patching up uniforms.	Minori	1	別にお礼を言われるほどでもないです。いつもユニフォームを繕ってますから。	1/GAME30.SZ@0x1a4ad
-4542	先輩知ってます?サッカーのユニフォームって…。	Did you know, senpai? Soccer uniforms...	Minori	1	先輩知ってます?サッカーのユニフォームって…。	1/GAME30.SZ@0x1646f
+4542	先輩知ってます?サッカーのユニフォームって…。	Did you know, Senpai? Soccer uniforms...	Minori	1	先輩知ってます?サッカーのユニフォームって…。	1/GAME30.SZ@0x1646f
 4543	ありがとうございます。先輩達に手伝ってもらっちゃいましたけどね。	Thank you. Though you all helped me out.	Minori	1	ありがとうございます。先輩達に手伝ってもらっちゃいましたけどね。	1/GAME30.SZ@0x8359
-4544	優しいんですね、先輩。	You're nice, senpai.	Minori	1	ふふ。優しいんですね、先輩。	1/GAME30.SZ@0x3f62
+4544	優しいんですね、先輩。	You're nice, Senpai.	Minori	1	ふふ。優しいんですね、先輩。	1/GAME30.SZ@0x3f62
 4545	そうそう大変だったんですよ、あの後。ともみちゃんががんばる発言をしてね…。	Oh yeah, it was crazy afterward. Tomomi-chan announced she's going to try her best...	Minori	1	そうそう大変だったんですよ、あの後。ともみちゃんががんばる発言をしてね…。	1/GAME30.SZ@0x1a3f3
-4546	あ、あの、先輩?	U-um, senpai?	Minori	1	あ、あの、先輩?	1/GAME30.SZ@0x24aa8
+4546	あ、あの、先輩?	U-um, Senpai?	Minori	1	あ、あの、先輩?	1/GAME30.SZ@0x24aa8
 4547	んと、今日はありがとうございました。それだけ。	Um, thank you for today. That's all.	Minori	1	んと、今日はありがとうございました。それだけ。	1/GAME30.SZ@0x22306
 4548	え?虹野先輩に?	Huh? Nijino-senpai?	Minori	1	え?虹野先輩に?	1/GAME30.SZ@0x1fd4f
 4549	そうなんですか…。 / でも虹野先輩、気を遣ってるのかもしれない。	Really... But maybe Nijino-senpai is just being considerate.	Minori	1	そうなんですか…。でも虹野先輩、気をつかってるのかもしれない。	1/GAME30.SZ@0x1d858
 4550	少しは食事を作ってる人に感謝する気になりましたか?	Has it made you a little more grateful to the people who cook for you?	Minori	1	少しは食事を作ってる人に感謝する気になりましたか?	1/GAME30.SZ@0x16388
 4551	じゃあ、食事のあいさつにも思いがこもりますね。	Then you'll mean it when you say thanks for the meal.	Minori	1	じゃあ、食事のあいさつにも思いがこもりますね。	1/GAME30.SZ@0x134b7
-4552	知ってます?先輩。{b00d}ごちそうさま』っていうのは、 / 食事を作るためにあちこち走り回ってくれてありがとう、って意味なんですよ。	Did you know, senpai? "Gochisousama" means "thank you for running all over to make this meal."	Minori	1	知ってます?先輩。『ごちそうさま』っていうのは食事を作るためにあちこち走り回ってくれてありがとう、っていう意味なんですよ。	1/GAME30.SZ@0x10e98
+4552	知ってます?先輩。{b00d}ごちそうさま』っていうのは、 / 食事を作るためにあちこち走り回ってくれてありがとう、って意味なんですよ。	Did you know, Senpai? "Gochisousama" means "thank you for running all over to make this meal."	Minori	1	知ってます?先輩。『ごちそうさま』っていうのは食事を作るためにあちこち走り回ってくれてありがとう、っていう意味なんですよ。	1/GAME30.SZ@0x10e98
 4553	私も週刊誌のミニ知識コーナーで仕入れたんですけどね。 / そうそう、さっき週刊誌読んでたらね…。	I picked it up from a trivia corner in a weekly magazine. Oh yeah, I was reading a weekly magazine just now and...	Minori	1	私も週刊誌のミニ知識コーナーで仕入れたんですけどね。そうそう、さっき週刊誌読んでたらね…。	1/GAME30.SZ@0x24a11
 4554	だって、問題は傷じゃないんだもの。 / 優美のやる気が出たんなら、それでいいじゃないですか。	Well, the cut was never the problem. If Yumi's motivated now, that's all that matters, right?	Minori	1	だって、問題は傷じゃないんだもの。優美のやる気が出たのなら、それでいいじゃないですか。	1/GAME30.SZ@0x8278
 4555	そうですね。入門だから、初心者の立場で書いてあるし。	True. It's an introduction, so it's written for beginners.	Minori	1	そうですね。入門だから、初心者の立場で書いてあるし。	1/GAME30.SZ@0x3ecd
 4556	そうですか?私はあまり意識してないんですけど。	Really? I don't really think about it.	Minori	1	そうですか?私はあまり意識してないんですけど…。	1/GAME30.SZ@0x1a415
-4557	あ、先輩、それってお世辞ですか?	Hey, senpai, are you just flattering me?	Minori	1	あ、先輩、それってお世辞ですか?	1/GAME30.SZ@0x163c4
+4557	あ、先輩、それってお世辞ですか?	Hey, Senpai, are you just flattering me?	Minori	1	あ、先輩、それってお世辞ですか?	1/GAME30.SZ@0x163c4
 4558	そうそう、火をかけっぱなしだったんですよ。	Right, the burner was left on.	Minori	1	そうそう、火をかけっぱなしだったんですよ。	1/GAME30.SZ@0x134cc
 4559	もちろん、私じゃないですよ。優美が駆け出して行っちゃったから。 / しかも、優美、帰っちゃうもんだから後始末も大変だったんですよ。	Not by me, of course. Yumi ran off. And then she went home, so cleaning up was a nightmare.	Minori	1	もちろん、私じゃないですよ。優美が駆け出して行っちゃったから。しかも優美、帰っちゃうもんだから後始末も大変だったんですよ。	1/GAME30.SZ@0x10ecd
 4560	そうですね。私も楽しかったです。	Yes. I had fun too.	Minori	1	そうですね。私も楽しかったです。	1/GAME30.SZ@0x24a3d
@@ -4687,7 +4687,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4686	早乙女優美。 / 誕生日は{3592}{5431}{3690}{3a81}{2e94}{f895}{3691}{0781}{27d0}{0291}紅{e191}{7981}{2f4f}型。 / 電話番号は…お前が今かけている番号だから今さら言うまでもないな。 / スリーサイズは上から{3831}-{3630}-{3834}。 / クラブはバスケ部に所属していて、趣味はアニメとゲームとプロレス観戦。 / 俺に言わせりゃ、まだまだお子チャマ。 / …と、まあ、そんなとこだな。	Yumi Saotome. Birthday May 16, a Taurus, blood type O. Phone number is... the number you're calling right now, so no need to tell you. Three sizes, from the top, 81-60-84. She's on the basketball team, and her hobbies are anime, games and watching pro wrestling. If you ask me, she's still just a kid... and that's about it.	Yoshio	1	早乙女優美。誕生日は5月16日の牡牛座で、血液型はO型。電話番号は…お前が今かけている番号だから今更言うまでもないな。スリーサイズは上から81-60-84。クラブはバスケ部に所属していて、趣味はアニメとゲームとプロレス観戦。俺に言わせりゃ、まだまだお子チャマ…と、まあ、そんなとこだな。	1/GAME31.SZ@0x13572
 4687	ちょっと待て!お前、清川さん狙ってるのか?いいか、最初マラソンに誘ったのは…。	Hold on, are you going after Kiyokawa-san? Listen, I'm the one who first invited you to the marathon...	Yoshio	1	ちょっと待て、お前、清川さん狙ってるのか?いいか最初マラソンに誘ったのは…。	1/GAME31.SZ@0x10f87
 4688	そうか?ならいいけどさ。 / ちょっと待ってくれ。	Yeah? Then fine. Hang on a sec.	Yoshio	1	そうか?ならいいけどさ。ちょっと待ってくれ。	1/GAME31.SZ@0x24aff
-4689	清川、清川…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、清川望。{3392}{0247}組。 / 誕生日は{3132}月{3390}{3a81}{2e94}{4090}{6d91}{0781}{27d0}{0291}紅{e191}{7981}{2f41}型。 / 電話番号はΔ××ー◯×Δ×だな。 / スリーサイズは上から{3833}-{3539}-{3834}。 / クラブは水泳部で超高校級のスイマー。なんでも日本記録まで持ってるらしい。 / 趣味は意外にも花の栽培で、毎朝{3530}キロのロードワークをこなすらしい。 / …と、まあ、そんなとこだな。	Kiyokawa, Kiyokawa... here we go. Clean out your ears and listen up. Okay... Nozomi Kiyokawa. Class 3-G. Birthday December 3, a Sagittarius, blood type A. Phone number is... ***-****. Three sizes, from the top, 83-59-84. She's on the swim team, a swimmer way beyond high school level. Apparently she even holds a national record. Surprisingly, her hobby is growing flowers, and she does 50 km of roadwork every morning... and that's about it.	Yoshio	1	清川、清川…と。…あった、あった。耳かっぽじってよく聞けよ。えっと…。清川望。3年G組。誕生日は12月3日の射手座で、血液型はA型。電話番号は…（間を取ってください）だな。スリーサイズは上から83-59-84。クラブは水泳部で超高校級のスイマー。何でも日本記録まで持ってるらしい。趣味は意外にも花の栽培で、毎朝50kmのロードワークをこなすらしい。…と、まあ、そんなとこだな。	1/GAME31.SZ@0x223e3
+4689	清川、清川…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、清川望。{3392}{0247}組。 / 誕生日は{3132}月{3390}{3a81}{2e94}{4090}{6d91}{0781}{27d0}{0291}紅{e191}{7981}{2f41}型。 / 電話番号はΔ××ー◯×Δ×だな。 / スリーサイズは上から{3833}-{3539}-{3834}。 / クラブは水泳部で超高校級のスイマー。なんでも日本記録まで持ってるらしい。 / 趣味は意外にも花の栽培で、毎朝{3530}キロのロードワークをこなすらしい。 / …と、まあ、そんなとこだな。	Kiyokawa, Kiyokawa... here we go. Clean out your ears and listen up. Okay... Nozomi Kiyokawa. Class 3-G. Birthday December 3, a Sagittarius, blood type A. Phone number is... ***-****. Three sizes, from the top, 83-59-84. She's on the swim team, a swimmer way beyond high school level. Apparently she even holds a national record. Surprisingly, her hobby is growing flowers, and she runs 50 km every morning... and that's about it.	Yoshio	1	清川、清川…と。…あった、あった。耳かっぽじってよく聞けよ。えっと…。清川望。3年G組。誕生日は12月3日の射手座で、血液型はA型。電話番号は…（間を取ってください）だな。スリーサイズは上から83-59-84。クラブは水泳部で超高校級のスイマー。何でも日本記録まで持ってるらしい。趣味は意外にも花の栽培で、毎朝50kmのロードワークをこなすらしい。…と、まあ、そんなとこだな。	1/GAME31.SZ@0x223e3
 4690	ともみ? / …なにともみだ?	Tomomi? ...Tomomi who?	Yoshio	1	ともみ?…なに{40}{81}ともみだ?	1/GAME31.SZ@0x1fdaa
 4691	一応お前に教えておくけどな、 / 現在全女子生徒の中にいる{b00d}ともみ』は{3138}人、その中でも{3192}{0281}{2f39}人だ。	Just so you know, there are currently 18 "Tomomi"s among all the girls, and 9 of them are first-years.	Yoshio	1	一応お前に教えておくけどな、現在全女子生徒の中にいる『ともみ』は18人、その中でも1年生は9人だ。	1/GAME31.SZ@0x1d8ed
 4692	そうなのか?でも、そんな情報俺のところにはないぞ。 / ひょっとして、その子最近入部したんじゃないのか?	Is that so? But I don't have anything like that on file. Maybe she just joined?	Yoshio	1	そうなのか?でも、そんな情報俺のところにはないぞ。ひょっとして、その子最近入部したんじゃないのか?	1/GAME31.SZ@0x83f0

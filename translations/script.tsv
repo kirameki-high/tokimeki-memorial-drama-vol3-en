@@ -149,11 +149,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 148	キャンセル	Cancel		fixed	10	4	1/GAME00.SZ#167		
 149	オプション	Options		fixed	10	2	1/GAME00.SZ#169		
 150	カーソル速度	Cursor speed		fixed	12	2	1/GAME00.SZ#170		
-151	遅い	Slow		fixed	4	4	1/GAME00.SZ#171		
-152	少し遅い	Slower		fixed	8	2	1/GAME00.SZ#172		
-153	普通	Norm		fixed	4	4	1/GAME00.SZ#173		
-154	少し速い	Faster		fixed	8	2	1/GAME00.SZ#174		
-155	速い	Fast		fixed	4	4	1/GAME00.SZ#175		
+151	遅い	Slowest		fixed		4	1/GAME00.SZ#171		
+152	少し遅い	Slow		fixed		2	1/GAME00.SZ#172		
+153	普通	Normal		fixed		4	1/GAME00.SZ#173		
+154	少し速い	Fast		fixed		2	1/GAME00.SZ#174		
+155	速い	Fastest		fixed		4	1/GAME00.SZ#175		
 156	サウンド	Sound		fixed	8	2	1/GAME00.SZ#176		
 157	ステレオ	Stereo		fixed	8	2	1/GAME00.SZ#177		
 158	モノラル	Mono		fixed	8	2	1/GAME00.SZ#178		
@@ -2052,7 +2052,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2051	元気だな、お前は…。	You've got energy, don't you...	Yoshio	dialogue		2	1/GAME03.SZ#155	元気だな、お前は…。	
 2052	俺と滑って楽しいのか?ま、いいけどな…	You're skiing with me?||Well, fine...	Yoshio	dialogue		2	1/GAME03.SZ#156	俺と滑るのか? / ま、いいけどな…。 + 俺と滑るのか? / ま、いいけどな…。 + 俺と滑るのか? / ま、いいけどな…。	
 2053	コースはどれにするんだ?	Which course are we doing?	Yoshio	dialogue		2	1/GAME03.SZ#157	コースはどれにするんだ?	
-2054	うん!先輩も張り切ってますね!	Yeah! You're really fired up, senpai!	Yumi	dialogue		2	1/GAME03.SZ#158	うん!先輩も張り切ってますね!	
+2054	うん!先輩も張り切ってますね!	Yeah! You're really fired up, Senpai!	Yumi	dialogue		2	1/GAME03.SZ#158	うん!先輩も張り切ってますね!	
 2055	うん、ジャンジャン滑りましょう!	Yeah, let's ski tons!	Yumi	dialogue		2	1/GAME03.SZ#159	うん、ジャンジャン滑りましょう!	
 2056	コースはどれにしますか?	Which course should we take?	Yumi	dialogue		2	1/GAME03.SZ#160	コースはどうしますか?	
 2057	ふふふ。張り切ってるのね。	You're really into it.	Shiori	dialogue		2	1/GAME03.SZ#161	ふふふ。張り切ってるのね。	
@@ -2163,7 +2163,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2162	どこ行ってたんですか?	Where'd you go?	Yumi	dialogue		2	1/GAME03.SZ#272	どこ行ってたんですか?	
 2163	ちょっとロッジにね。	Just to the lodge.	You	dialogue		2	1/GAME03.SZ#273		
 2164	好雄のヤツ…コケまくってたみたいだけど…大丈夫かな。	Yoshio... looked like he was wiping out a lot... Is he okay?	You	dialogue		2	1/GAME03.SZ#274		
-2165	遅いですよ先輩。	You're late, senpai.	Yumi	dialogue		2	1/GAME03.SZ#275	遅いですよ、先輩。	
+2165	遅いですよ先輩。	You're late, Senpai.	Yumi	dialogue		2	1/GAME03.SZ#275	遅いですよ、先輩。	
 2166	ごめんごめん。	Sorry, sorry.	You	dialogue		4	1/GAME03.SZ#276		
 2167	好雄君は?	Where's Yoshio-kun?	Shiori	dialogue		2	1/GAME03.SZ#277	好雄君は? / お、お待たせ〜。 / なんとか…たどり着いた。	
 2168	全員そろったな。	Everyone's here.	You	dialogue		2	1/GAME03.SZ#278		
@@ -2351,7 +2351,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2350	わぁ。そしたら、毎日スキーと雪合戦、やり放題ですね	Wow. Then Yumi could ski and have snowball fights every day as much as she wants.	Yumi	dialogue		6	1/GAME03.SZ#465	わぁ。そしたら、毎日スキーと雪合戦、やり放題ですね。	
 2351	そ、そうだね…。	Y-yeah...	You	dialogue		14	1/GAME03.SZ#466		
 2352	優美ちゃんは毎日でもスキーをやりたいんだね?	You want to ski every day, Yumi-chan?	You	dialogue		6	1/GAME03.SZ#467		
-2353	先輩だってそうでしょ?	So do you, right, senpai?	Yumi	dialogue		6	1/GAME03.SZ#468	先輩だってそうでしょ?	
+2353	先輩だってそうでしょ?	So do you, right, Senpai?	Yumi	dialogue		6	1/GAME03.SZ#468	先輩だってそうでしょ?	
 2354	テルテル坊主を作るくらいなんだから	You even made a teru-teru bozu for good weather.	Yumi	dialogue		6	1/GAME03.SZ#469	テルテル坊主を作るくらいなんだから。	
 2355	はは…そうだね…（好雄のウソに付き合うのも大変だ…）	Ha ha... yeah... (Playing along with Yoshio's lies is tough...)	You	dialogue		6	1/GAME03.SZ#470		
 2356	優美、毎日だってスキーやりたいのになぁ。	Yumi wishes she could ski every day.	Yumi	dialogue		6	1/GAME03.SZ#471	優美、毎日だってスキーやりたいのになぁ。	
@@ -2450,9 +2450,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2449	メッセージ足りないです!!『優美料理について』			fixed	46	6	1/GAME03.SZ#1056		
 2450	料理の本について	Cookbook		fixed	16	10	1/GAME03.SZ#1057		
 2451	優美ちゃん、料理の本なんだけど…。	Yumi-chan, about the cookbook...	You	dialogue		10	1/GAME03.SZ#1058		
-2452	先輩、ありがとうございます。優美、すっごく嬉しいです。	Thank you, senpai. Yumi's super happy.	Yumi	dialogue		10	1/GAME03.SZ#1059	先輩、ありがとうございます。優美、すっごくうれしいです。	
+2452	先輩、ありがとうございます。優美、すっごく嬉しいです。	Thank you, Senpai. Yumi's super happy.	Yumi	dialogue		10	1/GAME03.SZ#1059	先輩、ありがとうございます。優美、すっごくうれしいです。	
 2453	いや、それがね…。	No, actually...	You	dialogue		10	1/GAME03.SZ#1060		
-2454	優美、頑張りますね。お兄ちゃんにも先輩にも、美味しい料理食べさせてあげるんだから。	Yumi's gonna work hard.||Yumi's gonna make tasty food for big bro and for you, senpai.	Yumi	dialogue		10	1/GAME03.SZ#1061	優美、がんばりますね。 / お兄ちゃんにも先輩にも、おいしい料理食べさせてあげるんだから。	
+2454	優美、頑張りますね。お兄ちゃんにも先輩にも、美味しい料理食べさせてあげるんだから。	Yumi's gonna work hard.||Yumi's gonna make tasty food for big bro and for you, Senpai.	Yumi	dialogue		10	1/GAME03.SZ#1061	優美、がんばりますね。 / お兄ちゃんにも先輩にも、おいしい料理食べさせてあげるんだから。	
 2455	う、うん。がんばってね…（ちょっと、ホントのことは言えないな…）	Y-yeah. Good luck... (I can't really tell her the truth...)	You	dialogue		10	1/GAME03.SZ#1062		
 2456	料理の本、どう?	How's the cookbook?	You	dialogue		10	1/GAME03.SZ#1063		
 2457	すっごくわかりやすいです。	It's super easy to understand.	Yumi	dialogue		10	1/GAME03.SZ#1064	すっごくわかりやすいです。 + すっごくわかりやすいです。	
@@ -2480,12 +2480,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2479	がんばってね!応援してるよ。	Good luck! I'm rooting for you.	You	dialogue		10	1/GAME03.SZ#1086		
 2480	優美、頑張るよ。	Yumi'll do her best.	Yumi	dialogue		10	1/GAME03.SZ#1087	優美、がんばるよ。	
 2481	優美ちゃん、バスケ部の練習は楽しい?	Yumi-chan, is basketball practice fun?	You	dialogue		10	1/GAME03.SZ#1088		
-2482	うん。とっても楽しいよ。先輩はバスケ好き?	Yep. It's super fun. Do you like basketball, senpai?	Yumi	dialogue		10	1/GAME03.SZ#1089	うん。とっても楽しいよ。先輩はバスケ好き?	
+2482	うん。とっても楽しいよ。先輩はバスケ好き?	Yep. It's super fun. Do you like basketball, Senpai?	Yumi	dialogue		10	1/GAME03.SZ#1089	うん。とっても楽しいよ。先輩はバスケ好き?	
 2483	うん、楽しいと思うよ	Yeah, it's fun		fixed	20	10	1/GAME03.SZ#1090		
 2484	うん。楽しいと思うよ。	Yeah. I think it's fun.	You	dialogue		10	1/GAME03.SZ#1091		
 2485	本当ですか?	Really?	Megumi,Nozomi,Yumi	dialogue		14	1/GAME03.SZ#1092	本当ですか?	
 2486	あのゴール下の競り合いとか、すばやいパス回しとか、見所はいっぱいあるね。	The battles under the basket, the quick passing... There's lots to watch.	You	dialogue		10	1/GAME03.SZ#1093		
-2487	さすが先輩、わかってますね!今度、優美の試合見に来てくださいね。	You really get it, senpai!||Come watch one of Yumi's games sometime.	Yumi	dialogue		10	1/GAME03.SZ#1094	さすが先輩、わかってますね! / 今度、優美の試合見に来てくださいね。	
+2487	さすが先輩、わかってますね!今度、優美の試合見に来てくださいね。	You really get it, Senpai!||Come watch one of Yumi's games sometime.	Yumi	dialogue		10	1/GAME03.SZ#1094	さすが先輩、わかってますね! / 今度、優美の試合見に来てくださいね。	
 2488	全然面白くない	Not fun at all		fixed	14	10	1/GAME03.SZ#1095		
 2489	全然面白くないよ。ただバスケットの網にボールを入れるだけじゃない。	It's not fun at all. You just put a ball through a basket net.	You	dialogue		10	1/GAME03.SZ#1096		
 2490	ぶー…。優美は大好きなのに、そんな風に言わなくても…。	Boo... Yumi loves it, you don't have to say it like that...	Yumi	dialogue		10	1/GAME03.SZ#1097	ぶー…。優美は大好きなのに、そんなふうに言わなくても…。	
@@ -2494,7 +2494,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2493	どこが面白いのか教えてよ。	Tell me what's fun about it.	You	dialogue		10	1/GAME03.SZ#1100		
 2494	バスケの見所はね、ゴール下の競り合いでしょ、すばやいパス回しでしょ、それから3点シュートも勝ち負けを左右するんですよ。	The highlights of basketball are the battles under the basket, the quick passing,||and three-pointers can decide the whole game too.	Yumi	dialogue		10	1/GAME03.SZ#1101	バスケの見所はね、ゴール下の競り合いでしょ、すばやいパス回しでしょ、 / それから{3393}{8382}{17c2}{45d0}{0682}{2881}{4292}{4d81}{2192}{ed81}{1181}{5292}{0990}{6c81}{1981}{4b81}{5381}{2781}{1981}{48d0}{0300}	
 2495	へえ。いろいろあるんだね。	Huh. There's all kinds of stuff.	You	dialogue		6	1/GAME03.SZ#1102		
-2496	今度ゆっくり先輩にも教えてあげますね。	Yumi'll teach you all about it sometime, senpai.	Yumi	dialogue		10	1/GAME03.SZ#1103	今度ゆっくり先輩にも教えてあげますね。	
+2496	今度ゆっくり先輩にも教えてあげますね。	Yumi'll teach you all about it sometime, Senpai.	Yumi	dialogue		10	1/GAME03.SZ#1103	今度ゆっくり先輩にも教えてあげますね。	
 2497	うん。ぜひ頼むよ。	Sure. Please do.	You	dialogue		10	1/GAME03.SZ#1104		
 2498	優美ちゃんはバスケ部か。	So you're on the basketball team, Yumi-chan.	You	dialogue		10	1/GAME03.SZ#1105		
 2499	うん。とっても面白いですよ。	Yep. It's super fun.	Yumi	dialogue		10	1/GAME03.SZ#1106	うん。とっても面白いですよ。	
@@ -2579,7 +2579,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2578	そ、そうだよね…。	R-right...	You	dialogue		12	1/GAME03.SZ#1185		
 2579	ヒミツです。	It's a secret.	Yumi	dialogue		10	1/GAME03.SZ#1186	ヒミツです。 + ヒミツです。	
 2580	優美ちゃんの体重…。	Yumi-chan's weight...	You	dialogue		10	1/GAME03.SZ#1187		
-2581	先輩って、結構しつこいんだ…。	You're pretty persistent, senpai...	Yumi	dialogue		10	1/GAME03.SZ#1188	先輩って、結構しつこいんだ…。 + 先輩って、結構しつこいんだ…。	
+2581	先輩って、結構しつこいんだ…。	You're pretty persistent, Senpai...	Yumi	dialogue		10	1/GAME03.SZ#1188	先輩って、結構しつこいんだ…。 + 先輩って、結構しつこいんだ…。	
 2582	（しまった。悪い印象を与えちゃったみたいだぞ。スタイルについては触れない方がいいな…）	(Oops. Looks like I made a bad impression. Better not bring up her figure...)	You	dialogue		10	1/GAME03.SZ#1189		
 2583	優美ちゃんのスリーサイズは?	What are your three sizes, Yumi-chan?	You	dialogue		10	1/GAME03.SZ#1190		
 2584	えっ、何でそんなこと聞くんですか…。	Huh, why are you asking that...?	Yumi	dialogue		10	1/GAME03.SZ#1191	えっ、なんでそんなこと聞くんですか…。	
@@ -2610,7 +2610,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2609	10月17日だっけ。	October 17th, right?	You	dialogue		10	1/GAME03.SZ#1216		
 2610	ああ、約束するよ（ホッ…）	Sure, I promise. (Phew...)	You	dialogue		10	1/GAME03.SZ#1217		
 2611	5月16日だっけ。	May 16th, right?	You	dialogue		10	1/GAME03.SZ#1218		
-2612	ピンポーン!大正解。先輩、優美の誕生日憶えてくれたんですね。うれしいなあ。	Ding ding ding! Correct!||You remembered Yumi's birthday, senpai. Yumi's so happy.	Yumi	dialogue		10	1/GAME03.SZ#1219	ピンポーン!大正解。 / 先輩、優美の誕生日覚えてくれたんですね。うれしいなあ。	
+2612	ピンポーン!大正解。先輩、優美の誕生日憶えてくれたんですね。うれしいなあ。	Ding ding ding! Correct!||You remembered Yumi's birthday, Senpai. Yumi's so happy.	Yumi	dialogue		10	1/GAME03.SZ#1219	ピンポーン!大正解。 / 先輩、優美の誕生日覚えてくれたんですね。うれしいなあ。	
 2613	はは、忘れるはずないよ（よかった、覚えてて…）	Ha ha, how could I forget? (Phew, good thing I remembered...)	You	dialogue		6	1/GAME03.SZ#1220		
 2614	優美ちゃんの誕生日は5月16日か…。	Yumi-chan's birthday is May 16th...	You	dialogue		10	1/GAME03.SZ#1221		
 2615	そうです。忘れないでくださいね。	That's right. Don't forget it, okay?	Yumi	dialogue		10	1/GAME03.SZ#1222	そうです。忘れないでくださいね。	
@@ -2633,9 +2633,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2632	う、うん。認めるよ。	O-okay. I admit it.	You	dialogue		10	1/GAME03.SZ#1239		
 2633	俺も燃えるよ	I'm fired up		fixed	12	10	1/GAME03.SZ#1240		
 2634	うん。プロレスって、燃えるよね。俺も思わず声が出ちゃうもの。	Yeah. Pro wrestling gets me fired up too. I can't help yelling.	You	dialogue		10	1/GAME03.SZ#1241		
-2635	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	You too, senpai? Then let's have a move research session sometime.	Yumi	dialogue		10	1/GAME03.SZ#1242	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	
+2635	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	You too, Senpai? Then let's have a move research session sometime.	Yumi	dialogue		10	1/GAME03.SZ#1242	先輩もそうなんですか?それじゃあ先輩、今度技の研究会しましょう。	
 2636	研究会?	A research session?	You	dialogue		10	1/GAME03.SZ#1243		
-2637	そう。優美が新技の研究をして、先輩がそれを受けるの。	Yep. Yumi works on new moves, and you take them, senpai.	Yumi	dialogue		10	1/GAME03.SZ#1244	そう。優美が新技の研究をして、先輩がそれを受けるの。	
+2637	そう。優美が新技の研究をして、先輩がそれを受けるの。	Yep. Yumi works on new moves, and you take them, Senpai.	Yumi	dialogue		10	1/GAME03.SZ#1244	そう。優美が新技の研究をして、先輩がそれを受けるの。	
 2638	はは…それは遠慮しておくよ…。	Ha ha... I'll pass on that...	You	dialogue		10	1/GAME03.SZ#1245		
 2639	危ないからマネしちゃダメだよ	Don't copy it, it's risky		fixed	28	10	1/GAME03.SZ#1246		
 2640	優美ちゃん、かっこいいからってむやみにプロレスラーのマネしちゃダメだよ。	Yumi-chan, just because they look cool, don't go copying pro wrestlers.	You	dialogue		10	1/GAME03.SZ#1247		
@@ -2650,7 +2650,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2649	よく、お兄ちゃん相手に技の研究をしてますよ。	Yumi practices moves on big bro a lot.	Yumi	dialogue		10	1/GAME03.SZ#1256	よく、お兄ちゃん相手に技の研究をしてますよ。	
 2650	（好雄も災難だな…）	(Poor Yoshio...)	You	dialogue		10	1/GAME03.SZ#1257		
 2651	もうすぐ俺も卒業か…。	I'm graduating soon too...	You	dialogue		10	1/GAME03.SZ#1258		
-2652	先輩達が卒業したら、学校、つまんないなあ。優美も、卒業しちゃおうかな…。	School will be boring after you senpai graduate.||Maybe Yumi'll graduate too...	Yumi	dialogue		10	1/GAME03.SZ#1259	先輩達が卒業したら、学校つまんないなあ。 / 優美も卒業しちゃおっかな…。	
+2652	先輩達が卒業したら、学校、つまんないなあ。優美も、卒業しちゃおうかな…。	School will be boring after you guys graduate, Senpai.||Maybe Yumi'll graduate too...	Yumi	dialogue		10	1/GAME03.SZ#1259	先輩達が卒業したら、学校つまんないなあ。 / 優美も卒業しちゃおっかな…。	
 2653	卒業したら、優美ちゃんともなかなか会えなくなるね。	Once I graduate, I won't get to see you much either, Yumi-chan.	You	dialogue		10	1/GAME03.SZ#1260		
 2654	えー、淋しいこと言わないでくださいよ。優美、悲しくなっちゃう。	Aww, don't say such sad things. Yumi's gonna get sad.	Yumi	dialogue		10	1/GAME03.SZ#1261	えー、寂しいこと言わないでくださいよ。優美、悲しくなっちゃう。	
 2655	ゴメンゴメン。	Sorry, sorry.	You	dialogue		10	1/GAME03.SZ#1262		
@@ -3091,15 +3091,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3090	いつもお兄ちゃんの相手してくれてるお礼ですよ	It's a thank-you for always putting up with big bro.	Yumi	dialogue		4	1/GAME04.SZ#417	いつも、お兄ちゃんの相手してくれてるお礼ですよ。	
 3091	ははは…。	Ha ha ha...	You	dialogue		4	1/GAME04.SZ#418		
 3092	（義理ってことだな…）	(So it's obligation chocolate...)	You	dialogue		2	1/GAME04.SZ#419		
-3093	あーあ、でも先輩ももうすぐ卒業なんですよね	Aww, but you're graduating soon too, senpai.	Yumi	dialogue		4	1/GAME04.SZ#420	あーあ、でも先輩ももうすぐ卒業なんですよね。	
+3093	あーあ、でも先輩ももうすぐ卒業なんですよね	Aww, but you're graduating soon too, Senpai.	Yumi	dialogue		4	1/GAME04.SZ#420	あーあ、でも先輩ももうすぐ卒業なんですよね。	
 3094	うん、あと2週間だよ。	Yeah, two more weeks.	You	dialogue		4	1/GAME04.SZ#421		
 3095	何だか淋しくなるな。お兄ちゃんや先輩のいない学校なんてミルクのかかってないイチゴみたいだよ	It's gonna get kinda lonely. School without big bro and you will be like strawberries with no milk on them.	Yumi	dialogue		4	1/GAME04.SZ#422	なんだか、寂しくなるな。 / お兄ちゃんや先輩のいない学校なんて、ミルクのかかってないイチゴみたいだよ。	
 3096	ミルクのかかってないイチゴ…か…（一応寂しいってことなのかな…）	Strawberries with no milk... (I guess that means she'll miss us...)	You	dialogue		4	1/GAME04.SZ#423		
-3097	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って…あ、あとおまけでお兄ちゃんも	Hey, senpai, let's go somewhere fun before you graduate. We'll invite Fujisaki-senpai too... Oh, and big bro as a bonus.	Yumi	dialogue		4	1/GAME04.SZ#424	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って。 / あ、あと、おまけでお兄ちゃんも。	
+3097	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って…あ、あとおまけでお兄ちゃんも	Hey, Senpai. Let's go somewhere fun before you graduate. We'll invite Fujisaki-senpai too... Oh, and big bro as a bonus.	Yumi	dialogue		4	1/GAME04.SZ#424	ねえ、先輩、卒業する前にどこか遊びに行こうね。藤崎先輩も誘って。 / あ、あと、おまけでお兄ちゃんも。	
 3098	うん、いいね。	Sure, sounds good.	You	dialogue		6	1/GAME04.SZ#425		
 3099	優美、スキーに行きたいんだ。今年はまだ一度も行ってないんだもん	Yumi wants to go skiing. She hasn't gone even once this year.	Yumi	dialogue		4	1/GAME04.SZ#426	優美、スキーに行きたいなぁ。 / 今年はまだ一度も行ってないんだもん。	
 3100	スキーか…（詩織のスキーウェア姿、かっこいいだろうなぁ…）	Skiing... (Shiori would look so cool in ski wear...)	You	dialogue		4	1/GAME04.SZ#427		
-3101	ねえ、いいでしょう、先輩?	Hey, it's okay, right, senpai?	Yumi	dialogue		4	1/GAME04.SZ#428	ねえ、いいでしょう、先輩?	
+3101	ねえ、いいでしょう、先輩?	Hey, it's okay, right, Senpai?	Yumi	dialogue		4	1/GAME04.SZ#428	ねえ、いいでしょう、先輩?	
 3102	そうだね。俺は構わないよ。	Sure. I don't mind.	You	dialogue		4	1/GAME04.SZ#429		
 3103	よし、さ来週の日曜あたり行こうか。みんなで。	Okay, let's go around Sunday after next. All of us.	You	dialogue		4	1/GAME04.SZ#430		
 3104	やったー!約束だよ。あ、いけない。部活始まってる時間だ。それじゃあね。バイバーイ	Yaaay! It's a promise. Oh no, club practice already started. See ya! Bye-bye!	Yumi	dialogue		2	1/GAME04.SZ#431	やったー!約束だよ。 / あ、いけない。部活始まってる時間だ。 / それじゃあね。バイバーイ。	
@@ -3330,10 +3330,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3329	うん。ぜひごちそうになるよ。	Sure. I'd love some.	You	dialogue		2	1/GAME04.SZ#682		
 3330	（調理室前だ）	(Outside the home ec room.)	You	dialogue		2	1/GAME04.SZ#683		
 3331	（お?この匂いは…確かにおいしそうだ?）	(Oh? That smell... It really does smell good.)	You	dialogue		2	1/GAME04.SZ#684		
-3332	あっ、先輩。	Oh, senpai!	Minori	dialogue		2	1/GAME04.SZ#685	あ、先輩。	
+3332	あっ、先輩。	Oh, Senpai!	Minori	dialogue		2	1/GAME04.SZ#685	あ、先輩。	
 3333	やあ、みのりちゃんも来てたんだ。	Hey, you're here too, Minori-chan.	You	dialogue		2	1/GAME04.SZ#686		
 3334	はい。優美にムリヤリつれてこられて。もう、腕とれるかと思っちゃった。	Yep. Yumi dragged me here. I thought my arm was gonna come off!	Minori	dialogue		2	1/GAME04.SZ#687	ハイ。優美にムリヤリ連れてこられて。もう、腕が取れるかと思っちゃった。	
-3335	さあさ、先輩も食べて食べて。みのりもビックリするよ。	Come on, senpai, eat, eat! Even Minori was surprised.	Yumi	dialogue		2	1/GAME04.SZ#688	さあさ、先輩も食べて食べて。みのりもビックリするよ。	
+3335	さあさ、先輩も食べて食べて。みのりもビックリするよ。	Come on, Senpai, eat, eat! Even Minori was surprised.	Yumi	dialogue		2	1/GAME04.SZ#688	さあさ、先輩も食べて食べて。みのりもビックリするよ。	
 3336	（もぐもぐ…）	(*Munch munch*...)	You	dialogue		2	1/GAME04.SZ#689		
 3337	あ、このハンバーグ、おーいしーい。腕上げたじゃない、優美。	Oh, this hamburger steak is sooo good. You've gotten better, Yumi!	Minori	dialogue		2	1/GAME04.SZ#690	…。 / あ、このハンバーグ、おーいしーい。腕上げたじゃない、優美。	
 3338	うん。確かにおいしいよ、優美ちゃん。	Yeah. It really is good, Yumi-chan.	You	dialogue		2	1/GAME04.SZ#691		
@@ -3350,7 +3350,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3349	ええっ?でも、まだ作ったことないんじゃ…。	What? But you've never made it before...	You	dialogue		2	1/GAME04.SZ#702		
 3350	どうしても作りたいんです。	Yumi really wants to make it.	Yumi	dialogue		2	1/GAME04.SZ#703	どうしても作りたいんです。	
 3351	でも、作り方はわかるの?	But do you know how?	You	dialogue		2	1/GAME04.SZ#704		
-3352	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	If you teach her, senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	dialogue		2	1/GAME04.SZ#705	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	
+3352	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	If you teach her, Senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	dialogue		2	1/GAME04.SZ#705	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	
 3353	いいけど…大丈夫かな。	Okay, but... will it be all right?	You	dialogue		2	1/GAME04.SZ#706		
 3354	そこの二人、なにヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	What are you two whispering about? Hurry up and let me taste it.	Yoshio	dialogue		2	1/GAME04.SZ#707	そこの二人、何ヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	
 3355	よーし、見てなよ。先輩、お願いします!	Alright, just watch! Senpai, please!	Yumi	dialogue		2	1/GAME04.SZ#708	よーし、見てなよ。先輩、お願いします!	
@@ -3434,7 +3434,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3433	（…行っちゃった。俺も文集作業の時間だな…）	(...She's gone. It's time for my anthology work too...)	You	dialogue		2	1/GAME04.SZ#787		
 3434	（さて…今日も一日終わったぞ…）	(Well... another day's over...)	You	dialogue		2	1/GAME04.SZ#788		
 3435	（みのりちゃん大丈夫かな。部員全員のお弁当作るとかって言ってたけど…）	(I hope Minori-chan's okay. She said she was making lunches for the whole team...)	You	dialogue		2	1/GAME04.SZ#789		
-3436	あの…先輩?	Um... senpai?	Minori	dialogue		2	1/GAME04.SZ#790	あの…先輩?	
+3436	あの…先輩?	Um... Senpai?	Minori	dialogue		2	1/GAME04.SZ#790	あの…先輩?	
 3437	みのりちゃん!どうしたの?	Minori-chan! What's up?	You	dialogue		2	1/GAME04.SZ#791		
 3438	先輩、昨日はどうもすみませんでした…。先輩に当たっても仕方ないのに。	Senpai, I'm really sorry about yesterday... There was no point taking it out on you.	Minori	dialogue		2	1/GAME04.SZ#792	先輩、どうもすいませんでした…。先輩に当たっても仕方ないのに。	
 3439	そんな…いいよ全然。それ言いに…わざわざ?	Oh... it's totally fine. You came all the way to tell me that?	You	dialogue		2	1/GAME04.SZ#793		
@@ -3445,12 +3445,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3444	さ、だったら、早くいこう!	Okay, then let's hurry!	You	dialogue		2	1/GAME04.SZ#798		
 3445	はい!	Okay!	Girl A,Mie,Minori,Mio,Tomomi,You	dialogue		8	1/GAME04.SZ#799	ハイ! + ハイ!	
 3446	おお…。これだけ並ぶと…すごいな。	Whoa... All lined up like this... that's amazing.	You	dialogue		2	1/GAME04.SZ#800		
-3447	さ、先輩!それじゃあ、料理はもうできてますから、盛りつけの方お願いしていいですか!?	Okay, senpai! The food's all made, so could you help me pack it into the boxes!?	Minori	dialogue		2	1/GAME04.SZ#801	さ、先輩! / それじゃあ、料理はもうできてますから、盛り付けの方お願いしていいですか!?	
+3447	さ、先輩!それじゃあ、料理はもうできてますから、盛りつけの方お願いしていいですか!?	Okay, Senpai! The food's all made, so could you help me pack it into the boxes!?	Minori	dialogue		2	1/GAME04.SZ#801	さ、先輩! / それじゃあ、料理はもうできてますから、盛り付けの方お願いしていいですか!?	
 3448	よし!それじゃやろうか!	Alright! Let's do it!	You	dialogue		2	1/GAME04.SZ#802		
 3449	よし!どうにかギリギリで間に合ったぞ!	Alright! We just barely made it!	You	dialogue		2	1/GAME04.SZ#803		
 3450	やった!!先輩、ありがとうございました!	We did it!! Senpai, thank you so much!	Minori	dialogue		2	1/GAME04.SZ#804	やった!!先輩、ありがとうございました!	
 3451	よかったね、みのりちゃん。	Good job, Minori-chan.	You	dialogue		2	1/GAME04.SZ#805		
-3452	先輩のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	It's all thanks to you, senpai. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	dialogue		2	1/GAME04.SZ#806	先輩のおかげです。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	
+3452	先輩のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	It's all thanks to you, Senpai. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	dialogue		2	1/GAME04.SZ#806	先輩のおかげです。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	
 3453	そんなことないさ。	That's not true.	You	dialogue		2	1/GAME04.SZ#807		
 3454	みのりちゃんがどう思ってるかは知らないけど、	I don't know what you think, Minori-chan,	You	dialogue		2	1/GAME04.SZ#808		
 3455	みのりちゃん、もう十分立派なマネージャーだと思うよ。	but I think you're already a great manager.	You	dialogue		2	1/GAME04.SZ#809		
@@ -3466,7 +3466,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3465	そうよ。みのりちゃん。	That's right, Minori-chan.	Saki	dialogue		2	1/GAME04.SZ#819	そうよ。みのりちゃん。	
 3466	虹野先輩…。	Nijino-senpai...	Minori	dialogue		2	1/GAME04.SZ#820	虹野先輩…。 + 	
 3467	みのりちゃん、このお弁当…ありがとう、みのりちゃん。安心して卒業できるよ……もう私の手伝いなんか要らないね。	Minori-chan, these lunches... Thank you, Minori-chan. I can graduate without worrying... You don't need my help anymore.	Saki	dialogue		2	1/GAME04.SZ#821	みのりちゃん、このお弁当…ありがとう。 / 安心して卒業できるよ…もう私の手伝いなんかいらないね。	
-3468	虹野…先輩…。	Nijino... senpai...	Minori	dialogue		2	1/GAME04.SZ#822	虹野…先輩…。	
+3468	虹野…先輩…。	Nijino... Senpai...	Minori	dialogue		2	1/GAME04.SZ#822	虹野…先輩…。	
 3469	虹野先輩…虹野せんぱーい…!!	Nijino-senpai... Nijino-senpaaai...!!	Minori	dialogue		2	1/GAME04.SZ#823	虹野先輩… / 虹野せんぱーい…!!	
 3470	私、いつも迷惑ばっかりかけて…だから…虹野先輩みたいになりたくて、少しでも虹野先輩に追いつこうとして、それで…それで…。	I always caused you so much trouble... so... I wanted to be like you, I tried to catch up to you even a little, and... and...	Minori	dialogue		2	1/GAME04.SZ#824	私、いつも迷惑ばっかりかけて… / だから…虹野先輩みたいになりたくて、 / 少しでも虹野先輩に追いつこうとして、それで…それで…。	
 3471	そ、そんな追いつくだなんて。みのりちゃんはもうサッカー部のマネージャーとして立派にやっていけるじゃない。	C-catch up? Come on. You can already do a great job as the soccer team's manager.||And besides, it's thanks to you that I could keep trying too.	Saki	dialogue		2	1/GAME04.SZ#825	そんな、追いつくだなんて。 / みのりちゃんはもうサッカー部のマネージャーとして、立派にやっていけるじゃない。 / それに、みのりちゃんがいたお陰で私だってがんばれたんだし。	
@@ -3506,7 +3506,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3505	…うん!わかった。じゃ、これ一緒に運んで?	...Okay! Got it. Then help me carry these?	Minori	dialogue		2	1/GAME04.SZ#859	…うん!わかった。じゃ、これ一緒に運んで?	
 3506	うわっ!秋穂先輩、ホントに作っちゃったんですね。	Whoa! Akiho-senpai, you really made them all!	Tomomi	dialogue		2	1/GAME04.SZ#860	うわっ!秋穂せんぱい、ホントに作っちゃったんですね。	
 3507	今度は、手伝ってもらうわよ?	This time, you're helping, okay?	Minori	dialogue		2	1/GAME04.SZ#861	今度は、手伝ってもらうわよ?	
-3508	それじゃ行きましょうか。あ、先輩…虹野先輩も。ありがとうございました。後は私たちだけでやります。	Let's go, then. Oh, senpai... and Nijino-senpai too. Thank you so much. We'll handle the rest ourselves.	Minori	dialogue		2	1/GAME04.SZ#862	それじゃ行きましょうか。 / あ、先輩… / 虹野先輩も… / ありがとうございました。あとは私達だけでやります。	
+3508	それじゃ行きましょうか。あ、先輩…虹野先輩も。ありがとうございました。後は私たちだけでやります。	Let's go, then. Oh, Senpai... and Nijino-senpai too. Thank you so much. We'll handle the rest ourselves.	Minori	dialogue		2	1/GAME04.SZ#862	それじゃ行きましょうか。 / あ、先輩… / 虹野先輩も… / ありがとうございました。あとは私達だけでやります。	
 3509	ああ。それじゃ虹野さん、行こうか。	Sure. Shall we go, then, Nijino-san?	You	dialogue		2	1/GAME04.SZ#863		
 3510	ふふ…頑張ってね。	Good luck.	Saki	dialogue		2	1/GAME04.SZ#864	がんばってね。	
 3511	ありがとうございました!	Thank you so much!	Minori	dialogue		2	1/GAME04.SZ#865	ありがとうございました!	
@@ -5948,7 +5948,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5947	よかった…。うん。それじゃ、帰ろう?	Great...||Okay. Let's head home, then.	Nozomi	dialogue		2	1/GAME08.SZ#123	よかった…。 / うん。それじゃ、帰ろう?	
 5948	（あっ、優美ちゃんがいるぞ）	(Oh, there's Yumi-chan.)	You	dialogue		2	1/GAME08.SZ#125		
 5949	おーい、優美ちゃん。	Hey, Yumi-chan.	You	dialogue		2	1/GAME08.SZ#126		
-5950	あ、先輩。今、お帰りですか?	Oh, senpai. Are you heading home now?	Minori,Yumi	dialogue		2	1/GAME08.SZ#127	あ、先輩。今、お帰りですか? + あ、先輩。今、お帰りですか。	
+5950	あ、先輩。今、お帰りですか?	Oh, Senpai. Are you heading home now?	Minori,Yumi	dialogue		2	1/GAME08.SZ#127	あ、先輩。今、お帰りですか? + あ、先輩。今、お帰りですか。	
 5951	うん。一緒に帰りましょう。	Yeah. Let's walk home together.	Yumi	dialogue		2	1/GAME08.SZ#128	うん。一緒に帰りましょう。	
 5952	はい、さようなら。	Goodbye.	Yumi	dialogue		2	1/GAME08.SZ#129	さようなら。	
 5953	優美ちゃん、指切っちゃったみたいだけど、大丈夫?	Yumi-chan, it looks like you cut your finger. Are you okay?	You	dialogue		2	1/GAME08.SZ#130		
@@ -5959,9 +5959,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5958	優美ちゃん、料理が上手になったね。	You've gotten good at cooking, Yumi-chan.	You	dialogue		2	1/GAME08.SZ#136		
 5959	本当ですか?優美、うれしいなぁ。	Really? Yumi's so happy!	Yumi	dialogue		2	1/GAME08.SZ#137	本当ですか?優美、うれしいなぁ。	
 5960	俺達も、協力したかいがあるよ。	Then helping you was worth it.	You	dialogue		2	1/GAME08.SZ#138		
-5961	先輩とみのりのお陰です。ありがとうございました。	It's thanks to you and Minori, senpai. Thank you so much.	Yumi	dialogue		2	1/GAME08.SZ#139	先輩とみのりのお陰です。ありがとうございました。	
+5961	先輩とみのりのお陰です。ありがとうございました。	It's thanks to you and Minori, Senpai. Thank you so much.	Yumi	dialogue		2	1/GAME08.SZ#139	先輩とみのりのお陰です。ありがとうございました。	
 5962	もうすぐ俺も好雄も卒業か…。	Yoshio and I graduate soon...	You	dialogue		2	1/GAME08.SZ#140		
-5963	あーあ、こうして先輩と帰ることも無くなっちゃうんですね。	Aww, Yumi won't get to walk home with you like this anymore, senpai.	Yumi	dialogue		2	1/GAME08.SZ#141	あーあ、こうして先輩と帰ることもなくなっちゃうんですね。	
+5963	あーあ、こうして先輩と帰ることも無くなっちゃうんですね。	Aww, Yumi won't get to walk home with you like this anymore, Senpai.	Yumi	dialogue		2	1/GAME08.SZ#141	あーあ、こうして先輩と帰ることもなくなっちゃうんですね。	
 5964	うん、そうだね。	Yeah, that's right.	You	dialogue		2	1/GAME08.SZ#142		
 5965	バスケ部の先輩もいなくなっちゃうし、何だか学校がガランとしちゃうな…。	The basketball seniors are leaving too... The school's gonna feel kind of empty...	Yumi	dialogue		2	1/GAME08.SZ#143	バスケ部の先輩もいなくなっちゃうし、なんだか学校がガランとしちゃうな…。	
 5966	でも、変わりに1年生の後輩がドーンと入ってくるよ。	But a big bunch of new first-years will come in to replace us.	You	dialogue		2	1/GAME08.SZ#144		
@@ -5970,16 +5970,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5969	お兄ちゃんがいるからですか?	Because big bro's around?	Yumi	dialogue		2	1/GAME08.SZ#147	お兄ちゃんがいるからですか?	
 5970	ううん。何でもないです。	No. It's nothing.	Yumi	dialogue		2	1/GAME08.SZ#148	ううん。なんでもないです。	
 5971	優美、子供っぽくて、すぐ怒ったり、すぐ泣いたりして、この2年間、先輩にいつも迷惑ばかりかけてきました。	Yumi's childish and gets mad and cries so easily...||Yumi's caused you nothing but trouble these two years.	Yumi	dialogue		2	1/GAME08.SZ#152	優美、子供っぽくって、すぐ怒ったり、すぐ泣いたりして、 / この{3292}{0290}?{0290}延閥{2b81}{0481}{2481}{4292}{7b92}{7c81}{3081}{0b81}{4a81}{0b81}{1181}{2681}{0d81}{3e81}{1781}{1fd0}{0300}	
-5972	でも、そんな優美に先輩はいっつも優しくしてくれて…本当に、その…ありがとうございました。	But you were always so nice to Yumi anyway, senpai...||Really, um...||Thank you so much.	Yumi	dialogue		2	1/GAME08.SZ#154	でも、そんな優美に先輩はいっつも優しくしてくれて… / 本当に、その… / ありがとうございました。	
+5972	でも、そんな優美に先輩はいっつも優しくしてくれて…本当に、その…ありがとうございました。	But you were always so nice to Yumi anyway, Senpai...||Really, um...||Thank you so much.	Yumi	dialogue		2	1/GAME08.SZ#154	でも、そんな優美に先輩はいっつも優しくしてくれて… / 本当に、その… / ありがとうございました。	
 5973	よ、よしてよ。優美ちゃん…。	C-come on, Yumi-chan...	You	dialogue		2	1/GAME08.SZ#155		
-5974	あの…先輩。	Um... senpai.	Yumi	dialogue		2	1/GAME08.SZ#156	あの…先輩。	
+5974	あの…先輩。	Um... Senpai.	Yumi	dialogue		2	1/GAME08.SZ#156	あの…先輩。	
 5975	これからも、お兄ちゃん共々、よろしくお願いします。	Please keep looking after Yumi, and big bro too.	Yumi	dialogue		2	1/GAME08.SZ#158	これからも、お兄ちゃん共々、よろしくお願いします。	
 5976	はは…。うん、こちらこそ。	Ha ha... Sure, same here.	You	dialogue		2	1/GAME08.SZ#159		
 5977	ふう、良かった。ちゃんと言えた。	Phew, good. Yumi said it right.	Yumi	dialogue		2	1/GAME08.SZ#160	ふう、よかった。ちゃんと言えた。	
 5978	（今の言葉…練習してきてくれたのかな…?）	(Did she practice saying that...?)	You	dialogue		2	1/GAME08.SZ#161		
 5979	あ、もうこんな時間だ。優美、もう帰らないと。	Oh, look at the time. Yumi has to get home.	Yumi	dialogue		2	1/GAME08.SZ#162	あ、もうこんな時間だ。優美、もう帰らないと。	
 5980	私たち、これからも仲良しですよね。	We'll always be good friends, right?	Yumi	dialogue		2	1/GAME08.SZ#163	私達、これからも仲良しですよね。	
-5981	うん!それじゃあね。先輩。	Okay! See you, senpai.	Yumi	dialogue		2	1/GAME08.SZ#165	うん!それじゃあね。先輩。	
+5981	うん!それじゃあね。先輩。	Okay! See you, Senpai.	Yumi	dialogue		2	1/GAME08.SZ#165	うん!それじゃあね。先輩。	
 5982	これからもずっと仲良しだよ。優美ちゃん。	We'll always be good friends, Yumi-chan.	You	dialogue		2	1/GAME08.SZ#166		
 5983	さて、俺も帰ろうかな。	Okay, guess I'll head home too.	You	dialogue		2	1/GAME08.SZ#167		
 5984	（あっ、みのりちゃんがいるぞ）	(Oh, there's Minori-chan.)	You	dialogue		2	1/GAME08.SZ#168		
@@ -5993,10 +5993,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5992	先輩?例の話ですけど…。	Senpai? About, you know, that thing...	Minori	dialogue		2	1/GAME08.SZ#176	先輩?例の話ですけど…。	
 5993	例の?…ああ、好きな人のこと?	That thing? ...Oh, the person you like?	You	dialogue		2	1/GAME08.SZ#177		
 5994	絶対みんなには内緒にしてくださいね?	You absolutely have to keep it a secret from everyone, okay?	Minori	dialogue		2	1/GAME08.SZ#178	絶対みんなには内緒にしてくださいね?	
-5995	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	You're a funny one, senpai.||I've never told anyone about this before.	Minori	dialogue		2	1/GAME08.SZ#180	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	
+5995	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	You're a funny one, Senpai.||I've never told anyone about this before.	Minori	dialogue		2	1/GAME08.SZ#180	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	
 5996	先輩、『彩』っていうバンドの事知ってます?	Senpai, do you know the band called "Aya"?	Minori	dialogue		2	1/GAME08.SZ#181	先輩、{b00d}彩』っていうバンドのこと知ってます?	
 5997	ああ、話くらいは。	Yeah, I've heard of them.	You	dialogue		2	1/GAME08.SZ#182		
-5998	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, senpai.	Minori	dialogue		2	1/GAME08.SZ#183	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	
+5998	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, Senpai.	Minori	dialogue		2	1/GAME08.SZ#183	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	
 5999	そりゃどうも…ありがとう。	Well... thanks, I guess.	You	dialogue		2	1/GAME08.SZ#184		
 6000	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in her case she's so lovey-dovey herself, it'd just feel silly to tell her.	Minori	dialogue		2	1/GAME08.SZ#185	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	
 6001	うーむ。バンドマンってヤツは…。	Hmm. Musicians, I swear...	You	dialogue		2	1/GAME08.SZ#186		
@@ -6005,7 +6005,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6004	弁当詰め、無事に終わってよかったな…。一時はヒヤヒヤしたよ。	I'm glad the bento packing went okay... I was scared for a minute there.	You	dialogue		2	1/GAME08.SZ#189		
 6005	先輩。あのときの先輩、すごく格好良かったですよ?	Senpai.||You looked really cool the other day.	Minori	dialogue		2	1/GAME08.SZ#190	先輩。 / この前の先輩、格好よかったですよ。	
 6006	ええ?弁当詰めで…?	Huh? Packing bento...?	You	dialogue		2	1/GAME08.SZ#191		
-6007	ふふ。それもそうですね…。先輩、ちょびっとだけ格好良かったですよ。	Oh, right... I take it back. You looked a teeny bit cool, senpai.	Minori	dialogue		2	1/GAME08.SZ#192	あ、そっか…。やっぱり訂正。先輩、ちょびっとだけ格好よかったですよ。	
+6007	ふふ。それもそうですね…。先輩、ちょびっとだけ格好良かったですよ。	Oh, right... I take it back. You looked a teeny bit cool, Senpai.	Minori	dialogue		2	1/GAME08.SZ#192	あ、そっか…。やっぱり訂正。先輩、ちょびっとだけ格好よかったですよ。	
 6008	はは、そんなところか…。	Ha ha, that's about right...	You	dialogue		2	1/GAME08.SZ#193		
 6009	しかし、虹野さんとも、ともみちゃんともうまくいってよかったよかった。	Anyway, I'm glad things worked out with Nijino-san and Tomomi-chan.	You	dialogue		2	1/GAME08.SZ#194		
 6010	そうですね…。でもマネージャー業の方はあまり状況は変わらないみたいです。	Yeah...||But the manager work hasn't really changed much.	Minori	dialogue		2	1/GAME08.SZ#195	そうですね…。 / でもマネージャー業の方はあんまり状況は変わらないみたいです。	
@@ -6015,7 +6015,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6014	…そうかも、しれませんね。	...Maybe I am.	Minori	dialogue		2	1/GAME08.SZ#200	…そうかもしれませんね。	
 6015	ともみちゃんも、あれからはすごくやる気を出してくれるから。	Tomomi-chan's been really motivated since then, too.	Minori	dialogue		2	1/GAME08.SZ#201	ともみちゃんも、あれからはすごくやる気を出してくれるから。	
 6016	そうなんだ。がんばってね。	I see. Keep it up.	You	dialogue		2	1/GAME08.SZ#202		
-6017	はい。ありがとうございます、先輩。	I will. Thank you, senpai.	Minori	dialogue		2	1/GAME08.SZ#203	ハイ。ありがとうございます、先輩。	
+6017	はい。ありがとうございます、先輩。	I will. Thank you, Senpai.	Minori	dialogue		2	1/GAME08.SZ#203	ハイ。ありがとうございます、先輩。	
 6018	もうすぐ卒業だな…。	Graduation's almost here...	You	dialogue		2	1/GAME08.SZ#204		
 6019	みのりちゃんも、3年生になるんだね。	You'll be a third-year too, Minori-chan.	You	dialogue		2	1/GAME08.SZ#205		
 6020	はい…。なんだか実感わかないです。もう、ホントに誰も頼れないんですよね。	Yeah... It doesn't feel real yet.||I really won't have anyone to lean on anymore.	Minori	dialogue		2	1/GAME08.SZ#206	はい…。なんだか実感湧かないです。 / もう、ホントに誰も頼れないんですよね。	
@@ -6024,15 +6024,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6023	そんなことないって。	That's not true.	You	dialogue		2	1/GAME08.SZ#209		
 6024	ううん。きっとそう。ホント感謝してます。	No. I'm sure of it. I'm really grateful.	Minori	dialogue		2	1/GAME08.SZ#210	ううん。きっとそう。ホント感謝してます。	
 6025	みのりちゃんに元気もらったのは俺も同じだから、お互い様だよ。	You cheered me up too, Minori-chan, so we're even.	You	dialogue		2	1/GAME08.SZ#211		
-6026	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" senpai...||And you too, of course...	Minori	dialogue		2	1/GAME08.SZ#212	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	
+6026	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" Senpai...||And you too, of course...	Minori	dialogue		2	1/GAME08.SZ#212	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	
 6027	それから転校した先輩。	And the senpai who transferred.	You	dialogue		2	1/GAME08.SZ#213		
 6028	ふふ…そうですね。他にもクラスメートやクラブの仲間や先生や…一杯一杯いろんな人に出会えて、本当に嬉しかった。私、このきらめき高校で過ごしたこと、一生忘れないと思う。	That's right.||And my classmates, my club friends, the teachers...||I met so, so many people, and I'm really happy.||I'll never forget my time here at Kirameki High.	Minori	dialogue		2	1/GAME08.SZ#214	そうですね。 / 他にもクラスメートやクラブの仲間や先生や… / いっぱいいっぱい、いろんな人に出会えて本当にうれしかった。 / 私、このきらめき高校ですごしたこと、一生忘れないと思う。	
 6029	そう…。充実した2年間だったんだ。ちょっとうらやましいよ。	I see... So it's been two full years for you. I'm a little jealous.	You	dialogue		2	1/GAME08.SZ#215		
-6030	先輩は違うんですか?	Wasn't it the same for you, senpai?	Minori	dialogue		2	1/GAME08.SZ#216	先輩は違うんですか?	
+6030	先輩は違うんですか?	Wasn't it the same for you, Senpai?	Minori	dialogue		2	1/GAME08.SZ#216	先輩は違うんですか?	
 6031	俺は…そうだね…。違うかもしれない。いろんなことはあったはずなんだけど…うまく思い出せない。	Me... Well... Maybe not. Lots of things must have happened... but I can't really remember them.	You	dialogue		2	1/GAME08.SZ#217		
 6032	俺って本当に3年間何やってたんだろ、って…ちょっと思うね。	I kind of wonder what I've been doing all three years.	You	dialogue		2	1/GAME08.SZ#218		
 6033	みのりちゃんがうらやましいよ。俺もそんな3年間が送りたかったって思うくらいに…。	I envy you, Minori-chan. So much I wish I'd had three years like that...	You	dialogue		2	1/GAME08.SZ#220		
-6034	…。そんなことありえませんよ。先輩だってきっと素敵な3年間だったはずです	That's not true.||I'm sure your three years were wonderful too, senpai.	Minori	dialogue		2	1/GAME08.SZ#221	そんなことありませんよ。 / 先輩だってきっと素敵な{3392}{0290}?{20c1}{2381}{1f81}{2f81}{1a81}{2781}{19c0}{2100}	
+6034	…。そんなことありえませんよ。先輩だってきっと素敵な3年間だったはずです	That's not true.||I'm sure your three years were wonderful too, Senpai.	Minori	dialogue		2	1/GAME08.SZ#221	そんなことありませんよ。 / 先輩だってきっと素敵な{3392}{0290}?{20c1}{2381}{1f81}{2f81}{1a81}{2781}{19c0}{2100}	
 6035	みのりちゃん…?	Minori-chan...?	You	dialogue		2	1/GAME08.SZ#222		
 6036	先輩…卒業を前にして、今寂しくないんですか?	Senpai... Aren't you sad, now that graduation's coming?	Minori	dialogue		2	1/GAME08.SZ#223	先輩…卒業を前にして、今寂しくないんですか?	
 6037	そりゃ寂しいさ。	Of course I'm sad.	You	dialogue		2	1/GAME08.SZ#224		
@@ -6047,7 +6047,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6046	先輩?いつでもサッカー部の方遊びに来てくださいね?待っていますから。	Senpai? Come visit the soccer club anytime, okay? We'll be waiting.	Minori	dialogue		2	1/GAME08.SZ#233	先輩?いつでもサッカー部の方遊びに来てくださいね?待ってますから。	
 6047	あ、そうだ。それから、卒業式が終わったら、ちゃんと結果報告しましょうね?	Oh, right. And after the graduation ceremony, let's both report how it went, okay?	Minori	dialogue		2	1/GAME08.SZ#235	あ、そうだ。それから、卒業式が終わったら、ちゃんと結果報告しましょうね?	
 6048	はは…ああ。わかったよ。	Ha ha... Yeah. You got it.	You	dialogue		2	1/GAME08.SZ#236		
-6049	それじゃ、先輩。バイバイ!	Well, bye, senpai!	Minori	dialogue		2	1/GAME08.SZ#237	それじゃ、先輩。バイバイ!	
+6049	それじゃ、先輩。バイバイ!	Well, bye, Senpai!	Minori	dialogue		2	1/GAME08.SZ#237	それじゃ、先輩。バイバイ!	
 6050	ばいばい。	Bye-bye.	You	dialogue		2	1/GAME08.SZ#238		
 6051	私、英語のノート置いてきちゃった。	I left my English notebook behind.	Miharu	dialogue		4	1/GAME08.SZ#241		
 6052	そうなんだ。待ってるから取ってきなよ。	Oh. I'll wait, so go get it.	You	dialogue		4	1/GAME08.SZ#242		
@@ -6847,20 +6847,20 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6846	あ、みのりを呼ぶんですね。みのりー。	Oh, you're calling Minori? Minoriii!	Yumi	dialogue		2	1/GAME0A.SZ#64	あ、みのりを呼ぶんですね。みのりー。	
 6847	先輩。呼びましたか?	Senpai, did you call me?	Minori	dialogue		2	1/GAME0A.SZ#65	先輩、呼びましたか?	
 6848	優美ですか?優美ー。呼んでるよー。	Yumi?||Yumiii! He's calling you!	Minori	dialogue		2	1/GAME0A.SZ#66	優美ですか? / 優美ー。呼んでるよー。	
-6849	はーい。何ですか?先輩。	Coming! What is it, senpai?	Yumi	dialogue		2	1/GAME0A.SZ#67	はーい。なんですか?先輩。	
+6849	はーい。何ですか?先輩。	Coming! What is it, Senpai?	Yumi	dialogue		2	1/GAME0A.SZ#67	はーい。なんですか?先輩。	
 6850	つきました。	We're here.	Yumi	dialogue		4	1/GAME0A.SZ#68	着きました。	
 6851	調理室ですよ。	This is the home ec room.	Yumi	dialogue		2	1/GAME0A.SZ#69	調理室ですよ。	
-6852	こんにちは、先輩。	Hello, senpai.	Minori	dialogue		4	1/GAME0A.SZ#70	こんにちは、先輩。 + こんにちは、先輩。 + こんにちは、先輩。	
+6852	こんにちは、先輩。	Hello, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#70	こんにちは、先輩。 + こんにちは、先輩。 + こんにちは、先輩。	
 6853	（調理室に着いたぞ）	(Here's the home ec room.)	You	dialogue		2	1/GAME0A.SZ#71		
-6854	あ、先輩。来てくれたんですね。	Oh, senpai. You came!	Yumi	dialogue		2	1/GAME0A.SZ#72	あ、先輩。来てくれたんですね。 + あ、先輩。来てくれたんですね。 + あ、先輩。来てくれたんですね。	
-6855	あ、先輩。こんにちは。	Oh, senpai. Hello.	Minori,Yumi	dialogue		4	1/GAME0A.SZ#73	あ、先輩。こんにちは。 + あ、先輩。こんにちは。 + あ、先輩。こんにちは。	
+6854	あ、先輩。来てくれたんですね。	Oh, Senpai. You came!	Yumi	dialogue		2	1/GAME0A.SZ#72	あ、先輩。来てくれたんですね。 + あ、先輩。来てくれたんですね。 + あ、先輩。来てくれたんですね。	
+6855	あ、先輩。こんにちは。	Oh, Senpai. Hello.	Minori,Yumi	dialogue		4	1/GAME0A.SZ#73	あ、先輩。こんにちは。 + あ、先輩。こんにちは。 + あ、先輩。こんにちは。	
 6856	（調理室に戻ったぞ）	(Back at the home ec room.)	You	dialogue		2	1/GAME0A.SZ#74		
-6857	あ、先輩。戻ってきたんですね。	Oh, senpai. You came back.	Yumi	dialogue		4	1/GAME0A.SZ#75	あ、先輩。戻ってきたんですね。	
-6858	あ、先輩。優美に会いたくて戻ってきたんですね?	Oh, senpai. You came back because you wanted to see Yumi, right?	Yumi	dialogue		4	1/GAME0A.SZ#76	あ、先輩。優美に会いたくて戻ってきたんですね?	
+6857	あ、先輩。戻ってきたんですね。	Oh, Senpai. You came back.	Yumi	dialogue		4	1/GAME0A.SZ#75	あ、先輩。戻ってきたんですね。	
+6858	あ、先輩。優美に会いたくて戻ってきたんですね?	Oh, Senpai. You came back because you wanted to see Yumi, right?	Yumi	dialogue		4	1/GAME0A.SZ#76	あ、先輩。優美に会いたくて戻ってきたんですね?	
 6859	（優美ちゃんはいないか…）	(Yumi-chan's not here...)	You	dialogue		2	1/GAME0A.SZ#78		
 6860	あ、優美、そろそろバスケ部の方に行かないと。	Oh, Yumi has to get to basketball practice soon.	Yumi	dialogue		2	1/GAME0A.SZ#79	あ、優美、そろそろバスケ部の方に行かないと。	
 6861	あ、そうなんだ?	Oh, really?	You	dialogue		2	1/GAME0A.SZ#80		
-6862	ゴメンね。先輩。せっかく来てくれたのに。	Sorry, senpai. Even though you came all this way.	Yumi	dialogue		2	1/GAME0A.SZ#81	ゴメンね。先輩。せっかく来てくれたのに。	
+6862	ゴメンね。先輩。せっかく来てくれたのに。	Sorry, Senpai. Even though you came all this way.	Yumi	dialogue		2	1/GAME0A.SZ#81	ゴメンね。先輩。せっかく来てくれたのに。	
 6863	別に構わないよ。がんばってね。	It's fine. Do your best.	You	dialogue		2	1/GAME0A.SZ#82		
 6864	うん。バイバイ。	Okay. Bye-bye.	Yumi	dialogue		4	1/GAME0A.SZ#83	うん。バイバイ。 + うん。バイバイ。 + うん。バイバイ。	
 6865	あ、私もそろそろ部室に行かないと	Oh, I need to get to the club room soon too.	Minori	dialogue		4	1/GAME0A.SZ#84	あ、私もそろそろ部室に行かないと。 + あ、私もそろそろ部室に行かないと。 + あ、私もそろそろ部室に行かないと。	
@@ -6883,7 +6883,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6882	気をつけなきゃね。それじゃ。	I'd better be careful. See you.	You	dialogue		4	1/GAME0A.SZ#106		
 6883	あれ、どこかに行くんですか?	Huh, are you going somewhere?	Yumi	dialogue		4	1/GAME0A.SZ#107	あれ、どこかに行くんですか?	
 6884	うん。そろそろ文集作業に行かないとまずいから。	Yeah. I'm in trouble if I don't get to the anthology work soon.	You	dialogue		6	1/GAME0A.SZ#108		
-6885	そうですか。頑張って下さいね、先輩。	Okay. Good luck, senpai.	Yumi	dialogue		4	1/GAME0A.SZ#109	そうですか。がんばってくださいね、先輩。	
+6885	そうですか。頑張って下さいね、先輩。	Okay. Good luck, Senpai.	Yumi	dialogue		4	1/GAME0A.SZ#109	そうですか。がんばってくださいね、先輩。	
 6886	文集作業、って何ですか?	Anthology work? What's that?	Yumi	dialogue		4	1/GAME0A.SZ#112	文集作業、ってなんですか?	
 6887	いつも放課後に教室でやってるから。	We always do it in the classroom after school.	You	dialogue		6	1/GAME0A.SZ#114		
 6888	へえ。そうなんですか。	Oh, really?	Minori,Yumi	dialogue		6	1/GAME0A.SZ#115	へえ。そうなんですか。	
@@ -6893,10 +6893,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6892	はい。じゃあ、始めましょう。	Okay. Let's get started.	Yumi	dialogue		2	1/GAME0A.SZ#121	ハイ。じゃあ、始めましょう。 + ハイ。じゃあ、始めましょう。	
 6893	みのりちゃん、そろそろ…。	Minori-chan, it's about time...	You	dialogue		2	1/GAME0A.SZ#122		
 6894	料理を始めるんですか?優美ー。	Are we starting the cooking?||Yumiii!	Minori	dialogue		2	1/GAME0A.SZ#123	料理を始めるんですか? / 優美ー。	
-6895	あ、先輩。	Oh, senpai.	Minori,Yumi	dialogue		10	1/GAME0A.SZ#124	あ、先輩。	
+6895	あ、先輩。	Oh, Senpai.	Minori,Yumi	dialogue		10	1/GAME0A.SZ#124	あ、先輩。	
 6896	あれ?みのりちゃんはどうしたの?	Huh? Where's Minori-chan?	You	dialogue		2	1/GAME0A.SZ#125		
 6897	みのり、今日はサッカー部のマネージャーの仕事があるから来られないって。	Minori said she can't come today because she has soccer club manager work.	Yumi	dialogue		2	1/GAME0A.SZ#126		
-6898	何か最近のみのり、忙しいみたいですよ。こっちにいないときはサッカー部の部室のほうにいるみたい。先輩もたまには、様子を見に行ってあげて下さいね。	Minori seems really busy lately. When she's not here, she seems to be at the soccer club room. Go check on her sometimes too, okay, senpai?	Yumi	dialogue		2	1/GAME0A.SZ#128		
+6898	何か最近のみのり、忙しいみたいですよ。こっちにいないときはサッカー部の部室のほうにいるみたい。先輩もたまには、様子を見に行ってあげて下さいね。	Minori seems really busy lately. When she's not here, she seems to be at the soccer club room. Go check on her sometimes too, okay, Senpai?	Yumi	dialogue		2	1/GAME0A.SZ#128		
 6899	（今日も優美ちゃん、がんばってるかな…）	(I wonder if Yumi-chan's working hard today too...)	You	dialogue		2	1/GAME0A.SZ#129		
 6900	なんだなんだなんだ?この鼻の奥をツーンと突き刺すようで、眼から涙が出るように酸っぱく、かつ眠気を誘うような甘い刺激臭は?	What what what?||What's this smell that stabs right up the back of my nose,||sour enough to make my eyes water, yet sweet enough to put me to sleep?	Yoshio	dialogue		2	1/GAME0A.SZ#130	なんだなんだなんだ? / この鼻の奥をツーンと突き刺すようで、 / 眼から涙が出るように酸っぱく、かつ眠気を誘うような甘い刺激臭は?	
 6901	よ、好雄!…どうしてこんなところに?	Y-Yoshio! ...What are you doing here?	You	dialogue		2	1/GAME0A.SZ#131		
@@ -6919,7 +6919,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6918	いや、こっちの話だ。俺はもう行くぜ。じゃあな…。	Nah, never mind.||I'm outta here. See ya...	Yoshio	dialogue		2	1/GAME0A.SZ#148	いや、こっちの話だ。 / 俺はもう行くぜ。じゃあな…。	
 6919	まったく、兄貴に隠しごとすること自体けしからん…。	Hiding stuff from her big brother in the first place. Outrageous...	Yoshio	dialogue		2	1/GAME0A.SZ#149	まったく、兄貴に隠し事すること自体けしからん…。	
 6920	（好雄に見られたの、まずかったかな…）	(Was it bad that Yoshio saw this...?)	You	dialogue		2	1/GAME0A.SZ#150		
-6921	あれ?先輩じゃないですか。	Huh? Isn't that senpai?	Minori	dialogue		2	1/GAME0A.SZ#151	あれ?先輩じゃないですか。	
+6921	あれ?先輩じゃないですか。	Huh? Senpai, is that you?	Minori	dialogue		2	1/GAME0A.SZ#151	あれ?先輩じゃないですか。	
 6922	あ、みのりちゃん…。	Oh, Minori-chan...	You	dialogue		2	1/GAME0A.SZ#152		
 6923	今先輩と話してたの、ひょっとして…優美のお兄さん!?	The person you were just talking to... was that Yumi's brother!?	Minori	dialogue		2	1/GAME0A.SZ#153	今先輩と話してたの、ひょっとして…優美のお兄さん!?	
 6924	そ、そうかな?	W-was it?	You	dialogue		2	1/GAME0A.SZ#154		
@@ -6933,11 +6933,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6932	わ、わかった。	G-got it.	You	dialogue		2	1/GAME0A.SZ#162		
 6933	調理室だ。	The home ec room.	You	dialogue		2	1/GAME0A.SZ#163		
 6934	（優美ちゃん、特訓がんばってるかな…）	(I wonder if Yumi-chan's working hard on her training...)	You	dialogue		2	1/GAME0A.SZ#164		
-6935	あ、先輩…。	Oh, senpai...	Yumi	dialogue		2	1/GAME0A.SZ#165	あ、先輩…。	
+6935	あ、先輩…。	Oh, Senpai...	Yumi	dialogue		2	1/GAME0A.SZ#165	あ、先輩…。	
 6936	やあ。優美ちゃん。がんばってるかい?	Hey, Yumi-chan. Working hard?	You	dialogue		2	1/GAME0A.SZ#166		
 6937	…何でもないです。	...It's nothing.	Yumi	dialogue		2	1/GAME0A.SZ#169	…なんでもないです。	
 6938	（どうしたんだろう、優美ちゃん）	(What's wrong with Yumi-chan?)	You	dialogue		2	1/GAME0A.SZ#170		
-6939	あ、先輩。来てたんですか。	Oh, senpai. You're here.	Minori	dialogue		2	1/GAME0A.SZ#171	あ、先輩。来てたんですか。	
+6939	あ、先輩。来てたんですか。	Oh, Senpai. You're here.	Minori	dialogue		2	1/GAME0A.SZ#171	あ、先輩。来てたんですか。	
 6940	やあ。調子はどうだい?	Hey. How's it going?	You	dialogue		2	1/GAME0A.SZ#172		
 6941	うー。それが…。	Ugh, well...	Minori	dialogue		2	1/GAME0A.SZ#173	あー、それが…。	
 6942	優美なんですけど…。ご機嫌斜めっていうか、ちょっと注意力が散漫みたいなんです。	It's Yumi... She's in a bad mood, or rather, she seems kind of distracted.	Minori	dialogue		2	1/GAME0A.SZ#174	優美なんですけど…。ご機嫌斜めっていうか、ちょっと注意力が散漫みたいなんです。	
@@ -6960,7 +6960,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6959	このままマズイって言われっぱなしで…それでもいいの?	He'll keep saying your cooking's gross... Are you really okay with that?	You	dialogue		2	1/GAME0A.SZ#193		
 6960	あ、優美!!……行っちゃった。	Ah, Yumi!! ...She left.	Minori	dialogue		2	1/GAME0A.SZ#194	あ、優美!!……行っちゃった。	
 6961	ちょっと言いすぎたかな。	Did I say too much?	You	dialogue		2	1/GAME0A.SZ#195		
-6962	そんなこと…。先輩は間違ってなかったと思います。	No way... I don't think you were wrong, senpai.	Minori	dialogue		2	1/GAME0A.SZ#196	そんなこと…。先輩は間違ってなかったと思います。	
+6962	そんなこと…。先輩は間違ってなかったと思います。	No way... I don't think you were wrong, Senpai.	Minori	dialogue		2	1/GAME0A.SZ#196	そんなこと…。先輩は間違ってなかったと思います。	
 6963	優美ちゃん…戻ってくれるかな…。	I wonder if Yumi-chan will come back...	You	dialogue		2	1/GAME0A.SZ#197		
 6964	優美だって、きっとわかってくれますよ。私、ちょっと呼んで…あ!	I'm sure Yumi will understand.||I'll go call her... Oh!	Minori	dialogue		2	1/GAME0A.SZ#198	優美だって、きっとわかってくれますよ。 / 私、ちょっと呼んで…あ!	
 6965	あ、優美?あの、えっと。	Oh, Yumi? Um, well...	Minori	dialogue		2	1/GAME0A.SZ#201	あ、優美?あの、えっと。	
@@ -6976,19 +6976,19 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6975	じゃ、すぐ戻りますから。	Okay, we'll be right back.	Yumi	dialogue		2	1/GAME0A.SZ#211	じゃ、すぐ戻りますから。	
 6976	（優美ちゃん、わかってくれたみたいだな…）	(Looks like Yumi-chan understood...)	You	dialogue		2	1/GAME0A.SZ#212		
 6977	…………。	..........	You	dialogue		2	1/GAME0A.SZ#215		
-6978	あ、先輩。お待たせしました。	Oh, senpai. Sorry to keep you waiting.	Minori	dialogue		2	1/GAME0A.SZ#216	あ、先輩。お待たせしました。	
+6978	あ、先輩。お待たせしました。	Oh, Senpai. Sorry to keep you waiting.	Minori	dialogue		2	1/GAME0A.SZ#216	あ、先輩。お待たせしました。	
 6979	別に構わないよ。それより優美ちゃんは大丈夫?	No problem. More importantly, is Yumi-chan okay?	You	dialogue		2	1/GAME0A.SZ#217		
 6980	はい。大したことなかったから、消毒してバンソーコーを貼っただけで済みました。	Yes. It wasn't serious, so we just disinfected it and put on a bandage.	Minori	dialogue		2	1/GAME0A.SZ#218	ハイ。たいしたことなかったから、消毒してバンソーコーをはっただけで済みました。	
 6981	優美ちゃん、大丈夫?	Yumi-chan, are you okay?	You	dialogue		2	1/GAME0A.SZ#219		
-6982	はい。あの…先輩。この後も、お願いできますか?	Yes. Um... senpai. Will you keep helping after this?	Yumi	dialogue		2	1/GAME0A.SZ#220	ハイ。あの…先輩。この後も、お願いできますか?	
+6982	はい。あの…先輩。この後も、お願いできますか?	Yes. Um... Senpai. Will you keep helping after this?	Yumi	dialogue		2	1/GAME0A.SZ#220	ハイ。あの…先輩。この後も、お願いできますか?	
 6983	もちろん。がんばろうか。	Of course. Let's do our best.	You	dialogue		2	1/GAME0A.SZ#221		
 6984	はい。	Okay.	Manager,Megumi,Minori,Mio,Misaki,Yukari,Yumi,speaker 5252	dialogue		14	1/GAME0A.SZ#222	ハイ。 + ハイ。 + ハイ。	
 6985	やあ、優美ちゃん。	Hey, Yumi-chan.	You	dialogue		6	1/GAME0A.SZ#223		
-6986	あ、先輩!有り難うございます!!優美、頑張っちゃうんだからぁ。	Oh, senpai! Thank you so much!! Yumi's gonna work super hard!	Yumi	dialogue		2	1/GAME0A.SZ#224	あ、先輩!ありがとうございます!!優美、がんばっちゃうんだからぁ。	
+6986	あ、先輩!有り難うございます!!優美、頑張っちゃうんだからぁ。	Oh, Senpai! Thank you so much!! Yumi's gonna work super hard!	Yumi	dialogue		2	1/GAME0A.SZ#224	あ、先輩!ありがとうございます!!優美、がんばっちゃうんだからぁ。	
 6987	あ、みのりちゃん。	Oh, Minori-chan.	You	dialogue		2	1/GAME0A.SZ#226		
-6988	ふふ。先輩も、憎いことしますよね。ちょっとキザなかんじだけど…許しちゃうかな?	You sure know how to be sweet, senpai.||It's a little corny... but I guess I'll forgive you?	Minori	dialogue		2	1/GAME0A.SZ#227	先輩も、憎いことしますよね。 / ちょっとキザな感じだけど…許しちゃうかな?	
+6988	ふふ。先輩も、憎いことしますよね。ちょっとキザなかんじだけど…許しちゃうかな?	You sure know how to be sweet, Senpai.||It's a little corny... but I guess I'll forgive you?	Minori	dialogue		2	1/GAME0A.SZ#227	先輩も、憎いことしますよね。 / ちょっとキザな感じだけど…許しちゃうかな?	
 6989	?なんのこと??	? What are you talking about??	You	dialogue		2	1/GAME0A.SZ#228		
-6990	またー、しらばっくれて。この本置いといてくれたの、先輩なんでしょう?	Oh, come on, playing dumb.||You're the one who left this book for us, right, senpai?	Yumi	dialogue		2	1/GAME0A.SZ#229	またー、しらばっくれて。 / この本置いといてくれたの、先輩なんでしょう?	
+6990	またー、しらばっくれて。この本置いといてくれたの、先輩なんでしょう?	Oh, come on, playing dumb.||You're the one who left this book for us, right, Senpai?	Yumi	dialogue		2	1/GAME0A.SZ#229	またー、しらばっくれて。 / この本置いといてくれたの、先輩なんでしょう?	
 6991	なになに。『これ一冊でOKしますさせますやらせます…	Let's see. "One Book Is All It Takes: Make It, Bake It, Nail It...	You	dialogue		2	1/GAME0A.SZ#230		
 6992	…3日でマスターする一流シェフ和洋中料理読本DELUXE』…なんだこりゃ??	...Master Japanese, Western and Chinese Cooking in 3 Days Like a Top Chef DELUXE"... What the heck is this??	You	dialogue		2	1/GAME0A.SZ#231		
 6993	置き手紙まで『頑張れ』だって。優美、張り切っちゃいますからね。	Even the note says "Hang in there". Yumi's totally fired up now.	Yumi	dialogue		2	1/GAME0A.SZ#232	置き手紙まで{b00d}がんばれ』だって。優美、張り切っちゃいますからね。	
@@ -7040,12 +7040,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7039	あいつなりに気を遣ったんだよ、きっと。	That was his way of being considerate, I'm sure.	You	dialogue		4	1/GAME0A.SZ#327		
 7040	あの料理の本は、好雄が優美ちゃんのこと大事に思ってる証拠だよ。	That cookbook is proof Yoshio cares about you, Yumi-chan.	You	dialogue		4	1/GAME0A.SZ#331		
 7041	優美ちゃん、料理はまだ続けるの?	Yumi-chan, are you going to keep cooking?	You	dialogue		4	1/GAME0A.SZ#364		
-7042	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	Yep. Yumi's gonna practice until she can cook properly all by herself, even without your help, senpai.	Yumi	dialogue		4	1/GAME0A.SZ#365	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	
+7042	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	Yep. Yumi's gonna practice until she can cook properly all by herself, even without your help, Senpai.	Yumi	dialogue		4	1/GAME0A.SZ#365	うん、優美、先輩の手伝いが無くても、一人でちゃんと作れるようになるまで、練習するんだ。	
 7043	お、やる気満々だね。	Oh, you're really motivated.	You	dialogue		4	1/GAME0A.SZ#366		
 7044	お兄ちゃんには上手になるまで味見してもらいます。	Big bro's gonna taste-test until Yumi gets good.	Yumi	dialogue		4	1/GAME0A.SZ#367	お兄ちゃんには、上手になるまで味見してもらいます。	
 7045	はは、それがいいよ（好雄もそのくらいはしないとな…）	Ha ha, good idea. (Yoshio should at least do that much...)	You	dialogue		4	1/GAME0A.SZ#368		
 7046	優美ちゃんの料理、また食べたいな…。	I'd like to eat your cooking again, Yumi-chan...	You	dialogue		4	1/GAME0A.SZ#369		
-7047	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	When Yumi can cook properly by herself, you can try it too, senpai.	Yumi	dialogue		4	1/GAME0A.SZ#370	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。 + 一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	
+7047	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	When Yumi can cook properly by herself, you can try it too, Senpai.	Yumi	dialogue		4	1/GAME0A.SZ#370	一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。 + 一人でちゃんと作れるようになったら、先輩にも食べてもらいますね。	
 7048	今日はチョコレートありがとう。	Thanks for the chocolate today.	You	dialogue		4	1/GAME0A.SZ#372		
 7049	（カラスにチョコ奪われたなんて、とてもじゃないけど言えないよな…）	(No way I can tell her a crow stole it...)	You	dialogue		4	1/GAME0A.SZ#373		
 7050	遠慮なく食べて下さいね。優美の手作りなんだから。	Go ahead and eat it. Yumi made it by hand.	Yumi	dialogue		4	1/GAME0A.SZ#374	遠慮なく食べてくださいね。優美の手作りなんだから。	
@@ -7109,7 +7109,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7108	ホントですか?やったー。じゃあ、早速始めましょう。さあ、フライパンを持ってください。	Really? Yay!||Then let's get started right away. Here, hold the frying pan.	Yumi	dialogue		4	1/GAME0A.SZ#676	ホントですか?やったー。 / じゃあ、早速始めましょう。さあ、フライパンを持ってください。 + ホントですか?やったー。 / じゃあ、早速始めましょう。さあ、フライパンを持ってください。	
 7109	え?お、俺が作るの?	Huh? I-I'm cooking?	You	dialogue		4	1/GAME0A.SZ#677		
 7110	ちょ、ちょっと、優美。	H-hey, Yumi.	Minori	dialogue		4	1/GAME0A.SZ#678	ちょ、ちょっと、優美。	
-7111	だからあ。先輩がお手本を見せてくれれば優美はちゃんと憶えますから。それじゃ、説明しますね。	I'm saying, if you show Yumi how to do it, senpai, Yumi'll learn it properly.||Okay, I'll explain.	Yumi	dialogue		4	1/GAME0A.SZ#679	だからあ。先輩がお手本を見せてくれれば、優美はちゃーんと覚えますから。 / それじゃ、説明しますね。	
+7111	だからあ。先輩がお手本を見せてくれれば優美はちゃんと憶えますから。それじゃ、説明しますね。	I'm saying, if you show Yumi how to do it, Senpai, Yumi'll learn it properly.||Okay, I'll explain.	Yumi	dialogue		4	1/GAME0A.SZ#679	だからあ。先輩がお手本を見せてくれれば、優美はちゃーんと覚えますから。 / それじゃ、説明しますね。	
 7112	（しまった。余計な口すべらせて、なんだか面倒なことに巻き込まれちゃったみたいだぞ…）	(Oops. Me and my big mouth. Looks like I got roped into something troublesome...)	You	dialogue		4	1/GAME0A.SZ#680		
 7113	（秋穂みのりちゃん…。こんなにかわいいコがマネージャーなら、部員もがんばるだろうな…）	(Minori Akiho... With a manager this cute, the team must work extra hard...)	You	dialogue		4	1/GAME0A.SZ#691		
 7114	何か、私についてます?	Is something on me?	Minori	dialogue		4	1/GAME0A.SZ#693	何か、私についてます?	
@@ -7129,7 +7129,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7128	（かわいい髪型だな…）	(Cute hairstyle...)	You	dialogue		4	1/GAME0A.SZ#708		
 7129	先輩?私の頭、気になります?	Senpai? Something about my head?	Minori	dialogue		4	1/GAME0A.SZ#709	先輩?私の頭、気になります?	
 7130	いや…。かわいい髪型だな、と思って。	No... I was just thinking it's a cute hairstyle.	You	dialogue		4	1/GAME0A.SZ#710		
-7131	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	Hmm. You say that so easily, senpai. Doesn't sound like you mean it.	Minori	dialogue		4	1/GAME0A.SZ#711	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	
+7131	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	Hmm. You say that so easily, Senpai. Doesn't sound like you mean it.	Minori	dialogue		4	1/GAME0A.SZ#711	ふうん。先輩、なんか簡単に言いますね。本音じゃなさそう。	
 7132	そ、そんなことないよ。本当にかわいいよ、その髪型。	Th-that's not true. That hairstyle really is cute.	You	dialogue		4	1/GAME0A.SZ#712		
 7133	なんだ…その…	Well... it's...	You	dialogue		4	1/GAME0A.SZ#713		
 7134	…タコさんウインナーみたいで。	...like a little octopus sausage.	You	dialogue		4	1/GAME0A.SZ#714		
@@ -7141,7 +7141,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7140	（なんか、変なお礼だな…）	(What a weird way to say thanks...)	You	dialogue		4	1/GAME0A.SZ#720		
 7141	髪飾りもかわいいな…。	The hair clip's cute too...	You	dialogue		4	1/GAME0A.SZ#721		
 7142	い、いや、なんでもないです。	N-no, it's nothing.	You	dialogue		4	1/GAME0A.SZ#722		
-7143	変な先輩。	You're weird, senpai.	Minori	dialogue		4	1/GAME0A.SZ#723	変な先輩。	
+7143	変な先輩。	You're weird, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#723	変な先輩。	
 7144	（あれ?…バッテン替えたんだ）	(Huh? ...She changed her X clip.)	You	dialogue		4	1/GAME0A.SZ#724		
 7145	どうしました?	What is it?	Minori	dialogue		4	1/GAME0A.SZ#725	どうしました? + どうしました?	
 7146	バッテン…替えたんだ。	Your X clip... you changed it.	You	dialogue		4	1/GAME0A.SZ#726		
@@ -7178,7 +7178,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7177	（ジャージ姿のみのりちゃんも悪くないな…）	(Minori-chan in a tracksuit isn't bad either...)	You	dialogue		4	1/GAME0A.SZ#758		
 7178	どうしたんですか?	What's up?	Mie,Minori,Yumi	dialogue		8	1/GAME0A.SZ#759	どうしたんですか?	
 7179	いや…みのりちゃんのジャージ姿を見てたんだ。	Nothing... I was just looking at you in your tracksuit.	You	dialogue		4	1/GAME0A.SZ#760		
-7180	ふうん。先輩、ジャージが好きなんですか?	Hmm, do you like tracksuits, senpai?	Minori	dialogue		4	1/GAME0A.SZ#761	ふうん、先輩、ジャージが好きなんですか?	
+7180	ふうん。先輩、ジャージが好きなんですか?	Hmm, do you like tracksuits, Senpai?	Minori	dialogue		4	1/GAME0A.SZ#761	ふうん、先輩、ジャージが好きなんですか?	
 7181	い、いや、別にそういうワケじゃないけど。さまになってるな、って。	N-no, it's not like that. It just looks good on you.	You	dialogue		4	1/GAME0A.SZ#762		
 7182	べつに。みんなと同じです。	Not really. It's the same as everyone else's.	Minori	dialogue		4	1/GAME0A.SZ#763	別に。みんなと同じです。	
 7183	（ジャージ姿のみのりちゃんもいいな…）	(Minori-chan in a tracksuit is nice too...)	You	dialogue		4	1/GAME0A.SZ#764		
@@ -7188,9 +7188,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7187	みのりちゃん、好きな人のことだけど…どうするの?会いに行く?	Minori-chan, about the person you like... what will you do? Will you go see him?	You	dialogue		4	1/GAME0A.SZ#768		
 7188	まだわかりません。…でも、何も言わないのはイヤだから、何とかしようと思います。	I don't know yet.||...But I don't want to say nothing, so I'm going to do something about it.	Minori	dialogue		4	1/GAME0A.SZ#769	まだわかりません。 / …でも、何も言わないのはイヤだから、なんとかしようと思います。	
 7189	そう。なんだか…置いてかれたみたいだな。	I see. I kind of feel left behind.	You	dialogue		4	1/GAME0A.SZ#770		
-7190	先輩も頑張ってくださいよ、ね?	You do your best too, senpai, okay?	Minori	dialogue		4	1/GAME0A.SZ#771	先輩もがんばってくださいよ、ね?	
+7190	先輩も頑張ってくださいよ、ね?	You do your best too, Senpai, okay?	Minori	dialogue		4	1/GAME0A.SZ#771	先輩もがんばってくださいよ、ね?	
 7191	そうか…みのりちゃんは好きな人に想いを伝えるんだ。	I see... So Minori-chan's going to tell the person she likes how she feels.	You	dialogue		4	1/GAME0A.SZ#772		
-7192	ハイ。次は先輩の番ですよ?	Yes. Next it's your turn, senpai.	Minori	dialogue		4	1/GAME0A.SZ#773	ハイ。次は先輩の番ですよ?	
+7192	ハイ。次は先輩の番ですよ?	Yes. Next it's your turn, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#773	ハイ。次は先輩の番ですよ?	
 7193	みのりちゃんの好きな人…転校しちゃったんだ。	The person you like, Minori-chan... he transferred schools.	You	dialogue		4	1/GAME0A.SZ#774		
 7194	つい先日…突然にね。	Over winter break... all of a sudden.	Minori	dialogue		4	1/GAME0A.SZ#775	この前の冬休みに…突然にね。	
 7195	やっぱり家の都合か何かで?	Because of family circumstances or something?	You	dialogue		4	1/GAME0A.SZ#776		
@@ -7198,10 +7198,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7197	そう…もう長いの?その先輩とは。	I see... Have you known that senpai long?	You	dialogue		4	1/GAME0A.SZ#778		
 7198	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Aya" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	dialogue		4	1/GAME0A.SZ#779	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	
 7199	2年になって…クラブとかすごく大変になってきたんだけど何かって言えば相談にのってもらってたな。	When I became a second-year... club stuff got really hard,||and whenever anything came up, he'd hear me out.	Minori	dialogue		4	1/GAME0A.SZ#780	{3292}{0281}{2b81}{2ac1}{2381}{26d5}{5d82}{0f82}{4982}{3681}{2881}{0b81}{1981}{1481}{0f90}{5290}閥{2b81}{2ac1}{2381}{2681}{0d81}{1f81}{5381}{2081}{1181}{29d0}{0200} / 何かっていえば相談にのってもらってたな。	
-7200	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	Once, I said "You're graduating this year, aren't you, senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	dialogue		4	1/GAME0A.SZ#782	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	
+7200	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	Once, I said "You're graduating this year, aren't you, Senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	dialogue		4	1/GAME0A.SZ#782	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	
 7201	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	It's not fair... Disappearing halfway like that.	Minori	dialogue		4	1/GAME0A.SZ#783	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	
 7202	みのりちゃんの好きな人…もうこの学校にはいないんだ。	The person you like... he's not at this school anymore.	You	dialogue		4	1/GAME0A.SZ#784		
-7203	ええ…好きな人がまだ偶にいる先輩が羨ましいです。	Yes... I envy you, senpai, with the person you like still close by.	Minori	dialogue		4	1/GAME0A.SZ#785	ええ…好きな人がまだそばにいる先輩がうらやましいです。	
+7203	ええ…好きな人がまだ偶にいる先輩が羨ましいです。	Yes... I envy you, Senpai, with the person you like still close by.	Minori	dialogue		4	1/GAME0A.SZ#785	ええ…好きな人がまだそばにいる先輩がうらやましいです。	
 7204	…でも、別に伝説の樹じゃなくてもいいじゃない。会いに行っても、手紙書いても…。	...But it doesn't have to be the Legendary Tree, right? You could go see him, write him a letter...	You	dialogue		4	1/GAME0A.SZ#786		
 7205	それはそうなんですけど…。今のままの私じゃ…ダメですよ。	That's true, but... the way I am now... it's no good.	Minori	dialogue		4	1/GAME0A.SZ#787	それはそうなんですけど…。今のままの私じゃ…ダメですよ。	
 7206	だって…自分に自信がもてないですから…。ふふ…私が虹野先輩みたいに素敵な女性だったら、卒業式の日には、ひきずってでも連れてくるんですけどね…。	Because... I can't believe in myself...||If I were a wonderful woman like Nijino-senpai,||I'd drag him back here on graduation day if I had to.	Minori	dialogue		4	1/GAME0A.SZ#788	だって…自分に自信が持てないから…。 / 私が虹野先輩みたいに素敵な女性だったら、 / 卒業式の日には、ひきずってでも連れてくるんですけどね。	
@@ -7211,7 +7211,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7210	みのりちゃんの好きな人…もう学校にいないのか。	The person you like... he's not at school anymore, huh.	You	dialogue		4	1/GAME0A.SZ#793		
 7211	あの…俺も人のことをとやかく言える状態じゃないんだけどさ…	Um... I'm not really in a position to lecture anyone, but...	You	dialogue		4	1/GAME0A.SZ#795		
 7212	がんばろうよ。どうしたらいいのか、俺にもわからないんだけど。	Let's both hang in there. Even if I don't know what to do either.	You	dialogue		4	1/GAME0A.SZ#796		
-7213	ありがとうございます。先輩、優しいですね。	Thank you. You're kind, senpai.	Minori	dialogue		4	1/GAME0A.SZ#797	ありがとうございます。先輩、優しいですね。	
+7213	ありがとうございます。先輩、優しいですね。	Thank you. You're kind, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#797	ありがとうございます。先輩、優しいですね。	
 7214	補欠の先輩について	The bench-warmer		fixed	18	4	1/GAME0A.SZ#798		
 7215	沢渡について	Sawatari		fixed	12	4	1/GAME0A.SZ#799		
 7216	虹野について	Nijino		fixed	12	4	1/GAME0A.SZ#800		
@@ -7219,7 +7219,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7218	そういえばみのりちゃん…『伝説の樹』がどうとかって言ってなかったっけ。	By the way, Minori-chan... weren't you saying something about the Legendary Tree?	You	dialogue		4	1/GAME0A.SZ#802		
 7219	え?…そうでしたっけ?	Huh? ...Was I?	Minori	dialogue		4	1/GAME0A.SZ#803	え?…そうでしたっけ?	
 7220	うん。伝説の樹の効果がどうのこうのって…。	Yeah. Something about whether the Legendary Tree works...	You	dialogue		4	1/GAME0A.SZ#804		
-7221	せ、先輩の気のせいですよ。	Y-you must be imagining it, senpai.	Minori	dialogue		4	1/GAME0A.SZ#805	せ、先輩の気のせいですよ。	
+7221	せ、先輩の気のせいですよ。	Y-you must be imagining it, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#805	せ、先輩の気のせいですよ。	
 7222	そうかなあ…。	Am I...?	You	dialogue		4	1/GAME0A.SZ#806		
 7223	そうです!	You are!	Minori	dialogue		4	1/GAME0A.SZ#807	そうです!	
 7224	やっぱり『伝説の樹』がどうとかって言ってた気がするけどなあ。	I'm pretty sure you said something about the Legendary Tree, though.	You	dialogue		4	1/GAME0A.SZ#808		
@@ -7227,7 +7227,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7226	はいはい。わかったよ。	Okay, okay. I get it.	You	dialogue		4	1/GAME0A.SZ#810		
 7227	そろそろ教えてくれてもいいんじゃない?伝説の樹のこと。	Isn't it about time you told me? About the Legendary Tree.	You	dialogue		4	1/GAME0A.SZ#811		
 7228	ダメ?	No?	You	dialogue		4	1/GAME0A.SZ#812		
-7229	別にいいですけどね。先輩になら。そのかわり絶対誰にも言っちゃダメですよ?	Well, I don't mind. For you, senpai.||But you absolutely can't tell anyone, okay?	Minori	dialogue		4	1/GAME0A.SZ#813	別にいいですけどね。先輩になら。 / そのかわり絶対誰にも言っちゃダメですよ?	
+7229	別にいいですけどね。先輩になら。そのかわり絶対誰にも言っちゃダメですよ?	Well, I don't mind. For you, Senpai.||But you absolutely can't tell anyone, okay?	Minori	dialogue		4	1/GAME0A.SZ#813	別にいいですけどね。先輩になら。 / そのかわり絶対誰にも言っちゃダメですよ?	
 7230	私ね…今好きな人がいるんです。	You see... there's someone I like right now.	Minori	dialogue		4	1/GAME0A.SZ#815	私ね…今好きな人がいるんです。	
 7231	おっとっと、爆弾発言。	Whoa, bombshell.	You	dialogue		4	1/GAME0A.SZ#816		
 7232	ちゃかさないでください。	Don't tease me.	Minori	dialogue		4	1/GAME0A.SZ#817	ちゃかさないでください。	
@@ -7236,7 +7236,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7235	俺の知ってるヤツ?	Someone I know?	You	dialogue		4	1/GAME0A.SZ#821		
 7236	ううん…たぶん知らない人。	No... Probably someone you don't know.	Minori	dialogue		4	1/GAME0A.SZ#822	ううん…たぶん知らない人。	
 7237	ふむ…。それでどうしたの?確か『伝説の樹が効果ないのも当たり前』とかなんとか…。	Hmm... So what happened? I think you said "No wonder the Legendary Tree doesn't work" or something...	You	dialogue		4	1/GAME0A.SZ#823		
-7238	先輩、よく覚えてますねえ。	You've got a good memory, senpai.	Minori	dialogue		4	1/GAME0A.SZ#824	先輩、よく覚えてますねえ。	
+7238	先輩、よく覚えてますねえ。	You've got a good memory, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#824	先輩、よく覚えてますねえ。	
 7239	まあね。…それで?	Well, yeah. ...And?	You	dialogue		4	1/GAME0A.SZ#825		
 7240	私ね、告白できないんです。	You see, I can't confess.	Minori	dialogue		4	1/GAME0A.SZ#826	私ね、告白できないんです。	
 7241	だって…。先輩は…「伝説の樹」で告白してくれそうな人、いるんですか?	Because...||Senpai... do you have someone who might confess to you under the Legendary Tree?	Minori	dialogue		4	1/GAME0A.SZ#827	だって…。 / 先輩は…{b00d}伝説の樹』で告白してくれそうな人、いるんですか?	
@@ -7253,9 +7253,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7252	伝説の樹も効果ないですよねって…そういう意味です。	That's what I meant by the Legendary Tree not working.	Minori	dialogue		4	1/GAME0A.SZ#839	伝説の樹も効果ないですよねって…そういう意味です。	
 7253	伝説の樹か…そう考えるとイヤな風習だね。	The Legendary Tree... Thinking about it that way, it's a nasty tradition.	You	dialogue		4	1/GAME0A.SZ#840		
 7254	そうですね。別に卒業の時じゃなくたって…構わないですよね。	It is.||It doesn't have to be at graduation... does it?	Minori	dialogue		4	1/GAME0A.SZ#841	そうですね。 / 別に卒業のときじゃなくたって…構わないですよね。	
-7255	せめて先輩は、うまくいくといいですね。	I hope at least things work out for you, senpai.	Minori	dialogue		4	1/GAME0A.SZ#842	せめて先輩は、うまくいくといいですね。	
+7255	せめて先輩は、うまくいくといいですね。	I hope at least things work out for you, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#842	せめて先輩は、うまくいくといいですね。	
 7256	…答えにくいな。	...That's a hard one to answer.	You	dialogue		4	1/GAME0A.SZ#843		
-7257	ふふ…優しいですね、先輩。	You're kind, senpai.	Minori	dialogue		4	1/GAME0A.SZ#844	優しいですね、先輩。	
+7257	ふふ…優しいですね、先輩。	You're kind, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#844	優しいですね、先輩。	
 7258	伝説の樹か…罪作りな伝説だね。	The Legendary Tree... It's a cruel legend.	You	dialogue		4	1/GAME0A.SZ#845		
 7259	友達とかが浮き足立ってきてるの見るのは…ちょっと辛いですね。	Watching my friends get all giddy is... a little hard.	Minori	dialogue		4	1/GAME0A.SZ#846	友達とかが浮き足立ってきてるの見るのは…ちょっと辛いですね。	
 7260	お弁当について	The bento		fixed	14	4	1/GAME0A.SZ#847		
@@ -7279,12 +7279,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7278	別にいいですよ、気を遣わなくても。	It's fine, you don't have to be polite.	Minori	dialogue		4	1/GAME0A.SZ#865	別にいいですよ、気を遣わなくても。	
 7279	みのりちゃんのお弁当が食べてみたいな	I'd like your bento, Minori		fixed	36	4	1/GAME0A.SZ#866		
 7280	でも俺は、やっぱりみのりちゃんの作るお弁当が食べてみたいな。	But really, I'd like to try a bento you made, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#867		
-7281	先輩も、結構気をつかってるんですね。お世辞なんて。	You're pretty considerate too, senpai. Flattery and all.	Minori	dialogue		4	1/GAME0A.SZ#868	先輩も、結構気を遣ってるんですね。お世辞なんて。	
+7281	先輩も、結構気をつかってるんですね。お世辞なんて。	You're pretty considerate too, Senpai. Flattery and all.	Minori	dialogue		4	1/GAME0A.SZ#868	先輩も、結構気を遣ってるんですね。お世辞なんて。	
 7282	お世辞じゃないよ。ホントさ。	It's not flattery. I mean it.	You	dialogue		4	1/GAME0A.SZ#869		
 7283	俺も部員になろうかな	Maybe I'll join		fixed	20	4	1/GAME0A.SZ#870		
 7284	そんなにおいしいお弁当を作ってもらえるんだったら、俺もサッカー部員になろうかな…。	If I could get bento that good, maybe I should join the soccer club too...	You	dialogue		4	1/GAME0A.SZ#871		
 7285	そんな不純な動機で入部しても、練習についていけないだけですよ。	If you join for impure reasons like that, you won't be able to keep up with practice.	Minori	dialogue		4	1/GAME0A.SZ#872	そんな不純な動機で入部しても、練習についていけないだけですよ。	
-7286	大体先輩、もうすぐ卒業じゃないですか。	Besides, senpai, you're graduating soon.	Minori	dialogue		4	1/GAME0A.SZ#873	大体先輩、もうすぐ卒業じゃないですか。	
+7286	大体先輩、もうすぐ卒業じゃないですか。	Besides, Senpai, you're graduating soon.	Minori	dialogue		4	1/GAME0A.SZ#873	大体先輩、もうすぐ卒業じゃないですか。	
 7287	そうだったね。	Oh, right.	You	dialogue		6	1/GAME0A.SZ#874		
 7288	そういう冗談、あんまり面白くないですよ。	That kind of joke isn't very funny.	Minori	dialogue		4	1/GAME0A.SZ#875	そういう冗談、あんまり面白くないですよ。	
 7289	しかし、部員全員のお弁当を作るなんて…。50人くらいいるんでしょ?	Still, making bento for every team member... There must be about fifty of them, right?	You	dialogue		4	1/GAME0A.SZ#876		
@@ -7317,7 +7317,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7316	ああ、あだ名です、私の付けた。私が入部した時に補欠だったんですよ。だから『補欠の先輩』。	Oh, it's a nickname. Only I use it.||He was on the bench when I joined the club. So, "bench-warmer senpai".	Minori	dialogue		4	1/GAME0A.SZ#903	ああ、あだ名です、私だけが使ってる。 / 私が入部したときに補欠だったんですよ。だから{b00d}補欠の先輩』。	
 7317	失礼な話だなあ。	That's kind of rude.	You	dialogue		4	1/GAME0A.SZ#904		
 7318	ふふ…そういえばそうですね。もう卒業だっていうのに、最後まで『補欠の先輩』なんて…ふふ。	Now that you mention it, it is.||He's about to graduate and I'm still calling him "bench-warmer senpai" to the very end...	Minori	dialogue		4	1/GAME0A.SZ#905	そういえばそうですよね。 / もう卒業だっていうのに、最後まで{b00d}補欠の先輩』なんて…。	
-7319	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。沢渡君と補欠の先輩の最後の試合なんです。先輩も暇があったら見に来てくださいよ。	Oh, right. The soccer club's having a farewell match soon. Graduates against current students.||It's the last game for Sawatari-kun and the bench-warmer senpai.||Come watch if you have time, senpai.	Minori	dialogue		4	1/GAME0A.SZ#906	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。 / 沢渡君と補欠の先輩の最後の試合なんです。 / 先輩も暇があったら見にきてくださいよ。	
+7319	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。沢渡君と補欠の先輩の最後の試合なんです。先輩も暇があったら見に来てくださいよ。	Oh, right. The soccer club's having a farewell match soon. Graduates against current students.||It's the last game for Sawatari-kun and the bench-warmer senpai.||Come watch if you have time, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#906	あ、そうそう。今度サッカー部で対抗試合するんですよ。卒業生と在校生で。 / 沢渡君と補欠の先輩の最後の試合なんです。 / 先輩も暇があったら見にきてくださいよ。	
 7320	そうか。サッカー部は強いのか。	I see. So the soccer club is strong.	You	dialogue		4	1/GAME0A.SZ#907		
 7321	ええ。部員も増えたし、これからもっともっと強くなりますよ。	Yes. We have more members now, and we'll keep getting stronger and stronger.	Minori	dialogue		4	1/GAME0A.SZ#908	ええ。部員も増えたし、これからもっともっと強くなりますよ。	
 7322	対抗試合について	Farewell match		fixed	16	4	1/GAME0A.SZ#909		
@@ -7333,7 +7333,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7332	対抗試合、卒業生チームが勝ったんだ。	So the graduates' team won the farewell match.	You	dialogue		4	1/GAME0A.SZ#919		
 7333	ええ。やっぱり先輩達の方が一枚上手だったみたいですね。	Yes. I guess the senpai were a cut above after all.	Minori	dialogue		4	1/GAME0A.SZ#920	ええ。やっぱり先輩達の方が一枚上手だったみたいですね。	
 7334	先輩の力は偉大だったっていうわけだ。ふっふっふ。	The power of the senpai is mighty. Heh heh heh.	You	dialogue		4	1/GAME0A.SZ#921		
-7335	先輩がいばることじゃないですけどね。	It's not like you get to brag about it, senpai.	Minori	dialogue		4	1/GAME0A.SZ#922	先輩がいばることじゃないですけどね。	
+7335	先輩がいばることじゃないですけどね。	It's not like you get to brag about it, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#922	先輩がいばることじゃないですけどね。	
 7336	対抗試合って?	Farewell match?	You	dialogue		4	1/GAME0A.SZ#923		
 7337	卒業生代表と在校生代表で、試合をするんです。在校生が卒業生を送り出す、っていう意味で。どこのクラブでもやってる毎年の恒例行事みたいですよ?	The graduates and current students each send a team, and they play a match.||It's how the current students send off the graduates.||Every club does it. It's a yearly tradition.	Minori	dialogue		4	1/GAME0A.SZ#924	卒業生代表と在校生代表で、試合をするんです。 / 在校生が卒業生を送り出す、っていう意味で。 / どこのクラブでもやってる毎年の恒例行事みたいですよ?	
 7338	補欠の先輩と沢渡君が、それぞれのチームのエースストライカーなんです。ちょっと見物ですね。	The bench-warmer senpai and Sawatari-kun are each team's ace striker.||It should be something to see.	Minori	dialogue		4	1/GAME0A.SZ#926	補欠の先輩と沢渡君が、それぞれのチームのエースストライカーなんです。 / ちょっと見物ですね。	
@@ -7355,7 +7355,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7354	私はそんなことなかったはずです!…たぶん。	I was not!||...Probably.	Minori	dialogue		4	1/GAME0A.SZ#942	私はそんなことなかったはずです! / …たぶん。	
 7355	今度虹野さんに聞いておくよ。	I'll ask Nijino-san sometime.	You	dialogue		4	1/GAME0A.SZ#943		
 7356	ともみちゃんとは仲良くやっていけそうなんだ。よかったね。	So it looks like you and Tomomi-chan will get along. That's great.	You	dialogue		4	1/GAME0A.SZ#944		
-7357	先輩にもご迷惑をおかけしました。もう大丈夫です。	Sorry for all the trouble I caused you too, senpai. I'm fine now.	Minori	dialogue		4	1/GAME0A.SZ#945	先輩にもご迷惑をおかけしました。もう大丈夫です。	
+7357	先輩にもご迷惑をおかけしました。もう大丈夫です。	Sorry for all the trouble I caused you too, Senpai. I'm fine now.	Minori	dialogue		4	1/GAME0A.SZ#945	先輩にもご迷惑をおかけしました。もう大丈夫です。	
 7358	あのうるさい子…ともみちゃんだったっけ。彼女ってどういう子?	That noisy girl... Tomomi-chan, was it? What's she like?	You	dialogue		4	1/GAME0A.SZ#946		
 7359	今年入ったマネージャーの後輩です。マネージャーは今年全部で4人も入ったんですけど、ともみちゃんはいい意味でも悪い意味でもムードメーカーで…今のところ悪い意味の方が多くってちょっと困ってます。	She's a younger manager who joined this year.||Four new managers joined this year,||and Tomomi-chan's a mood-maker, for better or worse...||Right now it's mostly for worse, so I'm a little troubled.	Minori	dialogue		4	1/GAME0A.SZ#947	今年入ったマネージャーの後輩です。 / マネージャーは今年全部で両人も入ったんですけど、 / ともみちゃんはいい意味でも悪い意味でもムードメーカーで… / 今のところ悪い意味の方が多くってちょっと困ってます。	
 7360	問題児なんだ。	So she's a problem child.	You	dialogue		4	1/GAME0A.SZ#948		
@@ -7379,15 +7379,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7378	寂しいの?	Are you lonely?	You	dialogue		4	1/GAME0A.SZ#966		
 7379	ちょっとだけ。	Just a little.	Minori	dialogue		4	1/GAME0A.SZ#967	ちょっとだけ。	
 7380	これからはみのりちゃん達の時代だよ。	From now on, it's your era, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#968		
-7381	先輩、ずいぶんと簡単に言いますよね。	You make it sound so easy, senpai.	Minori	dialogue		4	1/GAME0A.SZ#969	先輩、ずいぶんと簡単に言いますよね。 + 先輩、ずいぶんと簡単に言いますよね。	
+7381	先輩、ずいぶんと簡単に言いますよね。	You make it sound so easy, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#969	先輩、ずいぶんと簡単に言いますよね。 + 先輩、ずいぶんと簡単に言いますよね。	
 7382	そうですね…。それはわかってるんだけど…。	Right... I know that, but...	Minori	dialogue		4	1/GAME0A.SZ#970	そうですね…。それはわかってるんだけど…。	
 7383	でも私、本当にできるんでしょうか…。	But can I really do it...?	Minori	dialogue		4	1/GAME0A.SZ#971	でも私、本当にできるんでしょうか…。	
 7384	はい。私、頑張ってみようと思います。	Yes. I'm going to give it my best.	Minori	dialogue		4	1/GAME0A.SZ#972	ハイ。私、がんばってみようと思います。	
 7385	そうだ。その意気だよ、みのりちゃん。	Right. That's the spirit, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#973		
 7386	みんな、もうすぐ卒業か…。	Everyone's graduating soon...	You	dialogue		4	1/GAME0A.SZ#974		
-7387	先輩も進路決まってるんですよね。	Your plans after graduation are settled too, right, senpai?	Minori	dialogue		4	1/GAME0A.SZ#975	先輩も進路決まってるんですよね。	
+7387	先輩も進路決まってるんですよね。	Your plans after graduation are settled too, right, Senpai?	Minori	dialogue		4	1/GAME0A.SZ#975	先輩も進路決まってるんですよね。	
 7388	ああ、決まってるけど。	Yeah, they're settled.	You	dialogue		4	1/GAME0A.SZ#976		
-7389	先輩、気楽でいいですよね。	Must be nice to have it so easy, senpai.	Minori	dialogue		4	1/GAME0A.SZ#977	先輩、気楽でいいですよね。 + 先輩、気楽でいいですよね。	
+7389	先輩、気楽でいいですよね。	Must be nice to have it so easy, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#977	先輩、気楽でいいですよね。 + 先輩、気楽でいいですよね。	
 7390	私、本当にやっていけるんでしょうか…。	Can I really manage...?	Minori	dialogue		4	1/GAME0A.SZ#978	私、本当にやっていけるんでしょうか…。	
 7391	私、頑張ります。	I'll do my best.	Minori	dialogue		4	1/GAME0A.SZ#979	私、がんばります。	
 7392	虹野先輩がいなくなったせいで、サッカー部弱くなったなんて言われたくないもの。	I don't want people saying the soccer club got weak because Nijino-senpai left.	Minori	dialogue		4	1/GAME0A.SZ#980	虹野先輩がいなくなったせいで、サッカー部弱くなったなんて言われたくないもの。	
@@ -7430,12 +7430,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7429	いや、こんな俺でもアイツよりはましだろうと…。	No, I just figure even a guy like me is better than him...	You	dialogue		4	1/GAME0A.SZ#1018		
 7430	あはは…先輩、同じこと言ってますよ、向こうも。	Senpai, he says the same thing about you.	Minori	dialogue		4	1/GAME0A.SZ#1019	ふふふ…。 / 先輩、同じこと言ってますよ、向こうも。	
 7431	むむ…。	Grr...	You	dialogue		4	1/GAME0A.SZ#1020		
-7432	ありがとうございます、先輩。慰めてくれて。	Thank you, senpai. For cheering me up.	Minori	dialogue		4	1/GAME0A.SZ#1021	ありがとうございます、先輩。慰めてくれて。	
+7432	ありがとうございます、先輩。慰めてくれて。	Thank you, Senpai. For cheering me up.	Minori	dialogue		4	1/GAME0A.SZ#1021	ありがとうございます、先輩。慰めてくれて。	
 7433	いやあ…（そういうつもりじゃないんだけど…）	Oh, well... (That's not what I meant...)	You	dialogue		4	1/GAME0A.SZ#1022		
 7434	偉大な先輩、虹野さん…か。	The great senior, Nijino-san, huh...	You	dialogue		4	1/GAME0A.SZ#1023		
 7435	しかも私の大好きな先輩。本当はそれが一番の問題なのかもしれませんね。	And she's the senior I love most.||Maybe that's actually the biggest problem.	Minori	dialogue		4	1/GAME0A.SZ#1024	しかも私の大好きな先輩。 / 本当はそれが一番の問題なのかもしれませんね。	
 7436	補欠の先輩って、どんな人なの?	What's the bench-warmer senpai like?	You	dialogue		4	1/GAME0A.SZ#1025		
-7437	去年までうちのエースストライカーだった人です。今年卒業だから、先輩と同い年ですよね。	He was our ace striker until last year.||He's graduating this year, so he's the same age as you, senpai.	Minori	dialogue		4	1/GAME0A.SZ#1026	去年までうちのエースストライカーだった人です。 / 今年卒業だから、先輩と同い年ですよね。	
+7437	去年までうちのエースストライカーだった人です。今年卒業だから、先輩と同い年ですよね。	He was our ace striker until last year.||He's graduating this year, so he's the same age as you, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1026	去年までうちのエースストライカーだった人です。 / 今年卒業だから、先輩と同い年ですよね。	
 7438	みのりちゃんが入部したときに補欠だったっていうことは…	If he was on the bench when you joined, Minori-chan...	You	dialogue		4	1/GAME0A.SZ#1027		
 7439	たった1年間でエースになったんだ。すごいね。	Then he became the ace in just one year. That's amazing.	You	dialogue		4	1/GAME0A.SZ#1028		
 7440	元々力のある人だったんですよ。でも優しいから…人に優しすぎるから、ずっと貧乏くじ引いてたんだと思います。だから、先輩がエースになったのは…うん。当然なんです。…あ、そうそう。先輩、プロ入りしたんですよ?二軍ですけど。	He always had the talent.||But he's kind... too kind to everyone, so I think he always drew the short straw.||So him becoming the ace was... yeah, only natural.||...Oh, right. He went pro, you know? On the reserve squad, though.	Minori	dialogue		4	1/GAME0A.SZ#1029	もともと力のある人だったんですよ。 / でも優しいから…人に優しすぎるから、ずっと貧乏くじ引いてたんだと思います。 / だから、先輩がエースになったのは…うん、当然なんです。 / …あ、そうそう。先輩、プロ入りしたんですよ?二軍ですけど。	
@@ -7462,15 +7462,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7461	なに?20才以上年上じゃないとイヤとか、一拓じゃないとダメとか?	What? Like she has to be at least twenty years older, or nothing else will do?	You	dialogue		4	1/GAME0A.SZ#1051		
 7462	ふふ、そうじゃないですけど。…うん、まあ、いいです。	That's not it.||...Well, never mind.	Minori	dialogue		4	1/GAME0A.SZ#1052	そうじゃないですけど。 / …うん、まあ、いいです。	
 7463	は?	Huh?	You	dialogue		22	1/GAME0A.SZ#1053		
-7464	忘れてください、先輩。	Forget it, senpai.	Minori	dialogue		4	1/GAME0A.SZ#1054	忘れてください、先輩。	
+7464	忘れてください、先輩。	Forget it, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1054	忘れてください、先輩。	
 7465	沢渡か…。よさそうなヤツだったな。	Sawatari, huh... He seemed like a good guy.	You	dialogue		4	1/GAME0A.SZ#1055		
 7466	そうですね。悪人じゃないですね。	Yes. He's not a bad person.	Minori	dialogue		4	1/GAME0A.SZ#1056	そうですね。悪人じゃないですね。	
 7467	沢渡のこと、もっと聞かせてよ。	Tell me more about Sawatari.	You	dialogue		4	1/GAME0A.SZ#1057		
 7468	いいですけど…何が聞きたいんですか?	Okay, but... what do you want to know?	Minori	dialogue		4	1/GAME0A.SZ#1058	いいですけど…何が聞きたいんですか?	
 7469	その…みのりちゃんが告白されたときのこととか。	Well... like about when he confessed to you, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#1059		
-7470	ええ!…どうして知ってるんですか、先輩!?	What! ...How do you know that, senpai!?	Minori	dialogue		4	1/GAME0A.SZ#1060	ええ!…どうして知ってるんですか、先輩!?	
+7470	ええ!…どうして知ってるんですか、先輩!?	What! ...How do you know that, Senpai!?	Minori	dialogue		4	1/GAME0A.SZ#1060	ええ!…どうして知ってるんですか、先輩!?	
 7471	あ…いや…口から出まかせで…。そうなの?	Oh... no... I was just making stuff up... So it's true?	You	dialogue		4	1/GAME0A.SZ#1061		
-7472	え?…ああっ!ひどい、先輩!	Huh? ...Oh no! That's mean, senpai!	Minori	dialogue		4	1/GAME0A.SZ#1062	え?…ああっ!ひどい、先輩!	
+7472	え?…ああっ!ひどい、先輩!	Huh? ...Oh no! That's mean, Senpai!	Minori	dialogue		4	1/GAME0A.SZ#1062	え?…ああっ!ひどい、先輩!	
 7473	ごめんよ。ただの冗談のつもりだったんだ。	Sorry. I only meant it as a joke.	You	dialogue		4	1/GAME0A.SZ#1063		
 7474	もう。内緒にしててくださいね。あれで彼、結構ナイーブな性格なんですから。	Geez. Please keep it a secret.||He's actually pretty sensitive, believe it or not.	Minori	dialogue		4	1/GAME0A.SZ#1064	もう。内緒にしててくださいね。 / あれで彼、結構ナイーブな性格なんですから。	
 7475	わかってるよ。…ってことはフっちゃったのか。	I know. ...So that means you turned him down.	You	dialogue		4	1/GAME0A.SZ#1065		
@@ -7479,11 +7479,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7478	わかってますけど…仕方ないじゃないですか。そういう風には見れなかったんだし。	I know, but... what could I do? I just couldn't see him that way.	Minori	dialogue		4	1/GAME0A.SZ#1068	わかってますけど…仕方ないじゃないですか。そういうふうには見れなかったんだし。	
 7479	別に責めてやいないさ。	I'm not blaming you.	You	dialogue		4	1/GAME0A.SZ#1069		
 7480	…ただ、そういうふうに告白する勇気があったのがうらやましい、と思ってね。	...I just envy him for having the courage to confess like that.	You	dialogue		4	1/GAME0A.SZ#1070		
-7481	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	You should hurry and confess too, senpai. You're graduating soon, right?	Minori	dialogue		4	1/GAME0A.SZ#1071	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	
+7481	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	You should hurry and confess too, Senpai. You're graduating soon, right?	Minori	dialogue		4	1/GAME0A.SZ#1071	先輩も、早く告白した方がいいですよ。もうすぐ卒業でしょ?	
 7482	わかってるけどさ…自分のことだと…なかなかね。…ん?なんで知ってるんだ?	I know, but... when it's about yourself... it's hard. ...Hm? How do you know?	You	dialogue		4	1/GAME0A.SZ#1072		
 7483	ふふふ…。だまされた。	Gotcha.	Minori	dialogue		4	1/GAME0A.SZ#1073	ふふふ…。だまされた。	
 7484	は!しまったあ!!	Ah! Oh no!!	You	dialogue		4	1/GAME0A.SZ#1074		
-7485	これでおあいこですね、先輩。	Now we're even, senpai.	Minori	dialogue		4	1/GAME0A.SZ#1075	これでおあいこですね、先輩。	
+7485	これでおあいこですね、先輩。	Now we're even, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1075	これでおあいこですね、先輩。	
 7486	ちぇ。	Darn.	You	dialogue		4	1/GAME0A.SZ#1076		
 7487	そっか。沢渡はみのりちゃんのことが好きだったんだ。	I see. So Sawatari liked you, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#1077		
 7488	全く、どこがいいんだか。女の子の趣味よくないですね。	Honestly, what does he see in me? He has bad taste in girls.	Minori	dialogue		4	1/GAME0A.SZ#1078	全く、どこがいいんだか。女の子の趣味良くないですよね。	
@@ -7508,7 +7508,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7507	へえ。編み物できる人って、ちょっと尊敬するよ…。	Wow. I kind of admire people who can knit...	You	dialogue		4	1/GAME0A.SZ#1097		
 7508	何でですか?	Why's that?	Minori	dialogue		4	1/GAME0A.SZ#1098	なんでですか?	
 7509	ほら、一本の手糸から何でも作っちゃうわけでしょ?なんだか不思議じゃない?	Well, you can make anything from one strand of yarn, right? Isn't that kind of amazing?	You	dialogue		4	1/GAME0A.SZ#1099		
-7510	大げさですね、先輩。	You're exaggerating, senpai.	Minori	dialogue		4	1/GAME0A.SZ#1100	大げさですね、先輩。	
+7510	大げさですね、先輩。	You're exaggerating, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1100	大げさですね、先輩。	
 7511	みのりちゃんは多趣味なんだね。	You've got lots of hobbies, Minori-chan.	You	dialogue		4	1/GAME0A.SZ#1101		
 7512	それって、あまり自慢にならないと思います。	I don't think that's much to brag about.	Minori	dialogue		4	1/GAME0A.SZ#1102	それって、あまり自慢にならないと思います。	
 7513	どれだけ打ち込んでるか、じゃないでしょうか。	Isn't it about how much you put into them?	Minori	dialogue		4	1/GAME0A.SZ#1103	どれだけ打ち込んでるか、じゃないでしょうか。	
@@ -7517,7 +7517,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7516	へえ。遅生まれなんだ。	Huh. So you were born late in the school year.	You	dialogue		4	1/GAME0A.SZ#1106		
 7517	そうですね。小学校の頃とか、同級生の男の子とか子供っぽく思えたのはそのせいかもしれません。	Yes.||Maybe that's why the boys in my class seemed so childish in elementary school.	Minori	dialogue		4	1/GAME0A.SZ#1107	そうですね。 / 小学校の頃とか、同級生の男の子が子供っぽく思えたのはそのせいかもしれません。	
 7518	みのりちゃんの誕生日は4月16日なんだ。もう2ヶ月ほどだね。	Your birthday's April 16th, Minori-chan. That's about two months away.	You	dialogue		4	1/GAME0A.SZ#1108		
-7519	別にプレゼントはいりませんよ、先輩。	You don't need to get me a present, senpai.	Minori	dialogue		4	1/GAME0A.SZ#1109	別にプレゼントはいりませんよ、先輩。 + 別にプレゼントはいりませんよ、先輩。	
+7519	別にプレゼントはいりませんよ、先輩。	You don't need to get me a present, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1109	別にプレゼントはいりませんよ、先輩。 + 別にプレゼントはいりませんよ、先輩。	
 7520	でも、残念です。	But it's a shame.	Minori	dialogue		4	1/GAME0A.SZ#1110	でも、残念です。	
 7521	だって、私の次の誕生日には虹野先輩は卒業しちゃってるんだもの。一緒に誕生パーティしてもらえなくなるし。	Because by my next birthday, Nijino-senpai will have graduated.||She won't be able to throw me a birthday party anymore.	Minori	dialogue		4	1/GAME0A.SZ#1111	だって、私の次の誕生日には虹野先輩は卒業しちゃってるんだもの。 / 一緒に誕生パーティしてもらえなくなるし。	
 7522	でも、別に卒業したからって付き合いがなるなるワケじゃないよ。心配しなくてもいいと思うけど。	But graduating doesn't mean you stop being friends. I don't think you need to worry.	You	dialogue		4	1/GAME0A.SZ#1112		
@@ -7617,7 +7617,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7616	優美ちゃんとは仲いいんだ。	So you and Yumi-chan are good friends.	You	dialogue		4	1/GAME0A.SZ#1207		
 7617	そうですね。お互い、放っておけない性格っていうか。	Yes. We're both the type who can't leave the other alone, I guess.	Minori	dialogue		4	1/GAME0A.SZ#1208	そうですね。お互い、放っておけない性格っていうか。	
 7618	今日のメニューはひとりだと時間がかかるから、優美と分担して二人で作りましょう。	Today's menu takes a long time for one person, so let's split it up and make it together.	Yumi	dialogue		2	1/GAME0A.SZ#1231	今日のメニューは一人だと時間がかかるから、優美と分担して二人で作りましょう。	
-7619	レシピが2段の表示になるから、下の段を優美が作りますね。でも、優美は作り方が分からないから先輩が指示を出してください。	The recipe shows in two rows, so Yumi will make the bottom row.||But Yumi doesn't know how to make it, so you give Yumi the instructions, senpai.	Yumi	dialogue		2	1/GAME0A.SZ#1232	レシピが2段の表示になるから、下の段を優美が作りますね。 / でも、優美は作り方がわからないから、先輩が指示を出してください。	
+7619	レシピが2段の表示になるから、下の段を優美が作りますね。でも、優美は作り方が分からないから先輩が指示を出してください。	The recipe shows in two rows, so Yumi will make the bottom row.||But Yumi doesn't know how to make it, so you give Yumi the instructions, Senpai.	Yumi	dialogue		2	1/GAME0A.SZ#1232	レシピが2段の表示になるから、下の段を優美が作りますね。 / でも、優美は作り方がわからないから、先輩が指示を出してください。	
 7620	指示の出し方は、料理するときと同じです。	You give instructions the same way you cook.	Yumi	dialogue		2	1/GAME0A.SZ#1233	指示の出し方は、料理するときと同じです。	
 7621	ちょっと複雑になりますけど、頑張ってくださいね。	It gets a little complicated, but do your best.	Yumi	dialogue		2	1/GAME0A.SZ#1234	ちょっと複雑になりますけど、がんばってくださいね。	
 7622	最初の料理は、目玉焼きとお味噌汁です。	The first dishes are fried eggs and miso soup.	Yumi	dialogue		2	1/GAME0A.SZ#1237	最初の料理は、目玉焼きとお味噌汁です。	
@@ -8278,7 +8278,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8277	説明は以上です。あの…私の説明、これでよかったでしょうか…。	That's all for the explanation.||Um... was my explanation okay...?	Megumi	dialogue		2	1/GAME0B.SZ#736	説明は以上です。 / あの…私の説明、これでよかったでしょうか…。	
 8278	…そ、それじゃやってみましょうか…。	...W-well then, shall we give it a try...?	Megumi	dialogue		2	1/GAME0B.SZ#738	…そ、それじゃ、やってみましょうか…。	
 8279	…え?…あ、はい、もう1回説明しますね。	...Huh? ...Oh, okay, I'll explain one more time.	Megumi	dialogue		2	1/GAME0B.SZ#740	…え?…あ、はい、もう1回説明しますね。	
-8280	あ、先輩。待っててくれたんですか。	Oh, senpai. Were you waiting for me?	Minori	dialogue		2	1/GAME0C.SZ#1	あ、先輩。待っててくれたんですか。 + あ、先輩。待っててくれたんですか。	
+8280	あ、先輩。待っててくれたんですか。	Oh, Senpai. Were you waiting for me?	Minori	dialogue		2	1/GAME0C.SZ#1	あ、先輩。待っててくれたんですか。 + あ、先輩。待っててくれたんですか。	
 8281	着替えてきました。	I'm changed.	Minori	dialogue		2	1/GAME0C.SZ#2	着替えてきました。	
 8282	今日もいい天気だね。	Nice weather again today.	You	dialogue		2	1/GAME0C.SZ#5		
 8283	ええ、練習日和ですね…。	Yeah, perfect for practice...	Minori	dialogue		2	1/GAME0C.SZ#6	ええ、練習日和ですね…。	
@@ -8335,7 +8335,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8334	（すっかり葉が落ちてしまっている。そういえば、伝説の樹はいつも緑色しているな…）	(Its leaves have all fallen. Come to think of it, the Legendary Tree is always green...)	You	dialogue		2	1/GAME0C.SZ#58		
 8335	（今はすっかり葉が落ちてしまっている木だ）	(A tree that's lost all its leaves.)	You	dialogue		2	1/GAME0C.SZ#59		
 8336	（夏にはまた貴々とするんだろうな…）	(I bet it'll be lush and green again in summer...)	You	dialogue		2	1/GAME0C.SZ#60		
-8337	あ、先輩。こっちに来てたんですね。	Oh, senpai. So you came over here.	Minori	dialogue		2	1/GAME0C.SZ#61	あ、先輩。こっちに来てたんですね。	
+8337	あ、先輩。こっちに来てたんですね。	Oh, Senpai. So you came over here.	Minori	dialogue		2	1/GAME0C.SZ#61	あ、先輩。こっちに来てたんですね。	
 8338	あ、みのりちゃん。調理室の方はもういいの?	Oh, Minori-chan. Are you done at the home ec room?	You	dialogue		2	1/GAME0C.SZ#62		
 8339	ひと段落ついたので、こっちに来ました。	Things settled down, so I came over here.	Minori	dialogue		2	1/GAME0C.SZ#63	一段落ついたんで、こっちに来ました。	
 8340	マネージャーの仕事もあるから。	I've got manager work too.	Minori	dialogue		2	1/GAME0C.SZ#64	マネージャーの仕事もあるから。	
@@ -8345,8 +8345,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8344	じゃ、着替えてきますね。	I'll go get changed, then.	Minori	dialogue		2	1/GAME0C.SZ#68	じゃ、着替えてきますね。	
 8345	（運動部の部室前だ）	(In front of the sports clubrooms.)	You	dialogue		2	1/GAME0C.SZ#69		
 8346	（部室前に戻ったぞ）	(I'm back at the clubrooms.)	You	dialogue		2	1/GAME0C.SZ#72		
-8347	あ、先輩。また来たんですか。	Oh, senpai. You're here again?	Minori	dialogue		2	1/GAME0C.SZ#73	あ、先輩。また来たんですか。	
-8348	また来たんですか。先輩もヒマなんですね。	You're here again? You must have a lot of free time, senpai.	Minori	dialogue		2	1/GAME0C.SZ#74	また来たんですか。先輩もヒマなんですね。	
+8347	あ、先輩。また来たんですか。	Oh, Senpai. You're here again?	Minori	dialogue		2	1/GAME0C.SZ#73	あ、先輩。また来たんですか。	
+8348	また来たんですか。先輩もヒマなんですね。	You're here again? You must have a lot of free time, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#74	また来たんですか。先輩もヒマなんですね。	
 8349	みのりちゃんはいないみたいだ。	Looks like Minori-chan's not here.	You	dialogue		2	1/GAME0C.SZ#75		
 8350	もうサッカー部の練習が始まってるな…。	The soccer team's already started practice...	You	dialogue		2	1/GAME0C.SZ#76		
 8351	（みのりちゃんはいないか…）	(Minori-chan's not here...)	You	dialogue		2	1/GAME0C.SZ#77		
@@ -8355,8 +8355,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8354	行っちゃった…。ちょっと怒らせちゃったかな?	She left... Did I make her a little mad?	You	dialogue		4	1/GAME0C.SZ#81		
 8355	先輩?もう行くんですか?	Senpai? Leaving already?	Minori	dialogue		2	1/GAME0C.SZ#90	先輩?もう行くんですか?	
 8356	うん。それじゃあね、みのりちゃん。	Yeah. See you, Minori-chan.	You	dialogue		2	1/GAME0C.SZ#91		
-8357	また行くんですか?先輩、落ちつきないですね。	Off again? You sure are restless, senpai.	Minori	dialogue		2	1/GAME0C.SZ#92	また行くんですか?先輩落ち着きないですね。	
-8358	そうですか。先輩、さよなら。	Okay. Bye, senpai.	Minori	dialogue		2	1/GAME0C.SZ#93	そうですか。先輩、さよなら。	
+8357	また行くんですか?先輩、落ちつきないですね。	Off again? You sure are restless, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#92	また行くんですか?先輩落ち着きないですね。	
+8358	そうですか。先輩、さよなら。	Okay. Bye, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#93	そうですか。先輩、さよなら。	
 8359	それじゃ、失礼します。	Well then, excuse me.	Minori	dialogue		2	1/GAME0C.SZ#94	それじゃ、失礼します。	
 8360	どこか行くんですか?	Are you going somewhere?	Minori	dialogue		2	1/GAME0C.SZ#95	どこか行くんですか?	
 8361	文集作業、ですか?	Anthology work?	Minori	dialogue		2	1/GAME0C.SZ#97	文集作業ですか?	
@@ -8365,16 +8365,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8364	文集作業ですよね。	It's anthology work, right?	Minori	dialogue		2	1/GAME0C.SZ#103	文集作業ですね。	
 8365	へえ。先輩、ひょっとして、謝ってばっかりですか?	Huh. Senpai, are you always apologizing, by any chance?	Minori	dialogue		2	1/GAME0C.SZ#106	へえ。先輩、ひょっとして、謝ってばっかりですか?	
 8366	遅刻とかそういうの、ちゃんとした方がいいですよ。	You should get a handle on being late and stuff.	Minori	dialogue		2	1/GAME0C.SZ#107	遅刻とかそういうの、ちゃんとした方がいいですよ。	
-8367	ひと事ながら、しっかりして下さいね、先輩。	Not that it's any of my business, but get it together, senpai.	Minori	dialogue		2	1/GAME0C.SZ#108	ひとごとながら、しっかりしてくださいね、先輩。	
+8367	ひと事ながら、しっかりして下さいね、先輩。	Not that it's any of my business, but get it together, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#108	ひとごとながら、しっかりしてくださいね、先輩。	
 8368	文集作業ですね。	Anthology work, right?	Minori	dialogue		2	1/GAME0C.SZ#110	文集作業ですね。	
 8369	頑張って下さいね。	Good luck.	Minori	dialogue		2	1/GAME0C.SZ#112	がんばってくださいね。	
 8370	秋穂せんぱーい!大変ですー!!	Akiho-senpaaai! We've got a problem!!	Girl A	dialogue		2	1/GAME0C.SZ#114	秋穂せんぱーい!大変ですー!!	
-8371	ええ、今度は何!?どうしたの?…あ。それじゃ、先輩。私まだいーっぱいする事あるから。	Huh, what now?! What happened?||Oh. Well then, senpai. I've still got tooons of stuff to do.	Minori	dialogue		2	1/GAME0C.SZ#115	ええ、今度は何!?どうしたの? / あ。それじゃ、先輩。私まだいーっぱいすることがあるから。	
+8371	ええ、今度は何!?どうしたの?…あ。それじゃ、先輩。私まだいーっぱいする事あるから。	Huh, what now?! What happened?||Oh. Well then, Senpai. I've still got tooons of stuff to do.	Minori	dialogue		2	1/GAME0C.SZ#115	ええ、今度は何!?どうしたの? / あ。それじゃ、先輩。私まだいーっぱいすることがあるから。	
 8372	失礼します!	Excuse me!	Minori	dialogue		2	1/GAME0C.SZ#117	失礼します!	
 8373	（みのりちゃん…なんだかんだ言っても先輩らしいな…）	(Minori-chan... say what you will, she really is a good senpai...)	You	dialogue		2	1/GAME0C.SZ#118		
 8374	あ、練習始まるみたいです。	Oh, looks like practice is starting.	Minori	dialogue		2	1/GAME0C.SZ#119	あ、練習始まるみたいです。	
 8375	うん、がんばってね。	Okay, good luck.	You	dialogue		2	1/GAME0C.SZ#120		
-8376	失礼します、先輩。	Excuse me, senpai.	Minori	dialogue		2	1/GAME0C.SZ#121	失礼します、先輩。	
+8376	失礼します、先輩。	Excuse me, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#121	失礼します、先輩。	
 8377	（部室前に着いたぞ）	(I've arrived at the clubrooms.)	You	dialogue		2	1/GAME0C.SZ#124		
 8378	…さて。これでユニフォームは洗い終わった、と。ふう。すごい量…。	...Okay. That's all the uniforms washed.||Phew. So many...	Minori	dialogue		2	1/GAME0C.SZ#125	…さて。これでユニフォームは洗い終わった、と。 / ふう。すごい量…。	
 8379	（ん?何やら聞き覚えのある声が…?）	(Hm? I know that voice...)	You	dialogue		2	1/GAME0C.SZ#126		
@@ -8382,7 +8382,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8381	ありがと!それじゃグラウンドの方に持っていっておいて。	Thanks! Take them over to the field, then.	Minori	dialogue		2	1/GAME0C.SZ#128	ありがと!それじゃグラウンドの方に持っていっておいて。	
 8382	あ、そうだ。ゴールネット破れてたんだ。あれも今日のうちにやっちゃわないと…。	Oh, right. The goal net was torn. I need to fix that today too...	Minori	dialogue		2	1/GAME0C.SZ#130	あ、そうだ。ゴールネット破れてたんだ。あれも今日のうちにやっちゃわないと…。	
 8383	や、やあ。みのりちゃん。	H-hey. Minori-chan.	You	dialogue		2	1/GAME0C.SZ#131		
-8384	あ、先輩。どうしたんですか?こんなところで。	Oh, senpai. What are you doing here?	Minori	dialogue		2	1/GAME0C.SZ#132	あ、先輩。どうしたんですか?こんなところで。	
+8384	あ、先輩。どうしたんですか?こんなところで。	Oh, Senpai. What are you doing here?	Minori	dialogue		2	1/GAME0C.SZ#132	あ、先輩。どうしたんですか?こんなところで。	
 8385	いや、ちょっと通りがかっただけ。前にここで会ったことがあったから。	Nothing, just passing by. We ran into each other here before, so...	You	dialogue		2	1/GAME0C.SZ#133		
 8386	うん。確か。ところでみのりちゃん、サッカー部のマネージャーだったんだ。結構忙しそうだね。	Yeah, I think so. By the way, Minori-chan, I didn't know you were the soccer club's manager. You look pretty busy.	You	dialogue		2	1/GAME0C.SZ#135		
 8387	いや、ちょっと通りがかっただけ。	Nothing, just passing by.	You	dialogue		2	1/GAME0C.SZ#136		
@@ -8418,7 +8418,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8417	あ、そうそう、秋穂。悪いんだけどさ。この前大雨降ってボールがみんなどろどろなんだ。暇な時でいいからさ。マネージャーの方で洗っといてくれないかな。	Oh, right, right, Akiho. Sorry to ask,||but with that heavy rain the other day, all the balls are covered in mud.||Whenever you've got time. Could the managers wash them for us?	Sawatari	dialogue		2	1/GAME0C.SZ#168	あぁー、そうそう。 / 秋穂、悪いんだけどさ。この前大雨降ってボールがみんなどろどろなんだ。 / 暇なときでいいからさ。マネージャーの方で洗っといてくれないかな。	
 8418	先輩!それなら、私がやりますよ!今ちょうどその話、してたとこなんです。	Senpai! I'll do it, then!||We were just talking about that.	Tomomi	dialogue		2	1/GAME0C.SZ#169	せんぱい!それなら、私がやりますよ! / 今ちょうどその話、してたとこなんです。	
 8419	そうか!ともみちゃんは気がきくなあ。	Really! Tomomi-chan, you're so thoughtful.	Sawatari	dialogue		2	1/GAME0C.SZ#170	そうか!はは、ともみちゃんは気がきくなあ。	
-8420	ふふ、まかせといてください!さ、先輩。早く行きましょう?沢渡先輩のために作った特製スポーツドリンク飲んでいってくださいよ!	Leave it to me!||Come on, senpai. Let's hurry, okay?||You have to drink the special sports drink I made for you, Sawatari-senpai!	Tomomi	dialogue		2	1/GAME0C.SZ#171	まかせといてください! / さ、せんぱい。早く行きましょう? / 沢渡せんぱいのために作った特製スポーツドリンク、飲んでいってくださいよ!	
+8420	ふふ、まかせといてください!さ、先輩。早く行きましょう?沢渡先輩のために作った特製スポーツドリンク飲んでいってくださいよ!	Leave it to me!||Come on, Senpai. Let's hurry, okay?||You have to drink the special sports drink I made for you, Sawatari-senpai!	Tomomi	dialogue		2	1/GAME0C.SZ#171	まかせといてください! / さ、せんぱい。早く行きましょう? / 沢渡せんぱいのために作った特製スポーツドリンク、飲んでいってくださいよ!	
 8421	おお。じゃ、秋穂。よろしくな。	Whoa. Well, Akiho. Thanks.	Sawatari	dialogue		2	1/GAME0C.SZ#172	おお。じゃあ、秋穂、よろしくな。	
 8422	…うーむ。なんだかなあ…。	...Hmm. I don't know about that...	You	dialogue		2	1/GAME0C.SZ#174		
 8423	ふう。…ま、こういうわけです。優美には手が空いたらいくから、ってそう伝えておいてください。	Phew. ...Well, that's how it is.||Tell Yumi I'll come help once I'm free.	Minori	dialogue		2	1/GAME0C.SZ#175	ふう。…ま、こういうわけです。 / 優美には手が空いたら行くからって、そう伝えといてください。	
@@ -8429,15 +8429,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8428	あ、こんにちは。サッカー部にご用ですか?	Oh, hello. Do you need something from the soccer club?	Saki	dialogue		2	1/GAME0C.SZ#181	あ、こんにちは。サッカー部にご用ですか?	
 8429	あ、いや。ちょっとみのりちゃんに…。	Oh, no. I was just looking for Minori-chan...	You	dialogue		2	1/GAME0C.SZ#182		
 8430	あっ、はい。みのりちゃーん?どなたか来てるみたいよー。それじゃ、私はこれで。	Oh, okay. Minori-chaaan? Someone's here to see you.||Well, I'll be going now.	Saki	dialogue		2	1/GAME0C.SZ#183	あ、はい。みのりちゃーん?どなたか来てるみたいよー。 / それじゃ、私はこれで。	
-8431	はーい!…あ、何だ、先輩じゃないですか。	Coming! ...Oh, it's just you, senpai.	Minori	dialogue		2	1/GAME0C.SZ#184	はーい!…あ、なんだ、先輩じゃないですか。	
+8431	はーい!…あ、何だ、先輩じゃないですか。	Coming! ...Oh, it's just you, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#184	はーい!…あ、なんだ、先輩じゃないですか。	
 8432	なんだとはご挨拶だなあ。	"Just me"? That's a nice greeting.	You	dialogue		2	1/GAME0C.SZ#185		
 8433	だって…あ。ちょっと待って。先輩、これ持っててください。	Well... oh. Hold on. Senpai, hold this.	Minori	dialogue		2	1/GAME0C.SZ#186	だって…あ。ちょっと待って。先輩、これ持っててください。	
 8434	持っててって…うわっ、汚れ物のユニフォーム…くさい…。	Hold this... Whoa, dirty uniforms... They stink...	You	dialogue		2	1/GAME0C.SZ#187		
-8435	そうですよ。だから今から洗濯するとこなんです。…あ、ほら先輩。動かないで。	Yep. That's why I'm about to wash them.||...Oh, hey, senpai. Don't move.	Minori	dialogue		2	1/GAME0C.SZ#188	そうですよ。だから今から洗濯するとこなんです。 / …あ、ほら先輩。動かないで。	
+8435	そうですよ。だから今から洗濯するとこなんです。…あ、ほら先輩。動かないで。	Yep. That's why I'm about to wash them.||...Oh, hey, Senpai. Don't move.	Minori	dialogue		2	1/GAME0C.SZ#188	そうですよ。だから今から洗濯するとこなんです。 / …あ、ほら先輩。動かないで。	
 8436	ど、どうしたの?	Wh-what is it?	You	dialogue		4	1/GAME0C.SZ#189		
 8437	ほら、脇の下のところ。ほころびてますよ。	Look, under your arm. The seam's coming apart.	Minori	dialogue		2	1/GAME0C.SZ#190	ん…ほら、脇の下のところ。ほころびてますよ。	
 8438	え?ホントに?	Huh? Really?	You	dialogue		2	1/GAME0C.SZ#191		
-8439	あん、ほら先輩。動いちゃダメですってば。	Ah, come on, senpai. I told you not to move.	Minori	dialogue		2	1/GAME0C.SZ#192	あん、ほら先輩。動いちゃダメですってば。	
+8439	あん、ほら先輩。動いちゃダメですってば。	Ah, come on, Senpai. I told you not to move.	Minori	dialogue		2	1/GAME0C.SZ#192	あん、ほら先輩。動いちゃダメですってば。	
 8440	…はい。これでよし、っと。	...There. All done.	Minori	dialogue		2	1/GAME0C.SZ#194	…ハイ。これでよし、っと。	
 8441	あ、ありがとう。	Th-thanks.	You	dialogue		2	1/GAME0C.SZ#195		
 8442	いつも持ってるの?その裁縫セット。	Do you always carry that sewing kit?	You	dialogue		2	1/GAME0C.SZ#197		
@@ -8445,7 +8445,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8444	へえ、さすが。	Huh, impressive.	You	dialogue		2	1/GAME0C.SZ#199		
 8445	そんな、私なんて。虹野先輩に比べたらまだまだです。	Oh, me? I'm nothing compared to Nijino-senpai.	Minori	dialogue		2	1/GAME0C.SZ#200	そんな、私なんて。虹野先輩に比べたらまだまだです。	
 8446	虹野先輩?	Nijino-senpai?	You	dialogue		2	1/GAME0C.SZ#201		
-8447	さっき出ていった人です。先輩見ませんでした?	The girl who just left.||Didn't you see her, senpai?	Minori	dialogue		2	1/GAME0C.SZ#202	さっき出ていった人です。 / 先輩見ませんでした?	
+8447	さっき出ていった人です。先輩見ませんでした?	The girl who just left.||Didn't you see her, Senpai?	Minori	dialogue		2	1/GAME0C.SZ#202	さっき出ていった人です。 / 先輩見ませんでした?	
 8448	ああ…あの人ね。	Ah... her.	You	dialogue		2	1/GAME0C.SZ#203		
 8449	虹野沙希先輩。サッカー部の伝説的マネージャーにして運動部全体のアイドル。やさしくってよく気がついて女らしくて料理なんてホント上手で…ついでに、私の先輩。	Saki Nijino-senpai.||The soccer club's legendary manager and idol of every sports club.||Kind, thoughtful, ladylike, and a seriously great cook...||Oh, and also my senpai.	Minori	dialogue		2	1/GAME0C.SZ#204	虹野沙希先輩。 / サッカー部の伝説的マネージャーにして運動部全体のアイドル。 / 優しくってよく気がついて女らしくて、料理なんてホントに上手で… / ついでに、私の先輩。	
 8450	へえ…虹野さんか…（運動部のアイドル…そういえばそんな話好雄に聞いたことがあるな）	Huh... Nijino-san... (Idol of the sports clubs... Now that I think about it, Yoshio told me about her.)	You	dialogue		2	1/GAME0C.SZ#205		
@@ -8459,7 +8459,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8458	こんな事じゃ『伝説の樹』だって効果ないの当たり前…。	No wonder the "Legendary Tree" isn't working for me...	Minori	dialogue		2	1/GAME0C.SZ#214	こんなことじゃ{b00d}伝説の樹』だって効果ないの当たり前…。	
 8459	あ!…いや…何でも、ありません!さ、さてと!もう!先輩、いつまで汚れた服持ってるんですか!	Ah! ...N-nothing! Never mind!||Well then! Geez! Senpai, how long are you going to hold those dirty clothes?!	Minori	dialogue		2	1/GAME0C.SZ#216	あ!…いや…なんでも、ありません! / さ、さてと!もう!先輩、いつまで汚れた服持ってるんですか!	
 8460	いや、いつまでって…。	How long? Well...	You	dialogue		2	1/GAME0C.SZ#217		
-8461	よいしょっと。それじゃ先輩!さよなら!あ、そうそう。優美のことお願いしますね!	Hup. Well then, senpai! Bye!||Oh, right. Take care of Yumi for me!	Minori	dialogue		2	1/GAME0C.SZ#218	よいしょっと。それじゃ先輩!さよなら! / あ、そうそう。優美のことお願いしますね!	
+8461	よいしょっと。それじゃ先輩!さよなら!あ、そうそう。優美のことお願いしますね!	Hup. Well then, Senpai! Bye!||Oh, right. Take care of Yumi for me!	Minori	dialogue		2	1/GAME0C.SZ#218	よいしょっと。それじゃ先輩!さよなら! / あ、そうそう。優美のことお願いしますね!	
 8462	ああ、わかったよ。さよなら。	Yeah, got it. Bye.	You	dialogue		2	1/GAME0C.SZ#219		
 8463	（…なんかいろいろ大変だな）	(...She's got a lot on her plate.)	You	dialogue		2	1/GAME0C.SZ#220		
 8464	（みのりちゃん…マネージャーの仕事、がんばってるかな…）	(Minori-chan... I wonder if she's working hard as manager...)	You	dialogue		2	1/GAME0C.SZ#221		
@@ -8553,11 +8553,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8552	ごらんのとおり。ふふ…。でも、ちょっといい感じです。ともみちゃんもようやくマネージャーやる気になってくれたみたいだし。	As you can see.||But it's going pretty well.||Tomomi-chan finally seems motivated to be a manager.	Minori	dialogue		2	1/GAME0C.SZ#320	ごらんのとおり。 / でも、ちょっといい感じです。 / ともみちゃん、ようやくマネージャーやる気になってくれたみたいだし。	
 8553	そう。うまくやっていけそう?	I see. Think you'll get along?	You	dialogue		2	1/GAME0C.SZ#321		
 8554	はい!ともみちゃんもあれで案外かわいいとこあるんですよ?ちょっと表現の仕方が屈折してるんですけどね。	Yep! Tomomi-chan's actually kind of cute, you know?||She just has a twisted way of showing it.	Minori	dialogue		2	1/GAME0C.SZ#322	ハイ!ともみちゃんもあれで案外かわいいとこあるんですよ。 / ちょっと表現の仕方が屈折してるんですけどね。	
-8555	なんですか?先輩。	What is it, senpai?	Minori	dialogue		2	1/GAME0C.SZ#323	なんですか?先輩。	
+8555	なんですか?先輩。	What is it, Senpai?	Minori	dialogue		2	1/GAME0C.SZ#323	なんですか?先輩。	
 8556	いや。みのりちゃんからそういう先輩らしい発言を聞くと…。	Nothing. It's just, hearing you say something so senpai-like, Minori-chan...	You	dialogue		2	1/GAME0C.SZ#324		
-8557	ひっどーい、先輩!!	That's so mean, senpai!!	Minori	dialogue		2	1/GAME0C.SZ#325	ひっどーい、先輩!!	
+8557	ひっどーい、先輩!!	That's so mean, Senpai!!	Minori	dialogue		2	1/GAME0C.SZ#325	ひっどーい、先輩!!	
 8558	はは…。ごめん、ごめん。	Ha ha... Sorry, sorry.	You	dialogue		2	1/GAME0C.SZ#326		
-8559	でもね、先輩、私わかったんです。今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうってずっと頑張ってきたんです。でも、それって違うんですよね。私は私なんです。私なりのやり方で、虹野先輩から私が教わった大切なこといっぱいいっぱい伝えていこうって、今はそう思ってます。ふふ…こんな簡単なことだったんですよね。私は私なんだって…。	But you know, senpai, I figured something out.||Until now, I've been aiming only for Nijino-senpai, trying so hard to be just like her.||But that's wrong. I'm me.||In my own way, I'm going to pass on all the important things Nijino-senpai taught me.||That's what I think now.||It was that simple. I'm me...	Minori	dialogue		2	1/GAME0C.SZ#327	でもね、先輩、私わかったんです。 / 今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうって、ずっとがんばってきたんです。 / でも、それって違うんですよね。私は私なんです。 / 私なりのやり方で、虹野先輩から私が教わった大切なこと、いっぱいいっぱい伝えていこうって、 / 今はそう思ってます。 / こんな簡単なことだったんですよね。私は私なんだって…。	
+8559	でもね、先輩、私わかったんです。今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうってずっと頑張ってきたんです。でも、それって違うんですよね。私は私なんです。私なりのやり方で、虹野先輩から私が教わった大切なこといっぱいいっぱい伝えていこうって、今はそう思ってます。ふふ…こんな簡単なことだったんですよね。私は私なんだって…。	But you know, Senpai, I figured something out.||Until now, I've been aiming only for Nijino-senpai, trying so hard to be just like her.||But that's wrong. I'm me.||In my own way, I'm going to pass on all the important things Nijino-senpai taught me.||That's what I think now.||It was that simple. I'm me...	Minori	dialogue		2	1/GAME0C.SZ#327	でもね、先輩、私わかったんです。 / 今まで私、虹野先輩だけを目標にして、虹野先輩と同じようになろうって、ずっとがんばってきたんです。 / でも、それって違うんですよね。私は私なんです。 / 私なりのやり方で、虹野先輩から私が教わった大切なこと、いっぱいいっぱい伝えていこうって、 / 今はそう思ってます。 / こんな簡単なことだったんですよね。私は私なんだって…。	
 8560	そう。よかったね。	I see. I'm glad.	You	dialogue		2	1/GAME0C.SZ#328		
 8561	秋穂せんぱーい!	Akiho-senpaaai!	Tomomi	dialogue		2	1/GAME0C.SZ#329	秋穂せんぱーい!	
 8562	何、ともみちゃん。	What is it, Tomomi-chan?	Minori	dialogue		2	1/GAME0C.SZ#330	なに、ともみちゃん。	
@@ -8565,29 +8565,29 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8564	サ、サッカーシューズ…洗ったの?	Y-you washed... the soccer cleats?	Minori	dialogue		2	1/GAME0C.SZ#332	サ、サッカーシューズ…洗ったの?	
 8565	だ、だめよ!サッカーシューズ水で洗っちゃ!	No! You can't wash soccer cleats in water!	Minori	dialogue		2	1/GAME0C.SZ#334	だめよ!サッカーシューズ水で洗っちゃ!	
 8566	とにかく今行くから。向こうで待ってて。	Anyway, I'm coming now. Wait over there.	Minori	dialogue		2	1/GAME0C.SZ#335	とにかく今行くから。向こうで待ってて。	
-8567	やれやれ。…ふふ。それじゃ先輩。	Good grief.||Well then, senpai.	Minori	dialogue		2	1/GAME0C.SZ#336	やれやれ。 / それじゃ先輩。	
+8567	やれやれ。…ふふ。それじゃ先輩。	Good grief.||Well then, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#336	やれやれ。 / それじゃ先輩。	
 8568	ああ。がんばって。	Yeah. Good luck.	You	dialogue		2	1/GAME0C.SZ#337		
 8569	先輩も。	You too.	Minori	dialogue		2	1/GAME0C.SZ#338	先輩も。	
 8570	…あ、そうそう。先輩、例の話…。	...Oh, right. Senpai, about that thing...	Minori	dialogue		2	1/GAME0C.SZ#339	あ、そうそう。先輩、例の話…。	
 8571	例の…?ああ、伝説の樹の…。	That thing...? Oh, the Legendary Tree...	You	dialogue		2	1/GAME0C.SZ#340		
-8572	シー!!先輩、声が大きい!あのね、私告白します。それがやっぱり私のカラーだし。うじうじ悩んでると…なんか先輩みたい。	Shh!! Senpai, you're too loud!||Listen, I'm going to confess. That's just my style, after all.||Moping around worrying... that's more like you, senpai.	Minori	dialogue		2	1/GAME0C.SZ#341	シー!!先輩、声が大きい! / あのね、私告白します。それがやっぱり私のカラーだし。 / うじうじ悩んでると…なんか先輩みたい。	
+8572	シー!!先輩、声が大きい!あのね、私告白します。それがやっぱり私のカラーだし。うじうじ悩んでると…なんか先輩みたい。	Shh!! Senpai, you're too loud!||Listen, I'm going to confess. That's just my style, after all.||Moping around worrying... that's more like you, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#341	シー!!先輩、声が大きい! / あのね、私告白します。それがやっぱり私のカラーだし。 / うじうじ悩んでると…なんか先輩みたい。	
 8573	悪かったねえ。	Well, excuse me.	You	dialogue		2	1/GAME0C.SZ#342		
-8574	ふふ…それじゃ、また。うまくいったら連絡しますね。先輩も、ください。	See you, then. I'll let you know if it works out.||You let me know too, senpai.	Minori	dialogue		2	1/GAME0C.SZ#343	ふふ…。 / それじゃ、また。うまくいったら連絡しますね。 / 先輩もください。	
+8574	ふふ…それじゃ、また。うまくいったら連絡しますね。先輩も、ください。	See you, then. I'll let you know if it works out.||You let me know too, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#343	ふふ…。 / それじゃ、また。うまくいったら連絡しますね。 / 先輩もください。	
 8575	ああ、わかった。	Yeah, got it.	You	dialogue		2	1/GAME0C.SZ#344		
-8576	それじゃ、先輩!バイバイ!	Well then, senpai! Bye-bye!	Minori	dialogue		2	1/GAME0C.SZ#345	それじゃ、先輩!バイバイ!	
+8576	それじゃ、先輩!バイバイ!	Well then, Senpai! Bye-bye!	Minori	dialogue		2	1/GAME0C.SZ#345	それじゃ、先輩!バイバイ!	
 8577	みのりちゃん…がんばれ。	Minori-chan... good luck.	You	dialogue		2	1/GAME0C.SZ#346		
-8578	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	How are you?||It's already been three months since you transferred out of Kirameki High, senpai.	Minori	dialogue		2	1/GAME0C.SZ#347	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	
-8579	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, senpai, I'm sure you're fine on that front.	Minori	dialogue		2	1/GAME0C.SZ#348	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	
+8578	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	How are you?||It's already been three months since you transferred out of Kirameki High, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#347	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	
+8579	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, Senpai, I'm sure you're fine on that front.	Minori	dialogue		2	1/GAME0C.SZ#348	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	
 8580	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Aya" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	dialogue		2	1/GAME0C.SZ#349	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	
 8581	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ?でも…そんなの無理ですよね。私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	Actually, this morning Yumi and I promised we wouldn't cry and would see everyone off with a smile.||But... that was impossible, wasn't it.||I bawled every time I saw someone today, and now my eyes are all red.	Minori	dialogue		2	1/GAME0C.SZ#350	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ? / でも…そんなの無理ですよね。 / 私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	
-8582	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, senpai.	Minori	dialogue		2	1/GAME0C.SZ#351	…本当は…この中に、先輩もいるはずだったんですよね。	
+8582	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#351	…本当は…この中に、先輩もいるはずだったんですよね。	
 8583	3ヶ月前のクリスマスの日。先輩がいきなり転校するって言った時は本当にビックリしました。ううん、ビックリしただけじゃなくて…すごく悲しかった。まるで私の一部が先輩と一緒に遠くにいってしまったみたいに寂しくて、つらくて…自分でもどうしていいかわからなかった。	Three months ago, on Christmas Day.||When you suddenly said you were transferring, I was really shocked.||No, not just shocked... I was so sad.||Like part of me had gone far away with you... I was lonely and it hurt so much...||I didn't know what to do with myself.	Minori	dialogue		2	1/GAME0C.SZ#352	{33c2}{5692}{5490}{2b81}{2e82}{0f82}{4a82}{1982}{3e82}{1981}{2e90}{3ad0}{0300} / 先輩がいきなり転校するって言ったときは本当にビックリしました。 / ううん、ビックリしただけじゃなくて…すごく悲しかった。 / まるで私の一部が、先輩と一緒に遠くに行ってしまったみたいに…寂しくて、つらくて… / 自分でもどうしていいかわからなかった。	
-8584	…ずるいですよ、先輩。あんなに急にいなくなるなんて。後3ヶ月待ってくれたら…少しは私も心の準備ができたのに。あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。…ずるいですよ。	...That's not fair, senpai. Disappearing so suddenly like that.||If you'd waited three more months... I could have at least prepared myself.||I could have told you how I really felt, instead of putting on a brave face.||...It's not fair.	Minori	dialogue		2	1/GAME0C.SZ#353	…ずるいですよ、先輩。あんなに急にいなくなるなんて。 / あと{33c2}{5692}{5490}{64c1}{2381}{2681}{0f81}{4c81}{1f81}{49d5}{5d91}{8581}{1781}{2f90}{7081}{4291}{e481}{2e94}{3191}{b581}{0c81}{2781}{0d81}{1f81}{2e81}{2bd0}{0300} / あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。 / …ずるいですよ。	
-8585	ふふ。ごめんなさい。別に先輩に文句がいいたくて手紙書いた訳じゃないんです。…あのね、先輩。実は今日は、一つだけ言いたい事があって手紙を出しました。本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。仕方ないから、あの樹の葉っぱを1枚、一緒に送ります。	I'm sorry. I'm not writing this letter just to complain to you.||...You know, senpai, I'm actually sending this today because there's just one thing I want to tell you.||I wanted to say it at school on graduation day, but you weren't there anymore, were you?||So I'm sending you a leaf from that tree, too.	Minori	dialogue		2	1/GAME0C.SZ#354	ごめんなさい。別に先輩に文句が言いたくて手紙書いた訳じゃないんです。 / …あのね、先輩。実は今日、一つだけ言いたいことがあって手紙を出しました。 / 本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。 / 仕方ないから、あの樹の葉っぱを{3192}{f4d0}{0290}{1992}{5681}{2b92}閥{4a81}{3e81}{19d0}{0300}	
+8584	…ずるいですよ、先輩。あんなに急にいなくなるなんて。後3ヶ月待ってくれたら…少しは私も心の準備ができたのに。あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。…ずるいですよ。	...That's not fair, Senpai. Disappearing so suddenly like that.||If you'd waited three more months... I could have at least prepared myself.||I could have told you how I really felt, instead of putting on a brave face.||...It's not fair.	Minori	dialogue		2	1/GAME0C.SZ#353	…ずるいですよ、先輩。あんなに急にいなくなるなんて。 / あと{33c2}{5692}{5490}{64c1}{2381}{2681}{0f81}{4c81}{1f81}{49d5}{5d91}{8581}{1781}{2f90}{7081}{4291}{e481}{2e94}{3191}{b581}{0c81}{2781}{0d81}{1f81}{2e81}{2bd0}{0300} / あんな強がりじゃなくて、ちゃんと私の気持ちを伝えられたのに。 / …ずるいですよ。	
+8585	ふふ。ごめんなさい。別に先輩に文句がいいたくて手紙書いた訳じゃないんです。…あのね、先輩。実は今日は、一つだけ言いたい事があって手紙を出しました。本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。仕方ないから、あの樹の葉っぱを1枚、一緒に送ります。	I'm sorry. I'm not writing this letter just to complain to you.||...You know, Senpai, I'm actually sending this today because there's just one thing I want to tell you.||I wanted to say it at school on graduation day, but you weren't there anymore, were you?||So I'm sending you a leaf from that tree, too.	Minori	dialogue		2	1/GAME0C.SZ#354	ごめんなさい。別に先輩に文句が言いたくて手紙書いた訳じゃないんです。 / …あのね、先輩。実は今日、一つだけ言いたいことがあって手紙を出しました。 / 本当は卒業式の日に学校で、って思ってたんですけど、先輩、いなくなっちゃいましたもんね。 / 仕方ないから、あの樹の葉っぱを{3192}{f4d0}{0290}{1992}{5681}{2b92}閥{4a81}{3e81}{19d0}{0300}	
 8586	…好きです。これからも…ずっと。	...I love you. Now, and... always.	Minori	dialogue		2	1/GAME0C.SZ#355	…好きです。 / これからも…ずっと。	
-8587	…ふふ、言っちゃった。先輩、困ってるでしょう?私をほっぽって行っちゃった仕返しです。ふふ。	I said it. You're flustered now, aren't you, senpai?||That's payback for running off and leaving me.	Minori	dialogue		2	1/GAME0C.SZ#356	言っちゃった。先輩、困ってるでしょう? / 私を放っぽって行っちゃった仕返しです。	
-8588	オホン。それじゃ先輩。突然こんなボイスレター送ってすいませんでした。どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして…だからこうして私の声をテープに録って送ることにしました。先輩ももしよかったら…ボイスレターください。別に返事とかそういうものじゃなくていいんです。今読んでる途中の本でも、教科書でも、電話帳でも…何でもいいです。…悪いけど、他に好きなコがいるんだ…でも、いいです。先輩の声が聞きたい…。	Ahem. Well then, senpai. Sorry for suddenly sending you a voice letter like this.||I really wanted to tell you today... but a letter or a phone call didn't feel quite right...||so I decided to record my voice on a tape and send it to you.||If you'd like, senpai... send me a voice letter too.||It doesn't have to be a reply or anything like that.||The book you're reading, a textbook, the phone book... anything is fine.||...Even "Sorry, but there's another girl I like"... that's okay too.||I just want to hear your voice...	Minori	dialogue		2	1/GAME0C.SZ#357	おほん…それじゃ先輩。突然こんなボイスレター送ってすいませんでした。 / どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして… / だから、こうして私の声をテープに録って送ることにしました。 / 先輩ももしよかったら…ボイスレターください。 / 別に、返事とかそういうものじゃなくていいんです。 / 今読んでる途中の本でも、教科書でも、電話帳でも…なんでもいいです。 / …悪いけど、他に好きなコがいるんだ…でも、いいです。 / 先輩の声が聞きたい…。	
-8589	それじゃ先輩。また送ります。いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。私もマネージャーがんばります。	Well then, senpai. I'll send another one.||I'm sure things are tough... but do your best in your new place, senpai.||I'll do my best as manager too.	Minori	dialogue		2	1/GAME0C.SZ#358	それじゃ先輩。また送ります。 / いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。 / 私もマネージャーがんばります。	
+8587	…ふふ、言っちゃった。先輩、困ってるでしょう?私をほっぽって行っちゃった仕返しです。ふふ。	I said it. You're flustered now, aren't you, Senpai?||That's payback for running off and leaving me.	Minori	dialogue		2	1/GAME0C.SZ#356	言っちゃった。先輩、困ってるでしょう? / 私を放っぽって行っちゃった仕返しです。	
+8588	オホン。それじゃ先輩。突然こんなボイスレター送ってすいませんでした。どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして…だからこうして私の声をテープに録って送ることにしました。先輩ももしよかったら…ボイスレターください。別に返事とかそういうものじゃなくていいんです。今読んでる途中の本でも、教科書でも、電話帳でも…何でもいいです。…悪いけど、他に好きなコがいるんだ…でも、いいです。先輩の声が聞きたい…。	Ahem. Well then, Senpai. Sorry for suddenly sending you a voice letter like this.||I really wanted to tell you today... but a letter or a phone call didn't feel quite right...||so I decided to record my voice on a tape and send it to you.||If you'd like, Senpai... send me a voice letter too.||It doesn't have to be a reply or anything like that.||The book you're reading, a textbook, the phone book... anything is fine.||...Even "Sorry, but there's another girl I like"... that's okay too.||I just want to hear your voice...	Minori	dialogue		2	1/GAME0C.SZ#357	おほん…それじゃ先輩。突然こんなボイスレター送ってすいませんでした。 / どうしても今日伝えたくて…でも手紙とか電話とかじゃちょっと違う気がして… / だから、こうして私の声をテープに録って送ることにしました。 / 先輩ももしよかったら…ボイスレターください。 / 別に、返事とかそういうものじゃなくていいんです。 / 今読んでる途中の本でも、教科書でも、電話帳でも…なんでもいいです。 / …悪いけど、他に好きなコがいるんだ…でも、いいです。 / 先輩の声が聞きたい…。	
+8589	それじゃ先輩。また送ります。いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。私もマネージャーがんばります。	Well then, Senpai. I'll send another one.||I'm sure things are tough... but do your best in your new place, Senpai.||I'll do my best as manager too.	Minori	dialogue		2	1/GAME0C.SZ#358	それじゃ先輩。また送ります。 / いろいろ大変だと思うけど…新しい場所で、先輩もがんばってください。 / 私もマネージャーがんばります。	
 8590	あ、そうそう。大切なこと忘れてました。先輩。卒業おめでとうございます。それじゃ、また。	Oh, right. I almost forgot something important.||Senpai. Congratulations on graduating.||See you.	Minori	dialogue		2	1/GAME0C.SZ#359	あ、そうそう。大切なこと忘れてました。 / 先輩。卒業おめでとうございます。 / それじゃ、また。	
 8591	みのりちゃん。これからどこか行くの?	Minori-chan. Are you headed somewhere?	You	dialogue		2	1/GAME0C.SZ#917		
 8592	今から部室に行くところです。	I'm heading to the clubroom now.	Minori	dialogue		2	1/GAME0C.SZ#918	今から部室に行くところです。	
@@ -8600,7 +8600,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8599	それじゃ、お弁当の作り方を説明しますね。	Okay, let me explain how to make the lunches.	Minori	dialogue		2	1/GAME0C.SZ#948	それじゃ、お弁当の作り方を説明しますね。 + それじゃ、お弁当の作り方を説明しますね。	
 8600	これから私と先輩で、50個のお弁当を作ります。	Now you and I are going to make 50 boxed lunches.	Minori	dialogue		2	1/GAME0C.SZ#949	これから私と先輩で、{3530}個のお弁当を作ります。 + これから私と先輩で、{3530}個のお弁当を作ります。	
 8601	料理はもう作ってあるので、後はその料理をお弁当箱に詰めるだけです。	The food's already cooked, so all that's left is packing it into the lunch boxes.	Minori	dialogue		2	1/GAME0C.SZ#950	料理はもう作ってあるので、あとはその料理をお弁当箱に詰めるだけです。 + 料理はもう作ってあるので、あとはその料理をお弁当箱に詰めるだけです。	
-8602	先輩と私は逆の端から始めることにしましょうね。	Let's start from opposite ends, senpai.	Minori	dialogue		2	1/GAME0C.SZ#951	先輩と私は逆の端から始めることにしましょうね。 + 先輩と私は逆の端から始めることにしましょうね。	
+8602	先輩と私は逆の端から始めることにしましょうね。	Let's start from opposite ends, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#951	先輩と私は逆の端から始めることにしましょうね。 + 先輩と私は逆の端から始めることにしましょうね。	
 8603	お弁当箱に料理を入れるには、料理に対応したボタンを押して下さい。	To put food in a lunch box, press the button that matches the food.	Minori	dialogue		2	1/GAME0C.SZ#952	お弁当箱に料理を入れるには、料理に対応したボタンを押してください。 + お弁当箱に料理を入れるには、料理に対応したボタンを押してください。	
 8604	使用するボタンは、	The buttons you'll use are	Minori	dialogue		2	1/GAME0C.SZ#953	使用するボタンは、 + 使用するボタンは、	
 8605	コントローラーの方向キー、	the controller's D-pad,	Minori	dialogue		2	1/GAME0C.SZ#954	コントローラの方向キー、	
@@ -8612,11 +8612,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8611	L2ボタン、	the L2 button,	Minori	dialogue		2	1/GAME0C.SZ#960	{4c32}ボタン、	
 8612	R1ボタン、	the R1 button,	Minori	dialogue		2	1/GAME0C.SZ#961	{5231}ボタン、	
 8613	R2ボタンです。	and the R2 button.	Minori	dialogue		2	1/GAME0C.SZ#962	{5232}ボタンです。	
-8614	先輩は私の指示通りに料理を詰めていって下さいね。	Pack the food just the way I tell you, okay, senpai?	Minori	dialogue		2	1/GAME0C.SZ#963	先輩は私の指示通りに料理を詰めていってくださいね。 + 先輩は私の指示通りに料理を詰めていってくださいね。	
+8614	先輩は私の指示通りに料理を詰めていって下さいね。	Pack the food just the way I tell you, okay, Senpai?	Minori	dialogue		2	1/GAME0C.SZ#963	先輩は私の指示通りに料理を詰めていってくださいね。 + 先輩は私の指示通りに料理を詰めていってくださいね。	
 8615	中に詰める料理はお弁当1つにつき3つ、お弁当箱の前に押すボタンが書いてあるので、その通りに押していって下さいね。	Each lunch gets three items,||and the buttons to press are written in front of each lunch box, so press them in that order.	Minori	dialogue		2	1/GAME0C.SZ#964	中に詰める料理はお弁当一つにつき三つ、 / お弁当箱の前に押すボタンが書いてあるので、その通りに押していってくださいね。 + 中に詰める料理はお弁当一つにつき三つ、 / お弁当箱の前に押すボタンが書いてあるので、その通りに押していってくださいね。	
 8616	5つお弁当をつくったら、内容をチェックして運びます。間違っていた場合はそのお弁当はやり直しです。	After five lunches, we'll check them and carry them out.||If one's wrong, you'll have to redo that lunch.	Minori	dialogue		2	1/GAME0C.SZ#965	七つお弁当を作ったら、内容をチェックして運びます。 / 間違っていた場合はそのお弁当はやり直しです。 + 七つお弁当を作ったら、内容をチェックして運びます。 / 間違っていた場合はそのお弁当はやり直しです。	
 8617	慎重にすばやくお弁当を詰めていって下さいね。	Pack them carefully and quickly, okay?	Minori	dialogue		2	1/GAME0C.SZ#966	慎重にすばやくお弁当を詰めていってくださいね。 + 慎重にすばやくお弁当を詰めていってくださいね。	
-8618	もう時間がありません。先輩、よろしくお願いします。	We're out of time. I'm counting on you, senpai.	Minori	dialogue		2	1/GAME0C.SZ#967	もう時間がありません。先輩、よろしくお願いします。 + もう時間がありません。先輩、よろしくお願いします。	
+8618	もう時間がありません。先輩、よろしくお願いします。	We're out of time. I'm counting on you, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#967	もう時間がありません。先輩、よろしくお願いします。 + もう時間がありません。先輩、よろしくお願いします。	
 8619	コントロールパッドの方向ボタン、	the Control Pad's D-pad,	Minori	dialogue		2	1/GAME0C.SZ#968	コントロールパッドの方向ボタン、	
 8620	Aボタン、	the A button,	Minori	dialogue		2	1/GAME0C.SZ#969	Aボタン、	
 8621	Bボタン、	the B button,	Minori	dialogue		2	1/GAME0C.SZ#970	Bボタン、	
@@ -8626,7 +8626,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8625	Zボタン、	the Z button,	Minori	dialogue		2	1/GAME0C.SZ#974	Zボタン、	
 8626	Lボタン、	the L button,	Minori	dialogue		2	1/GAME0C.SZ#975	Lボタン、	
 8627	Rボタンです。	and the R button.	Minori	dialogue		2	1/GAME0C.SZ#976	Rボタンです。	
-8628	それじゃあ、始めますよ。先輩。	Okay, let's start, senpai.	Minori	dialogue		2	1/GAME0C.SZ#978	それじゃあ、始めますよ。先輩。	
+8628	それじゃあ、始めますよ。先輩。	Okay, let's start, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#978	それじゃあ、始めますよ。先輩。	
 8629	わかりました。もう1回説明します。	Got it. I'll explain one more time.	Minori	dialogue		2	1/GAME0C.SZ#980	わかりました。もう一回説明します。	
 8630	（冬の空だ。きれいに晴れ渡ってるな…）	(The winter sky. It's perfectly clear...)	You	dialogue		2	1/GAME0D.SZ#3		
 8631	晴れた日の冬の空ってきれいだね。	The winter sky sure is pretty on a clear day.	You	dialogue		2	1/GAME0D.SZ#4		
@@ -9558,11 +9558,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9557	いや、式にはまだ時間があるんだ。	No, there's still time before the ceremony.	You	dialogue		2	1/GAME10.SZ#312		
 9558	ふーん…。その時間を使って感傷に浸りに来たんですね?思い出のグラウンドで。	Hmm... So you're using the time to get sentimental, huh? On your beloved old field.	Minori	dialogue		2	1/GAME10.SZ#313	ふーん…。その時間を使って感傷に浸りに来たんですね?思い出のグラウンドで。	
 9559	はは…そうかもしれないな。	Ha ha... maybe so.	You	dialogue		2	1/GAME10.SZ#314		
-9560	あ、この前の対抗試合、先輩すごかったですね。一人で2ゴールも決めて。	Oh, you were amazing in the last match, senpai. Two goals all by yourself.	Minori	dialogue		2	1/GAME10.SZ#315	あ、この前の対抗試合、先輩すごかったですね。一人で{3282}{14d0}{0682}{4b81}{4290}{7881}{4181}{26d0}{0300}	
+9560	あ、この前の対抗試合、先輩すごかったですね。一人で2ゴールも決めて。	Oh, you were amazing in the last match, Senpai. Two goals all by yourself.	Minori	dialogue		2	1/GAME10.SZ#315	あ、この前の対抗試合、先輩すごかったですね。一人で{3282}{14d0}{0682}{4b81}{4290}{7881}{4181}{26d0}{0300}	
 9561	まぐれだよ	Just luck		fixed	10	2	1/GAME10.SZ#316		
 9562	まぐれだよ。	It was just luck.	You	dialogue		2	1/GAME10.SZ#317		
 9563	ウソばっかり。まぐれじゃプロにはなれませんよ。	Liar. You don't go pro on luck.	Minori	dialogue		2	1/GAME10.SZ#318	ウソばっかり。まぐれじゃプロになれませんよ。	
-9564	先輩、本当に努力してましたもんね。	You really did work hard, senpai.	Minori	dialogue		2	1/GAME10.SZ#319	先輩、本当に努力してましたもんね。	
+9564	先輩、本当に努力してましたもんね。	You really did work hard, Senpai.	Minori	dialogue		2	1/GAME10.SZ#319	先輩、本当に努力してましたもんね。	
 9565	努力の結晶だよ	Hard work		fixed	14	2	1/GAME10.SZ#320		
 9566	努力の結晶だよ。	That's the fruit of hard work.	You	dialogue		2	1/GAME10.SZ#321		
 9567	自分で言わないでください。	Don't say that about yourself.	Minori	dialogue		2	1/GAME10.SZ#322	自分で言わないでください。 + 自分で言わないでください。	
@@ -9570,7 +9570,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9569	ま、確かに先輩は努力はしてましたけどね。	Well, you did work hard, I'll give you that.	Minori	dialogue		2	1/GAME10.SZ#324	ま、確かに先輩は努力はしてましたけどね。	
 9570	才能の差かな	Just talent		fixed	12	2	1/GAME10.SZ#325		
 9571	才能の差かな。	Guess it's a difference in talent.	You	dialogue		2	1/GAME10.SZ#326		
-9572	先輩の場合は才能って言うより、努力の結晶ですよ。	In your case it's less talent and more the fruit of hard work, senpai.	Minori	dialogue		2	1/GAME10.SZ#327	先輩の場合は才能って言うより、努力の結晶ですよ。	
+9572	先輩の場合は才能って言うより、努力の結晶ですよ。	In your case it's less talent and more the fruit of hard work, Senpai.	Minori	dialogue		2	1/GAME10.SZ#327	先輩の場合は才能って言うより、努力の結晶ですよ。	
 9573	例のボール磨きだって、結局3年間やり通しちゃったんだから。	You even kept up that ball polishing for all three years.	Minori	dialogue		2	1/GAME10.SZ#328	例のボール磨きだって、結局{3392}{0290}?{4481}{4a90}{b481}{1781}{21c1}{43c1}{2381}{1f81}{5381}{2081}{0b81}{49d0}{0300}	
 9574	あれは習慣になってたからね…。	That had just become a habit...	You	dialogue		2	1/GAME10.SZ#329		
 9575	ふふ。きっと、先輩のそういうところが好きなんだろうな…。	I bet that's the side of you she fell for...	Minori	dialogue		2	1/GAME10.SZ#330	きっと、先輩のそういうところが好きなんだろうな…。	
@@ -9694,13 +9694,13 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9693	うん。あんまり実感ないけどね。	Yeah. It doesn't really feel real, though.	You	dialogue		2	1/GAME10.SZ#463		
 9694	でも、カッコいいなぁ、プロのサッカー選手になるなんて。お兄ちゃんとは、えらい違いですね。	But it's so cool, becoming a pro soccer player.||Totally different from big bro.	Yumi	dialogue		2	1/GAME10.SZ#464	でも、カッコいいなぁ、プロのサッカー選手になるなんて。 / お兄ちゃんとは、えらい違いですね。	
 9695	そんなことないよ。プロって言っても二軍なんだから。	Not really. I may be pro, but it's the reserve squad.	You	dialogue		2	1/GAME10.SZ#465		
-9696	ううん。先輩なら、すぐに一軍になれますよ。何てったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに立ち上がった人なんだから。	Nuh-uh. You'll make the first team in no time, senpai.||After all, you took a Yumi Bomber head-on, your neck got bent,||and you still got back up.	Yumi	dialogue		2	1/GAME10.SZ#466	ううん。先輩なら、すぐに一軍になれますよ。 / なんてったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに、 / 立ち上がった人なんだから。	
+9696	ううん。先輩なら、すぐに一軍になれますよ。何てったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに立ち上がった人なんだから。	Nuh-uh. You'll make the first team in no time, Senpai.||After all, you took a Yumi Bomber head-on, your neck got bent,||and you still got back up.	Yumi	dialogue		2	1/GAME10.SZ#466	ううん。先輩なら、すぐに一軍になれますよ。 / なんてったって、先輩は優美ボンバーをまともに食らってクビが曲がったのに、 / 立ち上がった人なんだから。	
 9697	ははは…あれは効いたよなぁ…。	Ha ha ha... That one really hurt...	You	dialogue		2	1/GAME10.SZ#467		
 9698	先輩、有名人になっても優美のこと忘れないでくださいね。	Senpai, don't forget about Yumi even when you're famous, okay?	Yumi	dialogue		2	1/GAME10.SZ#468	先輩、有名になっても優美のこと忘れないでくださいね。	
 9699	ああ、もちろんだよ。…って、有名人になれたらだけどね。	Of course I won't. ...If I ever get famous, that is.	You	dialogue		2	1/GAME10.SZ#469		
 9700	優美も、来年こそは、バスケットでインターハイに出場するんだ。	Next year, Yumi's gonna make it to the national tournament in basketball for sure.	Yumi	dialogue		2	1/GAME10.SZ#470	優美も、来年こそは、バスケットでインターハイに出場するんだ。	
 9701	そうか…優美ちゃんは来年があるんだね…。	I see... You've still got next year, Yumi-chan...	You	dialogue		2	1/GAME10.SZ#471		
-9702	え?当たり前じゃないですか。何言ってるんですか、先輩?	Huh? Of course I do. What are you talking about, senpai?	Yumi	dialogue		2	1/GAME10.SZ#472	え?当たり前じゃないですか。何言ってるんですか、先輩?	
+9702	え?当たり前じゃないですか。何言ってるんですか、先輩?	Huh? Of course I do. What are you talking about, Senpai?	Yumi	dialogue		2	1/GAME10.SZ#472	え?当たり前じゃないですか。何言ってるんですか、先輩?	
 9703	はは…うん…。あと一年、この高校で部活に打ち込めるっていうのが、うらやましくてね…。	Ha ha... yeah... I'm just jealous you get one more year to throw yourself into club activities here...	You	dialogue		2	1/GAME10.SZ#473		
 9704	うらやましい?優美、プロサッカー選手になれるほうが、ずっとうらやましいけどな。	Jealous?||Yumi thinks getting to be a pro soccer player is way more enviable.	Yumi	dialogue		2	1/GAME10.SZ#474	うらやましい? / 優美、プロサッカー選手になれる方が、ずっとうらやましいけどな。	
 9705	…優美ちゃんも、来年になればわかるよ。	...You'll understand next year, Yumi-chan.	You	dialogue		2	1/GAME10.SZ#475		
@@ -9712,7 +9712,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9711	はは。…うれしいこと言ってくれるね。	Ha ha. ...That's nice of you to say.	You	dialogue		2	1/GAME10.SZ#482		
 9712	また、一緒に遊んでくださいね。絶対に。	Play with Yumi again sometime, okay? For sure.	Yumi	dialogue		2	1/GAME10.SZ#483	また、一緒に遊んでくださいね。絶対に。	
 9713	やったー!約束ですよ。	Yaaay! It's a promise.	Yumi	dialogue		2	1/GAME10.SZ#485	やったー!約束ですよ。	
-9714	良かった。それじゃあね、先輩。	Yay. Bye, senpai.	Yumi	dialogue		2	1/GAME10.SZ#486	よかった。それじゃあね、先輩。	
+9714	良かった。それじゃあね、先輩。	Yay. Bye, Senpai.	Yumi	dialogue		2	1/GAME10.SZ#486	よかった。それじゃあね、先輩。	
 9715	俺も2年のときは卒業なんて、何てことないことだと思ってたよな…。	When I was a second-year, I thought graduation was no big deal either...	You	dialogue		2	1/GAME10.SZ#487		
 9716	次はどこに行こう…。	Where to next...	You	dialogue		2	1/GAME10.SZ#488		
 9717	卒業式が終わってしまった…。	The graduation ceremony is over...	You	dialogue		2	1/GAME10.SZ#489		
@@ -9823,7 +9823,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9822	運動部の部室でものぞいてみるかな…。	Maybe I'll take a look at the sports clubrooms...	You	dialogue		2	1/GAME10.SZ#598		
 9823	あれ、あそこにいるのは…。	Huh, who's that over there...	You	dialogue		2	1/GAME10.SZ#599		
 9824	おーい、みのりちゃーん。	Hey, Minori-chaaan.	You	dialogue		2	1/GAME10.SZ#600		
-9825	あ…先輩…。	Oh... senpai...	Minori	dialogue		2	1/GAME10.SZ#601	あ…先輩…。	
+9825	あ…先輩…。	Oh... Senpai...	Minori	dialogue		2	1/GAME10.SZ#601	あ…先輩…。	
 9826	あ…あれ?どうかしたの?	Oh... huh? What's wrong?	You	dialogue		2	1/GAME10.SZ#602		
 9827	いえ…なんでもないです。	No... it's nothing.	Minori	dialogue		2	1/GAME10.SZ#603	いえ…なんでもないです。	
 9828	なんでもないようには見えないけど…。	It doesn't look like nothing...	You	dialogue		2	1/GAME10.SZ#604		
@@ -9842,17 +9842,17 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9841	ちょっと寂しいね。	It's a little lonely, huh.	You	dialogue		2	1/GAME10.SZ#621		
 9842	…わたし、今日は絶対に泣かないって自信、あったんですよ。けどあの人の顔見たら、なんか、いろんな事思い出しちゃって。未練とかそういんじゃないんですけど…変ですね。	...I was so sure I wouldn't cry today.||But when I saw his face, I started remembering all kinds of things.||It's not that I'm hung up on him... Weird, huh.	Minori	dialogue		2	1/GAME10.SZ#622	…私、今日は絶対に泣かないって自信あったんですよ。 / けど、あの人の顔見たら、なんかいろんなこと思い出しちゃって。 / 未練とかそういうんじゃないんですけど…変ですね。	
 9843	そんなことないよ…。	That's not weird...	You	dialogue		4	1/GAME10.SZ#623		
-9844	ふふ…。一昨年の文化祭といい、先輩には私の弱いところを見られてばかり。	First the school festival the year before last, and now this. You always see me at my weakest, senpai.	Minori	dialogue		2	1/GAME10.SZ#624	一昨年の文化祭といい、先輩には私の弱いところ見られてばっかり。	
+9844	ふふ…。一昨年の文化祭といい、先輩には私の弱いところを見られてばかり。	First the school festival the year before last, and now this. You always see me at my weakest, Senpai.	Minori	dialogue		2	1/GAME10.SZ#624	一昨年の文化祭といい、先輩には私の弱いところ見られてばっかり。	
 9845	はは…間がいいのか悪いのか。	Ha ha... I don't know if my timing's good or bad.	You	dialogue		2	1/GAME10.SZ#625		
 9846	そして、やっぱり私のこと元気にしてくれる。	And you always end up cheering me up.	Minori	dialogue		2	1/GAME10.SZ#626	それで、やっぱり私のこと元気にしてくれる。	
 9847	元気にするって…俺は何もしてないよ。	Cheering you up... I didn't do anything.	You	dialogue		2	1/GAME10.SZ#627		
-9848	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	Just having you listen cheers me up.||You're a strange one, senpai.	Minori	dialogue		2	1/GAME10.SZ#628	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	
+9848	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	Just having you listen cheers me up.||You're a strange one, Senpai.	Minori	dialogue		2	1/GAME10.SZ#628	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	
 9849	そうです。	That's right.	Minori	dialogue		2	1/GAME10.SZ#630	そうです。	
 9850	あ、いけない。期末試験のプリント…。私、もう行かないと。	Oh no, the final exam handouts... I have to go.	Minori	dialogue		2	1/GAME10.SZ#632	あ、いけない。期末試験のプリント…。私、もう行かないと。	
-9851	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, senpai?	Minori	dialogue		2	1/GAME10.SZ#634	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	
+9851	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, Senpai?	Minori	dialogue		2	1/GAME10.SZ#634	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	
 9852	今度会うときは、私の最高に幸せなとこ、見せられるようになってますから。	Next time we meet, I'll be able to show you me at my absolute happiest.	Minori	dialogue		2	1/GAME10.SZ#635	今度会うときには、私の最高に幸せなとこ、見せられるようになってますから。	
 9853	期待して待ってるよ。	I'll be looking forward to it.	You	dialogue		2	1/GAME10.SZ#636		
-9854	それじゃあね。先輩。	Bye then, senpai.	Minori	dialogue		2	1/GAME10.SZ#637	それじゃあね。先輩。	
+9854	それじゃあね。先輩。	Bye then, Senpai.	Minori	dialogue		2	1/GAME10.SZ#637	それじゃあね。先輩。	
 9855	区切りをつけないといけないのは3年生だけじゃないんだな…。	It's not only the third-years who have to close a chapter...	You	dialogue		2	1/GAME10.SZ#638		
 9856	えっと、俺は運動部の部室に行こうとしてたんだっけ…。	Um, I was going to the sports clubrooms, wasn't I...	You	dialogue		2	1/GAME10.SZ#639		
 9857	運動部の部室前だ。	The sports clubrooms.	You	dialogue		2	1/GAME10.SZ#640		
@@ -9913,12 +9913,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9912	なんか『彩』の解散ライブだって、勘違いしてた人も多かったみたいだね。	Seems like a lot of people thought it was "Aya"'s farewell show.	You	dialogue		2	1/GAME10.SZ#698		
 9913	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Aya" must be too...||I think that's what most people thought.	Misaki	dialogue		2	1/GAME10.SZ#699	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	
 9914	片桐さんの存在がそれだけ大きかったってことだね。	Goes to show how big a presence Katagiri-san was.	You	dialogue		2	1/GAME10.SZ#700		
-9915	先輩にとってはどうですか?	What about for you, senpai?	Misaki	dialogue		2	1/GAME10.SZ#701	先輩にとっては、どうですか?	
-9916	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, senpai?	Misaki	dialogue		2	1/GAME10.SZ#702	先輩にとっても、彩子さんは大きな存在ですか?	
+9915	先輩にとってはどうですか?	What about for you, Senpai?	Misaki	dialogue		2	1/GAME10.SZ#701	先輩にとっては、どうですか?	
+9916	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, Senpai?	Misaki	dialogue		2	1/GAME10.SZ#702	先輩にとっても、彩子さんは大きな存在ですか?	
 9917	うん…大きいよ。ものすごく大きい。	Yeah... she is. A really big one.	You	dialogue		2	1/GAME10.SZ#703		
 9918	離ればなれになるの、辛いですね…。	Being apart will be hard, won't it...	Misaki	dialogue		2	1/GAME10.SZ#704	離ればなれになるの、辛いですね…。	
 9919	そりゃ、辛いよ。でも、本気でやりたいって思ってることを、止めることはできないから。	Of course it's hard. But I can't stop her from doing what she really wants to do.	You	dialogue		2	1/GAME10.SZ#705		
-9920	私も先輩を止めることが、出来なかった…。	I couldn't stop you either, senpai...	Misaki	dialogue		2	1/GAME10.SZ#707	私も…先輩を止めることが、できなかった…。	
+9920	私も先輩を止めることが、出来なかった…。	I couldn't stop you either, Senpai...	Misaki	dialogue		2	1/GAME10.SZ#707	私も…先輩を止めることが、できなかった…。	
 9921	彩子さんとの…こと…。	With... Ayako-san...	Misaki	dialogue		2	1/GAME10.SZ#708	彩子さんとの…こと…。	
 9922	あ…。そ、その…あのときは…えっと…。	Ah... W-well... back then... um...	You	dialogue		2	1/GAME10.SZ#709		
 9923	冗談ですよ。あんな昔のこと、蒸し返すわけ無いじゃないですか。	Just kidding. Why would I bring up something from so long ago?	Misaki	dialogue		2	1/GAME10.SZ#711	冗談ですよ。あんな昔のこと、蒸し返すわけないじゃないですか。	
@@ -9939,15 +9939,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9938	巧実と、付き合うの?	Are you going to go out with Takumi?	You	dialogue		2	1/GAME10.SZ#726		
 9939	それは、まだ分かりません。でも…。	I don't know yet.||But...	Misaki	dialogue		2	1/GAME10.SZ#727	それは、まだわかりません。 / でも…。	
 9940	日曜日が、すごく楽しみなんです。	I'm really looking forward to Sunday.	Misaki	dialogue		2	1/GAME10.SZ#729	日曜日が、すごく楽しみなんです。	
-9941	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	Oh, senpai. You'd better head back or the ceremony will start.	Misaki	dialogue		2	1/GAME10.SZ#731	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	
+9941	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	Oh, Senpai. You'd better head back or the ceremony will start.	Misaki	dialogue		2	1/GAME10.SZ#731	あ、先輩。そろそろ戻らないと式が始まっちゃいますよ。	
 9942	あ、いけね。	Oh, shoot.	You	dialogue		2	1/GAME10.SZ#732		
 9943	先輩、それじゃ、次の練習で会いましょうね?	Senpai, see you at the next practice, then.	Misaki	dialogue		2	1/GAME10.SZ#733	先輩。それじゃ、次の練習で会いましょうね。	
 9944	ああ、日が決まったら康司が電話で連絡するって。	Yeah, Koji will call once the date's set.	You	dialogue		2	1/GAME10.SZ#734		
 9945	電話で連絡…か…。	Call, huh...	Misaki	dialogue		2	1/GAME10.SZ#735	電話で連絡…か…。	
 9946	もう、電話でしか連絡取れないんだな…って…。	I just thought... now we can only reach you by phone...	Misaki	dialogue		2	1/GAME10.SZ#736	もう、電話でしか連絡取れないんだな…って…。	
-9947	なんて…グチを言っても仕方がないですね…。あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	Listen to me... There's no point complaining...||Oh, look, senpai, if you don't hurry you won't get to graduate.	Misaki	dialogue		2	1/GAME10.SZ#737	なんて…グチを言っても仕方がないですね…。 / あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	
+9947	なんて…グチを言っても仕方がないですね…。あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	Listen to me... There's no point complaining...||Oh, look, Senpai, if you don't hurry you won't get to graduate.	Misaki	dialogue		2	1/GAME10.SZ#737	なんて…グチを言っても仕方がないですね…。 / あ、ほら、先輩、早く行かないと卒業できなくなっちゃいますよ。	
 9948	ああ…。それじゃ、桧音ちゃん。	Yeah... See you, Suzune-chan.	You	dialogue		2	1/GAME10.SZ#738		
-9949	さようなら…先輩。	Goodbye... senpai.	Misaki	dialogue		2	1/GAME10.SZ#739	さようなら…先輩。	
+9949	さようなら…先輩。	Goodbye... Senpai.	Misaki	dialogue		2	1/GAME10.SZ#739	さようなら…先輩。	
 9950	卒業おめでとうございます…。	Congratulations on graduating...	Misaki	dialogue		2	1/GAME10.SZ#740	卒業…おめでとうございます…。	
 9951	I組の教室だ。	Class I.	You	dialogue		2	1/GAME10.SZ#741		
 9952	あ、相方君!	Oh, Partner-kun!	Yuko	dialogue		2	1/GAME10.SZ#742	あ、相方君!	
@@ -10715,8 +10715,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10714	ふわぁーあ（あくび）	*Yaaawn*.	Yoshio	dialogue		2	1/GAME14.SZ#233	ふわぁーあ。	
 10715	おお、お前か。早起きは気持ちがいいな。	Oh, it's you. Getting up early feels great, huh.	Yoshio	dialogue		2	1/GAME14.SZ#235	ああ、お前か…。早起きってのは気持ちがいいな…。	
 10716	よく言うよ…。なんだってこんな朝早くから練習するんだよ…。	Look who's talking... Why are we practicing so early in the morning...	You	dialogue		2	1/GAME14.SZ#236		
-10717	しょうがないだろ、コーチがロードワークは朝しかダメだって言うんだから。	Can't be helped. The coach says roadwork's only in the morning.	Yoshio	dialogue		2	1/GAME14.SZ#237	しょうがないだろ。コーチがロードワークは朝しかダメだって言うんだから。	
-10718	コーチ?ロードワーク?	Coach? Roadwork?	You	dialogue		2	1/GAME14.SZ#238		
+10717	しょうがないだろ、コーチがロードワークは朝しかダメだって言うんだから。	Can't be helped. The coach says we can only go running in the morning.	Yoshio	dialogue		2	1/GAME14.SZ#237	しょうがないだろ。コーチがロードワークは朝しかダメだって言うんだから。	
+10718	コーチ?ロードワーク?	Coach? Running?	You	dialogue		2	1/GAME14.SZ#238		
 10719	今に分かるよ。それより、ほれ、マラソン大会の要項とゼッケン…これ、お前の分だ。	You'll see. More importantly, here, the marathon info sheet and your race bib... this one's yours.	Yoshio	dialogue		2	1/GAME14.SZ#239	今にわかるよ。 / それより、ほら、マラソン大会の要項とゼッケン…お前の分だ。	
 10720	冗談じゃなかったんだな…。	You weren't joking...	You	dialogue		2	1/GAME14.SZ#240		
 10721	当たり前だろ。	Of course not.	Yoshio	dialogue		2	1/GAME14.SZ#241	当たり前だろ。	
@@ -10729,7 +10729,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10728	え?清川さん…って、あの水泳部の?	Huh? Kiyokawa-san... from the swim team?	You	dialogue		2	1/GAME14.SZ#249		
 10729	そうさ、超高校級スイマーの清川望さんだ。その清川さんが俺達に直々にマラソンのコーチをしてくれるんだぜ。	That's right, Nozomi Kiyokawa, the swimmer who's too good for high school. And Kiyokawa-san herself is coaching us for the marathon.	Yoshio	dialogue		2	1/GAME14.SZ#250	そうさ、超高校級スイマーの清川望さんだ。 / その清川さんが俺達に直々にマラソンのコーチをしてくれるんだぜ。	
 10730	へ、へえ…（好雄のヤツ…清川さんが目当てだったんだな…）	Wow... (So that's what Yoshio was after... Kiyokawa-san...)	You	dialogue		2	1/GAME14.SZ#251		
-10731	コーチって言うか、一緒に走りたいと思ってさ。毎朝、ロードワークしてるんだけど一人で走るより大勢で走った方が楽しいだろ?	Not so much coaching, I just wanted to run with you. I do roadwork every morning, and running with a bunch of people is more fun than running alone, right?	Nozomi	dialogue		2	1/GAME14.SZ#252	コーチっていうか、一緒に走りたいと思ってさ。 / 毎朝、ロードワークしてるんだけど、一人で走るより大勢で走った方が楽しいから。	
+10731	コーチって言うか、一緒に走りたいと思ってさ。毎朝、ロードワークしてるんだけど一人で走るより大勢で走った方が楽しいだろ?	Not so much coaching, I just wanted to run with you. I go running every morning, and running with a bunch of people is more fun than running alone, right?	Nozomi	dialogue		2	1/GAME14.SZ#252	コーチっていうか、一緒に走りたいと思ってさ。 / 毎朝、ロードワークしてるんだけど、一人で走るより大勢で走った方が楽しいから。	
 10732	清川さんもマラソン大会に出るの?	Are you running in the marathon too, Kiyokawa-san?	You	dialogue		2	1/GAME14.SZ#253		
 10733	ああ、卒業の記念になると思ってさ。	Yeah, I figured it'd be a nice way to remember graduation.	Nozomi	dialogue		2	1/GAME14.SZ#254	うん、卒業の記念になると思ってね。 / そうそう、卒業の記念だよ。	
 10734	（お前は違うだろ…）	(That's not your reason...)	You	dialogue		2	1/GAME14.SZ#255		
@@ -11158,9 +11158,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11157	ああ、気をつけるよ。	Yeah, I'll be careful.	You	dialogue		2	1/GAME16.SZ#7		
 11158	早く上に着かないかなー。	Hurry up and get to the top...	Yumi	dialogue		2	1/GAME16.SZ#8	早く上に着かないかなー。	
 11159	はは、優美ちゃんは本当にスキーが好きなんだね?	Ha ha, you really love skiing, huh, Yumi-chan?	You	dialogue		2	1/GAME16.SZ#9		
-11160	うん。優美、スキー大好きだよ。あ、でも、先輩には負けちゃうな。	Yep. Yumi loves skiing. Oh, but she can't beat you, senpai.	Yumi	dialogue		2	1/GAME16.SZ#10	うん。優美、スキー大好きだよ。 / あ、でも、先輩には負けちゃうな。	
+11160	うん。優美、スキー大好きだよ。あ、でも、先輩には負けちゃうな。	Yep. Yumi loves skiing. Oh, but she can't beat you, Senpai.	Yumi	dialogue		2	1/GAME16.SZ#10	うん。優美、スキー大好きだよ。 / あ、でも、先輩には負けちゃうな。	
 11161	え?俺に負けるって…?	Huh? Can't beat me...?	You	dialogue		2	1/GAME16.SZ#11		
-11162	だって、先輩、今日のスキーのためにテルテル坊主まで作ったんでしょ?	Well, senpai, you even made a teru-teru bozu for good weather for today's ski trip, right?	Yumi	dialogue		2	1/GAME16.SZ#12	だって先輩、今日のスキーのた|めに、テルテル坊主まで作ったん|でしょ?	
+11162	だって、先輩、今日のスキーのためにテルテル坊主まで作ったんでしょ?	Well, Senpai, you even made a teru-teru bozu for good weather for today's ski trip, right?	Yumi	dialogue		2	1/GAME16.SZ#12	だって先輩、今日のスキーのた|めに、テルテル坊主まで作ったん|でしょ?	
 11163	お兄ちゃんが言ってましたよ。あいつがムチャクチャ楽しみにしてるから、部活一日くらい休めって。	Big bro said so. "That guy's crazy excited about it, so skip club for one day."	Yumi	dialogue		2	1/GAME16.SZ#14	お兄ちゃんが言ってましたよ。 / あいつがムチャクチャ楽しみにしてるから、部活一日くらい休めって。	
 11164	優美、あの時の約束忘れかけてたのに、先輩がそんなに楽しみにしてるんじゃしょうがないなと思って。	Yumi had almost forgotten the promise, but if you were looking forward to it that much, she figured she had no choice.	Yumi	dialogue		2	1/GAME16.SZ#16	優美、あのときの約束忘れかけてたのに、 / 先輩がそんなに楽しみにしてるんじゃしょうがないなと思って。	
 11165	（好雄のヤツ…俺には優美ちゃんが楽しみにしてるって言ったくせに…）	(That Yoshio... He told me Yumi-chan was looking forward to it...)	You	dialogue		2	1/GAME16.SZ#18		
@@ -11168,7 +11168,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11167	あ、いや、なんでもないよ…。	Oh, no, it's nothing...	You	dialogue		2	1/GAME16.SZ#21		
 11168	でも、良かった。卒業する前にみんなでこうして遊べて。	But I'm glad. We all got to have fun like this before you graduate.	Yumi	dialogue		2	1/GAME16.SZ#22	でも、よかった。卒業する前にみんなでこうして遊べて。	
 11169	それは確かにそうだね。	That's definitely true.	You	dialogue		2	1/GAME16.SZ#23		
-11170	先輩のわがままのお陰ですね。	It's all thanks to your selfishness, senpai.	Yumi	dialogue		2	1/GAME16.SZ#24	先輩のわがままのお陰ですね。	
+11170	先輩のわがままのお陰ですね。	It's all thanks to your selfishness, Senpai.	Yumi	dialogue		2	1/GAME16.SZ#24	先輩のわがままのお陰ですね。	
 11171	ははは…（…本当は好雄のわがままのお陰だけど…）	Ha ha ha... (...Actually, it's thanks to Yoshio's selfishness...)	You	dialogue		2	1/GAME16.SZ#25		
 11172	今日は思いっきり楽しみましょうね?	Let's have tons of fun today, okay?	Yumi	dialogue		2	1/GAME16.SZ#26	今日は思いっきり楽しみましょうね?	
 11173	あ、そろそろ着くみたいですよ。	Oh, looks like we're almost there.	Yumi	dialogue		2	1/GAME16.SZ#28	あ、そろそろ着くみたいですよ。 + あ、そろそろ着くみたいですよ。	
@@ -11426,11 +11426,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11425	うん。カッコイイじゃないですか。	Yeah. Isn't it cool?	Yumi	dialogue		2	1/GAME17.SZ#197	うん。カッコイイじゃないですか。 + うん。カッコイイじゃないですか。 + うん。カッコイイじゃないですか。	
 11426	ははは…（カッコイイか…?）	Ha ha ha... (Cool...?)	You	dialogue		2	1/GAME17.SZ#198		
 11427	（なんか、すごいな…）	(That's really something...)	You	dialogue		2	1/GAME17.SZ#199		
-11428	はい、じゃあ、半分は先輩のね。	Here, half are yours, senpai.	Yumi	dialogue		2	1/GAME17.SZ#200	ハイ、じゃあ、半分は先輩のね。 + ハイ、じゃあ、半分は先輩のね。	
+11428	はい、じゃあ、半分は先輩のね。	Here, half are yours, Senpai.	Yumi	dialogue		2	1/GAME17.SZ#200	ハイ、じゃあ、半分は先輩のね。 + ハイ、じゃあ、半分は先輩のね。	
 11429	ああ…ありがとう。	Oh... thanks.	You	dialogue		2	1/GAME17.SZ#201		
 11430	優美もそれがいいなと思ってたんだ。	Oh, Yumi was thinking that one would be nice too.	Yumi	dialogue		2	1/GAME17.SZ#202	あ、優美もそれがいいなって思ってたんだ。 + あ、優美もそれがいいなって思ってたんだ。	
 11431	これかな…。	This one, I guess...	You	dialogue		6	1/GAME17.SZ#204		
-11432	ふうん、先輩、そういうのが好きなんですね	Hmm, so you like that kind of thing, senpai.	Yumi	dialogue		2	1/GAME17.SZ#205	ふうん、先輩、そういうのが好きなんですね。 + ふうん、先輩、そういうのが好きなんですね。	
+11432	ふうん、先輩、そういうのが好きなんですね	Hmm, so you like that kind of thing, Senpai.	Yumi	dialogue		2	1/GAME17.SZ#205	ふうん、先輩、そういうのが好きなんですね。 + ふうん、先輩、そういうのが好きなんですね。	
 11433	えー、これですか?	Ehh, this one?	Yumi	dialogue		2	1/GAME17.SZ#206	えー、これですか? + えー、これですか?	
 11434	こういうのが人気あるらしいよ。	Apparently these are popular.	You	dialogue		2	1/GAME17.SZ#207		
 11435	冗談だよ。冗談。	Just kidding. Kidding.	You	dialogue		2	1/GAME17.SZ#209		
@@ -11498,7 +11498,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11497	やったな!おい!	You did it! Hey!	Yoshio	dialogue		2	1/GAME18.SZ#27	やったな!おい!	
 11498	はは、まあな。	Ha ha, sort of.	You	dialogue		2	1/GAME18.SZ#28		
 11499	じゃ、約束だからな。プールに行こうぜ。	Okay, a promise is a promise. Let's go to the pool.	Yoshio	dialogue		2	1/GAME18.SZ#29	じゃ、約束だからな!プールだ、プール! / あーあ。 / 優美ちゃん、ごめんね。	
-11500	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, senpai.	Yumi	dialogue		2	1/GAME18.SZ#30	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	
+11500	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, Senpai.	Yumi	dialogue		2	1/GAME18.SZ#30	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	
 11501	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	I knew you'd come through. Alright, let's head to the pool right away!	Yoshio	dialogue		2	1/GAME18.SZ#32	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	
 11502	うう…負けてしまった…。	Ugh... I lost...	You	dialogue		2	1/GAME18.SZ#33		
 11503	やったー!さっすが藤崎先輩!	Yaaay! That's Fujisaki-senpai for you!	Yumi	dialogue		2	1/GAME18.SZ#35	やったー!さっすが藤崎先輩! + やったー!さっすが藤崎先輩!	
@@ -11602,7 +11602,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11601	あーあ、行っちゃった…。しょうがないヤツだな…。	Ugh, he's gone... What a hopeless guy...	You	dialogue		2	1/GAME19.SZ#26		
 11602	さて、二人はまだかな。	Now, are those two here yet...	You	dialogue		2	1/GAME19.SZ#27		
 11603	お、来たかな?	Oh, is that them?	You	dialogue		2	1/GAME19.SZ#28		
-11604	どうですか?先輩?	How do I look, senpai?	Yumi	dialogue		2	1/GAME19.SZ#29	どうですか?先輩?	
+11604	どうですか?先輩?	How do I look, Senpai?	Yumi	dialogue		2	1/GAME19.SZ#29	どうですか?先輩?	
 11605	いやいや…。	No, no...	You	dialogue		2	1/GAME19.SZ#32		
 11606	それじゃあ、早速遊びましょう。あれ、お兄ちゃんは?	Okay, let's go have fun. Huh, where's big bro?	Yumi	dialogue		2	1/GAME19.SZ#33	それじゃあ、早速遊びましょう。 / あれ、お兄ちゃんは? / 本当だ。 / 好雄君、まだ着替えてるの?	
 11607	え?あ、いや、あいつ腹が痛いらしくて休んでるんだ。	Huh? Oh, uh, he's got a stomachache, so he's resting.	You	dialogue		2	1/GAME19.SZ#34		
@@ -11620,7 +11620,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11619	うん。約束するよ。	Yeah. I promise.	You	dialogue		2	1/GAME19.SZ#49		
 11620	それじゃあ、私たちこの辺りで遊んでるから。	Well then, we'll be playing around here.	Shiori	dialogue		2	1/GAME19.SZ#50	それじゃあ、私達、この辺りで遊んでるから。	
 11621	終わったら合流するよ。	I'll join you when I'm done.	You	dialogue		2	1/GAME19.SZ#51		
-11622	先輩、頑張ってくださいね	Do your best, senpai!	Yumi	dialogue		2	1/GAME19.SZ#54	先輩、がんばってくださいね。	
+11622	先輩、頑張ってくださいね	Do your best, Senpai!	Yumi	dialogue		2	1/GAME19.SZ#54	先輩、がんばってくださいね。	
 11623	さて、それじゃあ泳ぐか。	Okay, time to swim.	You	dialogue		2	1/GAME19.SZ#55		
 11624	泳ぐ	Swim		fixed	4	4	1/GAME19.SZ#56		
 11625	よっし、クロールでもするか。	Alright, let's do some freestyle.	You	dialogue		2	1/GAME19.SZ#58		
@@ -14365,25 +14365,25 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14364	（体育館に着いたぞ）	(I've reached the gym.)	You	dialogue		2	1/GAME2E.SZ#82		
 14365	（このコは早乙女優美。バスケ部に所属していて、あの早乙女好雄の妹だ）	(This is Yumi Saotome. She's on the basketball team, and she's Yoshio Saotome's little sister.)	You	dialogue		2	1/GAME2E.SZ#85		
 14366	（好雄といっつも一緒にいるせいか、俺は優美ちゃんとも結構仲がいい）	(Maybe because I'm always hanging out with Yoshio, I get along pretty well with Yumi-chan, too.)	You	dialogue		2	1/GAME2E.SZ#86		
-14367	ちょうど良かった。今から先輩のところに行こうと思ってたんですよ	Perfect timing. I was just about to come see you, senpai.	Yumi	dialogue		2	1/GAME2E.SZ#88	ちょうどよかった。今から先輩のところに行こうと思ってたんですよ。	
+14367	ちょうど良かった。今から先輩のところに行こうと思ってたんですよ	Perfect timing. I was just about to come see you, Senpai.	Yumi	dialogue		2	1/GAME2E.SZ#88	ちょうどよかった。今から先輩のところに行こうと思ってたんですよ。	
 14368	ははは…（義理ってことだな…）	Ha ha ha... (So it's obligation chocolate...)	You	dialogue		2	1/GAME2E.SZ#93		
 14369	やったー!約束だよ。	Yaaay! It's a promise!	Yumi	dialogue		2	1/GAME2E.SZ#105	やったー!約束だよ。	
 14370	体育館ですよ。	This is the gym.	Yumi	dialogue		2	1/GAME2E.SZ#107	体育館ですよ。 + 体育館ですよ。	
-14371	あっ、先輩。どうしたんですか?	Oh, senpai. What's up?	Yumi	dialogue		2	1/GAME2E.SZ#108	あっ、先輩。どうしたんですか?	
+14371	あっ、先輩。どうしたんですか?	Oh, Senpai. What's up?	Yumi	dialogue		2	1/GAME2E.SZ#108	あっ、先輩。どうしたんですか?	
 14372	やあ、優美ちゃん。ちょっとのぞいてみただけだよ。	Hey, Yumi-chan. I just thought I'd take a peek.	You	dialogue		2	1/GAME2E.SZ#109		
 14373	そうなんですか。優美は、後でバスケ部の練習があるんです。	Oh, really. Yumi's got basketball practice later.	Yumi	dialogue		2	1/GAME2E.SZ#110	そうなんですか。 / 優美は、あとでバスケ部の練習があるんです。	
 14374	やあ、優美ちゃん。こっちにいたんだ。	Hey, Yumi-chan. So you were over here.	You	dialogue		2	1/GAME2E.SZ#113		
 14375	うん。3年生の先輩が抜けた穴を練習で埋めなくっちゃならないの。	Yep. We have to practice hard to fill the hole the third-year seniors left behind.	Yumi	dialogue		2	1/GAME2E.SZ#114	うん。{3392}{0290}?{2e90}延閥{0c93}?{1181}{1f93}{ff81}{5290}{2690}{2781}{2794}{4781}{4181}{2a81}{0fc1}{2381}{21c1}{4381}{2a81}{4981}{2a81}{0481}{2ed0}{0300}	
 14376	へえ。がんばってるんだね。	Wow. You're working hard.	You	dialogue		2	1/GAME2E.SZ#115		
-14377	あ、先輩。来たんですか。	Oh, senpai. You came.	Yumi	dialogue		2	1/GAME2E.SZ#116	あ、先輩。来たんですか。 + あ、先輩。来たんですか。	
+14377	あ、先輩。来たんですか。	Oh, Senpai. You came.	Yumi	dialogue		2	1/GAME2E.SZ#116	あ、先輩。来たんですか。 + あ、先輩。来たんですか。	
 14378	あ、こんにちは。	Oh, hello.	Yumi	dialogue		2	1/GAME2E.SZ#117	あ、こんにちは。 + あ、こんにちは。	
 14379	（体育館に戻ったぞ）	(I'm back at the gym.)	You	dialogue		2	1/GAME2E.SZ#118		
 14380	（バスケ部の練習が始まっているみたいだな）	(Looks like basketball practice has started.)	You	dialogue		2	1/GAME2E.SZ#121		
 14381	（優美ちゃんも練習している）	(Yumi-chan's practicing, too.)	You	dialogue		2	1/GAME2E.SZ#122		
-14382	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	Oh, senpai. Looks like practice is about to start. Yumi needs to get changed too.	Yumi	dialogue		2	1/GAME2E.SZ#124	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	
+14382	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	Oh, Senpai. Looks like practice is about to start. Yumi needs to get changed too.	Yumi	dialogue		2	1/GAME2E.SZ#124	あ、先輩。そろそろ練習が始まるみたいです。優美も着替えないと。	
 14383	あ、そうなんだ。じゃあ、がんばってね。	Oh, okay. Well, good luck.	You	dialogue		2	1/GAME2E.SZ#125		
 14384	うん。またね、優美ちゃん。	Yeah. See you, Yumi-chan.	You	dialogue		2	1/GAME2E.SZ#130		
-14385	あ、先輩、こんにちは。	Oh, senpai, hello.	Yumi	dialogue		2	1/GAME2E.SZ#154	あ、先輩、こんにちは。	
+14385	あ、先輩、こんにちは。	Oh, Senpai, hello.	Yumi	dialogue		2	1/GAME2E.SZ#154	あ、先輩、こんにちは。	
 14386	やあ、優美ちゃん。好雄とは仲直りしたかい?	Hey, Yumi-chan. Did you make up with Yoshio?	You	dialogue		2	1/GAME2E.SZ#155		
 14387	ぜんっぜん。優美が作った料理にゴチャゴチャ文句つけるもんだから、パワーボムかけちゃった。	Not at all. He kept complaining about the food Yumi made, so Yumi hit him with a power bomb.	Yumi	dialogue		2	1/GAME2E.SZ#156	ぜんっぜん。 / 優美が作った料理にゴチャゴチャ文句つけるもんだから、パワーボムかけちゃった。	
 14388	（二人は相変わらず仲が良いってことか…）	(So the two of them get along as well as ever...)	You	dialogue		2	1/GAME2E.SZ#159		
@@ -14417,7 +14417,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14416	言っちゃってもいいのかな…どうせ見られちゃったし、同じか。優美と、料理の特訓をしてるんです。と言っても、ほとんど私が教えてる状態だけど。	Should I tell you... Well, you've already seen, so it doesn't matter. Yumi and I are doing cooking training. Though really, I'm mostly just teaching her.	Minori	dialogue		2	1/GAME2E.SZ#654	言っちゃってもいいのかな…どうせ見られちゃったし、同じか。 / 優美と料理の特訓をしてるんです。って言っても、ほとんど私が教えてる状態だけど。	
 14417	料理の特訓?	Cooking training?	You	dialogue		2	1/GAME2E.SZ#655		
 14418	ちょっと、みのりー?何やってんのー?	Hey, Minoriii? What are you doing?	Yumi	dialogue		2	1/GAME2E.SZ#656	ちょっと、みのりー?何やってんのー?	
-14419	早くしないと固まっちゃ…あ、先輩。	If we don't hurry, it'll set... Oh, senpai.	Yumi	dialogue		2	1/GAME2E.SZ#657	早くしないと固まっちゃう…あ、先輩。	
+14419	早くしないと固まっちゃ…あ、先輩。	If we don't hurry, it'll set... Oh, Senpai.	Yumi	dialogue		2	1/GAME2E.SZ#657	早くしないと固まっちゃう…あ、先輩。	
 14420	やあ、優美ちゃん。料理の特訓してるんだって?	Hey, Yumi-chan. I hear you're doing cooking training?	You	dialogue		2	1/GAME2E.SZ#658		
 14421	あーあ。見られちゃった。恥ずかしいな。	Aww. You saw. How embarrassing.	Yumi	dialogue		2	1/GAME2E.SZ#659	あーあ。見られちゃった。恥ずかしいな。	
 14422	お兄ちゃん思いなんだよねー優美は。	Yumi really cares about her big brother, you know.	Minori	dialogue		2	1/GAME2E.SZ#660	お兄ちゃん思いなんだよねー、|優美は。	
@@ -14434,7 +14434,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14433	ああ、わかったよ。で、何を作るの?	Yeah, got it. So what are you making?	You	dialogue		2	1/GAME2E.SZ#671		
 14434	お兄ちゃん、カレーライスが大好物なんです。	Big bro's favorite food is curry rice.	Yumi	dialogue		2	1/GAME2E.SZ#672	お兄ちゃん、カレーライスが大好物なんです。	
 14435	カレーか。だったら大丈夫だね。小学校の家庭科でも…。	Curry, huh. Then you'll be fine. Even in elementary school home ec...	You	dialogue		2	1/GAME2E.SZ#673		
-14436	あ!せ、先輩。	Ah! S-Senpai.	Minori	dialogue		2	1/GAME2E.SZ#674	あ!せ、先輩。	
+14436	あ!せ、先輩。	Ah! S-senpai.	Minori	dialogue		2	1/GAME2E.SZ#674	あ!せ、先輩。	
 14437	優美、お料理全ッ然ダメなんです。今もホットケーキがメチャクチャに…カレーなんて優美にとっては高等料理なんですよ。	Yumi is completely hopeless at cooking. Even now, the pancakes turned into a disaster... For Yumi, curry is advanced cuisine.	Minori	dialogue		2	1/GAME2E.SZ#676	優美、お料理全ッ然ダメなんです。今もホットケーキがメチャクチャに…。 / カレーなんて優美にとっては高等料理なんですよ。	
 14438	だから、簡単な料理から練習してるんです。	So we're practicing with simple dishes first.	Minori	dialogue		2	1/GAME2E.SZ#678	だから、簡単な料理から練習してるんです。	
 14439	う、ううん。何でもないの。	N-no. It's nothing.	Minori	dialogue		2	1/GAME2E.SZ#681	う、ううん。なんでもないの。	
@@ -14445,7 +14445,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14444	私に、何か用?	Do you need something from me?	Nozomi	dialogue		2	1/GAME2F.SZ#3	私に、何か用?	
 14445	やあ、私に用?	Hey, you need me for something?	Nozomi	dialogue		2	1/GAME2F.SZ#4	やあ、私に用?	
 14446	あ、もうこんな時間だ。	Oh, look at the time.	Nozomi,Yumi	dialogue		4	1/GAME2F.SZ#5	あ、もうこんな時間だ。 + あ、もうこんな時間だ。	
-14447	明日もロードワークだぜ。もう寝た方がいいよ。	We've got roadwork tomorrow too. You should get to bed.	Nozomi	dialogue		2	1/GAME2F.SZ#6	明日もロードワークだぜ。もう寝た方がいいよ。	
+14447	明日もロードワークだぜ。もう寝た方がいいよ。	We're running again tomorrow morning. You should get to bed.	Nozomi	dialogue		2	1/GAME2F.SZ#6	明日もロードワークだぜ。もう寝た方がいいよ。	
 14448	ずいぶんと長話しちゃったね。	We talked for quite a while.	Nozomi	dialogue		2	1/GAME2F.SZ#7	ずいぶんと長話しちゃったね。	
 14449	おっと、そろそろ筋トレ始めないと。	Whoops, I need to start my strength training.	Nozomi	dialogue		2	1/GAME2F.SZ#8	おっと、そろそろ筋トレ始めないと。	
 14450	それじゃあ、そろそろ切るよ。	Well then, I'll hang up.	You	dialogue		2	1/GAME2F.SZ#9		
@@ -14744,7 +14744,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14743	優美ちゃん、実は…あの料理の本ね、そのバカ笑いしてる男が…	Yumi-chan, actually... that cookbook, the guy laughing like an idiot...	You	dialogue		2	1/GAME30.SZ#78		
 14744	はーい。今行くー。	Coming! Be right there!	Yumi	dialogue		2	1/GAME30.SZ#79	はーい。今行くー。	
 14745	お母さんが呼んでるからもう行かないと。	My mom's calling me, so I have to go.	Yumi	dialogue		2	1/GAME30.SZ#80	お母さんが呼んでるから、もう行かないと。	
-14746	それじゃあ先輩。お休みなさい。	Well then, senpai. Good night.	Yumi	dialogue		2	1/GAME30.SZ#82	それじゃあ先輩。おやすみなさい。	
+14746	それじゃあ先輩。お休みなさい。	Well then, Senpai. Good night.	Yumi	dialogue		2	1/GAME30.SZ#82	それじゃあ先輩。おやすみなさい。	
 14747	う、うん。おやすみ。	O-okay. Good night.	You	dialogue		2	1/GAME30.SZ#83		
 14748	いや、好雄に作ったカレー、おいしかったなって…。	No, I was just thinking that curry you made for Yoshio was really good...	You	dialogue		2	1/GAME30.SZ#84		
 14749	へへー、優美、すごいでしょ。	Hehe, Yumi's amazing, right?	Yumi	dialogue		2	1/GAME30.SZ#85	へへー、優美、すごいでしょ。	
@@ -14793,27 +14793,27 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14792	（なんか照れるな…）	(That's kind of embarrassing...)	You	dialogue		2	1/GAME30.SZ#134		
 14793	ハイ、虹野です。ただ今出掛けております。ご用件のある方はメッセージをお願いします。	Hello, this is Nijino. I'm out right now. If you need something, please leave a message.	Saki	dialogue		2	1/GAME30.SZ#135	はい、虹野です。ただ今出掛けております。ご用件のある方はメッセージをお願いします。	
 14794	…。虹野さんは留守か…。	... Nijino-san's not home...	You	dialogue		2	1/GAME30.SZ#136		
-14795	あ、先輩。何か用ですか?	Oh, senpai. Do you need something?	Minori	dialogue		2	1/GAME30.SZ#137	あ、先輩。何か用ですか?	
-14796	なんだ。先輩ですか。	Oh. It's you, senpai.	Minori	dialogue		2	1/GAME30.SZ#138	なんだ。先輩ですか。	
+14795	あ、先輩。何か用ですか?	Oh, Senpai. Do you need something?	Minori	dialogue		2	1/GAME30.SZ#137	あ、先輩。何か用ですか?	
+14796	なんだ。先輩ですか。	Oh. It's you, Senpai.	Minori	dialogue		2	1/GAME30.SZ#138	なんだ。先輩ですか。	
 14797	私に用ですか?	Do you need me for something?	Minori	dialogue		2	1/GAME30.SZ#139	私に用ですか?	
-14798	あ、先輩。今日は、何ですか?	Oh, senpai. What is it today?	Minori	dialogue		2	1/GAME30.SZ#140	あ、先輩。今日はなんですか。	
-14799	あ、先輩。こんばんは。	Oh, senpai. Good evening.	Minori	dialogue		2	1/GAME30.SZ#141	あ、先輩。こんばんは。	
+14798	あ、先輩。今日は、何ですか?	Oh, Senpai. What is it today?	Minori	dialogue		2	1/GAME30.SZ#140	あ、先輩。今日はなんですか。	
+14799	あ、先輩。こんばんは。	Oh, Senpai. Good evening.	Minori	dialogue		2	1/GAME30.SZ#141	あ、先輩。こんばんは。	
 14800	今日は、何か用ですか?	Do you need something today?	Minori	dialogue		2	1/GAME30.SZ#142	今日は、何か用ですか?	
 14801	あ、もうこんな時間。	Oh, look at the time.	Minori	dialogue		2	1/GAME30.SZ#143	あ、もうこんな時間。 + あ、もうこんな時間。 + あ、もうこんな時間。	
 14802	本当だ、遅くなってゴメンね。それじゃあ、そろそろ切るよ。	You're right, sorry it got late. Well, I'll hang up.	You	dialogue		2	1/GAME30.SZ#144		
-14803	さようなら、先輩。	Bye, senpai.	Minori	dialogue		2	1/GAME30.SZ#145	さよなら、先輩。	
+14803	さようなら、先輩。	Bye, Senpai.	Minori	dialogue		2	1/GAME30.SZ#145	さよなら、先輩。	
 14804	先輩?そろそろ切らなくちゃ。	Senpai? I need to hang up soon.	Minori	dialogue		2	1/GAME30.SZ#146	先輩?そろそろ切らなくちゃ。 + 先輩?そろそろ切らなくちゃ。	
 14805	ゴメンゴメン。つい、長電話しちゃったね。	Sorry, sorry. I got carried away talking.	You	dialogue		2	1/GAME30.SZ#147		
 14806	それじゃ、おやすみ。	Well, good night.	You	dialogue		2	1/GAME30.SZ#148		
 14807	失礼します。	Goodbye.	Minori	dialogue		2	1/GAME30.SZ#149	失礼します。	
-14808	ハイ。さようなら、先輩。	Okay. Bye, senpai.	Minori	dialogue		2	1/GAME30.SZ#150	ハイ。さようなら、先輩。	
+14808	ハイ。さようなら、先輩。	Okay. Bye, Senpai.	Minori	dialogue		2	1/GAME30.SZ#150	ハイ。さようなら、先輩。	
 14809	別にいいです。	It's fine.	Minori	dialogue		2	1/GAME30.SZ#151	別にいいです。	
-14810	お休みなさい。先輩。	Good night, senpai.	Minori	dialogue		2	1/GAME30.SZ#152	おやすみなさい。先輩。 + おやすみなさい。先輩。	
-14811	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	You must have a lot of free time, senpai. I was busy today, you know. Washing uniforms, cleaning the clubroom, making sports drinks...	Minori	dialogue		2	1/GAME30.SZ#154	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。 + 先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	
+14810	お休みなさい。先輩。	Good night, Senpai.	Minori	dialogue		2	1/GAME30.SZ#152	おやすみなさい。先輩。 + おやすみなさい。先輩。	
+14811	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	You must have a lot of free time, Senpai. I was busy today, you know. Washing uniforms, cleaning the clubroom, making sports drinks...	Minori	dialogue		2	1/GAME30.SZ#154	先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。 + 先輩もヒマなんですね。私なんか、今日は忙しかったんですから。 / ユニフォームの洗濯でしょ、貫爾の掃除でしょ、スポーツドリンク作りでしょ…。	
 14812	（俺達はしばらく、サッカー部のマネージャーの話をした。そして…）	(We talked about being the soccer team manager for a while. And then...)	You	dialogue		2	1/GAME30.SZ#155		
 14813	いや、特に用事じゃないんだけど…。	No, nothing in particular...	You	dialogue		4	1/GAME30.SZ#156		
 14814	いいですよ。私もちょうどヒマしてたところです。	That's fine. I was bored anyway.	Minori	dialogue		2	1/GAME30.SZ#157	いいですよ。私もちょうどヒマしてたところです。 + いいですよ。私もちょうどヒマしてたところです。	
-14815	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	Oh yeah, senpai, listen to this. At practice today...	Minori	dialogue		2	1/GAME30.SZ#158	そうそう、先輩聞いてくださいよ。今日練習のときにね…。 + そうそう、先輩聞いてくださいよ。今日練習のときにね…。	
+14815	そうそう、先輩聞いてくださいよ。今日練習のときにね…。	Oh yeah, Senpai, listen to this. At practice today...	Minori	dialogue		2	1/GAME30.SZ#158	そうそう、先輩聞いてくださいよ。今日練習のときにね…。 + そうそう、先輩聞いてくださいよ。今日練習のときにね…。	
 14816	（俺達はしばらく、サッカー部の話をした。そして…）	(We talked about the soccer team for a while. And then...)	You	dialogue		2	1/GAME30.SZ#159		
 14817	いや、これといって用事は無いんだけど…。	No, I don't really need anything...	You	dialogue		2	1/GAME30.SZ#160		
 14818	ふうん。ま、いいです。そうそう、今日帰りに寄ったケーキ屋さんでね…。	Hmm. Well, okay. Oh yeah, at the cake shop I stopped by on the way home today...	Minori	dialogue		2	1/GAME30.SZ#161	ふうん。ま、いいです。 / そうそう、今日帰りに寄ったケーキ屋さんでね…。 + ふうん。ま、いいです。 / そうそう、今日帰りに寄ったケーキ屋さんでね…。	
@@ -14824,7 +14824,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14823	（俺達はしばらく、優美ちゃんの話をした。そして…）	(We talked about Yumi-chan for a while. And then...)	You	dialogue		2	1/GAME30.SZ#166		
 14824	別にいいですけど。先輩、ヒマがあるんだったら優美の心配してあげてくださいね?	That's fine. Senpai, if you've got free time, worry about Yumi instead, okay?	Minori	dialogue		2	1/GAME30.SZ#167	別にいいですけど。 / 先輩、ヒマがあるんだったら優美の心配してあげてくださいね?	
 14825	うん、わかったよ。	Okay, got it.	You	dialogue		2	1/GAME30.SZ#168		
-14826	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたところですから。	That's fine. I was kind of wanting to talk with you a little anyway, senpai.	Minori	dialogue		2	1/GAME30.SZ#169	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	
+14826	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたところですから。	That's fine. I was kind of wanting to talk with you a little anyway, Senpai.	Minori	dialogue		2	1/GAME30.SZ#169	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	
 14827	それは愛の告白と受け取っていいのかな?	Can I take that as a confession of love?	You	dialogue		2	1/GAME30.SZ#170		
 14828	先輩。怒りますよ?	Senpai. I'm going to get mad, you know?	Minori	dialogue		2	1/GAME30.SZ#171	先輩。怒りますよ? + 先輩。怒りますよ?	
 14829	（俺達はしばらく、とりとめもない話をした。そして…）	(We talked about this and that for a while. And then...)	You	dialogue		2	1/GAME30.SZ#172		
@@ -14834,14 +14834,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14833	ふうん。それじゃ、私の話を聞いて下さいよ。ともみちゃんったらね…。	Hmm. Then listen to my story. So Tomomi-chan...	Minori	dialogue		2	1/GAME30.SZ#176	ふうん。それじゃ、私の話を聞いてくださいよ。ともみちゃんったらね…。	
 14834	（俺達はしばらく、ともみちゃんの話をした。そして…）	(We talked about Tomomi-chan for a while. And then...)	You	dialogue		2	1/GAME30.SZ#177		
 14835	いや、これといって用事はないんだけど…。	No, I don't really need anything...	You	dialogue		2	1/GAME30.SZ#178		
-14836	ふふ。先輩とこんな風に話すようになるとは思いませんでしたね。	I never thought I'd end up talking with you like this, senpai.	Minori	dialogue		2	1/GAME30.SZ#179	先輩とこんなふうに話すようになるとは思いませんでしたね。	
+14836	ふふ。先輩とこんな風に話すようになるとは思いませんでしたね。	I never thought I'd end up talking with you like this, Senpai.	Minori	dialogue		2	1/GAME30.SZ#179	先輩とこんなふうに話すようになるとは思いませんでしたね。	
 14837	私って、年上と相性がいいのかな…。そうそう、今日虹野先輩がね…。	Maybe I just get along well with older people... Oh yeah, today Nijino-senpai...	Minori	dialogue		2	1/GAME30.SZ#181	私って、年上と相性がいいのかな…。 / そうそう、今日虹野先輩がね…。	
 14838	（俺達はしばらく、虹野さんの話をした。そして…）	(We talked about Nijino-san for a while. And then...)	You	dialogue		2	1/GAME30.SZ#182		
-14839	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたとこですから。	That's fine. I was kind of wanting to talk with you a little anyway, senpai.	Minori	dialogue		2	1/GAME30.SZ#183	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	
+14839	別にいいですよ。私もちょっと先輩と話がしたいなって思ってたとこですから。	That's fine. I was kind of wanting to talk with you a little anyway, Senpai.	Minori	dialogue		2	1/GAME30.SZ#183	別にいいですよ。 / 私もちょっと先輩と話がしたいなって思ってたところですから。	
 14840	ご用件のある方は、発信音の後にメッセージをお願いします。	If you need something, please leave a message after the tone.	Minori	dialogue		2	1/GAME30.SZ#185	ご用件のある方は、発信音の後にメッセージをお願いします。	
 14841	あ、そうそう。今日の話、ぜーっったいナイショですからね?	Oh, right. What we talked about today is a total secret, okay?	Minori	dialogue		2	1/GAME30.SZ#188	あ、そうそう。今日の話。ぜーっったい内緒ですからね?	
 14842	今日の?…ああ、あのことね。わかってるよ。	Today's? ...Oh, that. I know.	You	dialogue		2	1/GAME30.SZ#189		
-14843	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	Come to think of it, you never told me who you like, senpai.	Minori	dialogue		2	1/GAME30.SZ#190	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	
+14843	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	Come to think of it, you never told me who you like, Senpai.	Minori	dialogue		2	1/GAME30.SZ#190	そういえば、先輩の好きな人のこと聞いてませんでしたねー。	
 14844	え?……そ、そうだったかな?	Huh? ...D-didn't I?	You	dialogue		2	1/GAME30.SZ#191		
 14845	先輩、私だけずるい!さあ、さっさと白状しなさい!!	Senpai, it's not fair if it's only me! Come on, confess already!!	Minori	dialogue		2	1/GAME30.SZ#192	先輩、私だけずるい!さあ、さっさと白状しなさい!!	
 14846	（俺達はしばらく、好きな人のことを話した。そして…）	(We talked about the people we liked for a while. And then...)	You	dialogue		2	1/GAME30.SZ#193		
@@ -14854,17 +14854,17 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14853	そんなことないです。	Not at all.	Minori	dialogue		2	1/GAME30.SZ#200	そんなことないです。	
 14854	それならいいんだけど。そうだ、今日ほころび直してくれてありがとう。	If you say so. Oh, right, thanks for mending that tear today.	You	dialogue		2	1/GAME30.SZ#201		
 14855	別にお礼を言われるほどでもないです。いつもユニフォームを繕ってますから。	It's nothing to thank me for. I'm always patching up uniforms.	Minori	dialogue		2	1/GAME30.SZ#202	別にお礼を言われるほどでもないです。いつもユニフォームをつくろってますから。	
-14856	先輩知ってます?サッカーのユニフォームって…。	Did you know, senpai? Soccer uniforms...	Minori	dialogue		2	1/GAME30.SZ#203	先輩知ってます?サッカーのユニフォームって…。	
+14856	先輩知ってます?サッカーのユニフォームって…。	Did you know, Senpai? Soccer uniforms...	Minori	dialogue		2	1/GAME30.SZ#203	先輩知ってます?サッカーのユニフォームって…。	
 14857	（俺はしばらく、部員のユニフォームの手入れの大変さを聞かされた。そして…）	(She told me how hard it is to look after the team's uniforms for a while. And then...)	You	dialogue		2	1/GAME30.SZ#204		
 14858	みのりちゃん、まだ帰ってないみたいだな…。	Looks like Minori-chan isn't home yet...	You	dialogue		2	1/GAME30.SZ#205		
 14859	とうとうやったね、みのりちゃん。	You finally did it, Minori-chan.	You	dialogue		2	1/GAME30.SZ#206		
 14860	どうにかできたね、お弁当。	We somehow pulled off the lunches.	You	dialogue		2	1/GAME30.SZ#207		
 14861	ありがとうございます。先輩達に手伝ってもらっちゃいましたけどね。	Thank you. Though you all helped me out.	Minori	dialogue		2	1/GAME30.SZ#208	ありがとうございます。先輩達に手伝ってもらっちゃいましたけどね。	
 14862	でも、人を使うのだってマネージャーの能力の一つさ。	But getting people to help is one of a manager's skills, too.	You	dialogue		2	1/GAME30.SZ#209		
-14863	ふふ。優しいんですね、先輩。	You're nice, senpai.	Minori	dialogue		2	1/GAME30.SZ#210	優しいんですね、先輩。	
+14863	ふふ。優しいんですね、先輩。	You're nice, Senpai.	Minori	dialogue		2	1/GAME30.SZ#210	優しいんですね、先輩。	
 14864	そうそう大変だったんですよ、あの後。ともみちゃんががんばる発言をしてね…。	Oh yeah, it was crazy afterward. Tomomi-chan announced she's going to try her best...	Minori	dialogue		2	1/GAME30.SZ#211	そうそう大変だったんですよ、あの後。ともみちゃんががんばる発言をしてね…。	
 14865	（俺達はともみちゃんの発奮ぶりについて話した。そして…）	(We talked about how fired up Tomomi-chan got. And then...)	You	dialogue		2	1/GAME30.SZ#212		
-14866	あ、あの、先輩?	U-um, senpai?	Minori	dialogue		2	1/GAME30.SZ#214	あ、あの、先輩?	
+14866	あ、あの、先輩?	U-um, Senpai?	Minori	dialogue		2	1/GAME30.SZ#214	あ、あの、先輩?	
 14867	ん?どうしたの?	Hm? What is it?	You	dialogue		2	1/GAME30.SZ#215		
 14868	んと、今日はありがとうございました。それだけ。	Um, thank you for today. That's all.	Minori	dialogue		2	1/GAME30.SZ#216	んと、今日はありがとうございました。それだけ。	
 14869	ああ…気にしないでいいよ。それじゃあね。	Oh... don't worry about it. See you.	You	dialogue		2	1/GAME30.SZ#217		
@@ -14878,7 +14878,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14877	当たり前に食べてる食事でも、いざ自分で作るとなると大変だなって…。	Even the meals we take for granted are hard work once you make them yourself...	You	dialogue		2	1/GAME30.SZ#225		
 14878	少しは食事を作ってる人に感謝する気になりましたか?	Has it made you a little more grateful to the people who cook for you?	Minori	dialogue		2	1/GAME30.SZ#226	少しは食事を作ってる人に感謝する気になりましたか?	
 14879	じゃあ、食事のあいさつにも思いがこもりますね。	Then you'll mean it when you say thanks for the meal.	Minori	dialogue		2	1/GAME30.SZ#227	じゃあ、食事のあいさつにも思いがこもりますね。	
-14880	知ってます?先輩。『ごちそうさま』っていうのは食事を作るためにあちこち走り回ってくれてありがとう、っていう意味なんですよ。	Did you know, senpai? "Gochisousama" means "thank you for running all over to make this meal."	Minori	dialogue		2	1/GAME30.SZ#228	知ってます?先輩。{b00d}ごちそうさま』っていうのは、 / 食事を作るためにあちこち走り回ってくれてありがとう、って意味なんですよ。	
+14880	知ってます?先輩。『ごちそうさま』っていうのは食事を作るためにあちこち走り回ってくれてありがとう、っていう意味なんですよ。	Did you know, Senpai? "Gochisousama" means "thank you for running all over to make this meal."	Minori	dialogue		2	1/GAME30.SZ#228	知ってます?先輩。{b00d}ごちそうさま』っていうのは、 / 食事を作るためにあちこち走り回ってくれてありがとう、って意味なんですよ。	
 14881	へえ、知らなかったな。	Huh, I didn't know that.	You	dialogue		2	1/GAME30.SZ#229		
 14882	私も週刊誌のミニ知識コーナーで仕入れたんですけどね。そうそう、さっき週刊誌読んでたらね…。	I picked it up from a trivia corner in a weekly magazine. Oh yeah, I was reading a weekly magazine just now and...	Minori	dialogue		2	1/GAME30.SZ#230	私も週刊誌のミニ知識コーナーで仕入れたんですけどね。 / そうそう、さっき週刊誌読んでたらね…。	
 14883	（俺達はしばらく、週刊誌の内容について話した。そして…）	(We talked about what was in the weekly magazine for a while. And then...)	You	dialogue		2	1/GAME30.SZ#231		
@@ -14889,7 +14889,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14888	そうですね。入門だから、初心者の立場で書いてあるし。	True. It's an introduction, so it's written for beginners.	Minori	dialogue		2	1/GAME30.SZ#236	そうですね。入門だから、初心者の立場で書いてあるし。	
 14889	みのりちゃんの説明も、かなりわかりやすくてよかったよ。	Your explanations were really easy to follow too, Minori-chan.	You	dialogue		2	1/GAME30.SZ#237		
 14890	そうですか?私はあまり意識してないんですけど…。	Really? I don't really think about it.	Minori	dialogue		2	1/GAME30.SZ#238	そうですか?私はあまり意識してないんですけど。	
-14891	あ、先輩、それってお世辞ですか?	Hey, senpai, are you just flattering me?	Minori	dialogue		2	1/GAME30.SZ#239	あ、先輩、それってお世辞ですか?	
+14891	あ、先輩、それってお世辞ですか?	Hey, Senpai, are you just flattering me?	Minori	dialogue		2	1/GAME30.SZ#239	あ、先輩、それってお世辞ですか?	
 14892	違うってば。ホントだって。	No, really. I mean it.	You	dialogue		2	1/GAME30.SZ#240		
 14893	（俺達はしばらく、料理の教え方について話した。そして…）	(We talked about how to teach cooking for a while. And then...)	You	dialogue		2	1/GAME30.SZ#241		
 14894	そういえば優美ちゃんと好雄がケンカした後、後かたづけしなかったけど…。	Come to think of it, after Yumi-chan and Yoshio fought, we never cleaned up...	You	dialogue		2	1/GAME30.SZ#242		
@@ -14945,7 +14945,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14944	鏡さん、まだ帰ってないみたいだな…。	Looks like Kagami-san isn't back yet...	You	dialogue		2	1/GAME31.SZ#38		
 14945	今日はエアロビで身体がバテバテだよ。	My body's totally wiped out from aerobics today.	You	dialogue		2	1/GAME31.SZ#39		
 14946	あら、だらしのないこと。運動不足もいいところね。	Oh my, how pathetic.	Mira	dialogue		2	1/GAME31.SZ#40	あら、だらしないわね。	
-14947	朝、ロードワークもやってるんだよ、俺。	I do roadwork in the morning too, you know.	You	dialogue		2	1/GAME31.SZ#41		
+14947	朝、ロードワークもやってるんだよ、俺。	I go running in the mornings too, you know.	You	dialogue		2	1/GAME31.SZ#41		
 14948	私には関係ないわ。そうそう、エアロビクスのことなんだけど…。	That's nothing to do with me. Oh, that's right, about aerobics...	Mira	dialogue		2	1/GAME31.SZ#42	私には関係ないわ。 / そうそう、エアロビクスのことなんだけど…。	
 14949	（俺達は、しばらくエアロビの話をした。そして…）	(We talked about aerobics for a while. And then...)	You	dialogue		2	1/GAME31.SZ#43		
 14950	エアロビって結構楽しいね。	Aerobics is pretty fun, huh.	You	dialogue		2	1/GAME31.SZ#44		
@@ -15054,7 +15054,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15053	ああ…マラソンのことかな…。	Yeah... maybe it's the marathon...	You	dialogue		2	1/GAME31.SZ#157		
 15054	へえ、あの清川さんに認められるなんて、お前結構やるんだなぁ。	Whoa, getting recognized by Kiyokawa-san of all people, you're pretty good.	Yoshio	dialogue		2	1/GAME31.SZ#158	へえー、あの清川さんに認められるなんて、お前結構やるんだなぁ。	
 15055	清川さん、俺もお前もあまり根性がないと思ってるらしいぞ。	Apparently Kiyokawa-san thinks you and I don't have much guts.	Yoshio	dialogue		2	1/GAME31.SZ#159	清川さん、俺もお前もあまり根性がないと思ってるらしいぞ。	
-15056	ロードワーク放り出してちゃ無理ないか…。	I guess that's fair, since we gave up on the roadwork...	You	dialogue		2	1/GAME31.SZ#160		
+15056	ロードワーク放り出してちゃ無理ないか…。	I guess that's fair, since we gave up on our morning runs...	You	dialogue		2	1/GAME31.SZ#160		
 15057	ま、精一杯やったんだし、気にするなよ。	Well, we did our best, so don't worry about it.	Yoshio	dialogue		2	1/GAME31.SZ#161	ま、精一杯やったんだし、気にするなよ。	
 15058	（お前が言うなよ…）	(You're one to talk...)	You	dialogue		2	1/GAME31.SZ#162		
 15059	清川さん、ただの朝練仲間としか思ってないみたいだぞ?	Kiyokawa-san seems to think of you as just a morning practice buddy.	Yoshio	dialogue		2	1/GAME31.SZ#163	清川さん、ただの朝練仲間としか思ってないみたいだぞ?	
@@ -15139,7 +15139,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15138	ちょっと待て、お前、清川さん狙ってるのか?いいか最初マラソンに誘ったのは…。	Hold on, are you going after Kiyokawa-san? Listen, I'm the one who first invited you to the marathon...	Yoshio	dialogue		2	1/GAME31.SZ#246	ちょっと待て!お前、清川さん狙ってるのか?いいか、最初マラソンに誘ったのは…。	
 15139	そんなんじゃないってば。	It's not like that, I'm telling you.	You	dialogue		2	1/GAME31.SZ#247		
 15140	そうか?ならいいけどさ。ちょっと待ってくれ。	Yeah? Then fine. Hang on a sec.	Yoshio	dialogue		2	1/GAME31.SZ#248	そうか?ならいいけどさ。 / ちょっと待ってくれ。	
-15141	清川、清川…と。…あった、あった。耳かっぽじってよく聞けよ。えっと…。清川望。3年G組。誕生日は12月3日の射手座で、血液型はA型。電話番号は…（間を取ってください）だな。スリーサイズは上から83-59-84。クラブは水泳部で超高校級のスイマー。何でも日本記録まで持ってるらしい。趣味は意外にも花の栽培で、毎朝50kmのロードワークをこなすらしい。…と、まあ、そんなとこだな。	Kiyokawa, Kiyokawa... here we go. Clean out your ears and listen up. Okay... Nozomi Kiyokawa. Class 3-G. Birthday December 3, a Sagittarius, blood type A. Phone number is... ***-****. Three sizes, from the top, 83-59-84. She's on the swim team, a swimmer way beyond high school level. Apparently she even holds a national record. Surprisingly, her hobby is growing flowers, and she does 50 km of roadwork every morning... and that's about it.	Yoshio	dialogue		2	1/GAME31.SZ#249	清川、清川…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、清川望。{3392}{0247}組。 / 誕生日は{3132}月{3390}{3a81}{2e94}{4090}{6d91}{0781}{27d0}{0291}紅{e191}{7981}{2f41}型。 / 電話番号はΔ××ー◯×Δ×だな。 / スリーサイズは上から{3833}-{3539}-{3834}。 / クラブは水泳部で超高校級のスイマー。なんでも日本記録まで持ってるらしい。 / 趣味は意外にも花の栽培で、毎朝{3530}キロのロードワークをこなすらしい。 / …と、まあ、そんなとこだな。	
+15141	清川、清川…と。…あった、あった。耳かっぽじってよく聞けよ。えっと…。清川望。3年G組。誕生日は12月3日の射手座で、血液型はA型。電話番号は…（間を取ってください）だな。スリーサイズは上から83-59-84。クラブは水泳部で超高校級のスイマー。何でも日本記録まで持ってるらしい。趣味は意外にも花の栽培で、毎朝50kmのロードワークをこなすらしい。…と、まあ、そんなとこだな。	Kiyokawa, Kiyokawa... here we go. Clean out your ears and listen up. Okay... Nozomi Kiyokawa. Class 3-G. Birthday December 3, a Sagittarius, blood type A. Phone number is... ***-****. Three sizes, from the top, 83-59-84. She's on the swim team, a swimmer way beyond high school level. Apparently she even holds a national record. Surprisingly, her hobby is growing flowers, and she runs 50 km every morning... and that's about it.	Yoshio	dialogue		2	1/GAME31.SZ#249	清川、清川…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、清川望。{3392}{0247}組。 / 誕生日は{3132}月{3390}{3a81}{2e94}{4090}{6d91}{0781}{27d0}{0291}紅{e191}{7981}{2f41}型。 / 電話番号はΔ××ー◯×Δ×だな。 / スリーサイズは上から{3833}-{3539}-{3834}。 / クラブは水泳部で超高校級のスイマー。なんでも日本記録まで持ってるらしい。 / 趣味は意外にも花の栽培で、毎朝{3530}キロのロードワークをこなすらしい。 / …と、まあ、そんなとこだな。	
 15142	ともみの情報	Tomomi		fixed	12	2	1/GAME31.SZ#250		
 15143	ともみちゃんのことなんだけど…。	It's about Tomomi-chan...	You	dialogue		2	1/GAME31.SZ#251		
 15144	ともみ?…なに{40}{81}ともみだ?	Tomomi? ...Tomomi who?	Yoshio	dialogue		2	1/GAME31.SZ#252	ともみ? / …なにともみだ?	
@@ -15740,14 +15740,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15739	このような生徒らの生活態度が、きらめき高校の校風を支えている。	Attitudes like these are what support Kirameki High's school culture.	speaker 4095	dialogue		2	1/GAME35.SZ#192		
 15740	「すごいぞ!きらめき高校の人魚姫」	"Amazing! Kirameki High's Mermaid Princess"	speaker 4095	dialogue		2	1/GAME35.SZ#193		
 15741	きらめき高校入学と共に数々の大会で優勝してきた水泳部の清川望さん（3年G組）は、	Nozomi Kiyokawa (Class 3-G) of the swim team, who has won tournament after tournament since entering Kirameki High,	speaker 4095	dialogue		2	1/GAME35.SZ#194		
-15742	毎朝のロードワークをかかさない。早朝4時にはトレーニングを開始。	never skips her morning roadwork. She starts training at 4 a.m.	speaker 4095	dialogue		2	1/GAME35.SZ#195		
+15742	毎朝のロードワークをかかさない。早朝4時にはトレーニングを開始。	never skips her morning run. She starts training at 4 a.m.	speaker 4095	dialogue		2	1/GAME35.SZ#195		
 15743	約3時間かけて50Km近くを走る。毎日の部活でも20Kmは泳ぐというから驚きだ。	and runs nearly 50 km over about three hours. Amazingly, she also swims 20 km a day at club practice.	speaker 4095	dialogue		2	1/GAME35.SZ#196		
 15744	水泳部でも、清川さんには特別プログラムを組んでトレーニングを実施。	The swim team runs a special training program just for Kiyokawa-san.	speaker 4095	dialogue		2	1/GAME35.SZ#197		
 15745	どんなに厳しくても、決して弱音を吐くことはないという。	They say that no matter how hard it gets, she never complains.	speaker 4095	dialogue		2	1/GAME35.SZ#198		
 15746	まさに「超高校生級」の速さを誇る清川さんだが、本人に気負いは無い。	Kiyokawa-san boasts speed truly beyond high school level, but she isn't full of herself.	speaker 4095	dialogue		2	1/GAME35.SZ#199		
 15747	「水泳は好きでやっていることだから」と、ちょっとはにかんで見せる表情は、	"I swim because I love it," she says, with a slightly shy expression	speaker 4095	dialogue		2	1/GAME35.SZ#200		
 15748	厳しいトレーニングのことなど少しも感じさせない普通の女の子のものだ。	that belongs to an ordinary girl, giving no hint of her grueling training.	speaker 4095	dialogue		2	1/GAME35.SZ#201		
-15749	好きだからこそ続けられる日々のトレーニングは、間違いなくその成績に反映されている。	Daily training she can keep up precisely because she loves it is clearly reflected in her results.	speaker 4095	dialogue		2	1/GAME35.SZ#202		
+15749	好きだからこそ続けられる日々のトレーニングは、間違いなくその成績に反映されている。	She keeps training every day because she loves it, and it clearly shows in her results.	speaker 4095	dialogue		2	1/GAME35.SZ#202		
 15750	つい先日の大会でも個人メドレーで日本記録を出すなど、清川さんの輝かしい記録は枚拳に暇がない。	Just the other day she set a national record in the individual medley, and her shining records are too many to count.	speaker 4095	dialogue		2	1/GAME35.SZ#203		
 15751	卒業後は実業団に入ることが決まっている清川さん。これからも数々の記録を生み出し、	After graduation, Kiyokawa-san is set to join a corporate team. She will surely keep setting records	speaker 4095	dialogue		2	1/GAME35.SZ#204		
 15752	日本の水泳界を引っ張ってくれることだろう。	and lead Japan's swimming world.	speaker 4095	dialogue		2	1/GAME35.SZ#205		
