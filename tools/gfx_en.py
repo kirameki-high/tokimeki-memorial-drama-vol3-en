@@ -5,15 +5,14 @@ usage: gfx_en.py IMAGE.bin            patch a build copy in place
 import sys, struct, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import iso, dpkpatch
 
-FD = '/usr/share/fonts/truetype/'
-SANS_B = FD + 'liberation/LiberationSans-Bold.ttf'
-SANS = FD + 'liberation/LiberationSans-Regular.ttf'
-NARROW_B = FD + 'liberation/LiberationSansNarrow-Bold.ttf'
-SERIF_BI = FD + 'liberation/LiberationSerif-BoldItalic.ttf'
-DEJ_B = FD + 'dejavu/DejaVuSans-Bold.ttf'
+FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/'
+SANS_B = FD + 'LiberationSans-Bold.ttf'
+SANS = FD + 'LiberationSans-Regular.ttf'
+SERIF_BI = FD + 'LiberationSerif-BoldItalic.ttf'
+DEJ_B = FD + 'DejaVuSans-Bold.ttf'
 
 # ---------------------------------------------------------------- disc access
 def dpk_lba(img, name):

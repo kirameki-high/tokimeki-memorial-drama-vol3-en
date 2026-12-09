@@ -2,8 +2,10 @@
 Usage: nametabs.py src.DAT tabs.tsv column(2=NAMEID,3=CHNGID) out.DAT preview.png"""
 import sys
 from PIL import Image, ImageDraw, ImageFont
-FONTS = [('/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', s) for s in (10, 9)] + \
-        [('/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf', s) for s in (9, 8)]
+import os
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+FONTS = [(os.path.join(_FD, 'LiberationSans-Bold.ttf'), s) for s in (10, 9)] + \
+        [(os.path.join(_FD, 'LiberationSans-Regular.ttf'), s) for s in (9, 8)]
 W, H, N, INNER = 40, 15, 34, 36
 
 def tile(text):

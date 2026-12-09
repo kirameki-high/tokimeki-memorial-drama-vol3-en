@@ -1,6 +1,7 @@
 """Read and write DIRF .DPK archives (big-endian). Entries: name[12], offset, size, CRC-32/BZIP2; data 2 KB aligned."""
+import os
 import struct, sys
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sz import crc32_bzip2
 
 def read(d):

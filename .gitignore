@@ -1,23 +1,16 @@
-# Never commit game data
+# Game images and extracted game data - never commit
 *.bin
-*.iso
 *.cue
+*.iso
 *.img
 *.chd
 *.ccd
 *.sub
-*.mdf
-*.mds
-*.xdelta
 *.yss
-*.DPK
-*.SZ
-*.XDT
-*.PAK
-*.MSP
-*.RGB
-*.TIM
-*.MDB
-*.png
+# Extracted data and experiments - never commit
+work/
 __pycache__/
 *.pyc
+# xdelta patches for releases (tools/make_xdelta.py) - upload them, don't commit them
+patches/
+*.xdelta

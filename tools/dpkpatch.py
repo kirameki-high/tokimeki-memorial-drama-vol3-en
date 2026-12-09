@@ -1,6 +1,7 @@
 """Write a file back into a DIRF .DPK stored on a MODE1/2352 image copy, updating size and CRC-32/BZIP2."""
+import os
 import struct, sys
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sz, cdsector
 
 def read_iso(img, off, n):

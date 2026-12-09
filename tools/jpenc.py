@@ -1,6 +1,7 @@
 """Japanese text -> game codes (inverse of textcodec), for #name# variables kept inside English lines."""
 import functools
-GLYPHS = '/mnt/project-files/output/glyph_table.tsv'
+import os
+GLYPHS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'glyph_table.tsv')
 
 @functools.lru_cache(None)
 def table():

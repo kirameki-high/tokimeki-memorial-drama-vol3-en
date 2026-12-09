@@ -12,8 +12,9 @@ Text codes (2 bytes each); bit 0x40 of the high byte is a flag (punctuation/paus
     81 xx        hiragana, glyph xx-1
     82 xx        katakana, glyph 83+xx-1
     90..9f xx    kanji/symbols, glyph (hi-0x90)*255 + xx + 168"""
+import os
 import struct, sys
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 def parse(sec):
     if sec[:4] != b'SX9"': raise ValueError('not a voice clip header')

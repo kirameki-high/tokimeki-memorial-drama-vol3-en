@@ -1,8 +1,11 @@
 """Word wrap for the dialogue box: explicit '|' line breaks, 3 lines per page.
 Widths come from the proportional font table in KPRFONT.MDB (px per ASCII char)."""
-FONT = '/root/tm/data/KPRFONT.MDB'
-_d = open(FONT, 'rb').read()
-WIDTH = {chr(0x20 + i): _d[8 + 4 * i] for i in range(95)}
+WIDTH = {}
+
+def load_font(mdb):
+    """Read the ASCII widths from KPRFONT.MDB (bytes, from FONT.DPK on the disc). Call before wrapping."""
+    WIDTH.clear()
+    WIDTH.update({chr(0x20 + i): mdb[8 + 4 * i] for i in range(95)})
 NAME_PX = 4 * 12 + 4   # player name: up to 4 full-width chars
 FIRST, OTHER, LINES = 170, 185, 3
 

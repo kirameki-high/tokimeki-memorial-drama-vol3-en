@@ -8,8 +8,9 @@ their original position; English for those is written in place if it fits.
 
 Movable lines are freed and the English is packed first-fit into free space (odd offsets,
 so 2W lands exactly on the first byte), or appended at the end of the table."""
+import os
 import re, struct, sys
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sz
 from wrap import wrap, px
 

@@ -15,7 +15,7 @@ L, R = 8, 278                 # left / right border lines
 TX0, TX1 = 11, 276            # writable x range
 INK = np.array([16, 8, 8])
 RED = np.array([240, 48, 40])
-FONT = '/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf'
+FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'LiberationSerif-Regular.ttf')
 SIZE = 11
 BLOT = '■'
 

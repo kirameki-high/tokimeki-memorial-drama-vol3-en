@@ -2,7 +2,7 @@
 relocate(img, path_in_iso, data, blank_old=True): appends sectors, updates the directory record (LBA, size)
 and the PVD volume space size. Works on a copy; never on the original."""
 import struct, sys, os
-sys.path.insert(0, '/home/user/tm/scripts')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cdsector, iso
 
 def bcd(n): return ((n // 10) << 4) | (n % 10)

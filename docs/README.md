@@ -1,0 +1,24 @@
+Notes and tools for the Tabidachi no Uta translation.
+
+- `translating.md`: how to edit the translation, rebuild the discs and make a release, plus the style guide and character glossary. **Translators: start here.**
+- `game-internals.md`: everything known about the discs, archives, font, text encoding, script bytecode, voice clips, the proofreading minigame and the graphics.
+
+Tools (`../tools/`, pure Python plus numpy and Pillow):
+
+| Tool | What it does |
+|---|---|
+| `build_disc.py <original.bin> <English.bin> [--tl DIR]` | Builds one English Track 1 from an original one; `../patch.py` runs it for every disc it finds |
+| `extract_script.py <disc1.bin> [<disc2.bin>] [-o work]` | Dumps every script line and voice-clip subtitle into empty translation sheets |
+| `make_xdelta.py <orig> <English> ...` | xdelta patches and `checksums.txt` for a release (needs `xdelta3`) |
+| `iso.py`, `cdsector.py` | ISO 9660 listing, sector reads, writes with EDC/ECC (MODE1/2352 images) |
+| `relocate.py` | Moves a file to the end of the data track and repoints the directory record |
+| `dpk.py`, `dpkpatch.py` | DIRF `.DPK` archives: read/write, and in-place replacement on a disc image |
+| `sz.py` | The `GAMExx.SZ` script container (bytecode + string table) |
+| `textcodec.py`, `jpenc.py`, `glyph_table.tsv` | Game text codes ↔ characters (the 1,909-glyph font table) |
+| `reinsert.py`, `wrap.py` | Rebuild a script file with English lines: repointing, packing, word wrap and pages |
+| `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOXn.PAC` clips |
+| `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT` / `CHNGIDn.DAT`) |
+| `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | The proofreading minigame: XDT image codec, page records, drawing the English pages, rebuilding `DATA.DPK` |
+| `gfx_en.py` | English graphics: credits, title subtitle, cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
+| `sh2dis.py` | A small SH-2 disassembler used for research |
+| `fonts/` | Liberation and DejaVu fonts (free licences, see the LICENSE files) used to draw the English graphics, bundled so every build is identical |
