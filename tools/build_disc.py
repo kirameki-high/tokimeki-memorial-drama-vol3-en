@@ -11,6 +11,7 @@ Steps (see docs/game-internals.md):
   3. Voiced lines: the subtitles inside PN_VOXn.PAC clips (translations/voice.tsv, matched by the clip's text).
   4. Proofreading minigame: the article pages in DATA.DPK redrawn from translations/articles.py.
   5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py).
+  6. Minigame messages kept inside the programs in PROG.DPK (translations/minigames.tsv, tools/progtext.py).
 """
 import argparse, collections, os, re, shutil, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -155,6 +156,10 @@ def build(orig, out, tl=None, log=print):
     # 5: graphics
     import gfx_en
     log('  graphics: %d' % gfx_en.apply(out))
+
+    # 6: minigame messages inside the programs (guitar, marathon, album editor)
+    import progtext
+    log('  minigame messages: %d' % progtext.apply(out, os.path.join(tl, 'minigames.tsv'), T, log))
     return disc
 
 

@@ -1,0 +1,33 @@
+# Text inside the minigame programs (PROG.DPK), written in place: the English must fit in max_chars ("|" counts as one).
+# The marathon message box wraps at 17 characters a line (fixed width, even mid-word), so break lines yourself with "|".
+# file	offset	max_chars	japanese	english
+ISUBS3.BIN	ae70	49	えーっと、どうやってギターを弾くんだったかな。	Um... how do I|play the guitar?
+ISUBS3.BIN	aed4	49	まず…。マウスでは操作出来ないからコントロールパッドを用意して…。	First... no mouse|so use a pad...
+ISUBS3.BIN	af38	49	使うボタンはLボタン、方向ボタンとCボタン。	Use L, the D-pad|and C.
+ISUBS3.BIN	af9c	49	Lボタンと方向ボタンを同時に押して、コード（和音）を決めて…。	Hold L and a|direction to pick|a chord...
+ISUBS3.BIN	b000	49	Cボタンで弦を弾いて音を鳴らすんだ。	...then strum|with C to play.
+ISUBS3.BIN	b064	49	一度やって見よう。方向ボタンは適当でいい。	Try it once.|Any direction|is fine.
+ISUBS3.BIN	b0c8	49	Lボタンと方向ボタンを両方とも押さえてコードを作らないと音は鳴らないぞ。	No chord, no|sound! Hold L and|a direction.
+ISUBS3.BIN	b12c	49	Cボタンで弦を弾かないと音は鳴らないぞ。	Strum with C, or|there's no sound!
+ISUBS3.BIN	b190	49	それでいい。	That's it.
+ISUBS3.BIN	b1f4	49	今度は、もう少し長いあいだ練習してみよう。	Now practice a|little longer.
+ISUBS3.BIN	b258	49	方向ボタンの向きを変えるとコードが変わるが…、	A new direction|changes the|chord, but...
+ISUBS3.BIN	b2bc	49	その時はLボタンを押し直す必要があるぞ。	...you must press|L again.
+ISUBS3.BIN	b320	49	それじゃやってみよう。	Let's try it.
+ISUBS3.BIN	b384	49	コードを変える時は、方向ボタンと一緒にLボタンを一度はなして、もう一度押し直すんだ。	To change chords,|let go of L and|press it again.
+ISUBS3.BIN	b3e8	49	いくつかコードを弾いてみよう。	Try a few chords.
+ISUBS3.BIN	b44c	49	よし、完璧だ!スタートボタンを押せば練習をやめられる。	Perfect! Press|Start to stop|practicing.
+ISUBS3.BIN	b4b0	49	みんなと一緒に練習する時は譜面の上の矢印の通りにタイミングよく弾けばいい。	With the band,|strum in time|with the arrows.
+ISUBS5.BIN	d1e4	49	平地トレーニング|平地を走るトレーニング。|エネルギーが減りにくいので数をこなせる。	Flat Run|Level ground.|Saves energy.
+ISUBS5.BIN	d248	49	アップダウントレーニング|アップダウンの激しい道を走るトレーニング。	Hill Run|Steep ups and|downs.
+ISUBS5.BIN	d2ac	49	山トレーニング|山道を走るトレーニング。|「スタミナ」を上げやすいハードなトレーニング。	Mountain Run|Tough trails.|Builds Stamina.
+ISUBS5.BIN	d310	49	公園一周（テスト）|トレーニングの成果をみせるときだ!	Park Lap (Test)|Show what your|training did!
+ISUBS5.BIN	d374	49	町内一周（テスト）|トレーニングの成果をみせるときだ!	Town Lap (Test)|Show what your|training did!
+ISUBS5.BIN	d3d8	49	トレーニングを取りやめます。	Training stopped.
+ISUBS5.BIN	d43c	49	決定ボタンとキャンセルボタンを交互に連打して走れ!	Tap Confirm and|Cancel in turn|to run!
+ISUBS5.BIN	d4a0	49	ペースを上げすぎ!|ペースゲージが真ん中付近に来るように連打を調節して走れ!	Too fast!|Keep the pace|gauge centered!
+ISUBS5.BIN	d504	49	ペースを下げすぎ!|ペースゲージが真ん中付近に来るように連打を調節して走れ!	Too slow!|Keep the pace|gauge centered!
+ISUBS5.BIN	d568	49	どのトレーニングをするか選んで下さい	Which training|will you do?
+ISUBSE.BIN	3a2e	10	ページを選択します。	Pick page
+ISUBSE.BIN	4312	12	?フレームを選択します。	Pick frame
+ISUBSE.BIN	45d0	9	写真を選択します。	Pick pic
