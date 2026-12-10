@@ -160,6 +160,12 @@ def build(orig, out, tl=None, log=print):
     # 6: minigame messages inside the programs (guitar, marathon, album editor)
     import progtext
     log('  minigame messages: %d' % progtext.apply(out, os.path.join(tl, 'minigames.tsv'), T, log))
+
+    # 7: longer player names (name entry + dialogue overlays in PROG.DPK)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names'))
+    import apply_names
+    apply_names.apply(out)
+    log('  player names: up to 8 letters')
     return disc
 
 

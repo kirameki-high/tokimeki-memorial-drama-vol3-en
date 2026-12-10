@@ -191,7 +191,7 @@ My first length-changing test looked fine only because I happened to view pages 
 - Single-byte ASCII uses a proportional font. Per-character widths are in the KPRFONT.MDB header (4-byte entries from 0x08: width, 3-byte offset).
 - The auto-wrap breaks mid-word and misbehaves with long ASCII runs, so the tool always inserts its own `|` breaks.
   - Width limits used: first line of a page 170 px, other lines 185 px.
-  - Each name placeholder is budgeted at 52 px (4 full-width characters).
+  - Each name placeholder is budgeted at 64 px; the name-entry patch refuses a name wider than that in this font.
 - Player names in English: `{SURNAME}` → `#高見#` codes, `{NAME}` → `#公人#` codes; the game substitutes the entered name.
 
 ### Reinsertion tool (tools/reinsert.py)
@@ -479,3 +479,29 @@ Every file keeps its size and goes back in place with dpkpatch.replace.
 Craig chose to ship 3-letter names. Long names were blocked: the code that draws the player's name could not be found
 statically (no cmp #'#', no literal refs to the name struct; the getter is reached through a kernel dispatcher), and
 Yabause's read breakpoints do not fire. Storage is 8 bytes per name (7 usable), so a full fix tops out near 7 letters.
+
+## Player names longer than 3 characters (tools/names)
+
+The original name entry stores each name (surname, given name) as up to 3 Shift-JIS characters and,
+at confirm, pre-renders them into 12x12 glyph blocks inside the name struct (resource 3, 0x230 bytes,
+saved with the game). Dialogue never reads the name as text: `#高見#` / `#公人#` become private glyph
+codes (8e01.., 8f01..) that point into those blocks. That is why the limit could not be raised by
+changing a length.
+
+The patch (applied by build_disc.py, step 6) adds a second block format. A name typed in Latin
+letters is kept as ASCII:
+
+| block offset | contents |
+|---|---|
+| +0 | u32 count of mirror characters in the SJIS field, min(len, 3) |
+| +4 | u32 magic 0xA54E4D21 |
+| +8 | ASCII name, NUL terminated, up to 8 letters |
+
+- SUBS1 (name entry), code appended at 0x06043a00: typing, delete, the two name boxes (misc-fixed 6x13
+  pixel font, drawn like the kanji), the pencil marker, the confirm screen, and the player's speaker tab
+  (given name, like the other English tabs). Letters and digits start Latin mode (clearing Japanese in
+  that field); space - . ' ! ? & are allowed inside a Latin name. A name is refused once it reaches
+  8 letters or 64 px in the dialogue font.
+- DISPLAY (dialogue), routine at 0x0603b2c8: for an ASCII block the substitution string points at
+  block+8, so the name is drawn in the normal proportional English font.
+- Old saves and Japanese names keep the original glyph format and code path.
