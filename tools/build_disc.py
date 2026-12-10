@@ -155,6 +155,12 @@ def build(orig, out, tl=None, log=print):
     # 5: graphics
     import gfx_en
     log('  graphics: %d' % gfx_en.apply(out))
+
+    # 6: longer player names (name entry + dialogue overlays in PROG.DPK)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names'))
+    import apply_names
+    apply_names.apply(out)
+    log('  player names: up to 8 letters')
     return disc
 
 
