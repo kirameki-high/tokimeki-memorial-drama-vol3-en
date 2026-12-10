@@ -106,8 +106,10 @@ With the files in this repository, the patcher's output is byte-for-byte the sam
 
 ## Known issues
 
-- **The date card is still in Japanese** (for example `2月13日(土) 自室`, "Sat. Feb 13, My room"). Its graphic
-  hasn't been found yet.
+- **The date card is still in Japanese** (for example `2月13日(土) 自室`, "Sat. Feb 13, My room"). The game draws
+  it at runtime as a sprite, and its source hasn't been found yet. The `1999年 冬` ("Winter, 1999") card at the
+  start of a new game is also still in Japanese.
+- The save/load messages (memory full, initialize data, and so on) are still in Japanese.
 - **Names are limited to 3 letters.** The game stores names as full-width characters, and the code that draws
   them hasn't been found yet.
 - **No full play-test yet.** The opening days and the first two proofreading articles were checked in an
