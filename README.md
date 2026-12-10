@@ -6,7 +6,7 @@ engine draws the English: the patch rewrites every scene's text, the subtitles o
 speaker name tabs and the proofreading minigame's newspaper articles, and translates the credits, title,
 cast cards, name entry and marathon screens.
 
-**Version 0.5 (beta).** The whole script is translated, but the game hasn't been played through from start
+**Version 0.6 (beta).** The whole script is translated, but the game hasn't been played through from start
 to finish yet: see [Known issues](#known-issues). The translation was made with Claude (Anthropic), scene
 by scene, following a glossary and style guide, and edited by Craig. Corrections are very welcome: see
 [Helping improve the translation](#helping-improve-the-translation).
@@ -60,8 +60,8 @@ The easiest way, with no Python and no terminal.
 4. **Keep the file names.** Put each patched Track 1 in a new folder under **the same name as the
    original**, and copy the original `.cue` and `(Track 2).bin` next to it: the `.cue` then works as it is.
 
-The patched Track 1 is about 66 MB bigger than the original; that's expected (the English script is added
-after the end of the data track). Patched Track 1 CRC32: Disc 1 `313BAFF0`, Disc 2 `CF6F9CD5`.
+The patched Track 1 is about 67 MB bigger than the original; that's expected (the English script is added
+after the end of the data track). Patched Track 1 CRC32: Disc 1 `87C6EAD5`, Disc 2 `9B7B1ECC`.
 Full checksums are in [checksums.txt](checksums.txt).
 
 ## How to patch the game with Python
@@ -95,13 +95,13 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `-f` | Replace English discs that are already there (re-patching after an update) |
 | `--tl DIR` | Use other translation files than `translations/` |
 
-With the files in this repository, the patcher's output is byte-for-byte the same as the v0.5 xdelta patches.
+With the files in this repository, the patcher's output is byte-for-byte the same as the v0.6 xdelta patches.
 
 ## Playing
 
 - Load the English `.cue` in your emulator (Mednafen/Beetle Saturn, Kronos, Yaba Sanshiro, SSF…) or copy
   the disc to an optical drive emulator. The patch was tested in Yabause.
-- **Name entry:** switch to the **ABC** tab to type in English (3 letters a name, see below).
+- **Name entry:** switch to the **ABC** tab to type in English (up to 8 letters for each name).
 - Disc 2 continues from a Disc 1 save.
 
 ## Known issues
@@ -110,10 +110,8 @@ With the files in this repository, the patcher's output is byte-for-byte the sam
   it at runtime as a sprite, and its source hasn't been found yet. The `1999年 冬` ("Winter, 1999") card at the
   start of a new game is also still in Japanese.
 - The save/load messages (memory full, initialize data, and so on) are still in Japanese.
-- **Names are limited to 3 letters.** The game stores names as full-width characters, and the code that draws
-  them hasn't been found yet.
-- **No full play-test yet.** The opening days and the first two proofreading articles were checked in an
-  emulator, and Disc 2 boots to the English title screen; the rest hasn't been played through.
+- **No full play-test yet.** Disc 1 is being played through; Disc 2 hasn't been played yet. In particular,
+  long names on Disc 2 and carrying a Disc 1 save over to Disc 2 haven't been tested.
 - Still in Japanese: the disc-change screens and the staff roll (compressed `.PAK` graphics, not decoded yet),
   and two short name strings (`藤崎` in GAME01 #112 and GAME23 #17).
 - The cast cards in the ending haven't been checked in game.
@@ -136,7 +134,7 @@ Report problems (untranslated text, cut-off lines, hangs) with the disc, the sce
 | `translations/` | The translation: Japanese and English side by side |
 | `tools/` | Disc, archive, script, voice-clip and graphics tools that the patcher uses, plus `extract_script.py` and `make_xdelta.py` |
 | `docs/` | [Translating](docs/translating.md) and [game internals](docs/game-internals.md) |
-| `checksums.txt` | Checksums of the original, patched and patch files for v0.5 |
+| `checksums.txt` | Checksums of the original, patched and patch files for v0.6 |
 
 ## Credits
 
