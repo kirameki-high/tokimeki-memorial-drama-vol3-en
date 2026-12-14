@@ -1134,7 +1134,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1133	もう…、すぐ調子に乗るんだから。	Honestly... you get carried away so easily.	Shiori	dialogue		10	1/GAME02.SZ#431		
 1134	スキーの競争、結局一回も詩織に勝てなかったな…。	In the end I never beat Shiori once in the ski races...	You	dialogue		10	1/GAME02.SZ#432		
 1135	スキーの挑戦なら、いつでも受けて立つわよ。	If it's a ski challenge, I'll take you on anytime.	Shiori	dialogue		10	1/GAME02.SZ#433		
-1136	む!言ったな。よし、春休みにもう一回行こう!今度は絶対に負けないぞ!	Oh! You said it. All right, let's go again over spring break! I won't lose next time!	You	dialogue		10	1/GAME02.SZ#434		
+1136	む!言ったな。よし、春休みにもう一回行こう!今度は絶対に負けないぞ!	Oh! You said it. Alright, let's go again over spring break! I won't lose next time!	You	dialogue		10	1/GAME02.SZ#434		
 1137	うん。いいわよ。私だって負けないんだから。	Okay, you're on. I won't lose either.	Shiori	dialogue		10	1/GAME02.SZ#435		
 1138	スキーは楽しかったね?	Skiing was fun, wasn't it?	You	dialogue		10	1/GAME02.SZ#436		
 1139	うん。また行きたいなぁ。	Yes. I want to go again.	Shiori	dialogue		10	1/GAME02.SZ#437		
@@ -2192,9 +2192,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2191	時間がもったいないだろ?プールにいる時間が長いほどナンパの成功率が高くなるんだから。	Don't waste time, okay?||The longer we're at the pool, the better the odds of picking up girls.	Yoshio	dialogue		2	1/GAME03.SZ#301	時間がもったいないだろ? / プールにいる時間が長いほど、ナンパの成功率は高くなるんだから。	
 2192	もう少し滑る	Ski more		fixed	12	2	1/GAME03.SZ#303		
 2193	まあ、俺も水泳のトレーニングができるから別に文句は無いけど…。	Well, I can get some swim training in, so I've got no complaints...	You	dialogue		2	1/GAME03.SZ#304		
-2194	よし決まった!	All right, it's settled!	Yoshio	dialogue		2	1/GAME03.SZ#305	よし、決まった! + よし、決まった!	
+2194	よし決まった!	Alright, it's settled!	Yoshio	dialogue		2	1/GAME03.SZ#305	よし、決まった! + よし、決まった!	
 2195	まだ滑るのか…。	Still skiing...?	Yoshio	dialogue		2	1/GAME03.SZ#306	まだ滑るのか…。 + まだ滑るのか…。	
-2196	よし、全員揃ったな。	All right, everyone's here.	Yoshio	dialogue		2	1/GAME03.SZ#307	よし、全員揃ったな。	
+2196	よし、全員揃ったな。	Alright, everyone's here.	Yoshio	dialogue		2	1/GAME03.SZ#307	よし、全員揃ったな。	
 2197	（ささやき）おい、プールに誘おうぜ。	Hey, let's invite them to the pool.	Yoshio	dialogue		2	1/GAME03.SZ#308	おい、プールに誘おうぜ。	
 2198	まあ、俺も水泳のトレーニングができるからな…。	Well, I can get some swim training in...	You	dialogue		2	1/GAME03.SZ#309		
 2199	時間が無くなるぞ…。	We're running out of time for the pool...	Yoshio	dialogue		2	1/GAME03.SZ#310	プールに行く時間が無くなるぞ…。	
@@ -2383,7 +2383,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2382	優美ちゃんは俺にとっても妹みたいだよ。	You're like a little sister to me too, Yumi-chan.	You	dialogue		10	1/GAME03.SZ#989		
 2383	ブー。妹ですか?優美、大人の女の人として認めてもらいたいなぁ。	Boo. A little sister?||Yumi wants to be seen as a grown-up woman.	Yumi	dialogue		10	1/GAME03.SZ#990	ブー。妹ですか? / 優美、大人の女の人として認めてもらいたいなぁ。	
 2384	（優美ちゃんだ）	(It's Yumi-chan.)	You	dialogue		10	1/GAME03.SZ#991		
-2385	（騒々しいところは好雄と一緒だな…さすが兄妹）	(She's noisy, just like Yoshio... They're siblings, all right.)	You	dialogue		10	1/GAME03.SZ#992		
+2385	（騒々しいところは好雄と一緒だな…さすが兄妹）	(She's noisy, just like Yoshio... They're siblings, alright.)	You	dialogue		10	1/GAME03.SZ#992		
 2386	どうしたんですか?優美のことジッと見て	What's up? You're staring at Yumi.	Yumi	dialogue		10	1/GAME03.SZ#993	どうしたんですか?優美のことジッと見て。	
 2387	いや、優美ちゃんって、どことなく好雄に似てるかなと思って。	No, I was just thinking Yumi-chan's kind of like Yoshio somehow.	You	dialogue		6	1/GAME03.SZ#994		
 2388	えー、優美あんなにイヤらしい顔してないですよ!	Ew! Yumi does not have a pervy face like his!	Yumi	dialogue		10	1/GAME03.SZ#995	えー、優美あんなにイヤらしい顔してないですよ!	
@@ -2459,7 +2459,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2458	そうか。説明の仕方がいいんだね。	I see. It must explain things well.	You	dialogue		10	1/GAME03.SZ#1065		
 2459	ううん。写真が多いし、字が少ないから。	Nope. It's got lots of pictures and not many words.	Yumi	dialogue		10	1/GAME03.SZ#1066	ううん。写真が多いし、字が少ないから。	
 2460	そうなんだ…（優美ちゃんにぴったりな内容…さすが好雄…）	I see... (Content tailor-made for Yumi-chan... That's Yoshio for you...)	You	dialogue		10	1/GAME03.SZ#1067		
-2461	そうなんだ…（まるで、優美ちゃんに合わせたような内容…やっぱり好雄か…）	I see... (Content tailor-made for Yumi-chan... It was Yoshio, all right...)	You	dialogue		10	1/GAME03.SZ#1068		
+2461	そうなんだ…（まるで、優美ちゃんに合わせたような内容…やっぱり好雄か…）	I see... (Content tailor-made for Yumi-chan... It was Yoshio, alright...)	You	dialogue		10	1/GAME03.SZ#1068		
 2462	料理の本はどう?	How's the cookbook?	You	dialogue		10	1/GAME03.SZ#1069		
 2463	優美ちゃん、料理の本のことなんだけど…。	Yumi-chan, about the cookbook...	You	dialogue		10	1/GAME03.SZ#1070		
 2464	お兄ちゃんたら、直接渡してくれればいいのに。なんであんな面倒くさいことしたのかな。	Big bro should've just handed it to Yumi. Why'd he do something so complicated?	Yumi	dialogue		10	1/GAME03.SZ#1071	お兄ちゃんたら、直接渡してくれればいいのに。なんであんな面倒くさいことしたのかな。	
@@ -3074,7 +3074,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3073	あ、詩織ね…。ちょうど今出ていったところだよ。何か卒業式の打ち合わせらしいけど…。	Oh, Shiori... She just left. Something about a graduation ceremony meeting...	You	dialogue		2	1/GAME04.SZ#399		
 3074	（チョコじゃなかったか…）	(Not chocolate, huh...)	You	dialogue		2	1/GAME04.SZ#400		
 3075	そうですか…忙しいんだ…詩織ちゃん…	I see... She's busy... Shiori-chan...	Megumi	dialogue		2	1/GAME04.SZ#401	そうですか…。 / 忙しいんだ…詩織ちゃん…。	
-3076	い、いえ、いいんです…	N-no, it's all right...	Megumi	dialogue		2	1/GAME04.SZ#403	い、いえ、いいんです…。	
+3076	い、いえ、いいんです…	N-no, it's alright...	Megumi	dialogue		2	1/GAME04.SZ#403	い、いえ、いいんです…。	
 3077	あの…	Um...	Megumi,Miharu,Shiori	dialogue		4	1/GAME04.SZ#404	あの…。 + あの…。 + あの…。	
 3078	なに?	What is it?	Shiori,You	dialogue		18	1/GAME04.SZ#405	なに?	
 3079	あなたも文集委員なんですよね	You're on the anthology committee too, aren't you?	Megumi	dialogue		2	1/GAME04.SZ#406	あなたも文集委員なんですよね。	
@@ -3351,9 +3351,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3350	どうしても作りたいんです。	Yumi really wants to make it.	Yumi	dialogue		2	1/GAME04.SZ#703	どうしても作りたいんです。	
 3351	でも、作り方はわかるの?	But do you know how?	You	dialogue		2	1/GAME04.SZ#704		
 3352	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	If you teach her, Senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	dialogue		2	1/GAME04.SZ#705	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	
-3353	いいけど…大丈夫かな。	Okay, but... will it be all right?	You	dialogue		2	1/GAME04.SZ#706		
+3353	いいけど…大丈夫かな。	Okay, but... will it be alright?	You	dialogue		2	1/GAME04.SZ#706		
 3354	そこの二人、なにヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	What are you two whispering about? Hurry up and let me taste it.	Yoshio	dialogue		2	1/GAME04.SZ#707	そこの二人、何ヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	
-3355	よーし、見てなよ。先輩、お願いします!	All right, just watch! Senpai, please!	Yumi	dialogue		2	1/GAME04.SZ#708	よーし、見てなよ。先輩、お願いします!	
+3355	よーし、見てなよ。先輩、お願いします!	Alright, just watch! Senpai, please!	Yumi	dialogue		2	1/GAME04.SZ#708	よーし、見てなよ。先輩、お願いします!	
 3356	よし…いっちょがんばるか。	Okay... let's give it our all.	You	dialogue		2	1/GAME04.SZ#709		
 3357	むむ。むむむむむ。	Hmm. Hmmmmm.	Yoshio	dialogue		2	1/GAME04.SZ#710	むむ。むむむむむ。	
 3358	ほうら。優美にだって、できたんだもんねー。どう?美味しいでしょう。	See? Even Yumi could do it! Well? It's yummy, right?	Yumi	dialogue		2	1/GAME04.SZ#711	ほうら。優美にだって、できたもんねー。どう?おいしいでしょう。	
@@ -3446,8 +3446,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3445	はい!	Okay!	Girl A,Mie,Minori,Mio,Tomomi,You	dialogue		8	1/GAME04.SZ#799	ハイ! + ハイ!	
 3446	おお…。これだけ並ぶと…すごいな。	Whoa... All lined up like this... that's amazing.	You	dialogue		2	1/GAME04.SZ#800		
 3447	さ、先輩!それじゃあ、料理はもうできてますから、盛りつけの方お願いしていいですか!?	Okay, Senpai! The food's all made, so could you help me pack it into the boxes!?	Minori	dialogue		2	1/GAME04.SZ#801	さ、先輩! / それじゃあ、料理はもうできてますから、盛り付けの方お願いしていいですか!?	
-3448	よし!それじゃやろうか!	All right! Let's do it!	You	dialogue		2	1/GAME04.SZ#802		
-3449	よし!どうにかギリギリで間に合ったぞ!	All right! We just barely made it!	You	dialogue		2	1/GAME04.SZ#803		
+3448	よし!それじゃやろうか!	Alright! Let's do it!	You	dialogue		2	1/GAME04.SZ#802		
+3449	よし!どうにかギリギリで間に合ったぞ!	Alright! We just barely made it!	You	dialogue		2	1/GAME04.SZ#803		
 3450	やった!!先輩、ありがとうございました!	We did it!! Senpai, thank you so much!	Minori	dialogue		2	1/GAME04.SZ#804	やった!!先輩、ありがとうございました!	
 3451	よかったね、みのりちゃん。	Good job, Minori-chan.	You	dialogue		2	1/GAME04.SZ#805		
 3452	先輩のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	It's all thanks to you, Senpai. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	dialogue		2	1/GAME04.SZ#806	先輩のおかげです。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	
@@ -3491,7 +3491,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3490	待ってください!	Please wait!	Minori	dialogue		2	1/GAME04.SZ#844	待ってください!	
 3491	あの…虹野先輩。あと少しなんです。お弁当づくり…。手伝って頂けますか…?	Um... Nijino-senpai. We're almost done. Making the lunches... Would you help us...?	Minori	dialogue		2	1/GAME04.SZ#845	あの…虹野先輩。あと少しなんです。お弁当作り…。 / 手伝って頂けますか…?	
 3492	みのりちゃん…うん。	Minori-chan... Okay.	Saki	dialogue		2	1/GAME04.SZ#846	みのりちゃん…。 / …うん。	
-3493	よし!そうと決まったらさっそく続けよう!もう時間がない!	All right! Now that that's settled, let's keep going! There's no time!	You	dialogue		2	1/GAME04.SZ#847		
+3493	よし!そうと決まったらさっそく続けよう!もう時間がない!	Alright! Now that that's settled, let's keep going! There's no time!	You	dialogue		2	1/GAME04.SZ#847		
 3494	やった!!先輩、虹野先輩、ありがとうございました!	We did it!! Senpai, Nijino-senpai, thank you so much!	Minori	dialogue		2	1/GAME04.SZ#848	やった!!先輩、虹野先輩、ありがとうございました!	
 3495	先輩達のおかげです。私一人じゃできなかった。…だめだな。いつまでもこんな事じゃ。	It's all thanks to you two. I couldn't have done it alone. ...I'm hopeless. I can't keep being like this.	Minori	dialogue		2	1/GAME04.SZ#849	先輩達のお陰です。私一人じゃできなかった。 / …だめだな。いつまでもこんなことじゃ。	
 3496	あ、大変!!早く持っていかなくちゃ、みんな帰っちゃう!	Oh no!! We have to take them over fast or everyone'll go home!	Minori	dialogue		2	1/GAME04.SZ#850	あ、大変!!早く持って行かなくちゃ、みんな帰っちゃう!	
@@ -3559,7 +3559,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3558	………。	.........	Megumi,You	dialogue		10	1/GAME04.SZ#913		
 3559	あ…ゴメン。急になんて決められないよね。	Oh... sorry. You can't decide something like that so suddenly.	You	dialogue		2	1/GAME04.SZ#914		
 3560	…はい。わかりました。	...Yes. I understand.	Megumi	dialogue		2	1/GAME04.SZ#915	…はい。わかりました。	
-3561	…いいんです。わかってましたから…いつかは、クロとお別れしなくちゃいけないって。	...It's all right. I knew... that someday I'd have to say goodbye to Kuro.	Megumi	dialogue		2	1/GAME04.SZ#916	…いいんです。わかってましたから…。 / いつかは、クロとお別れしなくちゃいけないって。	
+3561	…いいんです。わかってましたから…いつかは、クロとお別れしなくちゃいけないって。	...It's alright. I knew... that someday I'd have to say goodbye to Kuro.	Megumi	dialogue		2	1/GAME04.SZ#916	…いいんです。わかってましたから…。 / いつかは、クロとお別れしなくちゃいけないって。	
 3562	ただ、自分からは言い出せなくて…。もうちょっと…もうちょっとだけ一緒にいたい…。そう思ってたんです。	I just couldn't bring myself to say it... A little longer... I wanted to be with him just a little longer... That's what I was thinking.	Megumi	dialogue		2	1/GAME04.SZ#917	ただ、自分からは言い出せなくて…。 / もうちょっと…もうちょっとだけ一緒にいたい…。 / そう思ってたんです。	
 3563	でも私、決めました。クロにはもっと安全な所で、自由に生きてほしいから…。	But I've decided. Because I want Kuro to live freely, somewhere safer...	Megumi	dialogue		2	1/GAME04.SZ#918	でも私、決めました。 / クロにはもっと安全な所で、自由に生きてほしいから…。	
 3564	…そうだね。俺もそう思うよ…。	...Yeah. I think so too...	You	dialogue		2	1/GAME04.SZ#919		
@@ -3619,7 +3619,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3618	せっかくだから、一緒に楽しく泳ごうと思って。頼むよ。	I figured, since we're at it, we could have fun swimming together. Please.	Nozomi	dialogue		2	1/GAME04.SZ#975	せっかくだから、一緒に楽しく泳ごうと思って。頼むよ。	
 3619	だからって…俺、部外者なんだからコーチに怒られちゃうよ。	Even so... I'm not on the team. The coach'll get mad at me.	You	dialogue		2	1/GAME04.SZ#976		
 3620	ダメもとで頼んでみるよ。あ、来た。	I'll ask anyway, nothing to lose. Oh, here he comes.	Nozomi	dialogue		2	1/GAME04.SZ#977	ダメもとで頼んでみるよ。あ、来た。	
-3621	よーし、じゃあ、そろそろ始めるか。	All right, let's get started.	Coach	dialogue		2	1/GAME04.SZ#978	よーし、じゃあ、そろそろ始めるか。	
+3621	よーし、じゃあ、そろそろ始めるか。	Alright, let's get started.	Coach	dialogue		2	1/GAME04.SZ#978	よーし、じゃあ、そろそろ始めるか。	
 3622	それじゃあ、清川。お前の高校最後の記録を計測する。ん?なんだお前は。部外者は立入禁止だぞ。	Okay, Kiyokawa. We'll time your last race of high school. Hm? Who are you? No outsiders allowed.	Coach	dialogue		2	1/GAME04.SZ#979	それじゃあ、清川。お前の高校最後の記録を計測する。 / ん?なんだお前は。部外者は立入禁止だぞ。	
 3623	いや、その…。	Um, well...	You	dialogue		2	1/GAME04.SZ#980		
 3624	（は、迫力あるな…）	(Wh-what an intimidating guy...)	You	dialogue		2	1/GAME04.SZ#981		
@@ -3637,7 +3637,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3636	清川の高校最後の記録計測だ。チンタラ泳いで、清川のペース崩すんじゃないぞ。ただでさえ、今スランプなんだ。	This is Kiyokawa's last time trial of high school. Don't you dawdle and throw off her pace. She's in a slump as it is.	Coach	dialogue		2	1/GAME04.SZ#994	清川の高校最後の記録計測だ。チンタラ泳いで、清川のペース崩すんじゃないぞ。 / ただでさえ、今スランプなんだ。	
 3637	は、はい…（俺、責任重大だ…）	Y-yes, sir... (This is a big responsibility...)	You	dialogue		2	1/GAME04.SZ#995		
 3638	大丈夫。今まで通り泳げば平気だよ。	Don't worry. Just swim like you always do and you'll be fine.	Nozomi	dialogue		2	1/GAME04.SZ#996	大丈夫。今まで通り泳げば平気だよ。	
-3639	よし、じゃあ4種目メドレーだ。準備はいいな?	All right, a four-stroke medley. Ready?	Coach	dialogue		2	1/GAME04.SZ#997	よし、じゃあ{3492}{1d90}{8782}{4182}{2982}{4cd0}{0681}{20d0}{0394}{3191}{b581}{2f81}{0481}{0481}{2ac0}{3f00}	
+3639	よし、じゃあ4種目メドレーだ。準備はいいな?	Alright, a four-stroke medley. Ready?	Coach	dialogue		2	1/GAME04.SZ#997	よし、じゃあ{3492}{1d90}{8782}{4182}{2982}{4cd0}{0681}{20d0}{0394}{3191}{b581}{2f81}{0481}{0481}{2ac0}{3f00}	
 3640	え…4種目?俺、3種目しか知らないよ…。	Huh... four strokes? I only know three...	You	dialogue		2	1/GAME04.SZ#998		
 3641	何!?	What!?	Coach	dialogue		2	1/GAME04.SZ#999	なに!?	
 3642	コーチ、彼はバタフライができないので3種目で泳ぐことにします。	Coach, he can't do butterfly, so he'll swim three strokes.	Nozomi	dialogue		2	1/GAME04.SZ#1000	コーチ、彼はバタフライができないので{3392}{1d90}{8781}{2791}{ae81}{1081}{1381}{2881}{2b81}{1781}{3e81}{19d0}{0300}	
@@ -3675,7 +3675,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3674	どうもありがとう…。	Thanks so much...	Nozomi	dialogue		2	1/GAME04.SZ#1033	どうもありがとう…。	
 3675	そんな…礼を言うのはこっちだよ。いろいろ教えてもらったのは俺の方なんだから。	Come on... I should be the one thanking you. You're the one who taught me all sorts of things.	You	dialogue		2	1/GAME04.SZ#1034		
 3676	ううん。スランプから立ち直ったのも、卒業してから頑張る気持ちをくれたのも、君だから。	No. You're the one who got me out of my slump and made me want to keep trying after graduation.	Nozomi	dialogue		2	1/GAME04.SZ#1035	ううん。スランプから立ち直ったのも、卒業してからがんばる気持ちをくれたのも、君だから。	
-3677	よおし、がんがん泳ぐぞ!今日は1500を10本だ!!一緒にどう?	All right, time to swim like crazy! Ten 1500s today!! Want to join?	Nozomi	dialogue		2	1/GAME04.SZ#1036	よおし、がんがん泳ぐぞ!今日は{3135}{3030}を{3130}本だ!! / 一緒にどう?	
+3677	よおし、がんがん泳ぐぞ!今日は1500を10本だ!!一緒にどう?	Alright, time to swim like crazy! Ten 1500s today!! Want to join?	Nozomi	dialogue		2	1/GAME04.SZ#1036	よおし、がんがん泳ぐぞ!今日は{3135}{3030}を{3130}本だ!! / 一緒にどう?	
 3678	はは…遠慮するよ。それじゃ、俺はそろそろ行かなくちゃ。	Ha ha... I'll pass. Well, I need to get going.	You	dialogue		2	1/GAME04.SZ#1037		
 3679	そっか、それじゃ。また、泳ぎに来てくれよ。	Okay, see you. Come swim again sometime.	Nozomi	dialogue		2	1/GAME04.SZ#1038	そっか、それじゃ。 / また、泳ぎに来てくれよ。	
 3680	清川がどうしてもと言うから泳がせてみたのに、サッパリじゃないか。	I let him swim because you insisted, Kiyokawa, but he was hopeless.	Coach	dialogue		2	1/GAME04.SZ#1039	清川がどうしてもと言うから泳がせてみたのに、サッパリじゃないか。	
@@ -3702,7 +3702,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3701	（伝説の樹…）	(The Legendary Tree...)	You	dialogue		2	1/GAME05.SZ#8		
 3702	（卒業式の日に、あの樹の下で女の子からの告白で結ばれた恋人達は、永遠に幸せになれる…）	(If a girl confesses to a boy under that tree on graduation day, they'll be happy together forever...)	You	dialogue		2	1/GAME05.SZ#9		
 3703	（卒業なんてずいぶん先の話のように思ってたけど、あっという間なんだな、3年なんて…）	(Graduation always felt so far away, but three years went by in a flash...)	You	dialogue		2	1/GAME05.SZ#10		
-3704	…それじゃあ、藤崎やってもらえるか?	...All right then, Fujisaki, will you take it on?	Teacher	dialogue		2	1/GAME05.SZ#11	はい。 / お。 + それじゃあ、藤崎やってもらえるか?	
+3704	…それじゃあ、藤崎やってもらえるか?	...Alright then, Fujisaki, will you take it on?	Teacher	dialogue		2	1/GAME05.SZ#11	はい。 / お。 + それじゃあ、藤崎やってもらえるか?	
 3705	一生懸命がんばります。よろしくお願いします	I'll do my very best. I look forward to working with everyone.	Shiori	dialogue		2	1/GAME05.SZ#12	一生懸命がんばります。よろしくお願いします。	
 3706	（憧れの藤崎詩織…。家がとなり同士で小学校からの幼なじみ…）	(Shiori Fujisaki, the girl I've always admired... We live next door, and we've been friends since grade school...)	You	dialogue		2	1/GAME05.SZ#13		
 3707	（容姿端麗、成績優秀、スポーツ万能…きらめき高校のアイドル。それに比べてこの俺ときたら…）	(Beautiful, top of the class, great at every sport... the idol of Kirameki High. And then there's me...)	You	dialogue		2	1/GAME05.SZ#14		
@@ -4768,7 +4768,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 4767	ふふ。あなた、嫌われちゃったみたいね。	Heh. Looks like he doesn't like you.	Mira	dialogue		2	1/GAME05.SZ#1150	ふふ。あなた、嫌われちゃったみたいね。	
 4768	ははは…そうみたいだね…。	Ha ha ha... Looks that way...	You	dialogue		2	1/GAME05.SZ#1151		
 4769	仕方がないわね。保育園には私が連れて行くわ。	It can't be helped. I'll take him to the daycare.	Mira	dialogue		2	1/GAME05.SZ#1152	仕方がないわね。保育園には私が連れて行くわ。	
-4770	それならいいわよね?	That's all right with you, isn't it?	Mira	dialogue		2	1/GAME05.SZ#1153	それならいいわよね?	
+4770	それならいいわよね?	That's alright with you, isn't it?	Mira	dialogue		2	1/GAME05.SZ#1153	それならいいわよね?	
 4771	ぐ…。	Ngh...	You	dialogue		2	1/GAME05.SZ#1155		
 4772	それじゃあ、行くわ。	Well, I'm off.	Mira	dialogue		2	1/GAME05.SZ#1156	それじゃあ、行くわ。	
 4773	ああ、気をつけてね。	Okay, be careful.	You	dialogue		2	1/GAME05.SZ#1157		
@@ -4806,7 +4806,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 4805	画面外をクリックして、「前の段落に戻る」を選べば…	If I click outside the page and choose "Previous paragraph"...	You	dialogue		2	1/GAME06.SZ#28		
 4806	前の段落に戻るぞ。	...back to the previous paragraph.	You	dialogue		2	1/GAME06.SZ#29		
 4807	一通りチェックして、校正を終了させたいときは、画面外で「校正を終える」を選べばいい。	Once I've checked everything and want to finish, I choose "Finish proofreading" outside the page.	You	dialogue		2	1/GAME06.SZ#30		
-4808	よし、詩織にいいとこ見せるぞ!	All right, time to show Shiori what I can do!	You	dialogue		2	1/GAME06.SZ#31		
+4808	よし、詩織にいいとこ見せるぞ!	Alright, time to show Shiori what I can do!	You	dialogue		2	1/GAME06.SZ#31		
 4809	ここは「優賞」じゃなくて「優勝」だな…。	It's not 'tournemant', it's 'tournament'...	You	dialogue		2	1/GAME06.SZ#32		
 4810	ここはもう直ってる…。	This one's already fixed...	You	dialogue		2	1/GAME06.SZ#33		
 4811	「50Kg走る」か…。	'Runs 50 kg'...	You	dialogue		2	1/GAME06.SZ#34		
@@ -5187,7 +5187,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5186	「少なくない。」だと文章がつながるな…。	With 'more than' here, the sentence works...	You	dialogue		2	1/GAME06.SZ#417		
 5187	これは「ような」だな…。	That should be 'like these'...	You	dialogue		2	1/GAME06.SZ#418		
 5188	「よろめき高校」…。	'Yoromeki High'...	You	dialogue		2	1/GAME06.SZ#419		
-5189	確かに支えられそうな名前だけど…。	Sounds like a school that needs holding up, all right...	You	dialogue		2	1/GAME06.SZ#420		
+5189	確かに支えられそうな名前だけど…。	Sounds like a school that needs holding up, alright...	You	dialogue		2	1/GAME06.SZ#420		
 5190	ここは「きらめき高校」だ。	It's 'Kirameki High'.	You	dialogue		2	1/GAME06.SZ#421		
 5191	なんでこう、しょっちゅう間違えるんだ…?	Why does he keep getting this wrong...?	You	dialogue		2	1/GAME06.SZ#422		
 5192	今日は鏡さんの記事だな。	Today it's the article on Kagami-san.	You	dialogue		2	1/GAME06.SZ#423		
@@ -5315,14 +5315,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5314	この前買ってきた本を参考にして、ある程度形を決めてみたんだけど。それを参考にする?	I used the books we bought the other day and roughed out a format. Want to use it as a guide?	Shiori	dialogue		2	1/GAME06.SZ#551	この前買ってきた本を参考にして、ある程度形を決めてみたんだけど。 / それを参考にする?	
 5315	それじゃあ、頑張りましょう	Well then, let's do our best.	Shiori	dialogue		2	1/GAME06.SZ#553		
 5316	さてと、それじゃあ、今度はレイアウトだね	Okay. Now it's time for the layout.	Shiori	dialogue		2	1/GAME06.SZ#554	さてと。それじゃあ、今度はレイアウトだね。	
-5317	よし、がんばろう。	All right, let's do this.	You	dialogue		2	1/GAME06.SZ#555		
+5317	よし、がんばろう。	Alright, let's do this.	You	dialogue		2	1/GAME06.SZ#555		
 5318	こんな感じかな。	How about this?	You	dialogue		2	1/GAME06.SZ#556		
 5319	うん。いいんじゃないかな。	Yeah. I think it's good.	Shiori	dialogue		2	1/GAME06.SZ#557	うん。いいんじゃないかな。	
 5320	こういうページ、他ではちょっと見られないわね。	You don't see a page like this anywhere else.	Shiori	dialogue		2	1/GAME06.SZ#558	こういうページ、他ではちょっと見られないわね。	
 5321	それじゃあ、校正の仕方を説明するね	Okay, let me explain how to proofread.	Shiori	dialogue		2	1/GAME06.SZ#559	それじゃあ、校正の仕方を説明するね。	
 5322	やり方は簡単。誤字や脱字を見つけたら、そこをカーソルでクリックすればいいの	It's easy. When you find a typo or a missing letter, just click on it with the cursor.	Shiori	dialogue		2	1/GAME06.SZ#560	やり方は簡単。 / 誤字や脱字を見つけたら、そこをカーソルでクリックすればいいの。	
 5323	それだけ?	That's it?	You	dialogue		2	1/GAME06.SZ#561		
-5324	簡単だな。よし、やってみるよ。	Easy. All right, I'll give it a try.	You	dialogue		2	1/GAME06.SZ#562		
+5324	簡単だな。よし、やってみるよ。	Easy. Alright, I'll give it a try.	You	dialogue		2	1/GAME06.SZ#562		
 5325	じゃあ、校正のほう、よろしくね。私は写真を選んでるから	Then I'll leave the proofreading to you. I'll pick the photos.	Shiori	dialogue		2	1/GAME06.SZ#563	じゃあ、校正の方、よろしくね。私は写真を選んでるから。	
 5326	まかせといて。	Leave it to me.	You	dialogue		2	1/GAME06.SZ#564		
 5327	あとは写真なんだけど…。	Now for the photos...	Shiori	dialogue		2	1/GAME06.SZ#565	あとは写真なんだけど…。	
@@ -5622,7 +5622,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5621	大したことじゃないと思うんだけど…。	I don't think it's anything serious... But Meg has always tended to brood over things... I'm a little worried...	Shiori	dialogue		2	1/GAME06.SZ#885	たいしたことじゃないと思うんだけど…。 / メグ、昔から少し思い詰めちゃうところがあるから…。 / ちょっと心配だな…。	clip also speaks the next 1 line(s)
 5622	メグ、昔から少し思い詰めちゃうところがあるから…。ちょっと心配だな…。	But Meg has always tended to brood over things... I'm a little worried...	Shiori	dialogue		2	1/GAME06.SZ#886		spoken inside the clip of: 大したことじゃないと思うんだけど…。
 5623	そうしてあげたほうがいいよ。	That'd be good.	You	dialogue		2	1/GAME06.SZ#889		
-5624	よし、できたぞ!	All right, done!	You	dialogue		2	1/GAME06.SZ#890		
+5624	よし、できたぞ!	Alright, done!	You	dialogue		2	1/GAME06.SZ#890		
 5625	お疲れさま!!	Good work!!	Shiori	dialogue		2	1/GAME06.SZ#891	 + 	
 5626	お疲れ!	Good work!	You	dialogue		2	1/GAME06.SZ#892		
 5627	やったね!	We did it!	Shiori	dialogue		2	1/GAME06.SZ#893	 + 	
@@ -5986,7 +5986,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5985	おーい、みのりちゃん。	Hey, Minori-chan.	You	dialogue		2	1/GAME08.SZ#169		
 5986	一緒に帰らないか?	Walk home with me?		fixed	18	2	1/GAME08.SZ#170		
 5987	ええ、いいですよ。一緒に帰りましょう。	Sure. Let's walk home together.	Minori	dialogue		2	1/GAME08.SZ#171	ええ、いいですよ。一緒に帰りましょう。	
-5988	よし、帰ろう。	All right, let's go.	You	dialogue		2	1/GAME08.SZ#172		
+5988	よし、帰ろう。	Alright, let's go.	You	dialogue		2	1/GAME08.SZ#172		
 5989	ああ。じゃ、お先に	Yeah. See you		fixed	18	2	1/GAME08.SZ#173		
 5990	ああ。じゃ、お先に。	Yeah. See you, then.	You	dialogue		2	1/GAME08.SZ#174		
 5991	それじゃ、さよなら!	Okay, bye!	Minori	dialogue		2	1/GAME08.SZ#175	それじゃ、さよなら!	
@@ -6131,7 +6131,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6130	清川さん、今日は平泳ぎをしたいな。	Kiyokawa-san, I want to do breaststroke today.	You	dialogue		2	1/GAME09.SZ#79		
 6131	清川さん、今日はクロールをしたいな。	Kiyokawa-san, I want to do freestyle today.	You	dialogue		2	1/GAME09.SZ#80		
 6132	なかなか良かったよ。	That was pretty good.	Nozomi	dialogue		2	1/GAME09.SZ#81	なかなかよかったよ。	
-6133	よし、手応えあったな。	All right, I felt that one.	You	dialogue		2	1/GAME09.SZ#82		
+6133	よし、手応えあったな。	Alright, I felt that one.	You	dialogue		2	1/GAME09.SZ#82		
 6134	おい…ふざけてるのか?	Hey... are you fooling around?	Nozomi	dialogue		4	1/GAME09.SZ#83	おい…ふざけてるのか?	
 6135	い、いや…。	N-no...	You	dialogue		2	1/GAME09.SZ#84		
 6136	もうちょっとマジメにやって欲しいな。	I'd like you to take this a little more seriously.	Nozomi	dialogue		2	1/GAME09.SZ#85	もうちょっとマジメにやってほしいな。	
@@ -6623,7 +6623,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6622	（水着に着替えたぞ）	(Changed into my swimsuit.)	You	dialogue		2	1/GAME09.SZ#622		
 6623	（なんか競泳用の水着って、ピチピチだな…）	(Racing swimsuits sure are skintight...)	You	dialogue		2	1/GAME09.SZ#623		
 6624	（あれ?清川さんは…）	(Huh? Where's Kiyokawa-san...)	You	dialogue		2	1/GAME09.SZ#624		
-6625	よし、いい感じだったぞ。	All right, that felt good.	You	dialogue		2	1/GAME09.SZ#625		
+6625	よし、いい感じだったぞ。	Alright, that felt good.	You	dialogue		2	1/GAME09.SZ#625		
 6626	すごいすごい。結構いいセン行ってると思うよ。	Nice, nice! I think you're doing pretty well.	Nozomi	dialogue		2	1/GAME09.SZ#626	すごいすごい。結構いいセンいってると思うよ。	
 6627	はは。そうかな…。	Ha ha. You think so...	You	dialogue		2	1/GAME09.SZ#627		
 6628	私の眼は節穴じゃないわよ。実際タイムが示してるぜ。この短い間に、これだけのタイムを出せるなんて相当なもんだぜ。	I've got a good eye, you know. Your time proves it.||Getting a time like this in such a short while is seriously impressive.	Nozomi	dialogue		2	1/GAME09.SZ#628	私の眼は節穴じゃないよ。実際タイムが示してるぜ。 / この短い間に、これだけのタイムを出せるなんて相当なもんだぜ。	
@@ -6791,7 +6791,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6790	結構おいしくできましたね。	It came out pretty tasty, huh?	Yumi	dialogue		2	1/GAME0A.SZ#3	結構おいしくできましたね。	
 6791	うん。上出来、上出来。	Yeah. Nicely done, nicely done.	You	dialogue		2	1/GAME0A.SZ#4		
 6792	まあまあでしたね。	It was okay, huh?	Yumi	dialogue		2	1/GAME0A.SZ#5	まあまあでしたね。	
-6793	うん。それなりにがんばったと思うよ。	Yeah. I think we did all right.	You	dialogue		2	1/GAME0A.SZ#6		
+6793	うん。それなりにがんばったと思うよ。	Yeah. I think we did alright.	You	dialogue		2	1/GAME0A.SZ#6		
 6794	げー。何これ。	Ew! What is this?	Yumi	dialogue		2	1/GAME0A.SZ#7	げー、何これ。	
 6795	…うん。ちょっとこれは食べられないね…。	...Yeah. I can't really eat this one...	You	dialogue		2	1/GAME0A.SZ#8		
 6796	（何か、時間の基準になるようなモノがあったような…）	(There was something I could use to keep time...)	You	dialogue		2	1/GAME0A.SZ#9		
@@ -8049,7 +8049,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8048	文集について	Anthology		fixed	12	2	1/GAME0B.SZ#440		
 8049	文集…何書こうかな…。	The anthology... what should I write...	You	dialogue		2	1/GAME0B.SZ#441		
 8050	ゴメン。美樹原さんも悩んでたんだよね。…俺もまだ、書き始めたわけじゃないんだ…。	Sorry. You were struggling with it too, Miharu-san. ...I haven't actually started writing yet either...	You	dialogue		2	1/GAME0B.SZ#442		
-8051	いえ、大丈夫です。…大事なのは今からだ、って言ってくれたじゃないですか。	No, it's all right.||...You told me that what matters is from now on, didn't you?	Megumi	dialogue		2	1/GAME0B.SZ#443	いえ、大丈夫です。 / …大事なのは今からだって、言ってくれたじゃないですか。	
+8051	いえ、大丈夫です。…大事なのは今からだ、って言ってくれたじゃないですか。	No, it's alright.||...You told me that what matters is from now on, didn't you?	Megumi	dialogue		2	1/GAME0B.SZ#443	いえ、大丈夫です。 / …大事なのは今からだって、言ってくれたじゃないですか。	
 8052	私も今からでも探してみようと思ってます。	I'm going to start looking for something, even now.	Megumi	dialogue		2	1/GAME0B.SZ#445	私、今からでも探してみようと思ってます。	
 8053	うん、そうだね。がんばろう。	Yeah, that's right. Let's do our best.	You	dialogue		2	1/GAME0B.SZ#446		
 8054	文集の作文、書かなくちゃな…。	I've got to write my anthology piece...	You	dialogue		2	1/GAME0B.SZ#447		
@@ -8685,7 +8685,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8684	あら、戻ってきたのね。	Oh my, you came back.	Mira	dialogue		2	1/GAME0D.SZ#58	あら、戻ってきたのね。	
 8685	（鏡さん、もう行っちゃったみたいだな…）	(Looks like Kagami-san already left...)	You	dialogue		2	1/GAME0D.SZ#59		
 8686	（誰もいないか…）	(Nobody here...)	You	dialogue		4	1/GAME0D.SZ#60		
-8687	よーし、じゃあ始めようか!	All right, let's get started!	Captain	dialogue		2	1/GAME0D.SZ#61	よーし、じゃあ始めようか!	
+8687	よーし、じゃあ始めようか!	Alright, let's get started!	Captain	dialogue		2	1/GAME0D.SZ#61	よーし、じゃあ始めようか!	
 8688	それじゃあ、今日もエアロビの練習を始めようか。	Okay, let's start today's aerobics practice.	You	dialogue		2	1/GAME0D.SZ#62		
 8689	じゃあ部長さんを呼んでくるわね。	Then I'll go call the captain.	Mira	dialogue		2	1/GAME0D.SZ#63	じゃあ、部長さんを呼んでくるわね。	
 8690	俺も、着替えてくるよ。	I'll go get changed too.	You	dialogue		2	1/GAME0D.SZ#64		
@@ -8706,8 +8706,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8705	………	......		fixed	6	2	1/GAME0D.SZ#80		
 8706	お、来たみたいだよ。	Oh, looks like she's here.	Captain	dialogue		2	1/GAME0D.SZ#81	お、来たみたいだよ。	
 8707	（おお…いつ見ても…）	(Whoa... every single time...)	You	dialogue		2	1/GAME0D.SZ#83		
-8708	それじゃあ、始めようか!	All right, let's get started!	Captain	dialogue		2	1/GAME0D.SZ#84	それじゃあ、始めようか!	
-8709	よーし、なかなかいい感じだったぞ。	All right, that was pretty good.	Captain	dialogue		2	1/GAME0D.SZ#85	よーし、なかなかいい感じだったぞ。	
+8708	それじゃあ、始めようか!	Alright, let's get started!	Captain	dialogue		2	1/GAME0D.SZ#84	それじゃあ、始めようか!	
+8709	よーし、なかなかいい感じだったぞ。	Alright, that was pretty good.	Captain	dialogue		2	1/GAME0D.SZ#85	よーし、なかなかいい感じだったぞ。	
 8710	よし、今日はこれくらいにしておこうか。	Okay, let's call it a day.	Captain	dialogue		2	1/GAME0D.SZ#86	よし、今日はこれくらいにしておこうか。 + よし、今日はこれくらいにしておこうか。	
 8711	ふー。かなりきついな。足腰がガクガクだ。	Phew. That's rough. My legs are like jelly.	You	dialogue		2	1/GAME0D.SZ#87		
 8712	エアロビをなめてもらっちゃ困るぞ。エアロビクスとは、酸素の消費を促す、有酸素運動のことなんだ。心肺機能が要求される過酷な運動なんだぞ。	Don't underestimate aerobics.||Aerobics means aerobic exercise, which promotes oxygen consumption.||It's a grueling workout that demands a lot from your heart and lungs.	Captain	dialogue		2	1/GAME0D.SZ#88	エアロビをなめてもらっちゃ困るぞ。 / エアロビクスとは、酸素の消費を促す有酸素運動のことなんだ。 / 心肺機能が要求される過酷な運動なんだぞ。	
@@ -8830,9 +8830,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8829	どう?似合うかしら?	Well? Does it suit me?	Mira	dialogue		2	1/GAME0D.SZ#220	どう?似合うかしら?	
 8830	うん、すごく似合ってるよ（マジで…）	Yeah, it really suits you. (Seriously...)	You	dialogue		2	1/GAME0D.SZ#221		
 8831	ほーほほほほ。ま、分かり切ってることだけど。	Oh-ho-ho-ho!||Well, that goes without saying.	Mira	dialogue		2	1/GAME0D.SZ#222	ほーほほほほ。 / ま、わかりきってることだけど。	
-8832	よし。これくらいだな。	All right. That's about it.	Captain	dialogue		2	1/GAME0D.SZ#223	よし。これくらいだな。	
+8832	よし。これくらいだな。	Alright. That's about it.	Captain	dialogue		2	1/GAME0D.SZ#223	よし。これくらいだな。	
 8833	はあ、はあ。どうにかこなしたぞ。	Huff, huff. I somehow got through it.	You	dialogue		2	1/GAME0D.SZ#224		
-8834	よし。もう彼に教えることは何もない。これでいいね、鏡君。	All right. There's nothing more I can teach him.||Will that do, Kagami-kun?	Captain	dialogue		2	1/GAME0D.SZ#225	よし。もう彼に教えることは何もない。 / これでいいね、鏡君。	
+8834	よし。もう彼に教えることは何もない。これでいいね、鏡君。	Alright. There's nothing more I can teach him.||Will that do, Kagami-kun?	Captain	dialogue		2	1/GAME0D.SZ#225	よし。もう彼に教えることは何もない。 / これでいいね、鏡君。	
 8835	俺に教える…って?俺はただ付き合いで…。	Teach me...? I'm just keeping her company...	You	dialogue		2	1/GAME0D.SZ#226		
 8836	ほーほほほほ。彼も大変感謝しているようですわ。	Oh-ho-ho-ho!||He seems very grateful.	Mira	dialogue		2	1/GAME0D.SZ#227	ほーほほほほ。 / 彼も大変感謝しているようですわ。	
 8837	そうか。役に立てたのなら嬉しいよ。じゃあ、エアロビの男子大会がんばってくれよ!	I see. I'm glad I could help.||Well, good luck at the men's aerobics competition!	Captain	dialogue		2	1/GAME0D.SZ#228	そうか。役に立てたのならうれしいよ。 / じゃあ、エアロビの男子大会、がんばってくれよ。	
@@ -9304,7 +9304,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9303	卒業文集の編集やってて、片桐さんのこと知ったんだけど、ちょっと話を聞きたくなって。	I'm editing the graduation anthology, and I read about you, so I wanted to hear what you had to say.	You	dialogue		2	1/GAME10.SZ#10		
 9304	ははぁん。つまり取材ね?	Aha. So this is an interview?	Ayako	dialogue		2	1/GAME10.SZ#11	ははぁん。つまり、{5468}{6973}{2069}{7320}取材ね?	
 9305	いや…。まあ、でも、そんなもんかもな。	No... Well, I guess it's kind of like that.	You	dialogue		2	1/GAME10.SZ#12		
-9306	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?	Wow. I feel like an idol. All right. What do you want to know?	Ayako	dialogue		2	1/GAME10.SZ#13	{5761}{6f2e}{2082}{0282}{0482}{2982}{4b81}{2b81}{2ac1}{2381}{1f81}{3f81}{1f81}{04d0}{0341}{6c6c}{2072}{6967}{6874}{2e20}いいわよ。 / えー、何が聞きたいの?	
+9306	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?	Wow. I feel like an idol. Alright. What do you want to know?	Ayako	dialogue		2	1/GAME10.SZ#13	{5761}{6f2e}{2082}{0282}{0482}{2982}{4b81}{2b81}{2ac1}{2381}{1f81}{3f81}{1f81}{04d0}{0341}{6c6c}{2072}{6967}{6874}{2e20}いいわよ。 / えー、何が聞きたいの?	
 9307	その…なんて言うか…どうして片桐さんは…。	Well... how should I put it... why are you, Katagiri-san...	You	dialogue		2	1/GAME10.SZ#14		
 9308	どうして、そんなに綺麗なんですかって質問ね。それはねぇ…。	So the question is, why am I so beautiful? Well, you see...	Ayako	dialogue		2	1/GAME10.SZ#15	どうして、そんなに綺麗なんですかって質問ね。それはねぇ、いつも…。	
 9309	え…いや、そうじゃなくて…。	Huh... no, that's not it...	You	dialogue		2	1/GAME10.SZ#16		
@@ -9346,7 +9346,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9345	Uhm...なかなかいい顔になったわよ。モデルにしたいくらい。	Uhm... that's a pretty good face you've got now. I'd almost like to paint it.	Ayako	dialogue		2	1/GAME10.SZ#57	なかなかいい顔になったわよ。モデルにしたいくらい。	
 9346	ずっとその顔でいられるようにね。それが充実ってことだから。Wao! 約束の時間まであと5分しかないわ。最後までみんなに迷惑かけっぱなしになっちゃう!それじゃあ!byebye。	Make sure you keep that face. That's what living a full life means.||Wow! I've got just five minutes before we're supposed to meet!||I'll be causing everyone trouble right to the very end!||See you! Bye-bye!	Ayako	dialogue		2	1/GAME10.SZ#59	ずっとその顔でいられるようにね。それが充実ってことだから。 / {5761}{6fc0}{2149}{2067}{6f74}{2074}{6f20}{676f}!約束の時間まであと{3590}{6581}{1781}{0b81}{2a81}{0481}{4fd0}{0300} / 最後までみんなに迷惑かけっぱなしになっちゃう! / それじゃあ、まったね!{6279}{6562}{7965}!{5461}{6b65}{2063}{6172}{65c0}{2148}{6120}{4861}{2048}{6161}{61d5}{5dd0}{0300}	
 9347	片桐さんか…。何だか元気にしてくれる子だったな…。	Katagiri-san, huh... She really cheered me up...	You	dialogue		2	1/GAME10.SZ#60		
-9348	よし、俺もがんばるぞ!	All right, I'll do my best too!	You	dialogue		2	1/GAME10.SZ#61		
+9348	よし、俺もがんばるぞ!	Alright, I'll do my best too!	You	dialogue		2	1/GAME10.SZ#61		
 9349	図書室だ…。マラソン関係の本なんてあるのかな…。	The library... I wonder if they have any books on marathons...	You	dialogue		2	1/GAME10.SZ#62		
 9350	何か本をお探しですか?	Are you looking for a book?	Mio	dialogue		2	1/GAME10.SZ#63	何か本をお探しですか?	
 9351	あ、如月さん。	Oh, Kisaragi-san.	You	dialogue		2	1/GAME10.SZ#64		
@@ -9609,7 +9609,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9608	ぐす…。	*sniff*...	Mio	dialogue		2	1/GAME10.SZ#370		
 9609	いけませんね…。まだ、卒業式も始まってないのに…。	This won't do... The ceremony hasn't even started yet...	Mio	dialogue		2	1/GAME10.SZ#371	いけませんね…。まだ、卒業式も始まっていないのに…。	
 9610	でも、如月さんの気持ちはわかるよ…。	But I understand how you feel, Kisaragi-san...	You	dialogue		2	1/GAME10.SZ#372		
-9611	しっかりしないと…。ごめんなさい。もう、大丈夫です。	I have to pull myself together...||I'm sorry. I'm all right now.	Mio	dialogue		2	1/GAME10.SZ#373	しっかりしないと…。 / ごめんなさい。もう、大丈夫です。	
+9611	しっかりしないと…。ごめんなさい。もう、大丈夫です。	I have to pull myself together...||I'm sorry. I'm alright now.	Mio	dialogue		2	1/GAME10.SZ#373	しっかりしないと…。 / ごめんなさい。もう、大丈夫です。	
 9612	うん…。それじゃあ、俺はそろそろ行くよ。如月さんはどうするの?	Yeah... Well, I should get going. What about you, Kisaragi-san?	You	dialogue		2	1/GAME10.SZ#374		
 9613	私は、もう少しだけ、ここにいます。	I'll stay here just a little longer.	Mio	dialogue		2	1/GAME10.SZ#375	私は、もう少しだけ、ここにいます。	
 9614	そっか。それじゃ俺はこれで。	I see. I'll get going, then.	You	dialogue		2	1/GAME10.SZ#376		
@@ -10088,7 +10088,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10087	すごい攻撃だったね…。	That was some intense shooting...	Shiori	dialogue		2	1/GAME11.SZ#2	すごい攻撃だったね…。	
 10088	うーむ…すごい…。	Hmm... incredible...	You	dialogue		2	1/GAME11.SZ#3		
 10089	私には、ちょっと無理ね…。	That's a bit beyond me...	Shiori	dialogue		2	1/GAME11.SZ#4	私には、絶対無理ね…。	
-10090	よし!いい感じだぜ!	All right! Feeling good!	You	dialogue		2	1/GAME11.SZ#5		
+10090	よし!いい感じだぜ!	Alright! Feeling good!	You	dialogue		2	1/GAME11.SZ#5		
 10091	すっげー、クールだぜ!	Whoa, that was so cool!	Boy A	dialogue		2	1/GAME11.SZ#6	すっげー、クールだぜ!	
 10092	あ…いつの間にか人が集まってる…。	Oh... a crowd's gathered without me noticing...	You	dialogue		2	1/GAME11.SZ#7		
 10093	ね、ねえ、行きましょう…?	H-hey, let's go...?	Shiori	dialogue		2	1/GAME11.SZ#8	ねえ、行きましょう? + ねえ、行きましょう?	
@@ -10097,7 +10097,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10096	ふふふ、でも気持ちよかった。	But that felt good.	Shiori	dialogue		2	1/GAME11.SZ#12	でも人が集まるのもわかる気がするな。本当に上手だもの。 + でも本当に上手だったね。	
 10097	うっひょー!やっぱうまいぜ。	Whoa-ho! He's really good!	Boy A	dialogue		2	1/GAME11.SZ#13	うっひょー!やっぱうまいぜ!	
 10098	あ…また人が…。	Oh... another crowd...	You	dialogue		2	1/GAME11.SZ#14		
-10099	まあまあだったかな。	That was all right, I guess.	You	dialogue		2	1/GAME11.SZ#15		
+10099	まあまあだったかな。	That was alright, I guess.	You	dialogue		2	1/GAME11.SZ#15		
 10100	うん、聞いてて楽しかったよ。	Yes, it was fun to listen to.	Shiori	dialogue		2	1/GAME11.SZ#16	うん、聴いてて楽しかったよ。 + うん、聴いてて楽しかったよ。	
 10101	ご、ごめん、ヘタクソで…。	S-sorry, I'm terrible...	You	dialogue		2	1/GAME11.SZ#17		
 10102	ううん、きっとこのゲームが難しいのよ。	No, I'm sure this game is just hard.	Shiori	dialogue		2	1/GAME11.SZ#18	ううん。きっとこのゲームが難しいのよ。	
@@ -10128,7 +10128,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10127	あれは、ギタリストなりきりゲーム『ギターマニア』だ。	That's Guitar Mania, the be-a-guitarist game.	You	dialogue		2	1/GAME11.SZ#46		
 10128	どんなゲームか見てみたいな	I'd like to see what kind of game it is.	Shiori	dialogue		2	1/GAME11.SZ#47	どんなゲームか見てみたいな。	
 10129	さっきは上手だったね。びっくりしちゃった	You were good just now. I was surprised.	Shiori	dialogue		2	1/GAME11.SZ#48	さっきは上手だったね。びっくりしちゃった。	
-10130	さっきはまあまあだったかな。	That was all right, I guess.	You	dialogue		2	1/GAME11.SZ#49		
+10130	さっきはまあまあだったかな。	That was alright, I guess.	You	dialogue		2	1/GAME11.SZ#49		
 10131	もう少し練習したら、もっとうまくなるね	With a little more practice, you'll get even better.	Shiori	dialogue		2	1/GAME11.SZ#50	もう少し練習したら、もっとうまくなるね。	
 10132	さっきの演奏は、ちょっとダメだったな。	That last song didn't go so well.	You	dialogue		2	1/GAME11.SZ#51		
 10133	練習したら、きっと上手になれるよ	If you practice, I'm sure you'll get good.	Shiori	dialogue		2	1/GAME11.SZ#52	練習したら、きっと上手になれるよ。	
@@ -10763,7 +10763,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10762	ひょっとして、みのりちゃんとの弁当詰めの効果かな…。	Could it be from packing lunches with Minori-chan...	You	dialogue		2	1/GAME14.SZ#285		
 10763	うん、確かに力がついた気がする。	Yeah, I definitely feel stronger.	You	dialogue		2	1/GAME14.SZ#286		
 10764	#館林さん#にもらったお守りもあるし…	And I've got the charm #館林さん# gave me...	You	dialogue		2	1/GAME14.SZ#287		
-10765	よーし、今日もがんばるぞ!	All right, let's do our best today too!	You	dialogue		2	1/GAME14.SZ#288		
+10765	よーし、今日もがんばるぞ!	Alright, let's do our best today too!	You	dialogue		2	1/GAME14.SZ#288		
 10766	公園一周に挑戦してみるのもいいかもな。	Maybe I'll try a lap of the park.	You	dialogue		2	1/GAME14.SZ#289		
 10767	おはよう。清川さん。	Morning, Kiyokawa-san.	You	dialogue		2	1/GAME14.SZ#291		
 10768	今日もガンバロウぜ。	Let's do our best today too.	Nozomi	dialogue		2	1/GAME14.SZ#292	今日もがんばろうぜ。 + 今日もがんばろうぜ。	
@@ -11009,7 +11009,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11008	兄としてサンバレースキー場に行きたいって妹の健気な願いは楚非とも叶えてやりたいんだが…	As her big brother, I'd really like to grant my little sister's sweet wish to go to Sun Valley Ski Resort, but...	Yoshio	dialogue		2	1/GAME15.SZ#138	兄として、サンバレースキー場に行きたいって妹のけなげな願いは、ぜひともかなえてやりたいんだが…。	
 11009	行くよな?サンバレースキー場?	You're going, right? Sun Valley Ski Resort?	Yoshio	dialogue		2	1/GAME15.SZ#140	行くよな?サンバレースキー場?	
 11010	そうだな、約束だからな（スキーならいい運動になる。マラソンのトレーニングにもなるかもな）	Sure, I promised. (Skiing's good exercise. It might even be marathon training.)	You	dialogue		2	1/GAME15.SZ#141		
-11011	よっし、じゃあ決まりだ。サンバレースキー場行きの8時発のバス、チケットとっとくからな	All right, it's settled. I'll get tickets for the 8:00 bus to Sun Valley Ski Resort.	Yoshio	dialogue		2	1/GAME15.SZ#142	よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300} + よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300}	
+11011	よっし、じゃあ決まりだ。サンバレースキー場行きの8時発のバス、チケットとっとくからな	Alright, it's settled. I'll get tickets for the 8:00 bus to Sun Valley Ski Resort.	Yoshio	dialogue		2	1/GAME15.SZ#142	よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300} + よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300}	
 11012	ああ…って、さっきからやけにサンバレースキー場ってのにこだわるな。	Sure... wait, you're really hung up on this Sun Valley Ski Resort.	You	dialogue		2	1/GAME15.SZ#143		
 11013	ふふ、サンバレースキー場。あそこはな、交通の伊がいい上に、小じゃれたペンションなんかが多くって女子大生のお姉さん方に絶大な人気があるスキー場なんだぜ	Heh-heh, Sun Valley Ski Resort. It's easy to get to, it's got lots of fancy little pensions, and it's hugely popular with college girls.	Yoshio	dialogue		2	1/GAME15.SZ#144	ふふ、サンバレースキー場。 / あそこはな、交通の伊がいい上に、 / 小じゃれたペンションなんかが多くって、女子大生のお姉さん方に絶大な人気があるスキー場なんだぜ。 + ふふ、サンバレースキー場。 / あそこはな、交通の伊がいい上に、 / 小じゃれたペンションなんかが多くって、女子大生のお姉さん方に絶大な人気があるスキー場なんだぜ。	
 11014	はぁ…。	Uh-huh...	You	dialogue		2	1/GAME15.SZ#145		
@@ -11108,7 +11108,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11107	だから、無駄足とかそういんじゃ…。	Like I said, it wasn't for nothing or anything like that...	You	dialogue		4	1/GAME15.SZ#242		
 11108	…そうか…我が友よ。強がらなくていいんだぞ。泣きたいときは泣け!俺の胸で泣け!	...I see... my friend. You don't have to act tough. When you want to cry, cry! Cry on my chest!	Yoshio	dialogue		4	1/GAME15.SZ#243		
 11109	あのなぁ…。	Listen...	You	dialogue		4	1/GAME15.SZ#244		
-11110	よし、今日は俺が焼きソバパンおごってやる!な!	All right, today I'm buying you a yakisoba bread! Okay!	Yoshio	dialogue		2	1/GAME15.SZ#245		
+11110	よし、今日は俺が焼きソバパンおごってやる!な!	Alright, today I'm buying you a yakisoba bread! Okay!	Yoshio	dialogue		2	1/GAME15.SZ#245		
 11111	あ…うん。	Oh... sure.	You	dialogue		4	1/GAME15.SZ#246		
 11112	館林さんのこと、なんとか励ましたいけど…。どうすればいいんだろう…。	I want to cheer up Tatebayashi-san somehow... What should I do...	You	dialogue		2	1/GAME15.SZ#247		
 11113	よう、焼きソバパン買いに行こうぜ	Hey, let's go buy yakisoba bread.	Yoshio	dialogue		2	1/GAME15.SZ#248		
@@ -11295,7 +11295,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11294	あ、危ない!	Ah, watch out!	Shiori	dialogue		4	1/GAME17.SZ#11	あ、危ない!	
 11295	ごめんなさい。大丈夫ですか?	I'm sorry. Are you okay?	???	dialogue		2	1/GAME17.SZ#15	ごめんなさい。大丈夫ですか?	
 11296	ああ…別になんともないよ。	Oh... I'm fine.	You	dialogue		2	1/GAME17.SZ#16		
-11297	そちらこそ大丈夫ですか?	Are you all right?	Shiori	dialogue		2	1/GAME17.SZ#17	そちらこそ大丈夫ですか?	
+11297	そちらこそ大丈夫ですか?	Are you alright?	Shiori	dialogue		2	1/GAME17.SZ#17	そちらこそ大丈夫ですか?	
 11298	大丈夫です。転んだだけですから。スキーブーツで歩くのになかなか慣れなくて…	I'm fine. I just fell. I can't get used to walking in ski boots...	???	dialogue		2	1/GAME17.SZ#18	大丈夫です。転んだだけですから。 / スキーのブーツで歩くのに、なかなか慣れなくて…。	
 11299	あ…金具…。	Oh... the buckles...	You	dialogue		2	1/GAME17.SZ#19		
 11300	ブーツの金具を外さないと歩きにくいよ。	It's hard to walk unless you undo your boot buckles.	You	dialogue		2	1/GAME17.SZ#21		
@@ -11480,7 +11480,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11479	おいおい、詩織までその気になって…。	Come on, Shiori, now you're getting into it too...	You	dialogue		2	1/GAME18.SZ#4		
 11480	せっかくだから楽しみましょうよ。	Since we're here, let's enjoy it.	Shiori	dialogue		2	1/GAME18.SZ#5	せっかくだから楽しみましょうよ。	
 11481	負けないわよ。	I won't lose.	Shiori	dialogue		2	1/GAME18.SZ#8	負けないわよ。	
-11482	ん…。よーし、詩織がそのつもりなら、俺だって本気を出すぞ!	Hmm... All right, if that's how you feel, Shiori, I'll get serious too!	You	dialogue		2	1/GAME18.SZ#9		
+11482	ん…。よーし、詩織がそのつもりなら、俺だって本気を出すぞ!	Hmm... Alright, if that's how you feel, Shiori, I'll get serious too!	You	dialogue		2	1/GAME18.SZ#9		
 11483	詩織、今度は負けないぞ。	Shiori, this time I won't lose.	You	dialogue		2	1/GAME18.SZ#10		
 11484	ふふ。私だって負けないわよ。	I won't lose either.	Shiori	dialogue		2	1/GAME18.SZ#11	私だって負けないわよ。	
 11485	今度こそ…今度こそ負けないぞ。	This time... this time I won't lose.	You	dialogue		2	1/GAME18.SZ#12		
@@ -11491,7 +11491,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11490	じゃあ、とりあえず中級者コースかな。	Okay, the intermediate course for now.	You	dialogue		2	1/GAME18.SZ#19		
 11491	上級者コースだな。	The advanced course.	You	dialogue		2	1/GAME18.SZ#21		
 11492	じゃあ、とりあえず上級者コースかな。	Okay, the advanced course for now.	You	dialogue		2	1/GAME18.SZ#22		
-11493	よっしゃー!勝ったぞ!	All right! I won!	You	dialogue		2	1/GAME18.SZ#23		
+11493	よっしゃー!勝ったぞ!	Alright! I won!	You	dialogue		2	1/GAME18.SZ#23		
 11494	驚いた。随分速くなったのね。	I'm surprised. You've gotten so fast.	Shiori	dialogue		2	1/GAME18.SZ#24	驚いた。ずいぶん速くなったのね。	
 11495	驚いた。随分速いのね。	I'm surprised. You're really fast.	Shiori	dialogue		2	1/GAME18.SZ#25	驚いた。ずいぶん速いのね。	
 11496	うーん…悔しい…。	Hmm... that's frustrating...	Shiori	dialogue		2	1/GAME18.SZ#26	うーん…悔しいな…。	
@@ -11499,7 +11499,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11498	はは、まあな。	Ha ha, sort of.	You	dialogue		2	1/GAME18.SZ#28		
 11499	じゃ、約束だからな。プールに行こうぜ。	Okay, a promise is a promise. Let's go to the pool.	Yoshio	dialogue		2	1/GAME18.SZ#29	じゃ、約束だからな!プールだ、プール! / あーあ。 / 優美ちゃん、ごめんね。	
 11500	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, Senpai.	Yumi	dialogue		2	1/GAME18.SZ#30	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	
-11501	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	I knew you'd come through. All right, let's head to the pool right away!	Yoshio	dialogue		2	1/GAME18.SZ#32	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	
+11501	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	I knew you'd come through. Alright, let's head to the pool right away!	Yoshio	dialogue		2	1/GAME18.SZ#32	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	
 11502	うう…負けてしまった…。	Ugh... I lost...	You	dialogue		2	1/GAME18.SZ#33		
 11503	やったー!さっすが藤崎先輩!	Yaaay! That's Fujisaki-senpai for you!	Yumi	dialogue		2	1/GAME18.SZ#35	やったー!さっすが藤崎先輩! + やったー!さっすが藤崎先輩!	
 11504	うーん…やっぱり無理か…。	Hmm... no good after all...	Yoshio	dialogue		2	1/GAME18.SZ#36	うーん…やっぱり無理か…。 + うーん…やっぱり無理か…。	
@@ -11514,7 +11514,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11513	あきらめる	Give up		fixed	10	2	1/GAME18.SZ#45		
 11514	また…また、負けてしまった…。	Again... I lost again...	You	dialogue		2	1/GAME18.SZ#46		
 11515	もう一回だけ!もう一回だけ、お願い!	Just one more! Just one more, please!	You	dialogue		2	1/GAME18.SZ#47		
-11516	よし!それでこそ男だ!	All right! That's what a man does!	Yoshio	dialogue		2	1/GAME18.SZ#49	よし!それでこそ男だ!	
+11516	よし!それでこそ男だ!	Alright! That's what a man does!	Yoshio	dialogue		2	1/GAME18.SZ#49	よし!それでこそ男だ!	
 11517	勝つ!絶対に!	I'll win! I will!	You	dialogue		2	1/GAME18.SZ#50		
 11518	俺には…ちょっと無理だな…。	It's... a bit much for me...	You	dialogue		2	1/GAME18.SZ#51		
 11519	お、おい!諦めるのか!	H-hey! You're giving up!	Yoshio	dialogue		2	1/GAME18.SZ#53	お、おい!あきらめるのか!	
@@ -11569,12 +11569,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11568	絶対に勝ってやるぜ…。	I'm gonna win for sure...	You	dialogue		2	1/GAME18.SZ#114		
 11569	まだ練習する	Practice		fixed	12	2	1/GAME18.SZ#115		
 11570	もう少し練習しておこう。	I'll practice a bit more.	You	dialogue		2	1/GAME18.SZ#116		
-11571	よし、頑張れ!	All right, go for it!	Yoshio	dialogue		2	1/GAME18.SZ#117	よし、がんばれ!	
-11572	まだやるのか?よし、頑張れ!	Still going? All right, go for it!	Yoshio	dialogue		2	1/GAME18.SZ#118	まだやるのか?よし、がんばれ!	
+11571	よし、頑張れ!	Alright, go for it!	Yoshio	dialogue		2	1/GAME18.SZ#117	よし、がんばれ!	
+11572	まだやるのか?よし、頑張れ!	Still going? Alright, go for it!	Yoshio	dialogue		2	1/GAME18.SZ#118	まだやるのか?よし、がんばれ!	
 11573	詩織に挑戦する	Race Shiori		fixed	14	2	1/GAME18.SZ#119		
 11574	詩織、もう一度挑戦させてくれ。	Shiori, let me challenge you again.	You	dialogue		2	1/GAME18.SZ#120		
 11575	うん。いいわよ。	Sure. Okay.	Shiori	dialogue		2	1/GAME18.SZ#121	うん。いいわよ。	
-11576	よし!練習の成果を見せてやれ!	All right! Show her what practice can do!	Yoshio	dialogue		2	1/GAME18.SZ#122	よし!練習の成果を見せてやれ!	
+11576	よし!練習の成果を見せてやれ!	Alright! Show her what practice can do!	Yoshio	dialogue		2	1/GAME18.SZ#122	よし!練習の成果を見せてやれ!	
 11577	おお、さすが女子大生に人気のスポットだ。女の人が多いな…。	Whoa, it really is a popular spot with college girls. Lots of women here...	You	dialogue		2	1/GAME19.SZ#1		
 11578	好雄が目の色変えるのもわからなくもないような…。	I can kind of see why Yoshio got so excited...	You	dialogue		2	1/GAME19.SZ#2		
 11579	ん、あっちの方には競泳用のプールもあるみたいだな。	Hm, looks like there's a lap pool over there too.	You	dialogue		2	1/GAME19.SZ#3		
@@ -11623,7 +11623,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11622	先輩、頑張ってくださいね	Do your best, Senpai!	Yumi	dialogue		2	1/GAME19.SZ#54	先輩、がんばってくださいね。	
 11623	さて、それじゃあ泳ぐか。	Okay, time to swim.	You	dialogue		2	1/GAME19.SZ#55		
 11624	泳ぐ	Swim		fixed	4	4	1/GAME19.SZ#56		
-11625	よっし、クロールでもするか。	All right, let's do some freestyle.	You	dialogue		2	1/GAME19.SZ#58		
+11625	よっし、クロールでもするか。	Alright, let's do some freestyle.	You	dialogue		2	1/GAME19.SZ#58		
 11626	じゃあ、平泳ぎでもするか。	Then let's do some breaststroke.	You	dialogue		2	1/GAME19.SZ#60		
 11627	背泳でもするかな。	Maybe I'll do some backstroke.	You	dialogue		4	1/GAME19.SZ#62		
 11628	泳ぎ方を思い出す	Recall strokes		fixed	16	4	1/GAME19.SZ#63		
@@ -11644,7 +11644,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11643	どちらか一方に連打がかたよっていると方向が曲がってコースわきにぶつかってしまうんだよな。	if you mash one more than the other, you'll veer off and hit the lane rope.	You	dialogue		4	1/GAME19.SZ#78		
 11644	コースがずれていると思ったら、ずれている方をより強く連打してコースを修正するのがポイントだ。	If you're drifting off course, mash the side you're drifting toward harder to correct it.	You	dialogue		4	1/GAME19.SZ#79		
 11645	やめる	Quit		fixed	6	4	1/GAME19.SZ#81		
-11646	よし、いい感じだぞ!	All right, feeling good!	You	dialogue		2	1/GAME19.SZ#82		
+11646	よし、いい感じだぞ!	Alright, feeling good!	You	dialogue		2	1/GAME19.SZ#82		
 11647	もうちょっとだな…。	Almost there...	You	dialogue		4	1/GAME19.SZ#83		
 11648	全然ダメだ…。	Totally hopeless...	You	dialogue		2	1/GAME19.SZ#84		
 11649	清川水泳評価足りないです!!!			fixed	30	4	1/GAME19.SZ#85		
@@ -12008,7 +12008,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 12007	よし、行こう。	Okay, let's go.	You	dialogue		4	1/GAME1B.SZ#68		
 12008	いつも通り走ればいいんだ。	I just have to run like always.	You	dialogue		2	1/GAME1B.SZ#70		
 12009	決定ボタンとキャンセルボタンを交互に押せばいい。	Just alternate pressing the Confirm button and Cancel button.	You	dialogue		2	1/GAME1B.SZ#71		
-12010	よし、この調子だ。	All right, keep it up.	You	dialogue		2	1/GAME1B.SZ#72		
+12010	よし、この調子だ。	Alright, keep it up.	You	dialogue		2	1/GAME1B.SZ#72		
 12011	競技場だ。	The stadium.	You	dialogue		2	1/GAME1B.SZ#73		
 12012	足の調子も、なんとか行けそうだな。	My leg seems like it'll hold up somehow.	You	dialogue		2	1/GAME1B.SZ#74		
 12013	いつも通り、練習したとおりに走ればいい。	Run like always, like I practiced.	You	dialogue		2	1/GAME1B.SZ#75		
@@ -13152,7 +13152,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13151	サッカーブースの使い方が書いてあるぞ…。	There are instructions for the soccer booth...	You	dialogue		2	1/GAME1F.SZ#892		
 13152	フリーキックでゴールにぶらさがっているパネルをこわしてください。	Break the panels hanging in the goal with free kicks.	speaker 4095	dialogue		2	1/GAME1F.SZ#894		
 13153	用意されたボールで全てのパネルをこわすと次のレベルに進めます。	Break all the panels with the balls provided to advance to the next level.	speaker 4095	dialogue		2	1/GAME1F.SZ#895		
-13154	よし!じゃ、やってみるか。	All right! Let's give it a go.	You	dialogue		2	1/GAME1F.SZ#904		
+13154	よし!じゃ、やってみるか。	Alright! Let's give it a go.	You	dialogue		2	1/GAME1F.SZ#904		
 13155	うん!がんばって。	Yes! Good luck.	Miharu	dialogue		2	1/GAME1F.SZ#905		
 13156	ん?何かパネルに書いてあるぞ。	Hm? Something's written on the panel.	You	dialogue		2	1/GAME1F.SZ#906		
 13157	えーと…あ、色々レベルが選べるみたいだね。	Let's see... oh, it looks like you can pick a level.	Miharu	dialogue		2	1/GAME1F.SZ#907		
@@ -13170,7 +13170,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13169	経験者だもんね。	You've played before, after all.	Miharu	dialogue		2	1/GAME1F.SZ#921	 + 	
 13170	じゃ、やってみるよ。	Okay, I'll give it a shot.	You	dialogue		2	1/GAME1F.SZ#922		
 13171	じゃ、上級者レベルかな。	Then the advanced level.	You	dialogue		2	1/GAME1F.SZ#924		
-13172	よし。もう一度、挑戦してみるか。	All right. Let's try again.	You	dialogue		2	1/GAME1F.SZ#925		
+13172	よし。もう一度、挑戦してみるか。	Alright. Let's try again.	You	dialogue		2	1/GAME1F.SZ#925		
 13173	どのレベルにするの?	Which level will you pick?	Miharu	dialogue		2	1/GAME1F.SZ#926		
 13174	まあ、こんなものかな。	Well, that's about it.	You	dialogue		2	1/GAME1F.SZ#931		
 13175	まだここにいるの?そろそろどこかに行きましょう?	Still here? Shall we go somewhere?	Miharu	dialogue		4	1/GAME1F.SZ#934		
@@ -14038,7 +14038,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14037	ジムの様子が見える。	I can see into the gym.	You	dialogue		2	1/GAME2D.SZ#20		
 14038	もう一回トレーニングしようかな。	Maybe I'll train one more time.	You	dialogue		2	1/GAME2D.SZ#26		
 14039	うん。頑張って。	Okay. Good luck.	Miharu	dialogue		2	1/GAME2D.SZ#27	 + 	
-14040	よし、じゃあトレーニングしてみるかな。	All right, let's give the training a try.	You	dialogue		2	1/GAME2D.SZ#28		
+14040	よし、じゃあトレーニングしてみるかな。	Alright, let's give the training a try.	You	dialogue		2	1/GAME2D.SZ#28		
 14041	もう一回挑戦してみるよ…。	I'll try it one more time...	You	dialogue		2	1/GAME2D.SZ#29		
 14042	頑張ってね!	Good luck!	Miharu	dialogue		2	1/GAME2D.SZ#30		
 14043	今度はクリアしてやる…。	This time I'll clear it...	You	dialogue		2	1/GAME2D.SZ#31		
@@ -14172,7 +14172,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14171	じゃあ、やるぞ。オイッチニーサンシー。ニーニッサンシー。	Here I go. One, two, three, four. Two, two, three, four.	You	dialogue		2	1/GAME2D.SZ#858		
 14172	はいはい、準備運動だろ?	Yeah, yeah, warm-ups, right?	You	dialogue		2	1/GAME2D.SZ#859		
 14173	じゃ、やるぞ…。オイッチニーサンシー。ニーニッサンシー。	Here I go... One, two, three, four. Two, two, three, four.	You	dialogue		2	1/GAME2D.SZ#860		
-14174	よし、いい感じだったぞ!	All right, that felt good!	You	dialogue		2	1/GAME2D.SZ#861		
+14174	よし、いい感じだったぞ!	Alright, that felt good!	You	dialogue		2	1/GAME2D.SZ#861		
 14175	全然ダメだったな…。	That was no good at all...	You	dialogue		2	1/GAME2D.SZ#863		
 14176	お疲れさま。はい、タオル…あ!	Good work. Here, a towel... Oh!	Miharu	dialogue		2	1/GAME2D.SZ#865		
 14177	お疲れさまでした。さあ、タオルを…。	Good work, sir. Now, a towel...	Mie	dialogue		2	1/GAME2D.SZ#866	 + 	
@@ -15127,7 +15127,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15126	優美ちゃんのことなんだけど…。	It's about Yumi-chan...	You	dialogue		2	1/GAME31.SZ#234		
 15127	ん?なんだお前本当に優美に気があるのか?別にいいけどね…。	Hm? What, you really do have a thing for Yumi? I don't mind or anything...	Yoshio	dialogue		2	1/GAME31.SZ#235	ん?なんだお前、本当に優美に気があるのか?別にいいけどな…。	
 15128	ん?なんだお前優美に気があるのか?	Hm? What, you have a thing for Yumi?	Yoshio	dialogue		2	1/GAME31.SZ#236	ん?なんだお前、優美に気があるのか? + ん?なんだお前、優美に気があるのか?	
-15129	へえ、お前が優美をね…よし、特別に教えてやろう	Huh, you and Yumi... All right, I'll tell you, just this once.	Yoshio	dialogue		2	1/GAME31.SZ#237	へえ、お前が優美をね…よし、特別に教えてやろう。	
+15129	へえ、お前が優美をね…よし、特別に教えてやろう	Huh, you and Yumi... Alright, I'll tell you, just this once.	Yoshio	dialogue		2	1/GAME31.SZ#237	へえ、お前が優美をね…よし、特別に教えてやろう。	
 15130	別にそんなんじゃ…。	It's not like that...	You	dialogue		2	1/GAME31.SZ#238		
 15131	なんだ?前にも言っただろ?もっと詳しく聞きたいなら、電話替わるから直接聞くか?	What? I told you before, didn't I? If you want more details, should I put her on so you can ask her yourself?	Yoshio	dialogue		2	1/GAME31.SZ#239	なんだ?前にも言っただろ? / もっと詳しく聞きたいなら、電話替わるから直接聞くか?	
 15132	いや、いいよ…。	No, that's okay...	You	dialogue		2	1/GAME31.SZ#240		
@@ -15157,10 +15157,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15156	なんだ遠慮するなよ。	Come on, don't be shy.	Yoshio	dialogue		2	1/GAME31.SZ#266	なんだ、遠慮するなよ。 + なんだ、遠慮するなよ。	
 15157	女の子が俺をどう思ってるか知りたいんだ	I want to know what girls think of me		fixed	38	2	1/GAME31.SZ#267		
 15158	女の子が俺をどう思ってるか知りたいんだ…。	I want to know what girls think of me...	You	dialogue		2	1/GAME31.SZ#268		
-15159	うーん。まあ、気になる情報ではあるよな。よし、わかった。誰を調べるんだ?	Hmm. Well, that is good info to have. All right, got it. Who should I look into?	Yoshio	dialogue		2	1/GAME31.SZ#269	うーん。まあ、気になる情報ではあるよな。 / よし、わかった。誰を調べるんだ?	
-15160	よし、わかった。誰を調べるんだ?	All right, got it. Who should I look into?	Yoshio	dialogue		2	1/GAME31.SZ#270	よし、わかった。誰を調べるんだ?	
+15159	うーん。まあ、気になる情報ではあるよな。よし、わかった。誰を調べるんだ?	Hmm. Well, that is good info to have. Alright, got it. Who should I look into?	Yoshio	dialogue		2	1/GAME31.SZ#269	うーん。まあ、気になる情報ではあるよな。 / よし、わかった。誰を調べるんだ?	
+15160	よし、わかった。誰を調べるんだ?	Alright, got it. Who should I look into?	Yoshio	dialogue		2	1/GAME31.SZ#270	よし、わかった。誰を調べるんだ?	
 15161	詩織なんだけど…。	Shiori...	You	dialogue		2	1/GAME31.SZ#271		
-15162	よし、わかった。明日まで待っててくれ。秘密のルートで調べてやるよ。	All right, got it. Wait till tomorrow. I'll find out through my secret channels.	Yoshio	dialogue		2	1/GAME31.SZ#272	よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。	
+15162	よし、わかった。明日まで待っててくれ。秘密のルートで調べてやるよ。	Alright, got it. Wait till tomorrow. I'll find out through my secret channels.	Yoshio	dialogue		2	1/GAME31.SZ#272	よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。 + よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。	
 15163	鏡さんなんだけど…。	Kagami-san...	You	dialogue		2	1/GAME31.SZ#273		
 15164	美樹原さんなんだけど…。	Mikihara-san...	You	dialogue		2	1/GAME31.SZ#274		
 15165	清川さんなんだけど…。	Kiyokawa-san...	You	dialogue		2	1/GAME31.SZ#275		
@@ -15174,7 +15174,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15173	ところで…お前、俺に話すことがあるだろ?	By the way... don't you have something to tell me?	Yoshio	dialogue		2	1/GAME31.SZ#349		
 15174	とぼけるな!今日はどうだったんだ!?	Don't play dumb! How did today go!?	Yoshio	dialogue		2	1/GAME31.SZ#350		
 15175	だから、デートじゃないって言ってるだろ。	Like I said, it's not a date.	You	dialogue		2	1/GAME31.SZ#369		
-15176	よし、明日は俺が焼きソバパンおごってやる!な!	All right, tomorrow I'll treat you to a yakisoba bread! Okay!	Yoshio	dialogue		2	1/GAME31.SZ#378		
+15176	よし、明日は俺が焼きソバパンおごってやる!な!	Alright, tomorrow I'll treat you to a yakisoba bread! Okay!	Yoshio	dialogue		2	1/GAME31.SZ#378		
 15177	元気出せよ。じゃあな。	Cheer up. See ya.	Yoshio	dialogue		2	1/GAME31.SZ#380		
 15178	さてと。それじゃそろそろ切るぞ。見たいテレビが始まるんでな。	Well then, I'm gonna hang up. There's a TV show I want to watch.	Yoshio	dialogue		2	1/GAME31.SZ#381	さてと。それじゃそろそろ切るぞ。見たいテレビが始まるんでな。	
 15179	おお、悪い。助かったよ。	Oh, sorry. That helped a lot.	You	dialogue		2	1/GAME31.SZ#382		
@@ -15475,7 +15475,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15474	みのり簡単			fixed	10	2	1/GAME33.SZ#117		
 15475	校庭パーフェクトチェック			fixed	24	2	1/GAME33.SZ#118		
 15476	上達法			fixed	6	2	1/GAME33.SZ#119		
-15477	よし!、やるぞ!	All right! Here goes!	You	dialogue		2	1/GAME33.SZ#134		
+15477	よし!、やるぞ!	Alright! Here goes!	You	dialogue		2	1/GAME33.SZ#134		
 15478	パネルに当てたぞ!	I hit a panel!	You	dialogue		2	1/GAME33.SZ#136		
 15479	一度に2枚のパネルを壊した!	I broke two panels at once!	You	dialogue		2	1/GAME33.SZ#138		
 15480	3枚のパネルにヒットした!	I hit three panels!	You	dialogue		2	1/GAME33.SZ#140		

@@ -131,7 +131,7 @@ The conventions used for this translation. Keep to them, or change them consiste
 | Button names | Lines exist for both Saturn (A/B/C, L/R) and PS1 (○ △ □, L1/R1). Translate both; keep the button names exactly as each platform labels them. |
 | Typos on purpose | The **proofreading mini-game** (校正ゲーム) contains deliberate wrong kanji (e.g. 綺術部, 美行部 for 美術部). These must become deliberate **English typos** of the same kind, not "fixed". |
 | Length | Target about 40-45 Latin characters per box line (see note 04). Prefer short, natural phrasing over literal. |
-| Okay / All right | **"Okay"**, never "OK", except where a `fixed` line has no room ("OK, let's meet", 14 characters). **"All right"**, never "Alright" (Craig, Dec 14). |
+| Okay / All right | **"Okay"**, never "OK", except where a `fixed` line has no room ("OK, let's meet", 14 characters). **"Alright"**, never "All right" (Craig, Dec 14). |
 | Laughs | Spaced: **"Ha ha"**, "Ha ha ha" for ははは; **"Ah ha ha"** where the Japanese starts with あ (あはは, あっははは). Rei keeps his signature hyphenated **"Ha-ha-ha-ha!"** (はーははは). Mira keeps "Oh-ho-ho-ho!". |
 | Middle-dot code | `{40}{81}` in the Japanese is a separator/drawl mark. In English write plain ASCII instead: a space in names ("Metal Gear Solid"), hyphens for drawled syllables ("Sa-wa-ta-ri-kun"). |
 
