@@ -564,9 +564,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 563	な…さっきはお前から誘ってきたくせに…。	Wha... You're the one who asked me before...	Yoshio	1	な…さっきはお前から誘ってきたくせに…。	1/GAME03.SZ@0x3f1a
 564	ねえ、どうしたの? / あ、いやいや。なんでもないよ。	Hey, what's the matter?||Oh, no, no. It's nothing.	Shiori	3	ねえ、どうしたの?	1/GAME03.SZ@0x12612
 565	時間がもったいないだろ? / プールにいる時間が長いほど、ナンパの成功率は高くなるんだから。	Don't waste time, okay?||The longer we're at the pool, the better the odds of picking up girls.	Yoshio	1	時間がもったいないだろ?プールにいる時間が長いほどナンパの成功率が高くなるんだから。	1/GAME03.SZ@0x1350e
-566	よし、決まった!	Alright, it's settled!	Yoshio	2	よし決まった!	1/GAME03.SZ@0x10f36
+566	よし、決まった!	All right, it's settled!	Yoshio	2	よし決まった!	1/GAME03.SZ@0x10f36
 567	まだ滑るのか…。	Still skiing...?	Yoshio	2	まだ滑るのか…。	1/GAME03.SZ@0x222f8
-568	よし、全員揃ったな。	Alright, everyone's here.	Yoshio	1	よし、全員揃ったな。	1/GAME03.SZ@0x1d849
+568	よし、全員揃ったな。	All right, everyone's here.	Yoshio	1	よし、全員揃ったな。	1/GAME03.SZ@0x1d849
 569	おい、プールに誘おうぜ。	Hey, let's invite them to the pool.	Yoshio	1	（ささやき）おい、プールに誘おうぜ。	1/GAME03.SZ@0x8349
 570	プールに行く時間が無くなるぞ…。	We're running out of time for the pool...	Yoshio	1	時間が無くなるぞ…。	1/GAME03.SZ@0x136bf
 571	二人で何話してるの? / はは、なんでもないって。	What are you two talking about?||Ha ha, it's nothing.	Yumi	1	二人で何話してるの?	1/GAME03.SZ@0x1c171
@@ -581,7 +581,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 580	よし!じゃあ決まった。こっちからは代表としてこいつを出す。	Okay! It's settled. For our side, this guy will represent us.	Yoshio	1	よし!じゃあ決まった。こっちからは代表としてこいつを出す。	1/GAME03.SZ@0x2250a
 581	当たり前だろ。自慢じゃないが俺は運動神経には自信が無いんだ。	Obviously. Not to brag, but I have zero faith in my athletic ability.	Yoshio	1	当たり前だろ。自慢じゃないが俺は運動神経には自信が無いんだ。	1/GAME03.SZ@0x1fdf7
 582	よーし、じゃあこっちのチームからは… / 藤崎先輩お願いします。	Okay, then for our team...||Fujisaki-senpai, please!	Yumi	1	よーし、じゃあこっちのチームからは…藤崎先輩お願いします。	1/GAME03.SZ@0x23720
-583	え!?私? / 優美も自信あるけど、藤崎先輩にはちょっとかなわないから。 / で、でも…。 / よし。じゃあ、二人の対決だ!	What!? Me?||Yumi's confident too, but she can't quite beat you, Fujisaki-senpai.||B-but...||Alright. Then it's a showdown between those two!	Shiori	1	え!?私?	1/GAME03.SZ@0xa563
+583	え!?私? / 優美も自信あるけど、藤崎先輩にはちょっとかなわないから。 / で、でも…。 / よし。じゃあ、二人の対決だ!	What!? Me?||Yumi's confident too, but she can't quite beat you, Fujisaki-senpai.||B-but...||All right. Then it's a showdown between those two!	Shiori	1	え!?私?	1/GAME03.SZ@0xa563
 584	藤崎先輩、がんばって!	Go, Fujisaki-senpai!	Yumi	1	藤崎先輩頑張って!	1/GAME03.SZ@0x1ebf1
 585	う…うん…。	O... okay...	Shiori	1	う…うん…	1/GAME03.SZ@0x1c8bb
 586	負けるなよ。俺のプールがかかってるんだからな…。	Don't lose. My pool's riding on this...	Yoshio	1	（ささやき）負けるなよ。俺のナンパがかかってるんだからな…。	1/GAME03.SZ@0x84f6
@@ -935,7 +935,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 934	どうしても作りたいんです。	Yumi really wants to make it.	Yumi	1	どうしても作りたいんです。	1/GAME04.SZ@0x5410
 935	先輩が教えてくれれば、優美、がんばって作るから。 / 大丈夫、今までの練習でなんとか料理のコツはつかんじゃいましたから。	If you teach her, Senpai, Yumi'll do her best. It's okay, she's gotten the hang of cooking from all her practice.	Yumi	1	先輩が教えてくれれば、優美、頑張って作るから。大丈夫、今までの練習で何とか料理のコツはつかんじゃいましたから。	1/GAME04.SZ@0x1ba0d
 936	そこの二人、何ヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	What are you two whispering about? Hurry up and let me taste it.	Yoshio	1	そこの二人、なにヒソヒソ話してるんだ?さっさと料理を食べさせてみろ。	1/GAME04.SZ@0x10d8d
-937	よーし、見てなよ。先輩、お願いします!	Alright, just watch! Senpai, please!	Yumi	1	よーし、見てなよ。先輩、お願いします!	1/GAME04.SZ@0x17c5e
+937	よーし、見てなよ。先輩、お願いします!	All right, just watch! Senpai, please!	Yumi	1	よーし、見てなよ。先輩、お願いします!	1/GAME04.SZ@0x17c5e
 938	むむ。むむむむむ。	Hmm. Hmmmmm.	Yoshio	1	むむ。むむむむむ。	1/GAME04.SZ@0x24924
 939	ほうら。優美にだって、できたもんねー。どう?おいしいでしょう。	See? Even Yumi could do it! Well? It's yummy, right?	Yumi	1	ほうら。優美にだって、できたんだもんねー。どう?美味しいでしょう。	1/GAME04.SZ@0x14470
 940	やったじゃない、優美。 / これで認めないわけにはいかないですね、お兄さん?	You did it, Yumi! You can't not accept it now, can you, big brother?	Minori	1	やったじゃない。優美。これで認めないわけにはいかないですね、お兄さん?	1/GAME04.SZ@0x19298
@@ -1078,7 +1078,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1077	水泳部員はね、卒業前に最後の記録計測をするんだ。個人メドレーで。 / 今日は私の番、ってわけ。	Swim team members get one last timed swim before graduation. Individual medley. Today's my turn.	Nozomi	1	水泳部員はね、卒業前に最後の記録計測するんだ。個人メドレーで。今日は私の番、ってわけ。	1/GAME04.SZ@0xd725
 1078	せっかくだから、一緒に楽しく泳ごうと思って。頼むよ。	I figured, since we're at it, we could have fun swimming together. Please.	Nozomi	1	せっかくだから、一緒に楽しく泳ごうと思って。頼むよ。	1/GAME04.SZ@0xc1b5
 1079	ダメもとで頼んでみるよ。あ、来た。	I'll ask anyway, nothing to lose. Oh, here he comes.	Nozomi	1	ダメもとで頼んでみるよ。あ、来た。	1/GAME04.SZ@0xac2d
-1080	よーし、じゃあ、そろそろ始めるか。	Alright, let's get started.	Coach	1	よーし、じゃあ、そろそろ始めるか。	1/GAME04.SZ@0x12347
+1080	よーし、じゃあ、そろそろ始めるか。	All right, let's get started.	Coach	1	よーし、じゃあ、そろそろ始めるか。	1/GAME04.SZ@0x12347
 1081	それじゃあ、清川。お前の高校最後の記録を計測する。 / ん?なんだお前は。部外者は立入禁止だぞ。	Okay, Kiyokawa. We'll time your last race of high school. Hm? Who are you? No outsiders allowed.	Coach	1	それじゃあ、清川。お前の高校最後の記録を計測する。ん?なんだお前は。部外者は立入禁止だぞ。	1/GAME04.SZ@0x25f08
 1082	コーチ!私達、一緒に計測させてください! / 彼も、水泳に一生懸命取り組んでるんです。	Coach! Please time us together! He's been working really hard at swimming too.	Nozomi	1	コーチ!私達、一緒に計測させて下さい!彼も、水泳に一生懸命取り組んでるんです。	1/GAME04.SZ@0x19afb
 1083	何を言ってるんだ、清川。今日はお前のタイムを測る日だろう。 / 第一、水泳部員でない者のタイムなどをなぜ測る必要がある。	What are you saying, Kiyokawa? Today's the day we time you. Besides, why would we need to time someone who isn't on the swim team?	Coach	1	何を言ってるんだ、清川。今日はお前のタイムを測る日だろう。第一、水泳部員でない者のタイムなどを何故測る必要がある。	1/GAME04.SZ@0x21184
@@ -1091,7 +1091,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1090	ふ…。まあ、いいだろう。	Heh... Well, fine.	Coach	1	ふ…。ま、いいだろう。	1/GAME04.SZ@0x1c46d
 1091	清川の高校最後の記録計測だ。チンタラ泳いで、清川のペース崩すんじゃないぞ。 / ただでさえ、今スランプなんだ。	This is Kiyokawa's last time trial of high school. Don't you dawdle and throw off her pace. She's in a slump as it is.	Coach	1	清川の高校最後の記録計測だ。チンタラ泳いで、清川のペース崩すんじゃないぞ。ただでさえ、今スランプなんだ。	1/GAME04.SZ@0x14b91
 1092	大丈夫。今まで通り泳げば平気だよ。	Don't worry. Just swim like you always do and you'll be fine.	Nozomi	1	大丈夫。今まで通り泳げば平気だよ。	1/GAME04.SZ@0xee08
-1093	よし、じゃあ{3492}{1d90}{8782}{4182}{2982}{4cd0}{0681}{20d0}{0394}{3191}{b581}{2f81}{0481}{0481}{2ac0}{3f00}	Alright, a four-stroke medley. Ready?	Coach	1	よし、じゃあ4種目メドレーだ。準備はいいな?	1/GAME04.SZ@0x12367
+1093	よし、じゃあ{3492}{1d90}{8782}{4182}{2982}{4cd0}{0681}{20d0}{0394}{3191}{b581}{2f81}{0481}{0481}{2ac0}{3f00}	All right, a four-stroke medley. Ready?	Coach	1	よし、じゃあ4種目メドレーだ。準備はいいな?	1/GAME04.SZ@0x12367
 1094	なに!?	What!?	Coach	1	何!?	1/GAME04.SZ@0x25f77
 1095	コーチ、彼はバタフライができないので{3392}{1d90}{8781}{2791}{ae81}{1081}{1381}{2881}{2b81}{1781}{3e81}{19d0}{0300}	Coach, he can't do butterfly, so he'll swim three strokes.	Nozomi	1	コーチ、彼はバタフライができないので3種目で泳ぐことにします。	1/GAME04.SZ@0xd699
 1096	まったく…まあいい。清川相手ならそれくらいがちょうどいいだろう。	Honestly... Well, fine. Against Kiyokawa, that's probably about right.	Coach	1	まったく…。まあいい。清川相手ならそれくらいがちょうどいいだろう。	1/GAME04.SZ@0x238ef
@@ -1120,7 +1120,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1119	コーチや君がしてくれたことに、応えるためにも…。	So I can live up to what the coach and you did for me...	Nozomi	1	コーチや君がしてくれたことに、応えるためにも…。	1/GAME04.SZ@0x7c09
 1120	どうもありがとう…。	Thanks so much...	Nozomi	1	どうもありがとう…。	1/GAME04.SZ@0x38b4
 1121	ううん。スランプから立ち直ったのも、卒業してからがんばる気持ちをくれたのも、君だから。	No. You're the one who got me out of my slump and made me want to keep trying after graduation.	Nozomi	1	ううん。スランプから立ち直ったのも、卒業してから頑張る気持ちをくれたのも、君だから。	1/GAME04.SZ@0x1979
-1122	よおし、がんがん泳ぐぞ!今日は{3135}{3030}を{3130}本だ!! / 一緒にどう?	Alright, time to swim like crazy! Ten 1500s today!! Want to join?	Nozomi	1	よおし、がんがん泳ぐぞ!今日は1500を10本だ!!一緒にどう?	1/GAME04.SZ@0x351
+1122	よおし、がんがん泳ぐぞ!今日は{3135}{3030}を{3130}本だ!! / 一緒にどう?	All right, time to swim like crazy! Ten 1500s today!! Want to join?	Nozomi	1	よおし、がんがん泳ぐぞ!今日は1500を10本だ!!一緒にどう?	1/GAME04.SZ@0x351
 1123	そっか、それじゃ。 / また、泳ぎに来てくれよ。	Okay, see you. Come swim again sometime.	Nozomi	1	そっか、それじゃ。また、泳ぎに来てくれよ。	1/GAME04.SZ@0xf024
 1124	清川がどうしてもと言うから泳がせてみたのに、サッパリじゃないか。	I let him swim because you insisted, Kiyokawa, but he was hopeless.	Coach	1	清川がどうしてもと言うから泳がせてみたのに、サッパリじゃないか。	1/GAME04.SZ@0x23886
 1125	すみません。	I'm sorry.	Nozomi	1	すみません。	1/GAME04.SZ@0xd8a7
@@ -1873,7 +1873,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1872	なんだよ、人がマジメに聞いてるのに、投げやりだなぁ。	What's with that? I'm asking seriously and you just brush it off.	Nozomi	2	なんだよ、人が真面目に聞いてるのに、投げやりだなぁ。	1/GAME09.SZ@0x3ada
 1873	そんなにほめてくれなくてもいいよ。 / 私の髪型をジロジロ見てるから、ちょっと気になっただけ。	You don't have to compliment me that much.||You were staring at my hair, so I was just curious.	Nozomi	2	そんなに誉めてくれなくてもいいよ。私の髪型をジロジロ見てるから、ちょっと気になっただけ。	1/GAME09.SZ@0x19f47
 1874	男の人って、やっぱり、女っぽい髪型の方がいいのかな…。	So guys really do like girlier hairstyles, huh...	Nozomi	2	男の人って、やっぱり、女っぽい髪型の方がいいのかな…。	1/GAME09.SZ@0x15f71
-1875	あはは。いいよ、フォローしなくても。好きなもんはしょうがないんだから。	Ah-ha-ha. It's fine, you don't have to cover for it. You like what you like.	Nozomi	2	はは、いいよ、フォローしなくても。好きなもんは、しょうがないんだから。	1/GAME09.SZ@0x7e1b
+1875	あはは。いいよ、フォローしなくても。好きなもんはしょうがないんだから。	Ah ha ha. It's fine, you don't have to cover for it. You like what you like.	Nozomi	2	はは、いいよ、フォローしなくても。好きなもんは、しょうがないんだから。	1/GAME09.SZ@0x7e1b
 1876	だからって、聞いていいことと悪いことがあるだろ。 / 私だって一応女の子なんだぜ。	Even so, there's stuff you should and shouldn't ask.||I'm a girl too, y'know.	Nozomi	2	だからって、聞いていいことと悪いことがあるだろ。私だって一応女の子なんだぜ。	1/GAME09.SZ@0x1a03c
 1877	わかってもらえればいいんだけどさ…。	As long as you get it...	Nozomi	2	わかってもらえればいいんだけどさ…。	1/GAME09.SZ@0x16009
 1878	君のマラソンと私の体重は関係ないだろ?	Your marathon's got nothing to do with my weight, right?	Nozomi	2	君のマラソンと私の体重は関係ないだろ?	1/GAME09.SZ@0x76d9
@@ -1915,8 +1915,8 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1914	どうだった?今の泳ぎ!	How was it? That swim just now!	Nozomi	1	どうだった?今の泳ぎ!	1/GAME09.SZ@0x15c59
 1915	すっごくいい調子で泳げたんだ! / タイムはどう?ベストの頃に戻ってるかも!	I swam in great form!||What was my time? I might be back to my best!	Nozomi	1	すっごくいい調子で泳げたんだ!タイムはどう?ベストの頃に戻ってるかも!	1/GAME09.SZ@0x7ab9
 1916	え…そうなのか?	Huh... You didn't?	Nozomi	1	え…そうなのか?	1/GAME09.SZ@0x3734
-1917	あっははは、そうだったね。悪い悪い。 / でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ! / うーん、いいタイムが出たと思ったのにな。	Ah-ha-ha-ha, that's right. Sorry, sorry.||But you know, when I swam without thinking just now, it felt so light!||Aw, I thought that was a good time, too.	Nozomi	1	ははは、そうだったね。悪い悪い。でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ!うーん、いいタイムが出たと思ったのにな。	1/GAME09.SZ@0x176d
-1918	え…?あっはは。ホントだ。 / ちょっと調子が上がるとすぐこれだ。現金なもんだな。	Huh...? Ah-ha-ha. You're right.||The minute I'm on a roll, here I go again. How shameless.	Nozomi	1	え…?ははは。ホントだ。ちょっと調子が上がるとすぐこれだ。現金なもんだな。	1/GAME09.SZ@0x216
+1917	あっははは、そうだったね。悪い悪い。 / でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ! / うーん、いいタイムが出たと思ったのにな。	Ah ha ha ha, that's right. Sorry, sorry.||But you know, when I swam without thinking just now, it felt so light!||Aw, I thought that was a good time, too.	Nozomi	1	ははは、そうだったね。悪い悪い。でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ!うーん、いいタイムが出たと思ったのにな。	1/GAME09.SZ@0x176d
+1918	え…?あっはは。ホントだ。 / ちょっと調子が上がるとすぐこれだ。現金なもんだな。	Huh...? Ah ha ha. You're right.||The minute I'm on a roll, here I go again. How shameless.	Nozomi	1	え…?ははは。ホントだ。ちょっと調子が上がるとすぐこれだ。現金なもんだな。	1/GAME09.SZ@0x216
 1919	うん…でも、そんなものなのかもしれない。 / やっぱり、タイムが上がるのもうれしいよ。 / そうだよね、私が今から入ろうとしてる世界は、 / タイムのことも含めて、私の大好きな水泳に本当に取り組める場所なんだ。 / いつか君が言ったとおり{b00d}好きなことでやっていける』のに、私、何をイジイジ考えてたんだろう。	Yeah... but maybe that's just how it is.||I'm still happy when my time goes up.||That's right. The world I'm about to enter||is a place where I can really throw myself into swimming, the thing I love, times and all.||Like you said once, I get to "make a living doing what I love". What was I moping about?	Nozomi	1	うん…でも、そんなものなのかもしれない。やっぱり、タイムが上がるのも嬉しいよ。そうだよね、私が今から入ろうとしてる世界は、タイムのことも含めて、私の大好きな水泳に本当に取り組める場所なんだ。いつか君が言ったとおり「好きなことで、やっていける」のに、私、何をイジイジ考えてたんだろう。	1/GAME09.SZ@0xee47
 1920	ありがとう。なんだか実業団が楽しみになってきた。君のお陰だよ。	Thanks. I'm actually starting to look forward to the corporate team. It's thanks to you.	Nozomi	1	ありがとう。何だか実業団が楽しみになってきた。君のお陰だよ。	1/GAME09.SZ@0xd6e7
 1921	え…?ははは。なんだ?気にしてんのか?	Huh...? Ha ha ha. What, does that bug you?	Nozomi	1	え…?はは。なんだ?気にしてんのか?	1/GAME09.SZ@0xc186
@@ -2563,7 +2563,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2562	乙女座です…。	Virgo...	Megumi	1	乙女座です…。	1/GAME0B.SZ@0x1b3f2
 2563	そ…そうですか?…ありがとうございます…。	R-really...? Thank you...	Megumi	1	そ…そうですか?…ありがとうございます…。	1/GAME0B.SZ@0x17468
 2564	あ、あの…乙女座に…なるみたいです。	Um... that seems to make me a Virgo.	Megumi	1	あ、あの…乙女座に…なるみたいです。	1/GAME0B.SZ@0x9023
-2565	いえ、大丈夫です。 / …大事なのは今からだって、言ってくれたじゃないですか。	No, it's alright.||...You told me that what matters is from now on, didn't you?	Megumi	1	いえ、大丈夫です。…大事なのは今からだ、って言ってくれたじゃないですか。	1/GAME0B.SZ@0x2208
+2565	いえ、大丈夫です。 / …大事なのは今からだって、言ってくれたじゃないですか。	No, it's all right.||...You told me that what matters is from now on, didn't you?	Megumi	1	いえ、大丈夫です。…大事なのは今からだ、って言ってくれたじゃないですか。	1/GAME0B.SZ@0x2208
 2566	私、今からでも探してみようと思ってます。	I'm going to start looking for something, even now.	Megumi	1	私も今からでも探してみようと思ってます。	1/GAME0B.SZ@0xbbb
 2567	もう少しだけ、待ってもらえますか…?	Could you wait just a little longer...?	Megumi	1	もう少しだけ、待ってもらえますか…?	1/GAME0B.SZ@0xf853
 2568	はい、がんばりましょう。	Yes, let's do our best.	Megumi	1	はい、がんばりましょう。	1/GAME0B.SZ@0xe2b2
@@ -2906,14 +2906,14 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2905	屋上に着いたわ。	We've reached the roof.	Mira	1	屋上についたわ。	1/GAME0D.SZ@0x17494
 2906	あら、来たのね。	Oh my, you came.	Mira	2	あら、来たのね。	1/GAME0D.SZ@0x1b429
 2907	あら、戻ってきたのね。	Oh my, you came back.	Mira	1	あら、戻ってきたのね。	1/GAME0D.SZ@0x13f6b
-2908	よーし、じゃあ始めようか!	Alright, let's get started!	Captain	1	よーし、じゃあ始めようか!	1/GAME0D.SZ@0x1cc03
+2908	よーし、じゃあ始めようか!	All right, let's get started!	Captain	1	よーし、じゃあ始めようか!	1/GAME0D.SZ@0x1cc03
 2909	じゃあ、部長さんを呼んでくるわね。	Then I'll go call the captain.	Mira	1	じゃあ部長さんを呼んでくるわね。	1/GAME0D.SZ@0x20947
 2910	やあ。	Hey there.	Captain	1	やあ。	1/GAME0D.SZ@0x101b3
 2911	今、着替えているよ。	She's changing right now.	Captain	1	今、着替えているよ。	1/GAME0D.SZ@0xeb9c
 2912	そろそろ来るころだよ。	She should be here any minute.	Captain	1	そろそろ来るころだよ。	1/GAME0D.SZ@0x18f21
 2913	お、来たみたいだよ。	Oh, looks like she's here.	Captain	1	お、来たみたいだよ。	1/GAME0D.SZ@0xd486
-2914	それじゃあ、始めようか!	Alright, let's get started!	Captain	1	それじゃあ、始めようか!	1/GAME0D.SZ@0xbefe
-2915	よーし、なかなかいい感じだったぞ。	Alright, that was pretty good.	Captain	1	よーし、なかなかいい感じだったぞ。	1/GAME0D.SZ@0xa8e4
+2914	それじゃあ、始めようか!	All right, let's get started!	Captain	1	それじゃあ、始めようか!	1/GAME0D.SZ@0xbefe
+2915	よーし、なかなかいい感じだったぞ。	All right, that was pretty good.	Captain	1	よーし、なかなかいい感じだったぞ。	1/GAME0D.SZ@0xa8e4
 2916	よし、今日はこれくらいにしておこうか。	Okay, let's call it a day.	Captain	2	よし、今日はこれくらいにしておこうか。	1/GAME0D.SZ@0x6fb5
 2917	エアロビをなめてもらっちゃ困るぞ。 / エアロビクスとは、酸素の消費を促す有酸素運動のことなんだ。 / 心肺機能が要求される過酷な運動なんだぞ。	Don't underestimate aerobics.||Aerobics means aerobic exercise, which promotes oxygen consumption.||It's a grueling workout that demands a lot from your heart and lungs.	Captain	1	エアロビをなめてもらっちゃ困るぞ。エアロビクスとは、酸素の消費を促す、有酸素運動のことなんだ。心肺機能が要求される過酷な運動なんだぞ。	1/GAME0D.SZ@0x2d4f
 2918	では、僕はこの辺でもう行くよ。 / それじゃあ、また。	Well, I'll be going now.||See you next time.	Captain	1	では、僕はこのへんでもう行くよ。それじゃあ、また。	1/GAME0D.SZ@0x1509
@@ -2974,8 +2974,8 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2973	ああ、来たみたいだよ。	Ah, looks like she's here.	Captain	1	ああ、来たみたいだよ。	1/GAME0D.SZ@0xbef0
 2974	どう?似合うかしら?	Well? Does it suit me?	Mira	1	どう?似合うかしら?	1/GAME0D.SZ@0x1bd41
 2975	ほーほほほほ。 / ま、わかりきってることだけど。	Oh-ho-ho-ho!||Well, that goes without saying.	Mira	1	ほーほほほほ。ま、分かり切ってることだけど。	1/GAME0D.SZ@0x17f70
-2976	よし。これくらいだな。	Alright. That's about it.	Captain	1	よし。これくらいだな。	1/GAME0D.SZ@0x18f01
-2977	よし。もう彼に教えることは何もない。 / これでいいね、鏡君。	Alright. There's nothing more I can teach him.||Will that do, Kagami-kun?	Captain	1	よし。もう彼に教えることは何もない。これでいいね、鏡君。	1/GAME0D.SZ@0xa90e
+2976	よし。これくらいだな。	All right. That's about it.	Captain	1	よし。これくらいだな。	1/GAME0D.SZ@0x18f01
+2977	よし。もう彼に教えることは何もない。 / これでいいね、鏡君。	All right. There's nothing more I can teach him.||Will that do, Kagami-kun?	Captain	1	よし。もう彼に教えることは何もない。これでいいね、鏡君。	1/GAME0D.SZ@0xa90e
 2978	ほーほほほほ。 / 彼も大変感謝しているようですわ。	Oh-ho-ho-ho!||He seems very grateful.	Mira	1	ほーほほほほ。彼も大変感謝しているようですわ。	1/GAME0D.SZ@0x146e4
 2979	そうか。役に立てたのならうれしいよ。 / じゃあ、エアロビの男子大会、がんばってくれよ。	I see. I'm glad I could help.||Well, good luck at the men's aerobics competition!	Captain	1	そうか。役に立てたのなら嬉しいよ。じゃあ、エアロビの男子大会がんばってくれよ!	1/GAME0D.SZ@0x6ff5
 2980	それじゃ!	See you!	Captain	1	それじゃ!	1/GAME0D.SZ@0x2dd0
@@ -3197,7 +3197,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3196	{4f68}!{5965}{73c0}{2190}{3390}{b681}{48d0}{0300} / 私の作品が展示されてるんだから、入場料を払ってもらわないと。	Of course not. My works are on display, so you have to pay admission.	Ayako	1	当然よ。私の作品が展示されてるんだから入場料を払ってもらわないと。	1/GAME10.SZ@0xff7b
 3197	私に?{5768}{79c0}{3f81}{2981}{0681}{1781}{26c0}{3f00}	Me? Why?	Ayako	1	私に?why?どうして?	1/GAME10.SZ@0xd264
 3198	ははぁん。つまり、{5468}{6973}{2069}{7320}取材ね?	Aha. So this is an interview?	Ayako	1	ははぁん。つまり取材ね?	1/GAME10.SZ@0xbd26
-3199	{5761}{6f2e}{2082}{0282}{0482}{2982}{4b81}{2b81}{2ac1}{2381}{1f81}{3f81}{1f81}{04d0}{0341}{6c6c}{2072}{6967}{6874}{2e20}いいわよ。 / えー、何が聞きたいの?	Wow. I feel like an idol. Alright. What do you want to know?	Ayako	1	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?	1/GAME10.SZ@0x1c843
+3199	{5761}{6f2e}{2082}{0282}{0482}{2982}{4b81}{2b81}{2ac1}{2381}{1f81}{3f81}{1f81}{04d0}{0341}{6c6c}{2072}{6967}{6874}{2e20}いいわよ。 / えー、何が聞きたいの?	Wow. I feel like an idol. All right. What do you want to know?	Ayako	1	wao. アイドルになったみたい。alright. いいわよ。何が聞きたいの?	1/GAME10.SZ@0x1c843
 3200	どうして、そんなに綺麗なんですかって質問ね。それはねぇ、いつも…。	So the question is, why am I so beautiful? Well, you see...	Ayako	1	どうして、そんなに綺麗なんですかって質問ね。それはねぇ…。	1/GAME10.SZ@0x18ab6
 3201	違うの? / あ、じゃあ、片桐さんはどうしてそんなに溢れんばかりの芸術的センスに満ち満ちてるんですか、 / …って質問?	No?||Oh, then the question is why I'm so overflowing with artistic sense,||...is that it?	Ayako	1	違うの?あ、じゃあ片桐さんはどうしてそんなに溢れんばかりの芸術的センスに満ち満ちてるんですか…って質問?	1/GAME10.SZ@0xa49f
 3202	違うの?じゃあ、何が聞きたいの?	No? Then what do you want to know?	Ayako	1	違うの?じゃあ、何が聞きたいの?	1/GAME10.SZ@0x64fa
@@ -3322,7 +3322,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3321	どの棚も、どの机も、どの本も…、みんな、思い出に残っています…。	Every shelf, every desk, every book... they all hold memories...	Mio	1	どの棚も、どの机も、どの本も…、みんな、思い出に残ってます…。	1/GAME10.SZ@0x89a2
 3322	本当に…今日で、お別れなんですね…。	So today really is... goodbye...	Mio	1	本当に…今日で、お別れなんですね…。	1/GAME10.SZ@0x45e1
 3323	いけませんね…。まだ、卒業式も始まっていないのに…。	This won't do... The ceremony hasn't even started yet...	Mio	1	いけませんね…。まだ、卒業式も始まってないのに…。	1/GAME10.SZ@0x791
-3324	しっかりしないと…。 / ごめんなさい。もう、大丈夫です。	I have to pull myself together...||I'm sorry. I'm alright now.	Mio	1	しっかりしないと…。ごめんなさい。もう、大丈夫です。	1/GAME10.SZ@0xf42a
+3324	しっかりしないと…。 / ごめんなさい。もう、大丈夫です。	I have to pull myself together...||I'm sorry. I'm all right now.	Mio	1	しっかりしないと…。ごめんなさい。もう、大丈夫です。	1/GAME10.SZ@0xf42a
 3325	私は、もう少しだけ、ここにいます。	I'll stay here just a little longer.	Mio	1	私は、もう少しだけ、ここにいます。	1/GAME10.SZ@0xdd2d
 3326	プロのサッカー選手になっても、沙希ちゃんと、いつまでも仲良くしてあげてくださいね。	Even after you become a pro soccer player, please always be good to Saki-chan.	Mio	1	プロのサッカー選手になっても、沙希ちゃんと、いつまでも仲良くしてあげてくださいね。	1/GAME10.SZ@0xb2e8
 3327	そうね。あなたも私に会えなくなるんじゃ、寂しくなるわね。	Yes. You'll be lonely now that you can't see me anymore.	Mira	1	そうね。あなたも、私に会えなくなるんじゃ淋しくなるわね。	1/GAME10.SZ@0x14a26
@@ -3858,12 +3858,12 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3857	優美、楽しみにしてんだぞ。サンバレースキー場。	Yumi's really looking forward to it, you know. Sun Valley Ski Resort.	Yoshio	1	優美、楽しみにしてんだぞ、サンバレースキー場	1/GAME15.SZ@0x1d576
 3858	兄として、サンバレースキー場に行きたいって妹のけなげな願いは、ぜひともかなえてやりたいんだが…。	As her big brother, I'd really like to grant my little sister's sweet wish to go to Sun Valley Ski Resort, but...	Yoshio	1	兄としてサンバレースキー場に行きたいって妹の健気な願いは楚非とも叶えてやりたいんだが…	1/GAME15.SZ@0x7da3
 3859	行くよな?サンバレースキー場?	You're going, right? Sun Valley Ski Resort?	Yoshio	1	行くよな?サンバレースキー場?	1/GAME15.SZ@0x3a12
-3860	よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300}	Alright, it's settled. I'll get tickets for the 8:00 bus to Sun Valley Ski Resort.	Yoshio	2	よっし、じゃあ決まりだ。サンバレースキー場行きの8時発のバス、チケットとっとくからな	1/GAME15.SZ@0x19dc5
+3860	よし、じゃあ決まりだ。 / サンバレースキー場行きの{3890}{1a92}{b081}{2e82}{3082}{19d0}{0282}{2182}{11c2}{2382}{2891}{abc1}{2381}{2881}{0f81}{0b81}{4981}{2ad0}{0300}	All right, it's settled. I'll get tickets for the 8:00 bus to Sun Valley Ski Resort.	Yoshio	2	よっし、じゃあ決まりだ。サンバレースキー場行きの8時発のバス、チケットとっとくからな	1/GAME15.SZ@0x19dc5
 3861	ふふ、サンバレースキー場。 / あそこはな、交通の伊がいい上に、 / 小じゃれたペンションなんかが多くって、女子大生のお姉さん方に絶大な人気があるスキー場なんだぜ。	Heh-heh, Sun Valley Ski Resort. It's easy to get to, it's got lots of fancy little pensions, and it's hugely popular with college girls.	Yoshio	2	ふふ、サンバレースキー場。あそこはな、交通の伊がいい上に、小じゃれたペンションなんかが多くって女子大生のお姉さん方に絶大な人気があるスキー場なんだぜ	1/GAME15.SZ@0x15e37
 3862	しかも!最近、新しい施設として温水プールができたらしいんだ。 / お姉さん達のまぶしい水着姿… / かーっ!たまらんなぁ。なぁ?	And that's not all! I hear they recently built a new heated pool. Picture it: the college girls in dazzling swimsuits against the silver mountains... Gaah! I can't take it. Right?	Yoshio	2	しかも!最近、新しい施設として温水プールが出来たらしいんだ。想像して見ろ、白銀の山々をバックにお姉さん達のまぶしい水着姿…かーっ!たまらんなぁ。なぁ?（同意を求めて）	1/GAME15.SZ@0x131a1
 3863	ああ、そうさ。そのくらいの楽しみを持ってもいいだろう? / お前は藤崎さんがいるからいい。ところがこっちは生意気な妹の子守なんだぞ。 / ほとんどボランティアじゃねえか。それくらいの楽しみ持ってもバチはあたらねえだろ。	Yeah, it is. I'm allowed a little fun like that, right? You've got Fujisaki-san, so you're fine. Me, I'm babysitting my cheeky little sister. That's basically volunteer work. A little fun won't hurt anyone.	Yoshio	2	ああ、そうだとも。そのくらいの楽しみを持ってもいいだろう?お前は藤崎さんがいるからいい。ところがこっちは生意気な妹の子守なんだぞ。ほとんどボランティアじゃねえか。それくらいの楽しみ持ってもバチはあたらねえだろ	1/GAME15.SZ@0x10aba
 3864	よく言うよ。お前だって見たいんだろ? / 藤崎さんの水着姿。	Look who's talking. You want to see Fujisaki-san in a swimsuit too, right?	Yoshio	2	よく言うよ。お前だって見たいだろ?藤崎さんの水着姿	1/GAME15.SZ@0x246a1
-3865	無理するなって!まあ、とにかく決定だ。藤崎さんにもすでに{4f4b}をいただいている。	Don't force it! Anyway, it's decided. I already got the OK from Fujisaki-san.	Yoshio	2	無理するなって!まあ、とにかく決定だ。藤崎さんにも既にOKをいただいてる	1/GAME15.SZ@0x21f58
+3865	無理するなって!まあ、とにかく決定だ。藤崎さんにもすでに{4f4b}をいただいている。	Don't force it! Anyway, it's decided. I already got the okay from Fujisaki-san.	Yoshio	2	無理するなって!まあ、とにかく決定だ。藤崎さんにも既にOKをいただいてる	1/GAME15.SZ@0x21f58
 3866	できるだけお前等が二人きりになれるようにしてやるからな。	I'll make sure you two get as much time alone as possible.	Yoshio	2	できるだけお前等が二人きりになれるようにしてやるからな	1/GAME15.SZ@0x1f9a6
 3867	じゃあ、俺はもう行くぜ。友達からサンバレースキー場の情報を集めないといけないからな。	Well, I'm off. I've got to gather intel on Sun Valley Ski Resort from my friends.	Yoshio	2	じゃあ、俺はもういくぜ。友達からサンバレースキー場の情報を集めないといけないからな	1/GAME15.SZ@0x1d4fc
 3868	ま、俺のライフワークみたいなもんだ。じゃあな。	Well, it's kind of my life's work. See ya.	Yoshio	2	ま、俺のライフワークみたいなもんだ。じゃあな	1/GAME15.SZ@0x7cf8
@@ -4087,18 +4087,18 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4086	やったな!おい!	You did it! Hey!	Yoshio	1	やったな!おい!	1/GAME18.SZ@0x1d610
 4087	じゃ、約束だからな!プールだ、プール! / あーあ。 / 優美ちゃん、ごめんね。	Okay, a promise is a promise! The pool, the pool!||Aww.||Sorry, Yumi-chan.	Yoshio	1	じゃ、約束だからな。プールに行こうぜ。	1/GAME18.SZ@0x7eb1
 4088	あ、仕方がないですよ。 / でもびっくりしたな。先輩があんなに速いなんて。	Oh, it can't be helped. But I was surprised. I didn't know you were that fast, Senpai.	Yumi	1	あ、仕方がないですよ。でもびっくりしたな。先輩があんなに速いなんて。	1/GAME18.SZ@0x18726
-4089	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	I knew you'd come through.||Alright, let's head to the pool right away!||Yes. Now that it's decided, we'd better enjoy that too.||Shall we go, then?	Yoshio	1	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	1/GAME18.SZ@0x3b65
+4089	お前ならやってくれると信じてたよ。 / よし、それじゃ早速プールに行こうぜ! / うん。そうと決まったら、そっちも楽しまないとね。 / じゃあ、行きましょう?	I knew you'd come through.||All right, let's head to the pool right away!||Yes. Now that it's decided, we'd better enjoy that too.||Shall we go, then?	Yoshio	1	お前ならやってくれると信じてたよ。よし、それじゃ早速プールに行こうぜ!	1/GAME18.SZ@0x3b65
 4090	ふう…。	Phew...	Shiori	2	ふう…。	1/GAME18.SZ@0x262d6
 4091	やったー!さっすが藤崎先輩!	Yaaay! That's Fujisaki-senpai for you!	Yumi	2	やったー!さっすが藤崎先輩!	1/GAME18.SZ@0x1232f
 4092	うーん…やっぱり無理か…。	Hmm... no good after all...	Yoshio	2	うーん…やっぱり無理か…。	1/GAME18.SZ@0x1a2c6
 4093	うん。いいよ。	Sure. Okay.	Shiori	2	うん。いいよ。	1/GAME18.SZ@0x126dd
 4094	うん、いいよ。	Sure. Okay.	Shiori	1	うん。いいよ。	1/GAME18.SZ@0x1f0a7
 4095	おい!がんばれよ!	Hey! Do your best!	Yoshio	1	おい!頑張れよ!	1/GAME18.SZ@0x1622a
-4096	よし!それでこそ男だ!	Alright! That's what a man does!	Yoshio	1	よし!それでこそ男だ!	1/GAME18.SZ@0x133b5
+4096	よし!それでこそ男だ!	All right! That's what a man does!	Yoshio	1	よし!それでこそ男だ!	1/GAME18.SZ@0x133b5
 4097	お、おい!あきらめるのか!	H-hey! You're giving up!	Yoshio	1	お、おい!諦めるのか!	1/GAME18.SZ@0x133a5
 4098	なー!	Waaah!	Yoshio	1	なー!	1/GAME18.SZ@0x10d5d
 4099	え?なになに?	Huh? What, what?	Yumi	1	え?何々?	1/GAME18.SZ@0x25ef8
-4100	い、いやー。なんでもない、なんでもない。	W-well, haha. It's nothing, nothing.	Yoshio	1	い、いやー。何でもない何でもない。	1/GAME18.SZ@0x248e1
+4100	い、いやー。なんでもない、なんでもない。	W-well, ha ha. It's nothing, nothing.	Yoshio	1	い、いやー。何でもない何でもない。	1/GAME18.SZ@0x248e1
 4101	変なの…。でも、約束だからね。 / もうプールは無しだよ。	Weird... But a promise is a promise. No more pool.	Yumi	1	変なの…。でも、約束だからね。もうプールは無しだよ。	1/GAME18.SZ@0x238b1
 4102	ぐ…仕方がない…。	Ngh... can't be helped...	Yoshio	1	ぐ…仕方がない…。	1/GAME18.SZ@0x22153
 4103	わーい、やりましたね、藤崎先輩。もっと滑りましょう。	Yaaay, we did it, Fujisaki-senpai. Let's ski more.	Yumi	1	わーい、やりましたね、藤崎先輩。もっと滑りましょう。	1/GAME18.SZ@0x21165
@@ -4125,9 +4125,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4124	ねえ?	Right?	Shiori	1	ねえ?	1/GAME18.SZ@0x6694
 4125	いいですよ。行きましょうよ、プール。	Okay. Let's go to the pool.	Yumi	1	いいですよ。行きましょうよ、プール。	1/GAME18.SZ@0x14b7d
 4126	やったー!!っていうか、最初からそう言って誘えばよかったんだな…。	Yaaay!! Or, I mean, I should've just invited them like that from the start...	Yoshio	1	最初から…そう言って誘えば良かった。	1/GAME18.SZ@0x248f2
-4127	よし、がんばれ!	Alright, go for it!	Yoshio	1	よし、頑張れ!	1/GAME18.SZ@0x22167
-4128	まだやるのか?よし、がんばれ!	Still going? Alright, go for it!	Yoshio	1	まだやるのか?よし、頑張れ!	1/GAME18.SZ@0x1fbd1
-4129	よし!練習の成果を見せてやれ!	Alright! Show her what practice can do!	Yoshio	1	よし!練習の成果を見せてやれ!	1/GAME18.SZ@0x1d6e2
+4127	よし、がんばれ!	All right, go for it!	Yoshio	1	よし、頑張れ!	1/GAME18.SZ@0x22167
+4128	まだやるのか?よし、がんばれ!	Still going? All right, go for it!	Yoshio	1	まだやるのか?よし、頑張れ!	1/GAME18.SZ@0x1fbd1
+4129	よし!練習の成果を見せてやれ!	All right! Show her what practice can do!	Yoshio	1	よし!練習の成果を見せてやれ!	1/GAME18.SZ@0x1d6e2
 4130	よう、どうだ俺の水着姿?	Yo, how do I look in my swimsuit?	Yoshio	1	よう、どうだ俺の水着姿?	1/GAME19.SZ@0x19da5
 4131	…つれない奴だなぁ。	...You're no fun.	Yoshio	1	…つれない奴だなぁ。	1/GAME19.SZ@0x15e0b
 4132	これからナンパしようってんだ。身だしなみには気を遣わないとな。	Of course. I'm about to pick up girls. I've got to look my best.	Yoshio	1	当たり前だろ。これからナンパしようってんだ。身だしなみには気を遣わないとな。	1/GAME19.SZ@0x13186
@@ -4151,7 +4151,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4150	女子大生の壁は厚かった…。	College girls are a tough wall to crack...	Yoshio	1	女子大生の壁は厚かったってことだ…。	1/GAME19.SZ@0x15ff5
 4151	さすがに疲れたわ…。精神的に。	I'm exhausted... Mentally.	Yoshio	1	さすがに疲れたわ…。精神的に。	1/GAME19.SZ@0x13285
 4152	じゃ、藤崎さん達と合流するか…。	Well, let's go meet up with Fujisaki-san and Yumi...	Yoshio	1	じゃ、詩織ちゃん達と合流するか…。	1/GAME19.SZ@0x10c23
-4153	それ! / きゃあ、やったな。 / あはは、それそれ。	Take that!||Eek, you got me!||Ah-ha-ha, take that, take that!	Yumi	1	それ	1/GAME19.SZ@0x186ad
+4153	それ! / きゃあ、やったな。 / あはは、それそれ。	Take that!||Eek, you got me!||Ah ha ha, take that, take that!	Yumi	1	それ	1/GAME19.SZ@0x186ad
 4154	うん…ん…。	Mm... mm...	Shiori	1	うん…（寝ぼけて）	1/GAME19.SZ@0xc8d9
 4155	ご、ごめんなさい…。	S-sorry...	Shiori	1	ご、ごめんなさい…	1/GAME19.SZ@0x1aed6
 4156	みえー。お待たせ。	Mieee. Sorry to keep you waiting.	speaker 7906	1	みえ〜。お待たせ。	1/GAME19.SZ@0x149fa
@@ -4755,7 +4755,7 @@ d2	大好きだよ!!	I love you!!
 d2	本当?やったね、ゆかり。 / はい。当日は、お父様も見にいらっしゃいますので、大変楽しみです。 / え!ゆかりのお父さん…見に来るの? / はい。{b00d}必ず一番前の席で見る』と、お父様もとても楽しみにしているんですよ。 / そ、そうなんだ…。 / あ、そうだ、あなたも見に来てよ、{b00d}彩』の卒業ライブ。 / {b00d}ゼロ』っていうライブハウスだから。	Really? We did it, Yukari.||Yes. My father is coming to watch on the day, so I'm very much looking forward to it.||What! Yukari's dad... is coming to watch?||Yes. He says he'll "be sure to watch from the very front row," and he's very much looking forward to it.||O-oh, really...||Oh, I know, you should come watch too. Aya's graduation live.||It's at a live house called Zero.				
 d2	ふーん。残念。 / 絶対、ライブの方が面白いと思うけどな。 / 朝日奈さん、そろそろまいりませんと。 / あん、そうだった。衣装を見に行くんだったよね。	Hmm. Too bad. I bet the live would be way more fun.||Asahina-san, we really must be going.||Oh, right. We were going to look at costumes.				
 d2	がんばろうぜ。	Let's do our best.				
-d2	交通安全? / あっははは、なんだそれ?	Traffic safety? Ah-ha-ha, what's that?				
+d2	交通安全? / あっははは、なんだそれ?	Traffic safety? Ah ha ha, what's that?				
 d2	こんな時間まで走ってるんだね。 / 急がないと遅刻しちゃうよ。	You're running this late?||Hurry or you'll be late.				
 d2	あぁ、こんな状態で走らせるわけにはいかない。 / ゼッケンを外しなさい…。 / ゼッケンを外しなさい! / 悪く思うなよ…。こうするしかなかったんだ…。 / 次の大会は一緒に走ろうぜ。 / 早く…治せよ。 / 残念だったな…でもお前はよくやったよ。うん…。 / 位置について!用意!	Ah, I can't let you run in this condition.||Take off your number...||Take off your number!||Don't hold it against me... This was the only way...||Let's run the next race together.||Hurry up... and heal.||Too bad... but you did great. Yeah...||On your marks! Get set!				
 d2	ん?なんだ?	Hm? What?				
