@@ -86,7 +86,9 @@ when you need the context of a line). `work/` is git-ignored.
 
 ## Making a release
 
-Build both discs, then make the xdelta patches and their checksums:
+Set the version in `VERSION` (one line, such as `0.7`). Every build shows it in the bottom-right corner of the
+title screen as "EN v0.7", and the patch names carry it. Empty the file to build without the stamp.
+Then build both discs, then make the xdelta patches and their checksums:
 
 ```bash
 python tools/make_xdelta.py "Disc 1 (Track 1).bin" "English/Disc 1 (Track 1).bin" "Disc 2 (Track 1).bin" "English/Disc 2 (Track 1).bin"

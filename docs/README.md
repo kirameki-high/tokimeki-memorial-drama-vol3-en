@@ -19,6 +19,6 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOXn.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT` / `CHNGIDn.DAT`) |
 | `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | The proofreading minigame: XDT image codec, page records, drawing the English pages, rebuilding `DATA.DPK` |
-| `gfx_en.py` | English graphics: credits, title subtitle, cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
+| `gfx_en.py` | English graphics: credits, title subtitle and version stamp (from `VERSION`), cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
 | `sh2dis.py` | A small SH-2 disassembler used for research |
 | `fonts/` | Liberation and DejaVu fonts (free licences, see the LICENSE files) used to draw the English graphics, bundled so every build is identical |

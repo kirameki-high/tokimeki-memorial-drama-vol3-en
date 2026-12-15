@@ -464,6 +464,7 @@ patches, move hit polygons (0x8001 chunks) / rects, add DATA.DPK rebuild to buil
 Every file keeps its size and goes back in place with dpkpatch.replace.
 - IMAGES.DPK/TELOP.RGB: "制作・著作 コナミ株式会社" -> "Produced by / KONAMI CO., LTD." (old text inpainted). Seen in game.
 - IMAGES.DPK/NTITLE.RGB: "~ Song of Departure ~" under the Japanese logo. Seen in game (both discs).
+  The bottom-right corner also shows "EN v" + the top-level VERSION file, for testing; an empty VERSION leaves it out.
 - IMAGES.DPK/CRD00-21.TIM: cast cards in English (role / voice actress), 16bpp grey on transparent. Ending only; not yet seen in game.
 - SHOTPAC.DPK/NAME.MSP: name-entry tab buttons (4bpp CLUT TIMs na_bg016/018/019/020/026, 028-031/037) relabelled
   Kanji / ABC / Kana / Sym / Spc with a 5-px pixel font. Seen in game.
