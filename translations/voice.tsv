@@ -822,7 +822,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 821	あ…あの…。	U-um...	Megumi	1	あ…あの…	1/GAME04.SZ@0x1865d
 822	あ、あの…詩織ちゃんはいませんか?	U-um... is Shiori-chan here?	Megumi	1	あ、あの…詩織ちゃんはいませんか?	1/GAME04.SZ@0xa117
 823	そうですか…。 / 忙しいんだ…詩織ちゃん…。	I see... She's busy... Shiori-chan...	Megumi	1	そうですか…忙しいんだ…詩織ちゃん…	1/GAME04.SZ@0x5d71
-824	い、いえ、いいんです…。	N-no, it's all right...	Megumi	1	い、いえ、いいんです…	1/GAME04.SZ@0x5d62
+824	い、いえ、いいんです…。	N-no, it's alright...	Megumi	1	い、いえ、いいんです…	1/GAME04.SZ@0x5d62
 825	あの…。	Um...	???,Megumi,Saki,Shiori,You	6	あの…	1/GAME04.SZ@0x273d
 826	あなたも文集委員なんですよね。	You're on the anthology committee too, aren't you?	Megumi	1	あなたも文集委員なんですよね	1/GAME04.SZ@0x1083
 827	あの…文集の作文て、絶対に書かないといけないんでしょうか?	Um... do we absolutely have to write an essay for the anthology?	Megumi	1	あの…文集の作文って、絶対に書かないといけないんでしょうか?	1/GAME04.SZ@0xfde6
@@ -1048,7 +1048,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1047	は、はい。	Y-yes.	Megumi,You	3	は、はい。	1/GAME04.SZ@0xded
 1048	…追い出せ、ということですか?	...You mean drive him away?	Megumi	1	…追い出せ、ということですか?	1/GAME04.SZ@0xfad7
 1049	…はい。わかりました。	...Yes. I understand.	Megumi	1	…はい。わかりました。	1/GAME04.SZ@0xce15
-1050	…いいんです。わかってましたから…。 / いつかは、クロとお別れしなくちゃいけないって。	...It's all right. I knew... that someday I'd have to say goodbye to Kuro.	Megumi	1	…いいんです。わかってましたから…いつかは、クロとお別れしなくちゃいけないって。	1/GAME04.SZ@0xb822
+1050	…いいんです。わかってましたから…。 / いつかは、クロとお別れしなくちゃいけないって。	...It's alright. I knew... that someday I'd have to say goodbye to Kuro.	Megumi	1	…いいんです。わかってましたから…いつかは、クロとお別れしなくちゃいけないって。	1/GAME04.SZ@0xb822
 1051	ただ、自分からは言い出せなくて…。 / もうちょっと…もうちょっとだけ一緒にいたい…。 / そう思ってたんです。	I just couldn't bring myself to say it... A little longer... I wanted to be with him just a little longer... That's what I was thinking.	Megumi	1	ただ、自分からは言い出せなくて…。もうちょっと…もうちょっとだけ一緒にいたい…。そう思ってたんです。	1/GAME04.SZ@0x1b916
 1052	でも私、決めました。 / クロにはもっと安全な所で、自由に生きてほしいから…。	But I've decided. Because I want Kuro to live freely, somewhere safer...	Megumi	1	でも私、決めました。クロにはもっと安全な所で、自由に生きてほしいから…。	1/GAME04.SZ@0x17ad4
 1053	…あ、あの、今考えたんですけど、言葉で説得してみたら、どうかなって。	...U-um, I just thought of something. What if we tried persuading him with words?	Megumi	1	…あ、あの、今考えたんですけど、言葉で説得してみたら、どうかなって。	1/GAME04.SZ@0x972e
@@ -1134,7 +1134,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1133	うん。マラソン大会もがんばろうな。それじゃ。	Yeah. Let's do our best at the marathon too. See ya.	Nozomi	1	うん。マラソン大会も頑張ろうな。それじゃ。	1/GAME04.SZ@0x19a5
 1134	えー、卒業を目前に控え、みんなそれぞれ胸に思うこともあると思う。 / そこでだ、卒業する前に…。	Well, with graduation right around the corner, I'm sure you all have a lot on your minds. So, before you graduate...	Teacher	1	えー、卒業を目前に控え、みんなそれぞれに胸に思うこともあると思う。そこでだ、卒業する前に…	1/GAME05.SZ@0x17e4e
 1135	はい。 / お。	Yes.||Oh.	Teacher	1	…それじゃあ、藤崎やってもらえるか?	1/GAME05.SZ@0x14595
-1136	それじゃあ、藤崎やってもらえるか?	...All right then, Fujisaki, will you take it on?	Teacher	1	…それじゃあ、藤崎やってもらえるか?	1/GAME05.SZ@0x17dd3
+1136	それじゃあ、藤崎やってもらえるか?	...Alright then, Fujisaki, will you take it on?	Teacher	1	…それじゃあ、藤崎やってもらえるか?	1/GAME05.SZ@0x17dd3
 1137	一生懸命がんばります。よろしくお願いします。	I'll do my very best. I look forward to working with everyone.	Shiori	1	一生懸命がんばります。よろしくお願いします	1/GAME05.SZ@0x20aa
 1138	女子が一人決まったから、残る一人は男子から選びたいな。 / 誰か立候補する者はいないか。紹介でもいいぞ。	So that's one girl. I'd like the other to be a boy. Any volunteers? You can nominate someone, too.	Teacher	1	…女子が一人決まったから、残る一人は男子から選びたいな。誰か立候補する者はいないか。紹介でもいいぞ	1/GAME05.SZ@0x11dc5
 1139	はいはいはーい。	Me! Me! Meee!	Yoshio	1	はいはいはーい。	1/GAME05.SZ@0x15ca6
@@ -1361,7 +1361,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1360	うわーん、このおにいちゃん、こわ〜い。	Waaah, this big brother is scaaary!	Kid A	1	うわーん、このお兄ちゃん恐い〜。	1/GAME05.SZ@0x1ab2b
 1361	ふふ。あなた、嫌われちゃったみたいね。	Heh. Looks like he doesn't like you.	Mira	1	ふふ。あなた、嫌われちゃったみたいね。	1/GAME05.SZ@0x17cd1
 1362	仕方がないわね。保育園には私が連れて行くわ。	It can't be helped. I'll take him to the daycare.	Mira	1	仕方がないわね。保育園には私が連れて行くわ。	1/GAME05.SZ@0x144c0
-1363	それならいいわよね?	That's all right with you, isn't it?	Mira	1	それならいいわよね?	1/GAME05.SZ@0x11d1b
+1363	それならいいわよね?	That's alright with you, isn't it?	Mira	1	それならいいわよね?	1/GAME05.SZ@0x11d1b
 1364	それじゃあ、行くわ。	Well, I'm off.	Mira	1	それじゃあ、行くわ。	1/GAME05.SZ@0x2588f
 1365	あ、オーディションの件、絶対内緒よ。	Oh, and the audition. Not a word to anyone.	Mira	1	あ、オーディションの件、絶対内緒よ。	1/GAME05.SZ@0x231f0
 1366	おねえちゃん、早く〜。	Hurry up, big sister!	Kid A	1	お姉ちゃん、早く〜。	1/GAME05.SZ@0x88bf
@@ -1873,7 +1873,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1872	なんだよ、人がマジメに聞いてるのに、投げやりだなぁ。	What's with that? I'm asking seriously and you just brush it off.	Nozomi	2	なんだよ、人が真面目に聞いてるのに、投げやりだなぁ。	1/GAME09.SZ@0x3ada
 1873	そんなにほめてくれなくてもいいよ。 / 私の髪型をジロジロ見てるから、ちょっと気になっただけ。	You don't have to compliment me that much.||You were staring at my hair, so I was just curious.	Nozomi	2	そんなに誉めてくれなくてもいいよ。私の髪型をジロジロ見てるから、ちょっと気になっただけ。	1/GAME09.SZ@0x19f47
 1874	男の人って、やっぱり、女っぽい髪型の方がいいのかな…。	So guys really do like girlier hairstyles, huh...	Nozomi	2	男の人って、やっぱり、女っぽい髪型の方がいいのかな…。	1/GAME09.SZ@0x15f71
-1875	あはは。いいよ、フォローしなくても。好きなもんはしょうがないんだから。	Ah-ha-ha. It's fine, you don't have to cover for it. You like what you like.	Nozomi	2	はは、いいよ、フォローしなくても。好きなもんは、しょうがないんだから。	1/GAME09.SZ@0x7e1b
+1875	あはは。いいよ、フォローしなくても。好きなもんはしょうがないんだから。	Ah ha ha. It's fine, you don't have to cover for it. You like what you like.	Nozomi	2	はは、いいよ、フォローしなくても。好きなもんは、しょうがないんだから。	1/GAME09.SZ@0x7e1b
 1876	だからって、聞いていいことと悪いことがあるだろ。 / 私だって一応女の子なんだぜ。	Even so, there's stuff you should and shouldn't ask.||I'm a girl too, y'know.	Nozomi	2	だからって、聞いていいことと悪いことがあるだろ。私だって一応女の子なんだぜ。	1/GAME09.SZ@0x1a03c
 1877	わかってもらえればいいんだけどさ…。	As long as you get it...	Nozomi	2	わかってもらえればいいんだけどさ…。	1/GAME09.SZ@0x16009
 1878	君のマラソンと私の体重は関係ないだろ?	Your marathon's got nothing to do with my weight, right?	Nozomi	2	君のマラソンと私の体重は関係ないだろ?	1/GAME09.SZ@0x76d9
@@ -1915,8 +1915,8 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1914	どうだった?今の泳ぎ!	How was it? That swim just now!	Nozomi	1	どうだった?今の泳ぎ!	1/GAME09.SZ@0x15c59
 1915	すっごくいい調子で泳げたんだ! / タイムはどう?ベストの頃に戻ってるかも!	I swam in great form!||What was my time? I might be back to my best!	Nozomi	1	すっごくいい調子で泳げたんだ!タイムはどう?ベストの頃に戻ってるかも!	1/GAME09.SZ@0x7ab9
 1916	え…そうなのか?	Huh... You didn't?	Nozomi	1	え…そうなのか?	1/GAME09.SZ@0x3734
-1917	あっははは、そうだったね。悪い悪い。 / でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ! / うーん、いいタイムが出たと思ったのにな。	Ah-ha-ha-ha, that's right. Sorry, sorry.||But you know, when I swam without thinking just now, it felt so light!||Aw, I thought that was a good time, too.	Nozomi	1	ははは、そうだったね。悪い悪い。でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ!うーん、いいタイムが出たと思ったのにな。	1/GAME09.SZ@0x176d
-1918	え…?あっはは。ホントだ。 / ちょっと調子が上がるとすぐこれだ。現金なもんだな。	Huh...? Ah-ha-ha. You're right.||The minute I'm on a roll, here I go again. How shameless.	Nozomi	1	え…?ははは。ホントだ。ちょっと調子が上がるとすぐこれだ。現金なもんだな。	1/GAME09.SZ@0x216
+1917	あっははは、そうだったね。悪い悪い。 / でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ! / うーん、いいタイムが出たと思ったのにな。	Ah ha ha ha, that's right. Sorry, sorry.||But you know, when I swam without thinking just now, it felt so light!||Aw, I thought that was a good time, too.	Nozomi	1	ははは、そうだったね。悪い悪い。でもね、今何も考えずに泳いだら、すっごく泳ぎが軽くなったんだ!うーん、いいタイムが出たと思ったのにな。	1/GAME09.SZ@0x176d
+1918	え…?あっはは。ホントだ。 / ちょっと調子が上がるとすぐこれだ。現金なもんだな。	Huh...? Ah ha ha. You're right.||The minute I'm on a roll, here I go again. How shameless.	Nozomi	1	え…?ははは。ホントだ。ちょっと調子が上がるとすぐこれだ。現金なもんだな。	1/GAME09.SZ@0x216
 1919	うん…でも、そんなものなのかもしれない。 / やっぱり、タイムが上がるのもうれしいよ。 / そうだよね、私が今から入ろうとしてる世界は、 / タイムのことも含めて、私の大好きな水泳に本当に取り組める場所なんだ。 / いつか君が言ったとおり{b00d}好きなことでやっていける』のに、私、何をイジイジ考えてたんだろう。	Yeah... but maybe that's just how it is.||I'm still happy when my time goes up.||That's right. The world I'm about to enter||is a place where I can really throw myself into swimming, the thing I love, times and all.||Like you said once, I get to "make a living doing what I love". What was I moping about?	Nozomi	1	うん…でも、そんなものなのかもしれない。やっぱり、タイムが上がるのも嬉しいよ。そうだよね、私が今から入ろうとしてる世界は、タイムのことも含めて、私の大好きな水泳に本当に取り組める場所なんだ。いつか君が言ったとおり「好きなことで、やっていける」のに、私、何をイジイジ考えてたんだろう。	1/GAME09.SZ@0xee47
 1920	ありがとう。なんだか実業団が楽しみになってきた。君のお陰だよ。	Thanks. I'm actually starting to look forward to the corporate team. It's thanks to you.	Nozomi	1	ありがとう。何だか実業団が楽しみになってきた。君のお陰だよ。	1/GAME09.SZ@0xd6e7
 1921	え…?ははは。なんだ?気にしてんのか?	Huh...? Ha ha ha. What, does that bug you?	Nozomi	1	え…?はは。なんだ?気にしてんのか?	1/GAME09.SZ@0xc186
@@ -3863,7 +3863,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3862	しかも!最近、新しい施設として温水プールができたらしいんだ。 / お姉さん達のまぶしい水着姿… / かーっ!たまらんなぁ。なぁ?	And that's not all! I hear they recently built a new heated pool. Picture it: the college girls in dazzling swimsuits against the silver mountains... Gaah! I can't take it. Right?	Yoshio	2	しかも!最近、新しい施設として温水プールが出来たらしいんだ。想像して見ろ、白銀の山々をバックにお姉さん達のまぶしい水着姿…かーっ!たまらんなぁ。なぁ?（同意を求めて）	1/GAME15.SZ@0x131a1
 3863	ああ、そうさ。そのくらいの楽しみを持ってもいいだろう? / お前は藤崎さんがいるからいい。ところがこっちは生意気な妹の子守なんだぞ。 / ほとんどボランティアじゃねえか。それくらいの楽しみ持ってもバチはあたらねえだろ。	Yeah, it is. I'm allowed a little fun like that, right? You've got Fujisaki-san, so you're fine. Me, I'm babysitting my cheeky little sister. That's basically volunteer work. A little fun won't hurt anyone.	Yoshio	2	ああ、そうだとも。そのくらいの楽しみを持ってもいいだろう?お前は藤崎さんがいるからいい。ところがこっちは生意気な妹の子守なんだぞ。ほとんどボランティアじゃねえか。それくらいの楽しみ持ってもバチはあたらねえだろ	1/GAME15.SZ@0x10aba
 3864	よく言うよ。お前だって見たいんだろ? / 藤崎さんの水着姿。	Look who's talking. You want to see Fujisaki-san in a swimsuit too, right?	Yoshio	2	よく言うよ。お前だって見たいだろ?藤崎さんの水着姿	1/GAME15.SZ@0x246a1
-3865	無理するなって!まあ、とにかく決定だ。藤崎さんにもすでに{4f4b}をいただいている。	Don't force it! Anyway, it's decided. I already got the OK from Fujisaki-san.	Yoshio	2	無理するなって!まあ、とにかく決定だ。藤崎さんにも既にOKをいただいてる	1/GAME15.SZ@0x21f58
+3865	無理するなって!まあ、とにかく決定だ。藤崎さんにもすでに{4f4b}をいただいている。	Don't force it! Anyway, it's decided. I already got the okay from Fujisaki-san.	Yoshio	2	無理するなって!まあ、とにかく決定だ。藤崎さんにも既にOKをいただいてる	1/GAME15.SZ@0x21f58
 3866	できるだけお前等が二人きりになれるようにしてやるからな。	I'll make sure you two get as much time alone as possible.	Yoshio	2	できるだけお前等が二人きりになれるようにしてやるからな	1/GAME15.SZ@0x1f9a6
 3867	じゃあ、俺はもう行くぜ。友達からサンバレースキー場の情報を集めないといけないからな。	Well, I'm off. I've got to gather intel on Sun Valley Ski Resort from my friends.	Yoshio	2	じゃあ、俺はもういくぜ。友達からサンバレースキー場の情報を集めないといけないからな	1/GAME15.SZ@0x1d4fc
 3868	ま、俺のライフワークみたいなもんだ。じゃあな。	Well, it's kind of my life's work. See ya.	Yoshio	2	ま、俺のライフワークみたいなもんだ。じゃあな	1/GAME15.SZ@0x7cf8
@@ -3992,7 +3992,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3991	補強しといたから、もう何回転んでも平気だよ。	I reinforced it, so you can fall as many times as you like now.	speaker 5252	3	補強しといたから、もう何回転んでも平気だよ。	1/GAME17.SZ@0x23329
 3992	あ、危ない!	Ah, watch out!	Shiori	1	あ、危ない!	1/GAME17.SZ@0x1c6f0
 3993	ごめんなさい。大丈夫ですか?	I'm sorry. Are you okay?	???	1	ごめんなさい。大丈夫ですか?	1/GAME17.SZ@0xea8c
-3994	そちらこそ大丈夫ですか?	Are you all right?	Shiori	1	そちらこそ大丈夫ですか?	1/GAME17.SZ@0x189bf
+3994	そちらこそ大丈夫ですか?	Are you alright?	Shiori	1	そちらこそ大丈夫ですか?	1/GAME17.SZ@0x189bf
 3995	大丈夫です。転んだだけですから。 / スキーのブーツで歩くのに、なかなか慣れなくて…。	I'm fine. I just fell. I can't get used to walking in ski boots...	???	1	大丈夫です。転んだだけですから。スキーブーツで歩くのになかなか慣れなくて…	1/GAME17.SZ@0xd357
 3996	え…?あ、そっか。	Huh...? Oh, I see.	???	1	え…?あ、そうか	1/GAME17.SZ@0x1ca51
 3997	わぁ、ずいぶん楽になりました。	Wow, that's so much easier.	???	1	わぁ、随分楽になりました。	1/GAME17.SZ@0x18d81
@@ -4098,7 +4098,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4097	お、おい!あきらめるのか!	H-hey! You're giving up!	Yoshio	1	お、おい!諦めるのか!	1/GAME18.SZ@0x133a5
 4098	なー!	Waaah!	Yoshio	1	なー!	1/GAME18.SZ@0x10d5d
 4099	え?なになに?	Huh? What, what?	Yumi	1	え?何々?	1/GAME18.SZ@0x25ef8
-4100	い、いやー。なんでもない、なんでもない。	W-well, haha. It's nothing, nothing.	Yoshio	1	い、いやー。何でもない何でもない。	1/GAME18.SZ@0x248e1
+4100	い、いやー。なんでもない、なんでもない。	W-well, ha ha. It's nothing, nothing.	Yoshio	1	い、いやー。何でもない何でもない。	1/GAME18.SZ@0x248e1
 4101	変なの…。でも、約束だからね。 / もうプールは無しだよ。	Weird... But a promise is a promise. No more pool.	Yumi	1	変なの…。でも、約束だからね。もうプールは無しだよ。	1/GAME18.SZ@0x238b1
 4102	ぐ…仕方がない…。	Ngh... can't be helped...	Yoshio	1	ぐ…仕方がない…。	1/GAME18.SZ@0x22153
 4103	わーい、やりましたね、藤崎先輩。もっと滑りましょう。	Yaaay, we did it, Fujisaki-senpai. Let's ski more.	Yumi	1	わーい、やりましたね、藤崎先輩。もっと滑りましょう。	1/GAME18.SZ@0x21165
@@ -4151,7 +4151,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4150	女子大生の壁は厚かった…。	College girls are a tough wall to crack...	Yoshio	1	女子大生の壁は厚かったってことだ…。	1/GAME19.SZ@0x15ff5
 4151	さすがに疲れたわ…。精神的に。	I'm exhausted... Mentally.	Yoshio	1	さすがに疲れたわ…。精神的に。	1/GAME19.SZ@0x13285
 4152	じゃ、藤崎さん達と合流するか…。	Well, let's go meet up with Fujisaki-san and Yumi...	Yoshio	1	じゃ、詩織ちゃん達と合流するか…。	1/GAME19.SZ@0x10c23
-4153	それ! / きゃあ、やったな。 / あはは、それそれ。	Take that!||Eek, you got me!||Ah-ha-ha, take that, take that!	Yumi	1	それ	1/GAME19.SZ@0x186ad
+4153	それ! / きゃあ、やったな。 / あはは、それそれ。	Take that!||Eek, you got me!||Ah ha ha, take that, take that!	Yumi	1	それ	1/GAME19.SZ@0x186ad
 4154	うん…ん…。	Mm... mm...	Shiori	1	うん…（寝ぼけて）	1/GAME19.SZ@0xc8d9
 4155	ご、ごめんなさい…。	S-sorry...	Shiori	1	ご、ごめんなさい…	1/GAME19.SZ@0x1aed6
 4156	みえー。お待たせ。	Mieee. Sorry to keep you waiting.	speaker 7906	1	みえ〜。お待たせ。	1/GAME19.SZ@0x149fa
@@ -4682,7 +4682,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4681	秋穂、秋穂…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、秋穂みのり。{3292}{0241}組。 / 誕生日は{3492}{5431}{3690}{3a81}{2e94}{f894}{7791}{0781}{27d0}{0291}紅{e191}{7981}{2f4f}型。 / 電話番号は××ΔーΔ◯×Δだな。 / スリーサイズは上から{3738}-{3536}-{3830}。 / クラブはサッカー部のマネージャー。 / 趣味はウィンドウショッピングと編み物。 / 思ったことをズケズケと言うタイプだけど、サッカー部の中での人気もなかなからしい。 / …と、まあ、そんなとこだな。	Akiho, Akiho... here we go. Clean out your ears and listen up. Okay... Minori Akiho. Class 2-A. Birthday April 16, an Aries, blood type O. Phone number is ***-****. Three sizes, from the top, 78-56-80. She's the soccer team manager. Hobbies are window shopping and knitting. She's the type who says exactly what she thinks, but she's pretty popular on the soccer team... and that's about it.	Yoshio	1	秋穂、秋穂…とあった、あった。耳かっぽじってよく聞けよ。えっと…。秋穂みのり。2年A組。誕生日は4月16日の牡羊座で、血液型はO型。電話番号は（間を取ってください）だな。スリーサイズは上から78-56-80。クラブはサッカー部のマネージャー。趣味はウィンドウショッピングと編み物。思ったことをズケズケと言うタイプだけど、サッカー部の中での人気もなかなからしい…とまあ、そんなとこだな。	1/GAME31.SZ@0x1f79e
 4682	ん?なんだお前、本当に優美に気があるのか?別にいいけどな…。	Hm? What, you really do have a thing for Yumi? I don't mind or anything...	Yoshio	2	ん?なんだお前本当に優美に気があるのか?別にいいけどね…。	1/GAME31.SZ@0x3654
 4683	ん?なんだお前、優美に気があるのか?	Hm? What, you have a thing for Yumi?	Yoshio	2	ん?なんだお前優美に気があるのか?	1/GAME31.SZ@0x1d37a
-4684	へえ、お前が優美をね…よし、特別に教えてやろう。	Huh, you and Yumi... All right, I'll tell you, just this once.	Yoshio	1	へえ、お前が優美をね…よし、特別に教えてやろう	1/GAME31.SZ@0x7a13
+4684	へえ、お前が優美をね…よし、特別に教えてやろう。	Huh, you and Yumi... Alright, I'll tell you, just this once.	Yoshio	1	へえ、お前が優美をね…よし、特別に教えてやろう	1/GAME31.SZ@0x7a13
 4685	なんだ?前にも言っただろ? / もっと詳しく聞きたいなら、電話替わるから直接聞くか?	What? I told you before, didn't I? If you want more details, should I put her on so you can ask her yourself?	Yoshio	1	なんだ?前にも言っただろ?もっと詳しく聞きたいなら、電話替わるから直接聞くか?	1/GAME31.SZ@0x1a574
 4686	早乙女優美。 / 誕生日は{3592}{5431}{3690}{3a81}{2e94}{f895}{3691}{0781}{27d0}{0291}紅{e191}{7981}{2f4f}型。 / 電話番号は…お前が今かけている番号だから今さら言うまでもないな。 / スリーサイズは上から{3831}-{3630}-{3834}。 / クラブはバスケ部に所属していて、趣味はアニメとゲームとプロレス観戦。 / 俺に言わせりゃ、まだまだお子チャマ。 / …と、まあ、そんなとこだな。	Yumi Saotome. Birthday May 16, a Taurus, blood type O. Phone number is... the number you're calling right now, so no need to tell you. Three sizes, from the top, 81-60-84. She's on the basketball team, and her hobbies are anime, games and watching pro wrestling. If you ask me, she's still just a kid... and that's about it.	Yoshio	1	早乙女優美。誕生日は5月16日の牡牛座で、血液型はO型。電話番号は…お前が今かけている番号だから今更言うまでもないな。スリーサイズは上から81-60-84。クラブはバスケ部に所属していて、趣味はアニメとゲームとプロレス観戦。俺に言わせりゃ、まだまだお子チャマ…と、まあ、そんなとこだな。	1/GAME31.SZ@0x13572
 4687	ちょっと待て!お前、清川さん狙ってるのか?いいか、最初マラソンに誘ったのは…。	Hold on, are you going after Kiyokawa-san? Listen, I'm the one who first invited you to the marathon...	Yoshio	1	ちょっと待て、お前、清川さん狙ってるのか?いいか最初マラソンに誘ったのは…。	1/GAME31.SZ@0x10f87
@@ -4695,9 +4695,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4694	ああ、現在調査中だ。悪いな。	Yeah, still investigating. Sorry.	Yoshio	1	ああ、現在調査中だ。悪いな。	1/GAME31.SZ@0x1a5cd
 4695	虹野、虹野…と。 / …あった、あった。耳かっぽじってよく聞けよ。 / えっと、虹野沙希。{3392}{0245}組。 / {3192}{5431}{3390}{3a90}?{3e81}{4c81}{2e93}{5694}{7791}{0781}{27d0}{0291}紅{e191}{7981}{2f41}型。 / 電話番号はΔ×◯ーΔΔ××だな。 / スリーサイズは上から{3832}-{3630}-{3834}。 / クラブはサッカー部のマネージャーだったけど、もう引退してるらしい。 / 運動部のアイドルで、趣味は料理。 / 彼女の作る弁当は{b00d}虹弁』と呼ばれていて、男子生徒の憧れの的だ。 / 俺も今まで見たことは、{3190}{7c81}{0f81}{4981}{0481}{1781}{0b81}{2a81}{04d0}{0300} / …と、まあ、そんなところだ。	Nijino, Nijino... here we go. Clean out your ears and listen up. Okay... Saki Nijino. Class 3-E. Born January 13, a Capricorn, blood type A. Phone number is ***-****. Three sizes, from the top, 82-60-84. She was the soccer team manager, but apparently she's retired now. She's the idol of the sports clubs, and her hobby is cooking. The lunches she makes are called "Niji-ben," and every boy at school dreams of them. I've only ever seen one once myself... and that's about it.	Yoshio	1	虹野、虹野…と…あった、あった。耳かっぽじってよく聞けよ。えっと…。虹野沙希。3年E組。1月13日生まれの山羊座で、血液型はA型。電話番号はΔ×◯-ΔΔ××だな。スリーサイズは上から82-60-84。クラブはサッカー部のマネージャーだったけど、もう引退してるらしい。運動部のアイドルで、趣味は料理。彼女の作る弁当は『虹弁（にじべん）』と呼ばれていて、男子生徒の憧れの的だ。俺も今まで見たことは1度くらいしかない…とまあ、そんなところだ。	1/GAME31.SZ@0x1652a
 4696	なんだ、遠慮するなよ。	Come on, don't be shy.	Yoshio	2	なんだ遠慮するなよ。	1/GAME31.SZ@0x8445
-4697	うーん。まあ、気になる情報ではあるよな。 / よし、わかった。誰を調べるんだ?	Hmm. Well, that is good info to have. All right, got it. Who should I look into?	Yoshio	1	うーん。まあ、気になる情報ではあるよな。よし、わかった。誰を調べるんだ?	1/GAME31.SZ@0x40ad
-4698	よし、わかった。誰を調べるんだ?	All right, got it. Who should I look into?	Yoshio	1	よし、わかった。誰を調べるんだ?	1/GAME31.SZ@0x1a502
-4699	よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。	All right, got it. Wait till tomorrow. I'll find out through my secret channels.	Yoshio	7	よし、わかった。明日まで待っててくれ。秘密のルートで調べてやるよ。	1/GAME31.SZ@0x1649d
+4697	うーん。まあ、気になる情報ではあるよな。 / よし、わかった。誰を調べるんだ?	Hmm. Well, that is good info to have. Alright, got it. Who should I look into?	Yoshio	1	うーん。まあ、気になる情報ではあるよな。よし、わかった。誰を調べるんだ?	1/GAME31.SZ@0x40ad
+4698	よし、わかった。誰を調べるんだ?	Alright, got it. Who should I look into?	Yoshio	1	よし、わかった。誰を調べるんだ?	1/GAME31.SZ@0x1a502
+4699	よし、わかった。明日まで待っててくれ。 / 秘密のルートで調べてやるよ。	Alright, got it. Wait till tomorrow. I'll find out through my secret channels.	Yoshio	7	よし、わかった。明日まで待っててくれ。秘密のルートで調べてやるよ。	1/GAME31.SZ@0x1649d
 4700	ところでだ。	By the way...	Yoshio	1	ところでだ…	1/GAME31.SZ@0x1fd60
 4701	お前、日曜空いてるか? / かわいい女の子に人気の喫茶店見つけたんだけど。	Are you free Sunday? I found a cafe that's popular with cute girls...	Yoshio	1	お前、日曜空いてるか?可愛い女の子に人気の喫茶店見つけたんだけど…	1/GAME31.SZ@0x1d87c
 4702	さてと。それじゃそろそろ切るぞ。見たいテレビが始まるんでな。	Well then, I'm gonna hang up. There's a TV show I want to watch.	Yoshio	1	さてと。それじゃそろそろ切るぞ。見たいテレビが始まるんでな。	1/GAME31.SZ@0x13538
@@ -4755,7 +4755,7 @@ d2	大好きだよ!!	I love you!!
 d2	本当?やったね、ゆかり。 / はい。当日は、お父様も見にいらっしゃいますので、大変楽しみです。 / え!ゆかりのお父さん…見に来るの? / はい。{b00d}必ず一番前の席で見る』と、お父様もとても楽しみにしているんですよ。 / そ、そうなんだ…。 / あ、そうだ、あなたも見に来てよ、{b00d}彩』の卒業ライブ。 / {b00d}ゼロ』っていうライブハウスだから。	Really? We did it, Yukari.||Yes. My father is coming to watch on the day, so I'm very much looking forward to it.||What! Yukari's dad... is coming to watch?||Yes. He says he'll "be sure to watch from the very front row," and he's very much looking forward to it.||O-oh, really...||Oh, I know, you should come watch too. Aya's graduation live.||It's at a live house called Zero.				
 d2	ふーん。残念。 / 絶対、ライブの方が面白いと思うけどな。 / 朝日奈さん、そろそろまいりませんと。 / あん、そうだった。衣装を見に行くんだったよね。	Hmm. Too bad. I bet the live would be way more fun.||Asahina-san, we really must be going.||Oh, right. We were going to look at costumes.				
 d2	がんばろうぜ。	Let's do our best.				
-d2	交通安全? / あっははは、なんだそれ?	Traffic safety? Ah-ha-ha, what's that?				
+d2	交通安全? / あっははは、なんだそれ?	Traffic safety? Ah ha ha, what's that?				
 d2	こんな時間まで走ってるんだね。 / 急がないと遅刻しちゃうよ。	You're running this late?||Hurry or you'll be late.				
 d2	あぁ、こんな状態で走らせるわけにはいかない。 / ゼッケンを外しなさい…。 / ゼッケンを外しなさい! / 悪く思うなよ…。こうするしかなかったんだ…。 / 次の大会は一緒に走ろうぜ。 / 早く…治せよ。 / 残念だったな…でもお前はよくやったよ。うん…。 / 位置について!用意!	Ah, I can't let you run in this condition.||Take off your number...||Take off your number!||Don't hold it against me... This was the only way...||Let's run the next race together.||Hurry up... and heal.||Too bad... but you did great. Yeah...||On your marks! Get set!				
 d2	ん?なんだ?	Hm? What?				
