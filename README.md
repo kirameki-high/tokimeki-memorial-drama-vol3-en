@@ -106,9 +106,8 @@ With the files in this repository, the patcher's output is byte-for-byte the sam
 
 ## Known issues
 
-- **The date card is still in Japanese** (for example `2月13日(土) 自室`, "Sat. Feb 13, My room"). The game draws
-  it at runtime as a sprite, and its source hasn't been found yet. The `1999年 冬` ("Winter, 1999") card at the
-  start of a new game is also still in Japanese.
+- The `1999年 冬` ("Winter, 1999") card at the start of a new game is still in Japanese. (The date cards, such
+  as `2月13日(土) 自室`, are in English from v0.7.)
 - The save/load messages (memory full, initialize data, and so on) are still in Japanese.
 - **No full play-test yet.** Disc 1 is being played through; Disc 2 hasn't been played yet. In particular,
   long names on Disc 2 and carrying a Disc 1 save over to Disc 2 haven't been tested.

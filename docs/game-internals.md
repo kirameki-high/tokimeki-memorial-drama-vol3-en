@@ -506,3 +506,13 @@ letters is kept as ASCII:
 - DISPLAY (dialogue), routine at 0x0603b2c8: for an ASCII block the substitution string points at
   block+8, so the name is drawn in the normal proportional English font.
 - Old saves and Japanese names keep the original glyph format and code path.
+
+### Date/place cards (Dec 16)
+The card shown when a day starts (`2月13日(土) / 自室`) is not drawn from text: it is a small 0x8030 picture in
+the scene's own XDT, one per day, listed in the XDT header as 28-byte records `[u32 id][u16 1][u16 0][u32 0]
+[u16 x][u16 y][u16 w][u16 h][u32 chunk][u32 flags]` with ids 0x35xx (0x04xx for the October flashback cards),
+usually 72x22 (date and place) or 72x11 (date only) at (11, 5). Found from a save state: the loaded XDT sits at
+0x06080000 and the shown card is decoded to 0x06089370 from the record list at 0x06080238.
+Disc 1 has 90 cards in seven scene files (S00E7, S00FF, S0180, S0191, S0223, S0342, S0614); places are
+自室 (My Room), 中央公園 (Central Park) and 下校 (After School). tools/datecards.py redraws them in English on the
+card's own gradient ("Sat, Feb 13" / "My Room", Sundays in red) and the build puts them in with the articles.

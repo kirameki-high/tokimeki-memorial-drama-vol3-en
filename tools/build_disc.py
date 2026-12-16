@@ -9,7 +9,8 @@ Steps (see docs/game-internals.md):
      matched by the Japanese text), rewrapped and repacked; the new DPK goes after the end of the data track.
   2. Name tabs: NAMEIDn.DAT / CHNGIDn.DAT redrawn from translations/names.tsv.
   3. Voiced lines: the subtitles inside PN_VOXn.PAC clips (translations/voice.tsv, matched by the clip's text).
-  4. Proofreading minigame: the article pages in DATA.DPK redrawn from translations/articles.py.
+  4. Proofreading minigame: the article pages in DATA.DPK redrawn from translations/articles.py;
+     the date/place cards in the scene files redrawn in English (tools/datecards.py).
   5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py).
   6. Minigame messages kept inside the programs in PROG.DPK (translations/minigames.tsv, tools/progtext.py).
 """
@@ -140,18 +141,20 @@ def build(orig, out, tl=None, log=print):
             if en: bad.append((hex(v), str(e)))
     log('  voice clips with English subtitles: %d%s' % (done, '  failed: %d %s' % (len(bad), bad[:5]) if bad else ''))
 
-    # 4: proofreading articles
-    import articles_dpk, draw_articles
+    # 4: proofreading articles and the date cards (both live in the scene files of DATA.DPK)
+    import articles_dpk, draw_articles, datecards
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = os.path.join(tmp, 'orig'), os.path.join(tmp, 'en')
         os.makedirs(src)
         for name, data in dpk.read(read_file(orig, 'NAUTS/DATA.DPK'))[1]:
-            if re.fullmatch(r'S06[0-9A-F]{2}\.XDT', name): open(os.path.join(src, name), 'wb').write(data)
+            if re.fullmatch(r'S06[0-9A-F]{2}\.XDT', name) or name in datecards.CARDS:
+                open(os.path.join(src, name), 'wb').write(data)
         import contextlib, io
         with contextlib.redirect_stdout(io.StringIO()):
             draw_articles.main(src, os.path.join(tl, 'articles.py'), dst)
+        cards = datecards.main(src, dst)
         n, _ = articles_dpk.apply_to_image(out, dst)
-    log('  proofreading pages: %d' % n)
+    log('  proofreading pages and date cards: %d scene files (%d date cards)' % (n, cards))
 
     # 5: graphics
     import gfx_en
