@@ -1,6 +1,7 @@
 Notes and tools for the Tabidachi no Uta translation.
 
 - `translating.md`: how to edit the translation, rebuild the discs and make a release, plus the style guide and character glossary. **Translators: start here.**
+- `longer-names.md`: how player names were raised from 3 to 8 Latin letters, written so the same fix can be carried to the other Drama Series games (code in `../tools/names/`).
 - `game-internals.md`: everything known about the discs, archives, font, text encoding, script bytecode, voice clips, the proofreading minigame and the graphics.
 
 Tools (`../tools/`, pure Python plus numpy and Pillow):
@@ -19,6 +20,8 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOXn.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT` / `CHNGIDn.DAT`) |
 | `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | The proofreading minigame: XDT image codec, page records, drawing the English pages, rebuilding `DATA.DPK` |
-| `gfx_en.py` | English graphics: credits, title subtitle, cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
+| `datecards.py` | English date/place cards: redraws the small date pictures in the scene files of DATA.DPK (run by the build) |
+| `gfx_en.py` | English graphics: credits, title subtitle and version stamp (from `VERSION`), cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
+| `rollpak.py`, `roll_en.py` | The staff roll after the ending (`ROLLA.PAK` / `ROLLB.PAK` in IMAGES.DPK): row codec, and drawing `../translations/staff_roll.py` into new PAKs (run by the build; `--preview DIR PAK_FOLDER` writes PNGs) |
 | `sh2dis.py` | A small SH-2 disassembler used for research |
 | `fonts/` | Liberation and DejaVu fonts (free licences, see the LICENSE files) used to draw the English graphics, bundled so every build is identical |

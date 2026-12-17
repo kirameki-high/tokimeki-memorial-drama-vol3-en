@@ -103,10 +103,20 @@ def telop(orig):
     new = np.where(new == 0, 0x8000, new | (a & 0x8000))
     return rgb_write(orig, new), im
 
-def ntitle(orig):
-    """Keep the Japanese logo; add the English subtitle under it."""
+def version():
+    """The translation version from the VERSION file in the top folder ('' if missing or empty).
+    Shown on the title screen for testing; empty the file to leave the title screen clean."""
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'VERSION')
+    return open(p, encoding='utf-8').read().strip() if os.path.exists(p) else ''
+
+def ntitle(orig, ver=None):
+    """Keep the Japanese logo; add the English subtitle under it, and the version in the bottom-right corner."""
+    ver = version() if ver is None else ver
     a = rgb_read(orig); rgb = from555(a)
     im = Image.fromarray(rgb).convert('RGBA')
+    if ver:   # small grey text on the pale bottom-right corner, inside the TV-safe area
+        im = Image.alpha_composite(im, text_layer(im.size, [((im.width - 10, im.height - 10), 'EN v' + ver, SANS_B, 9,
+                                                              (110, 110, 125, 255), 'rs')]))
     items = [((160, 186), '~ Song of Departure ~', SERIF_BI, 14, (200, 60, 150, 255), 'mm')]
     glow = text_layer(im.size, [(xy, t, f, s, (255, 255, 255, 255), an) for xy, t, f, s, _, an in items])
     glow = glow.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.7))
