@@ -5,12 +5,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sz, cdsector
 
 def read_iso(img, off, n):
-    out = b''
+    out = bytearray()   # bytearray: += on bytes copies the whole buffer each time
     with open(img, 'rb') as f:
         lba, o = divmod(off, 2048)
         while len(out) < o + n:
             f.seek(lba * 2352 + 16); out += f.read(2048); lba += 1
-    return out[o:o + n]
+    return bytes(out[o:o + n])
 
 def replace(img, dpk_lba, name, data):
     base = dpk_lba * 2048
