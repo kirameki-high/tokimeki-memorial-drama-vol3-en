@@ -133,8 +133,8 @@ These are in this repository's patcher (v0.7.0) but not in a release yet:
   best guesses that still need checking (`NAMES_TO_CHECK` in `translations/staff_roll.py`).
 - The translation version is shown on the title screen, so you can tell builds apart.
 - The series logo in the opening movie: "Tokimeki Memorial / Drama Series" (a new TrueMotion 1 encoder in `tools/movie`).
-- All six disc-change screens ("Please insert DISC 2"). None has been reached by
-  playing yet; one was checked in the game by showing it on the start menu.
+- All six disc-change screens ("Please insert DISC 2"). The one shown when a new game is started from Disc 2 has been
+  seen in game, and one other was checked by showing it on the start menu.
 - The `1999年 冬` card at the start of a new game is "Winter, 1999", and the closing `終` card is "The End"
   (the closing one hasn't been seen in game yet).
 
