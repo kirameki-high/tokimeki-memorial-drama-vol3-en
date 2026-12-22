@@ -10,9 +10,11 @@ Steps (see docs/game-internals.md):
   2. Name tabs: NAMEIDn.DAT / CHNGIDn.DAT redrawn from translations/names.tsv.
   3. Voiced lines: the subtitles inside PN_VOXn.PAC clips (translations/voice.tsv, matched by the clip's text).
   4. Proofreading minigame: the article pages in DATA.DPK redrawn from translations/articles.py;
-     the date/place cards in the scene files redrawn in English (tools/datecards.py).
+     the date/place cards in the scene files (tools/datecards.py) and the opening and closing title
+     cards (tools/titlecards.py) redrawn in English.
   5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py),
      and the staff roll after the ending (translations/staff_roll.py, tools/roll_en.py).
+     Insert Disc screens (tools/diskchange.py) and the logo in the opening movie (tools/movie_logo.py).
   6. Minigame messages kept inside the programs in PROG.DPK (translations/minigames.tsv, tools/progtext.py).
 """
 import argparse, collections, os, re, shutil, sys, tempfile
@@ -143,27 +145,39 @@ def build(orig, out, tl=None, log=print):
     log('  voice clips with English subtitles: %d%s' % (done, '  failed: %d %s' % (len(bad), bad[:5]) if bad else ''))
 
     # 4: proofreading articles and the date cards (both live in the scene files of DATA.DPK)
-    import articles_dpk, draw_articles, datecards
+    import articles_dpk, draw_articles, datecards, titlecards
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = os.path.join(tmp, 'orig'), os.path.join(tmp, 'en')
         os.makedirs(src)
         for name, data in dpk.read(read_file(orig, 'NAUTS/DATA.DPK'))[1]:
-            if re.fullmatch(r'S06[0-9A-F]{2}\.XDT', name) or name in datecards.CARDS:
+            if re.fullmatch(r'S06[0-9A-F]{2}\.XDT', name) or name in datecards.CARDS or name in titlecards.CARDS:
                 open(os.path.join(src, name), 'wb').write(data)
         import contextlib, io
         with contextlib.redirect_stdout(io.StringIO()):
             draw_articles.main(src, os.path.join(tl, 'articles.py'), dst)
         cards = datecards.main(src, dst)
+        titles = titlecards.main(src, dst)
         n, _ = articles_dpk.apply_to_image(out, dst)
-    log('  proofreading pages and date cards: %d scene files (%d date cards)' % (n, cards))
+    log('  proofreading pages and date cards: %d scene files (%d date cards, %d title cards)' % (n, cards, titles))
 
     # 5: graphics
     import gfx_en
     log('  graphics: %d' % gfx_en.apply(out))
 
+    # 5a: Insert Disc screens (PAK.DPK)
+    import diskchange
+    diskchange.apply(out, log)
+
     # 5b: staff roll (ROLLA/ROLLB.PAK in IMAGES.DPK)
     import roll_en
     log('  staff roll: %s' % '; '.join(roll_en.apply(out, tl)))
+
+    # 5c: the series logo in the opening movie (re-encoded TrueMotion 1 frames; needs a C compiler)
+    try:
+        import movie_logo
+        log('  opening movie logo: %s' % movie_logo.apply(out, read_file(orig, movie_logo.PATH), log))
+    except Exception as e:
+        log('  opening movie logo left in Japanese (%s)' % e)
 
     # 6: minigame messages inside the programs (guitar, marathon, album editor)
     import progtext

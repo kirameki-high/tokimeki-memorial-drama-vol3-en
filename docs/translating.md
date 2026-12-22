@@ -94,8 +94,8 @@ when you need the context of a line). `work/` is git-ignored.
 
 ## Making a release
 
-Set the version in `VERSION` (one line, such as `0.7`). Every build shows it in the bottom-right corner of the
-title screen as "EN v0.7", and the patch names carry it. Empty the file to build without the stamp.
+Set the version in `VERSION` (one line, such as `0.7.0`). Every build shows it in the bottom-right corner of the
+title screen as "EN v0.7.0", and the patch names carry it. Empty the file to build without the stamp.
 Then build both discs, then make the xdelta patches and their checksums:
 
 ```bash

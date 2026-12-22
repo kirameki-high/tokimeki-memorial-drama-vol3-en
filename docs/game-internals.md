@@ -472,8 +472,8 @@ Every file keeps its size and goes back in place with dpkpatch.replace.
 - MARATHON.MSP and BGTST.MSP: marathon HUD (ma_hi004-009 stats -> Weight/Power/Pace/Guts/Stamina/Health,
   ma_hi039 Energy/Spirit, ma_hi042 vertical 'Race in N days'). Seen in game (output/gfx_en/marathon_ingame.png).
 - IMAGES.DPK/ROLLA.PAK, ROLLB.PAK: the staff roll in English (see "Staff roll" below). Not yet seen in game.
-- Not done: the disc-change screens (PAK.DPK DSKCHG*.PAK) and the `1999年 冬` card at the start of a new game.
-  The date cards are done (see "Date/place cards" below).
+- PAK.DPK/DSKCHG*.PAK, DATA.DPK/S0139.XDT and S0673.XDT, MOVIE/TKOPEN.AVI: disc-change screens, title cards and the
+  series logo in the opening movie (see the sections below).
 
 ### Player names
 
@@ -534,3 +534,30 @@ with the same heights, encodes it, checks that it decodes back pixel for pixel a
 The new PAKs are about 4.5 KB smaller (113,616 and 113,724 bytes against 118,168 and 118,144), and every entry
 keeps its height, so the scroll stays in time with the song. Name readings that could not be confirmed from an
 English source are listed in NAMES_TO_CHECK in translations/staff_roll.py.
+
+### Disc-change screens (Dec 22)
+PAK.DPK holds six: DSKCHG1/2 (music sheet, "DISC交換" bar), DSKCHG1P/2P (blue, 交換後、決定ボタンを押してください) and
+DSKCHG1S/2S (blue, open the CD door and start from the Multi Player screen). PAK = u32 count, offsets relative to the end
+of the table, entries. The 320x240 picture is the entry starting 80 00 3b d6 00 9e 01 3f, in the 16-bit row codec that
+tools/pak16.py describes (same as Vol. 2). The P files have a second picture after it, 320x88, the dimmed message
+window; it has no lettering of its own, but its table offset moves when the first picture changes size.
+tools/diskchange.py masks the lettering, fills the box from around it and draws the English. A patched DSKCHG2P shown
+in place of the start-menu backdrop (TKOPEN.PAK) displays correctly in the game.
+
+### Title cards (Dec 22)
+S0139.XDT (`1999年　冬`, after the prologue of a new game) and S0673.XDT (`終`, white, bottom right) each hold one 288x144
+picture in the XDT codec. tools/titlecards.py redraws them on their own background colour; both get smaller, and
+DATATBL gets the new sizes together with the articles.
+
+### Opening movie logo (Dec 22)
+TKOPEN.AVI (the same file on both discs) is 288x200 Duck TrueMotion 1, 24 fps, with every second frame a 15-byte
+"no change" frame. The logo is drawn in from frame 452, stands still, has petals pass over it (516-552) and fades out by
+596; the next keyframe is 602. tools/movie:
+- `tm1.c` decodes and encodes TrueMotion 1 (from Vol. 1; its decoder matches ffmpeg on every frame compared). Two changes
+  for this movie: the picture height, and a second starting point in the search for a block's colour, which the pale
+  pink and blue lettering needs.
+- `logo.py` draws the English lettering as round pen strokes in the original's colours and lays it into every frame with
+  the same reveal, petals and fade as the Japanese, measured from the frame itself.
+- `opening.py` encodes frames 452-601 again and rebuilds the AVI index. The rest of the movie is unchanged.
+tools/movie_logo.py picks the finest quality that fits the old file's sectors and writes it in place. In Yabause the
+movie plays through with the English logo.

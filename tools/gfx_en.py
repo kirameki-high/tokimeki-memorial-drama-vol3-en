@@ -11,6 +11,7 @@ import iso, dpkpatch
 FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/'
 SANS_B = FD + 'LiberationSans-Bold.ttf'
 SANS = FD + 'LiberationSans-Regular.ttf'
+SERIF = FD + 'LiberationSerif-Regular.ttf'
 SERIF_BI = FD + 'LiberationSerif-BoldItalic.ttf'
 DEJ_B = FD + 'DejaVuSans-Bold.ttf'
 

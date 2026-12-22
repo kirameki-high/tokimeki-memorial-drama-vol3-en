@@ -78,6 +78,9 @@ For translators, for testing changes to `translations/`, or if your discs don't 
    python -m pip install -r requirements.txt
    ```
 
+   The logo in the opening movie also needs a C compiler on the PATH as `gcc` (on macOS, the Xcode command line
+   tools). Without one the patcher still works and leaves that logo in Japanese.
+
    On Windows you can use `py` wherever this README says `python`; on macOS and Linux, `python3`.
 5. **Run the patcher on the folder that holds your discs:**
 
@@ -96,7 +99,7 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `--tl DIR` | Use other translation files than `translations/` |
 
 The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release: it is
-v0.7-dev2 now, a test build (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
+v0.7.0 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
 xdelta patches, or run the patcher from the `v0.6` tag.
 
 ## Playing
@@ -116,21 +119,24 @@ These apply to v0.6, the current release.
 - Still in Japanese: the disc-change screens and the staff roll, and two short name strings (`藤崎` in GAME01
   #112 and GAME23 #17).
 - The series logo (ときめきメモリアル ドラマシリーズ) in the opening movie stays in Japanese. The movies are in a
-  video format that can't be re-encoded with current tools.
+  video format that no existing tool can write.
 - **No full play-test yet.** Disc 1 is being played through; Disc 2 hasn't been played yet. In particular,
   long names on Disc 2 and carrying a Disc 1 save over to Disc 2 haven't been tested.
 - The cast cards in the ending haven't been checked in game.
 
 ### Fixed since v0.6
 
-These are in this repository's patcher (v0.7-dev2) but not in a release yet:
+These are in this repository's patcher (v0.7.0) but not in a release yet:
 
 - All 90 date and place cards in English on both discs ("Sat, Feb 13 / My Room", "Central Park", "After School").
 - The staff roll in English for both endings. It hasn't been seen in game yet, and some staff name readings are
   best guesses that still need checking (`NAMES_TO_CHECK` in `translations/staff_roll.py`).
 - The translation version is shown on the title screen, so you can tell builds apart.
-
-The `1999年 冬` card is still in Japanese.
+- The series logo in the opening movie: "Tokimeki Memorial / Drama Series" (a new TrueMotion 1 encoder in `tools/movie`).
+- All six disc-change screens ("Please insert DISC 2"). None has been reached by
+  playing yet; one was checked in the game by showing it on the start menu.
+- The `1999年 冬` card at the start of a new game is "Winter, 1999", and the closing `終` card is "The End"
+  (the closing one hasn't been seen in game yet).
 
 ## Helping improve the translation
 

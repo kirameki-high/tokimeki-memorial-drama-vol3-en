@@ -21,6 +21,9 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT` / `CHNGIDn.DAT`) |
 | `xdtimg.py`, `articles.py`, `draw_articles.py`, `articles_dpk.py` | The proofreading minigame: XDT image codec, page records, drawing the English pages, rebuilding `DATA.DPK` |
 | `datecards.py` | English date/place cards: redraws the small date pictures in the scene files of DATA.DPK (run by the build) |
+| `titlecards.py` | The "Winter, 1999" and "The End" cards (run by the build) |
+| `pak16.py`, `diskchange.py` | The disc-change screens in PAK.DPK: picture codec, and drawing them in English (run by the build; `--preview DIR image.bin` writes PNGs) |
+| `movie_logo.py`, `movie/` | The English series logo in the opening movie: drawing, TrueMotion 1 encoder (C, needs `gcc`), AVI rebuild (run by the build) |
 | `gfx_en.py` | English graphics: credits, title subtitle and version stamp (from `VERSION`), cast cards, name-entry tabs and letters, marathon HUD (`--preview DIR image.bin` writes PNGs) |
 | `rollpak.py`, `roll_en.py` | The staff roll after the ending (`ROLLA.PAK` / `ROLLB.PAK` in IMAGES.DPK): row codec, and drawing `../translations/staff_roll.py` into new PAKs (run by the build; `--preview DIR PAK_FOLDER` writes PNGs) |
 | `sh2dis.py` | A small SH-2 disassembler used for research |
