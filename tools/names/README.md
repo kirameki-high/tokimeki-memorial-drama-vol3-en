@@ -9,6 +9,6 @@ The assembled `.bin` files are committed, so a disc build needs no SH-2 toolchai
     ./build.sh            # needs sh4-linux-gnu-as / ld / objcopy (binutils-sh4-linux-gnu)
 
 Fonts: `python3 mkfont.py ../fonts koi6x13.pil` regenerates field.fnt (name boxes; X11 misc-fixed 6x13,
-public domain, converted with PIL's PcfFontFile) and tab.fnt (speaker tab; Liberation Sans).
+public domain, converted with PIL's PcfFontFile) and tab.fnt (speaker tab; Liberation Sans Bold, like the other tabs).
 apply_names.py copies the ASCII width table from the disc's KPRFONT.MDB into the code (symbol kprw),
 used to keep names within the dialogue budget (wrap.NAME_PX, 64 px).
