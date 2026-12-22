@@ -1,10 +1,10 @@
 """Minimal ISO9660 reader for MODE1/2352 images (user data at +16)."""
 import struct, sys
 def sector(f, lba, n=1):
-    out = b''
+    out = []
     for i in range(n):
-        f.seek((lba + i) * 2352 + 16); out += f.read(2048)
-    return out
+        f.seek((lba + i) * 2352 + 16); out.append(f.read(2048))
+    return b''.join(out)   # join, not +=: reading a 55 MB archive with += takes minutes
 def walk(f, lba, size, path=''):
     d = sector(f, lba, (size + 2047) // 2048); i = 0
     while i < size:

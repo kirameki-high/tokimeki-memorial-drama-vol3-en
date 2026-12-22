@@ -11,6 +11,7 @@ internals: edit the English, rebuild, play.
 | `voice.tsv` | The subtitles of **voiced lines**. A voiced line shows the text stored in its voice clip, not the script line, so it has its own sheet: one row per unique clip text (4,791 rows). |
 | `names.tsv` | The speaker name tabs shown above the text box (Japanese tile → English name). |
 | `articles.py` | The school newspaper articles in the proofreading minigame, with their deliberate typos. |
+| `staff_roll.py` | The staff roll after the ending: every role and name, placed on the rows of the original. |
 
 The `.tsv` files are tab-separated text in UTF-8. Open them in LibreOffice Calc, Google Sheets or Excel
 (import as *tab-separated, UTF-8*, and make every column *text* so nothing gets turned into dates or numbers),
@@ -56,6 +57,13 @@ player finds the typo, and the correction is drawn in red ink. Each page must ke
 as the Japanese page** (the game has one hit area per typo), in reading order. The remarks the characters
 make about each typo are ordinary script lines (scene GAME06) in `script.tsv`.
 
+### staff_roll.py
+`entries(which)` lists each section of the roll as `(kind, y, text)` items: `R` a role in the left column, `N` a
+name in the right column, `H` a centred heading, and so on (the kinds are explained at the top of the file). `y`
+is the row where the Japanese line started; keep it, so the English lines up with the scroll. Names are given
+name first. Readings that couldn't be confirmed are listed in `NAMES_TO_CHECK`: when you correct one, change it
+in `entries` too.
+
 ## Rebuild and test
 
 ```bash
@@ -86,7 +94,9 @@ when you need the context of a line). `work/` is git-ignored.
 
 ## Making a release
 
-Build both discs, then make the xdelta patches and their checksums:
+Set the version in `VERSION` (one line, such as `0.7`). Every build shows it in the bottom-right corner of the
+title screen as "EN v0.7", and the patch names carry it. Empty the file to build without the stamp.
+Then build both discs, then make the xdelta patches and their checksums:
 
 ```bash
 python tools/make_xdelta.py "Disc 1 (Track 1).bin" "English/Disc 1 (Track 1).bin" "Disc 2 (Track 1).bin" "English/Disc 2 (Track 1).bin"

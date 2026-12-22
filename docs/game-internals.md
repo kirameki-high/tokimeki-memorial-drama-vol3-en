@@ -464,15 +464,16 @@ patches, move hit polygons (0x8001 chunks) / rects, add DATA.DPK rebuild to buil
 Every file keeps its size and goes back in place with dpkpatch.replace.
 - IMAGES.DPK/TELOP.RGB: "制作・著作 コナミ株式会社" -> "Produced by / KONAMI CO., LTD." (old text inpainted). Seen in game.
 - IMAGES.DPK/NTITLE.RGB: "~ Song of Departure ~" under the Japanese logo. Seen in game (both discs).
+  The bottom-right corner also shows "EN v" + the top-level VERSION file, for testing; an empty VERSION leaves it out.
 - IMAGES.DPK/CRD00-21.TIM: cast cards in English (role / voice actress), 16bpp grey on transparent. Ending only; not yet seen in game.
 - SHOTPAC.DPK/NAME.MSP: name-entry tab buttons (4bpp CLUT TIMs na_bg016/018/019/020/026, 028-031/037) relabelled
   Kanji / ABC / Kana / Sym / Spc with a 5-px pixel font. Seen in game.
 - SHOTPAC.DPK/DIC4.TXT: the かな page (!!平) holds full-width A-Z, a-z, 0-9, －, ．. Seen in game.
 - MARATHON.MSP and BGTST.MSP: marathon HUD (ma_hi004-009 stats -> Weight/Power/Pace/Guts/Stamina/Health,
   ma_hi039 Energy/Spirit, ma_hi042 vertical 'Race in N days'). Seen in game (output/gfx_en/marathon_ingame.png).
-- Not done: the date card overlay (source not found: not SJIS text anywhere, not in SHOTPAC MSP/TTP name lists;
-  likely an XDT scene image) (2月13日(土) 自室), disc-change screens (DSKCHG*.PAK) and
-  staff roll (ROLLA/B.PAK). The .PAK files use a compression not yet decoded.
+- IMAGES.DPK/ROLLA.PAK, ROLLB.PAK: the staff roll in English (see "Staff roll" below). Not yet seen in game.
+- Not done: the disc-change screens (PAK.DPK DSKCHG*.PAK) and the `1999年 冬` card at the start of a new game.
+  The date cards are done (see "Date/place cards" below).
 
 ### Player names
 
@@ -505,3 +506,31 @@ letters is kept as ASCII:
 - DISPLAY (dialogue), routine at 0x0603b2c8: for an ASCII block the substitution string points at
   block+8, so the name is drawn in the normal proportional English font.
 - Old saves and Japanese names keep the original glyph format and code path.
+
+### Date/place cards (Dec 16)
+The card shown when a day starts (`2月13日(土) / 自室`) is not drawn from text: it is a small 0x8030 picture in
+the scene's own XDT, one per day, listed in the XDT header as 28-byte records `[u32 id][u16 1][u16 0][u32 0]
+[u16 x][u16 y][u16 w][u16 h][u32 chunk][u32 flags]` with ids 0x35xx (0x04xx for the October flashback cards),
+usually 72x22 (date and place) or 72x11 (date only) at (11, 5). Found from a save state: the loaded XDT sits at
+0x06080000 and the shown card is decoded to 0x06089370 from the record list at 0x06080238.
+Disc 1 has 90 cards in seven scene files (S00E7, S00FF, S0180, S0191, S0223, S0342, S0614); places are
+自室 (My Room), 中央公園 (Central Park) and 下校 (After School). tools/datecards.py redraws them in English on the
+card's own gradient ("Sat, Feb 13" / "My Room", Sundays in red) and the build puts them in with the articles.
+
+### Staff roll (Dec 15)
+The roll after the ending is IMAGES.DPK/ROLLA.PAK (Shiori's ending, theme "Image of Happiness") and ROLLB.PAK
+(Miharu's ending, "Power of the Starry Sky"); only entry 9, the song credit, differs. IMAGES.DPK is the same on both
+discs. The decoder is in PROG.DPK/ROLL.BIN (loaded at 0x0606F450): pack accessor 0x0604BAF0, entry setup 0x0606FD14
+(returns entry + 72), row decoder 0x0606F960, 4bpp to 16bpp line copy 0x0606FD78.
+- PAK = u32 N, N u32 offsets (relative to the end of the table), then N entries (18).
+- Entry = u32 h0 (rows-1 in bits 6-15), u32 h1 (width-1 in bits 0-9, 200 px), 16 BGR555 palette words (order differs
+  per entry), XTRA chunk (16 bytes), PDAT chunk. The game starts 8 bytes into PDAT's data (those 8 bytes are a stale
+  copy of the first row).
+- Row = byte n, then a nibble stream; the row takes (n+2)*4 bytes. Token = 8 bits on any nibble boundary: op (top
+  2 bits), count = low 6 bits + 1. op0 end of row, op1 count literal nibbles, op2 count transparent, op3 next nibble
+  x count.
+tools/rollpak.py reads the format; tools/roll_en.py draws translations/staff_roll.py (role left, name right, 16 greys)
+with the same heights, encodes it, checks that it decodes back pixel for pixel and replaces both PAKs (build step 5b).
+The new PAKs are about 4.5 KB smaller (113,616 and 113,724 bytes against 118,168 and 118,144), and every entry
+keeps its height, so the scroll stays in time with the song. Name readings that could not be confirmed from an
+English source are listed in NAMES_TO_CHECK in translations/staff_roll.py.

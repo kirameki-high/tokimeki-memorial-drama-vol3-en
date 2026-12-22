@@ -95,7 +95,9 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `-f` | Replace English discs that are already there (re-patching after an update) |
 | `--tl DIR` | Use other translation files than `translations/` |
 
-With the files in this repository, the patcher's output is byte-for-byte the same as the v0.6 xdelta patches.
+The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release: it is
+v0.7-dev2 now, a test build (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
+xdelta patches, or run the patcher from the `v0.6` tag.
 
 ## Playing
 
@@ -119,21 +121,22 @@ These apply to v0.6, the current release.
   long names on Disc 2 and carrying a Disc 1 save over to Disc 2 haven't been tested.
 - The cast cards in the ending haven't been checked in game.
 
-### Coming in v0.7
+### Fixed since v0.6
 
-Being tested now, not in this repository's patcher yet:
+These are in this repository's patcher (v0.7-dev2) but not in a release yet:
 
 - All 90 date and place cards in English on both discs ("Sat, Feb 13 / My Room", "Central Park", "After School").
-- The staff roll in English for both endings. Some staff name readings are best guesses and still need checking.
-- The translation version shown on the title screen, so you can tell builds apart.
+- The staff roll in English for both endings. It hasn't been seen in game yet, and some staff name readings are
+  best guesses that still need checking (`NAMES_TO_CHECK` in `translations/staff_roll.py`).
+- The translation version is shown on the title screen, so you can tell builds apart.
 
-The `1999年 冬` card will still be in Japanese in v0.7.
+The `1999年 冬` card is still in Japanese.
 
 ## Helping improve the translation
 
 Everything a translator edits is in [`translations/`](translations/): `script.tsv` (all story text, one row per
-unique Japanese line), `voice.tsv` (voiced-line subtitles), `names.tsv` (speaker tabs) and `articles.py` (the
-proofreading minigame). Edit the `english` column in a spreadsheet or text editor, rebuild with `patch.py`,
+unique Japanese line), `voice.tsv` (voiced-line subtitles), `names.tsv` (speaker tabs), `articles.py` (the
+proofreading minigame) and `staff_roll.py` (the staff roll). Edit the `english` column in a spreadsheet or text editor, rebuild with `patch.py`,
 and play. [docs/translating.md](docs/translating.md) explains the columns, the formatting rules, the style
 guide and how to start a fresh translation (for example a human one) from empty sheets.
 
