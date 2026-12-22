@@ -1,6 +1,7 @@
 # Longer player names
 
 `apply_names.py IMAGE.bin` patches SUBS1.BIN and DISPLAY.BIN inside NAUTS/PROG.DPK (build_disc.py runs it).
+It also makes the screen ask for the first name before the surname (`ORDER`, `RANDOM`).
 See "Player names longer than 3 characters" in docs/game-internals.md for how it works.
 
 The assembled `.bin` files are committed, so a disc build needs no SH-2 toolchain. To change the code:
