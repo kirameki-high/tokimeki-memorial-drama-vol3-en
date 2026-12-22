@@ -467,7 +467,7 @@ Every file keeps its size and goes back in place with dpkpatch.replace.
   The bottom-right corner also shows "EN v" + the top-level VERSION file, for testing; an empty VERSION leaves it out.
 - IMAGES.DPK/CRD00-21.TIM: cast cards in English (role / voice actress), 16bpp grey on transparent. Ending only; not yet seen in game.
 - SHOTPAC.DPK/NAME.MSP: name-entry tab buttons (4bpp CLUT TIMs na_bg016/018/019/020/026, 028-031/037) relabelled
-  Kanji / ABC / Kana / Sym / Spc with a 7-px pixel font. The OK! / NG! buttons keep their original art. Seen in game.
+  Kanji / ABC / Kana / Sym / Spc with a 7-px pixel font. "NG!" becomes "NO!". Seen in game.
 - SHOTPAC.DPK/DIC4.TXT: the かな page (!!平) holds full-width A-Z, a-z, 0-9, －, ．. Seen in game.
 - MARATHON.MSP and BGTST.MSP: marathon HUD (ma_hi004-009 stats -> Weight/Power/Pace/Guts/Stamina/Health,
   ma_hi039 Energy/Spirit, ma_hi042 vertical 'Race in N days'). Seen in game (output/gfx_en/marathon_ingame.png).

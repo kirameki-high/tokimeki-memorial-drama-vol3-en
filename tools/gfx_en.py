@@ -306,7 +306,15 @@ def name_msp(orig):
         for b, (new, prev) in zip(fam, res):
             p, size = ents[b]; assert len(new) == size
             d[p:p + size] = new; previews[b] = prev
-    # The OK! / NG! buttons (ok_ng008-011) are Latin letters already and stay as they are (Craig: NG, not NO)
+    # OK! / NG! buttons: "NG!" (Japanese for "no good") becomes "NO!", using the O of the OK! button
+    # beside it (same palette; glyph rows 12-22, O at columns 7-15, G at columns 17-25)
+    for ok, ng in (('ok_ng008', 'ok_ng009'), ('ok_ng010', 'ok_ng011')):
+        _, i_ok, _, _ = timpal(orig[ents[ok][0]:ents[ok][0] + ents[ok][1]])
+        p, size = ents[ng]; t = orig[p:p + size]
+        clut, idx, poff, bpp = timpal(t)
+        idx = idx.copy(); idx[12:23, 17:26] = i_ok[12:23, 7:16]
+        d[p:p + size] = timpal_pack(t, idx, poff, bpp)
+        previews[ng] = Image.fromarray(from555(clut[idx] & 0x7fff))
     return bytes(d), previews
 
 # ---------------------------------------------------------------- name entry: Latin letters on the かな page

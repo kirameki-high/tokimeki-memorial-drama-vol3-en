@@ -99,7 +99,7 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `--tl DIR` | Use other translation files than `translations/` |
 
 The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release: it is
-v0.7.0 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
+v0.7.1 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
 xdelta patches, or run the patcher from the `v0.6` tag.
 
 ## Playing
@@ -127,11 +127,12 @@ These apply to v0.6, the current release.
 
 ### Fixed since v0.6
 
-These are in this repository's patcher (v0.7.0) but not in a release yet:
+These are in this repository's patcher (v0.7.1) but not in a release yet:
 
 - All 90 date and place cards in English on both discs ("Sat, Feb 13 / My Room", "Central Park", "After School").
 - The staff roll in English for both endings. It hasn't been seen in game yet, and some staff name readings are
   best guesses that still need checking (`NAMES_TO_CHECK` in `translations/staff_roll.py`).
+- Name entry asks for the first name first, and the tab buttons have larger labels. The decline button says "NO!".
 - The translation version is shown on the title screen, so you can tell builds apart.
 - The series logo in the opening movie: "Tokimeki Memorial / Drama Series" (a new TrueMotion 1 encoder in `tools/movie`).
 - All six disc-change screens ("Please insert DISC 2"). The one shown when a new game is started from Disc 2 has been
