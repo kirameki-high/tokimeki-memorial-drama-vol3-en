@@ -107,6 +107,7 @@ xdelta patches, or run the patcher from the `v0.6` tag.
 - Load the English `.cue` in your emulator (Mednafen/Beetle Saturn, Kronos, Yaba Sanshiro, SSF…) or copy
   the disc to an optical drive emulator. The patch was tested in Yabause.
 - **Name entry:** switch to the **ABC** tab to type in English (up to 8 letters for each name).
+  Enter the first name, press OK!, then the last name.
 - Disc 2 continues from a Disc 1 save.
 
 ## Known issues
