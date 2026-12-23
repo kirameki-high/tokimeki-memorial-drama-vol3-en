@@ -43,4 +43,4 @@ if __name__ == '__main__':
     fd = sys.argv[1]
     # field font: misc-fixed 6x13 (public domain X11 font; converted to PIL format with PcfFontFile)
     open('field.fnt', 'wb').write(build_pixel(sys.argv[2], 13, -1))
-    open('tab.fnt', 'wb').write(build(fd + '/LiberationSans-Regular.ttf', 9, 13, 3))
+    open('tab.fnt', 'wb').write(build(fd + '/LiberationSans-Bold.ttf', 9, 13, 3))

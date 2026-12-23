@@ -6,6 +6,8 @@
 !   +4 u32  MAGIC
 !   +8      ASCII name, NUL terminated, at most 8 letters
 ! The SJIS field (struct+16 / +24) mirrors the first 3 letters, so "is the field empty" checks still work.
+! First name first: field 0 (first box, cursor 0-3) edits the given name and field 1 (second box, cursor 4-7)
+! the surname. The struct layout is the game's own, so dialogue, tabs and saves are unaffected.
 ! Linked at 0x06043a00 (appended to SUBS1.BIN); the game's literal pools are redirected to these entries.
 
         .set STRUCTP, 0x060435b8
@@ -17,6 +19,7 @@
         .set MAXLEN,  8
 
         .text
+        .global my_rand0, my_rand1
         .global kprw, my_insert, my_bs, my_field, my_d374, my_glyph, my_frame, my_pencil
 
 ! ================================================================ typing a character
@@ -203,23 +206,77 @@ bs_orig:
         bra     pop_jmp
         nop
 
+! ================================================================ OK on an empty box: a random Japanese name
+! my_rand0 fills the given name (first box), my_rand1 the surname (second box), from the game's own lists
+my_rand0:
+        mov     #24,r7
+        mov.l   L_given,r6
+        mov.w   W_ngiven,r5
+        bra     rnd
+        nop
+my_rand1:
+        mov     #16,r7
+        mov.l   L_sur,r6
+        mov.w   W_nsur,r5
+rnd:    sts.l   pr,@-r15
+        mov.l   r8,@-r15
+        mov.l   r9,@-r15
+        mov.l   r10,@-r15
+        mov     r5,r8                   ! names in the list
+        mov     r6,r9                   ! list of string pointers
+        mov.l   L_structp,r1
+        mov.l   @r1,r10
+        mov.l   L_random,r0
+        jsr     @r0
+        add     r7,r10                  ! SJIS field
+        mov.l   L_mix,r1                ! it is a running counter, so scramble it first
+        mul.l   r1,r0
+        sts     macl,r0
+        shlr16  r0                      ! 16 bits * count / 65536
+        mulu.w  r8,r0
+        sts     macl,r0
+        shlr16  r0
+        shll2   r0
+        mov.l   @(r0,r9),r1
+        mov     #6,r2                   ! 3 characters
+1:      mov.b   @r1+,r0
+        mov.b   r0,@r10
+        dt      r2
+        bf/s    1b
+        add     #1,r10
+        mov.l   @r15+,r10
+        mov.l   @r15+,r9
+        mov.l   @r15+,r8
+        lds.l   @r15+,pr
+        rts
+        nop
+
+        .align 2
+L_given:   .long 0x0603c038
+L_sur:     .long 0x0603b5f8
+L_random:  .long 0x06008108
+L_mix:     .long 0x9e3779b1
+W_ngiven:  .short 203
+W_nsur:    .short 247
+        .align 2
+
 ! ================================================================ helpers
-! fptrs: r10 = mode -> r8 = block, r9 = SJIS field, r11 = first cursor slot (uses r0)
+! fptrs: r10 = mode (0 given name, 1 surname) -> r8 = block, r9 = SJIS field, r11 = first cursor slot (uses r0)
 fptrs:
         mov.l   L_structp,r0
         mov.l   @r0,r0
         tst     r10,r10
         bf      1f
-        mov.w   W_14c,r8
-        add     r0,r8
-        mov     r0,r9
-        add     #16,r9
-        rts
-        mov     #0,r11
-1:      mov.w   W_1bc,r8
+        mov.w   W_1bc,r8
         add     r0,r8
         mov     r0,r9
         add     #24,r9
+        rts
+        mov     #0,r11
+1:      mov.w   W_14c,r8
+        add     r0,r8
+        mov     r0,r9
+        add     #16,r9
         rts
         mov     #4,r11
 
@@ -556,11 +613,11 @@ my_pencil:
         mov     #3,r0
         cmp/hi  r0,r2
         bt      1f
-        mov.w   W2_14c,r4
+        mov.w   W2_1bc,r4
         add     r3,r4
         bra     2f
         mov     #113,r6
-1:      mov.w   W2_1bc,r4
+1:      mov.w   W2_14c,r4
         add     r3,r4
         mov.w   W2_a9,r6
         add     #-4,r2

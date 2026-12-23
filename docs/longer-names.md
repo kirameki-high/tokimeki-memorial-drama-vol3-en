@@ -47,13 +47,21 @@ Add a second block format and keep every old path working:
   (relocate.py); the DPK checksum is recomputed (dpk.write). Raise the wrap budget per name
   placeholder (wrap.NAME_PX) to the same pixel budget the entry screen enforces.
 
+## First name first
+
+The first box edits the given name and the second the surname. Only the entry screen changes: the name struct
+keeps the game's layout (+16 surname, +24 given), so dialogue, speaker tabs, saves and remembered names
+are unaffected. `ORDER` in apply_names.py lists every instruction that picks a field (insert, delete, draw,
+lengths, confirm) with its swapped version. Pressing OK! on an empty box picks a random Japanese name; that code
+is replaced by `my_rand0` / `my_rand1` so each box draws from the right list.
+
 ## Vol. 3 addresses (overlays load at 0x06038340, file offset = address - 0x06038340)
 
 SUBS1.BIN (0xb670 bytes; new code at 0x06043a00):
 | What | Address |
 |---|---|
 | pointer to name struct | [0x060435b8] |
-| field mode (0 surname, 1 given) / cursor slot 0-7 | 0x06043578 / 0x0604357c |
+| field mode (box 0 / box 1; originally surname / given, now given / surname) / cursor slot 0-7 | 0x06043578 / 0x0604357c |
 | character under the hand (hi byte at +1) | 0x06043570 |
 | insert / delete | 0x060399b0 / 0x06039a88 |
 | draw string into sprite (name boxes) | 0x0603cde8 (sprite obj: +20 width, +22 height, +36 VRAM/8) |

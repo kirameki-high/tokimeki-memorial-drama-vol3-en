@@ -11,6 +11,7 @@ import iso, dpkpatch
 FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts') + '/'
 SANS_B = FD + 'LiberationSans-Bold.ttf'
 SANS = FD + 'LiberationSans-Regular.ttf'
+SERIF = FD + 'LiberationSerif-Regular.ttf'
 SERIF_BI = FD + 'LiberationSerif-BoldItalic.ttf'
 DEJ_B = FD + 'DejaVuSans-Bold.ttf'
 
@@ -238,53 +239,63 @@ TABS = {'漢字': 'Kanji', 'かな': 'ABC', 'カナ': 'Kana', '記号': 'Sym', '
 BUTTONS = {'na_bg016': '漢字', 'na_bg018': 'かな', 'na_bg019': 'カナ', 'na_bg020': '記号', 'na_bg026': '空白',
            'na_bg028': '漢字', 'na_bg029': 'かな', 'na_bg030': 'カナ', 'na_bg031': '記号', 'na_bg037': '空白'}
 
-# 3x5 / 4x5 pixel font for the tiny button labels
+# Pixel font for the button labels: 7-px capitals, 5-px small letters, 2 rows below the baseline (9 rows in all)
 PIX = {
- 'A': ['.#.', '#.#', '###', '#.#', '#.#'], 'B': ['##.', '#.#', '##.', '#.#', '##.'], 'C': ['.##', '#..', '#..', '#..', '.##'],
- 'K': ['#.#', '#.#', '##.', '#.#', '#.#'], 'S': ['.##', '#..', '.#.', '..#', '##.'],
- 'a': ['...', '##.', '.##', '#.#', '.##'], 'n': ['...', '##.', '#.#', '#.#', '#.#'], 'j': ['.#', '..', '.#', '.#', '#.'],
- 'i': ['#', '.', '#', '#', '#'], 'y': ['...', '#.#', '#.#', '.##', '##.'], 'm': ['.....', '####.', '#.#.#', '#.#.#', '#.#.#'],
- 'p': ['...', '##.', '#.#', '##.', '#..'], 'c': ['...', '.##', '#..', '#..', '.##'], 'e': ['...', '.#.', '###', '#..', '.##'],
+ 'A': ['.##.', '#..#', '#..#', '####', '#..#', '#..#', '#..#'], 'B': ['###.', '#..#', '#..#', '###.', '#..#', '#..#', '###.'],
+ 'C': ['.###', '#...', '#...', '#...', '#...', '#...', '.###'], 'K': ['#..#', '#..#', '#.#.', '##..', '#.#.', '#..#', '#..#'],
+ 'S': ['.###', '#...', '#...', '.##.', '...#', '...#', '###.'],
+ 'a': ['....', '....', '.##.', '...#', '.###', '#..#', '.###'], 'n': ['....', '....', '###.', '#..#', '#..#', '#..#', '#..#'],
+ 'i': ['#', '.', '#', '#', '#', '#', '#'], 'j': ['.#', '..', '.#', '.#', '.#', '.#', '.#', '.#', '#.'],
+ 'm': ['.....', '.....', '####.', '#.#.#', '#.#.#', '#.#.#', '#.#.#'],
+ 'y': ['....', '....', '#..#', '#..#', '#..#', '#..#', '.###', '...#', '.##.'],
+ 'p': ['....', '....', '###.', '#..#', '#..#', '#..#', '###.', '#...', '#...'],
+ 'c': ['...', '...', '.##', '#..', '#..', '#..', '.##'],
 }
 
 def pix_text(t):
-    rows = [''] * 5
+    rows = [''] * 9
     for k, ch in enumerate(t):
-        g = PIX[ch]
-        for r in range(5): rows[r] += ('.' if k else '') + g[r]
+        g = PIX[ch]; g = g + ['.' * len(g[0])] * (9 - len(g))
+        for r in range(9): rows[r] += ('.' if k else '') + g[r]
     return rows
 
-# Text area of each button family (rows y0..y1, columns x0..x1), read off the pixel dumps.
-RECTS = {'pill': (4, 17, 7, 28), 'gpill': (4, 17, 7, 28), 'space': (9, 17, 2, 19)}
+# Text area of each button family (rows y0..y1, columns x0..x1), read off the pixel dumps, the row of the
+# capitals' top, and the palette index of each row where it can't be worked out.
+RECTS = {'pill': (4, 17, 7, 28, 7, None),
+         'space': (8, 17, 3, 20, 8, [3, 3, 4, 4, 5, 5, 6, 6, 6, 6])}   # one button only, so its shading is given row by row
 
 def relabel_group(ds, labels, rect):
+    """Swap the Japanese label of each button for an English one. The button under the letters is rebuilt from the
+    other buttons of the same group (same artwork, different letters), else from the plain pixels of the same row."""
+    y0, y1, x0, x1, top, ramp = rect
+    parsed = [timpal(d) for d in ds]; clut = parsed[0][0]
+    assert all((p[0] == clut).all() for p in parsed)
+    lum = from555(clut & 0x7fff).astype(int).sum(2)[0]
+    ink = int(np.flatnonzero(clut == 0xa108)[0])
+    skip = set(np.argsort(-lum)[:2].tolist())                 # the two lightest = letter outline (and gloss)
+    skip |= set(np.flatnonzero(lum < lum[ink] + 60).tolist())  # letters
+    rgb = from555(clut & 0x7fff).astype(int)[0]
+    skip |= set(np.flatnonzero(rgb.max(1) - rgb.min(1) < 24).tolist())  # greys = letter edges
+    stack = np.stack([p[1] for p in parsed]); bg = parsed[0][1].copy()
+    for y in range(y0, y1 + 1):
+        op = np.flatnonzero(stack[0][y])
+        if len(op) < 6: continue
+        L, R = max(op[0] + 2, x0), min(op[-1] - 2, x1)
+        if ramp: bg[y, L:R + 1] = ramp[y - y0]; continue
+        plain = [int(v) for v in stack[:, y, op[0] + 2:op[-1] - 1].ravel() if int(v) not in skip]
+        fill = max(set(plain), key=plain.count) if plain else int(bg[y - 1, (L + R) // 2])
+        bg[y, L:R + 1] = fill
     outs = []
-    for d, label in zip(ds, labels):
-        clut, idx, poff, bpp = timpal(d)
-        lum = from555(clut & 0x7fff).astype(int).sum(2)[0]
-        ink = int(np.flatnonzero(clut == 0xa108)[0])
-        light = set(np.argsort(-lum)[:2].tolist())            # the two lightest = gloss / letter outline
-        dark = set(np.flatnonzero(lum < lum[ink] + 60).tolist())
-        new = idx.copy(); h, w = new.shape
-        y0, y1, x0, x1 = rect
-        for y in range(y0, y1 + 1):
-            op = np.flatnonzero(idx[y])
-            if len(op) < 6: continue
-            L, R = op[0] + 2, op[-1] - 2
-            cand = [int(idx[y, x]) for x in list(range(L, max(L, x0))) + list(range(min(R, x1) + 1, R + 1))
-                    if int(idx[y, x]) not in dark | light]
-            if not cand: cand = [int(new[y - 1, (L + R) // 2])]
-            fill = max(set(cand), key=cand.count)
-            for x in range(max(L, x0), min(R, x1) + 1): new[y, x] = fill
-        rows = pix_text(label); gw = len(rows[0])
-        cy = (y0 + y1 + 1) // 2; cx = (x0 + x1 + 1) // 2
-        for r in range(5):
+    for (_, idx, poff, bpp), d, label in zip(parsed, ds, labels):
+        new = idx.copy(); new[y0:y1 + 1, x0:x1 + 1] = bg[y0:y1 + 1, x0:x1 + 1]
+        rows = pix_text(label); gw = len(rows[0]); left = (x0 + x1 + 1 - gw) // 2
+        for r in range(9):
             for c in range(gw):
-                if rows[r][c] == '#': new[cy - 2 + r, cx - gw // 2 + c] = ink
+                if rows[r][c] == '#': new[top + r, left + c] = ink
         outs.append((timpal_pack(d, new, poff, bpp), Image.fromarray(from555(clut[new] & 0x7fff))))
     return outs
 
-FAMILIES = [(['na_bg016', 'na_bg018', 'na_bg019', 'na_bg020'], 'pill'), (['na_bg028', 'na_bg029', 'na_bg030', 'na_bg031'], 'gpill'),
+FAMILIES = [(['na_bg016', 'na_bg018', 'na_bg019', 'na_bg020'], 'pill'), (['na_bg028', 'na_bg029', 'na_bg030', 'na_bg031'], 'pill'),
             (['na_bg026'], 'space'), (['na_bg037'], 'space')]
 
 def name_msp(orig):
