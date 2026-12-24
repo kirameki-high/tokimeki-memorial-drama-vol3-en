@@ -532,8 +532,8 @@ discs. The decoder is in PROG.DPK/ROLL.BIN (loaded at 0x0606F450): pack accessor
 tools/rollpak.py reads the format; tools/roll_en.py draws translations/staff_roll.py (role left, name right, 16 greys)
 with the same heights, encodes it, checks that it decodes back pixel for pixel and replaces both PAKs (build step 5b).
 The new PAKs are about 4.5 KB smaller (113,616 and 113,724 bytes against 118,168 and 118,144), and every entry
-keeps its height, so the scroll stays in time with the song. Name readings that could not be confirmed from an
-English source are listed in NAMES_TO_CHECK in translations/staff_roll.py.
+keeps its height, so the scroll stays in time with the song. Name readings that could not be confirmed from a
+published source are listed in NAMES_TO_CHECK in translations/staff_roll.py.
 
 ### Disc-change screens (Dec 22)
 PAK.DPK holds six: DSKCHG1/2 (music sheet, "DISC交換" bar), DSKCHG1P/2P (blue, 交換後、決定ボタンを押してください) and
