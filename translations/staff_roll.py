@@ -41,28 +41,28 @@ def entries(which):
             ('R', 180, 'Voice Check /\nCorrection'), ('N', 180, 'Hiroe Noguchi'), ('N', 202, 'Maki Kirioka'),
             ('N', 224, 'Miki Ito'), ('N', 246, 'Masashi Watanabe'), ('S', 259, '(KCE school)'),
             ('R', 279, 'Sound Effects'), ('N', 279, 'Maki Kirioka'), ('N', 302, 'Hiroe Noguchi'),
-            ('R', 334, 'Subtitle Editing'), ('N', 334, 'Tadashi Imanari')]
+            ('R', 334, 'Subtitle Editing'), ('N', 334, 'Masashi Imanari')]
     E[3] = [('H', 0, 'Programming'),
-            ('R', 29, 'System Programming'), ('N', 29, 'Yoichi Yui'), ('N', 53, 'Kazumitsu Uehara'), ('N', 76, 'Noriaki Okamura'),
+            ('R', 29, 'System Programming'), ('N', 29, 'Yoichi Yui'), ('N', 53, 'Kazunobu Uehara'), ('N', 76, 'Noriaki Okamura'),
             ('R', 109, 'Sound Programming'), ('N', 109, 'Kazuki Muraoka'), ('N', 132, 'Kazunori Hideya'),
             ('R', 163, 'Programming'), ('N', 163, 'Yoichi Yui'), ('N', 186, 'Fumito Miyauchi')]
     E[4] = [('H', 0, 'Mini-games'),
             ('R', 29, 'Part Director'), ('N', 29, 'Yoichi Yui'),
             ('R', 63, 'Characters'), ('N', 63, 'Makoto Akashi'),
             ('R', 94, 'Graphics'), ('N', 94, 'Hitomi Terada'), ('N', 117, 'Tsubasa Masao'),
-            ('R', 148, 'Programming'), ('N', 148, 'Yoichi Yui'), ('N', 171, 'Tadashi Imanari'),
+            ('R', 148, 'Programming'), ('N', 148, 'Yoichi Yui'), ('N', 171, 'Masashi Imanari'),
             ('N', 194, 'Kazuya Kubo'), ('S', 207, '(KCE school)')]
     E[5] = []
     E[6] = [('H', 0, 'Package'),
-            ('R', 29, 'Package Design'), ('N', 29, 'Takashi Kanehara'),
-            ('R', 68, 'Manual'), ('N', 68, 'Takashi Kanehara'), ('N', 95, 'Ryosaku Ueno')]
+            ('R', 29, 'Package Design'), ('N', 29, 'Takashi Kinbara'),
+            ('R', 68, 'Manual'), ('N', 68, 'Takashi Kinbara'), ('N', 95, 'Ryosaku Ueno')]
     E[7] = [('H', 0, 'Voice Recording'),
             ('R', 30, 'Recording Director'), ('N', 30, 'Sumiko Shindo'), ('S', 43, '(KME)'),
             ('N', 56, 'Takashi Sasugano'), ('S', 69, '(KME)'),
             ('R', 87, 'Recording / MA\nStudios'), ('N', 87, 'Studio Echo'), ('N', 107, 'Prosen Studio')]
     E[8] = [('H', 4, 'Opening Animation'),
             ('R', 49, 'Director'), ('N', 49, 'Yasunori Ide'), ('S', 62, '(Dessin Doll)'),
-            ('R', 79, 'Storyboard'), ('N', 79, 'Kenichi Hachiya'),
+            ('R', 79, 'Storyboard'), ('N', 79, 'Kenichi Yatagai'),
             ('R', 107, 'Character Design /\nAnimation'), ('N', 107, 'Hiroyuki Horiuchi'),
             ('R', 137, 'Art Director'), ('N', 137, 'Junichi Higashi'), ('S', 150, '(Studio Easter)'),
             ('R', 166, 'Color Design'), ('N', 166, 'Keiko Shibuya'),
@@ -75,12 +75,12 @@ def entries(which):
             ('R', 437, 'Paint Check'), ('N', 437, 'Yurika Yanagisawa'),
             ('R', 465, 'Special Effects'), ('N', 465, 'Makoto Nishiyama'),
             ('R', 494, 'Backgrounds'), ('N', 494, 'Sadako Minamisawa'), ('N', 512, 'Tomoko Takahashi'),
-            ('R', 542, 'Photography'), ('N', 542, 'Masaaki Fujita'), ('N', 561, 'Hiroshi Isagawa'), ('N', 579, 'Hideo Suzuki'),
+            ('R', 542, 'Photography'), ('N', 542, 'Masaaki Fujita'), ('N', 561, 'Hiroshi Isakawa'), ('N', 579, 'Hideo Suzuki'),
             ('R', 609, 'Film Lab'), ('N', 609, 'Tokyo Laboratory'),
             ('R', 638, 'Film'), ('N', 638, 'Fujifilm'),
             ('R', 667, 'Production\nAssistant'), ('N', 667, 'Shunichi Anraku'),
             ('R', 697, 'Animation Producer'), ('N', 697, 'Takeshi Anzai'),
-            ('R', 727, 'Animation Studio'), ('N', 727, 'Domu')]
+            ('R', 727, 'Animation Studio'), ('N', 727, 'Daume')]
     E[9] = [('H', 0, 'Theme Song'), ('T', 29, title),
             ('L', 54, 'Lyrics:'), ('N', 54, 'Natsu Akiyama'), ('L', 74, 'Music:'), ('N', 74, 'Maki Kirioka'),
             ('L', 94, 'Arrangement:'), ('N', 94, 'Motoyoshi Iwasaki'), ('L', 114, 'Vocals:'), ('N', 114, singer),
@@ -88,8 +88,8 @@ def entries(which):
             ('L', 148, 'Directed by'), ('N', 148, 'Takashi Sasugano'), ('S', 161, '(KME)'),
             ('L', 173, 'Assisted by'), ('N', 173, 'Sumiko Shindo'), ('S', 186, '(KME)')]
     E[10] = [('H', 0, 'Insert Songs'), ('T', 30, '"Falling for You Little by Little"'),
-             ('L', 54, 'Lyrics:'), ('N', 54, 'Rio Takagi'), ('L', 74, 'Music:'), ('N', 74, 'Masaru Seki'),
-             ('L', 94, 'Arrangement:'), ('N', 94, 'Makoto Aoyagi &'), ('N', 106, 'Masaru Seki'),
+             ('L', 54, 'Lyrics:'), ('N', 54, 'Rio Takagi'), ('L', 74, 'Music:'), ('N', 74, 'Show Seki'),
+             ('L', 94, 'Arrangement:'), ('N', 94, 'Makoto Aoyagi &'), ('N', 106, 'Show Seki'),
              ('L', 118, 'Vocals:'), ('N', 118, 'Mie Kuribayashi'), ('P', 134, '(King Records)', 112),
              ('T', 155, '"Tomorrow ~Only You~"'), ('P', 166, '(instrumental)', 112),
              ('L', 179, 'Lyrics:'), ('N', 179, 'Natsu Akiyama'), ('L', 198, 'Music:'), ('N', 198, 'Mari Konishi'),
@@ -131,17 +131,13 @@ def entries(which):
     E[17] = [('H', 0, 'Produced by'), ('C', 21, 'KONAMI CO., LTD.')]
     return E
 
-# Readings that could not be confirmed from an English source (for Craig's review).
+# Readings that could not be confirmed from a published source: the usual reading of the kanji is used.
+# 関将 is a composer who styles himself "Seki Show", but nothing found ties him to this song.
 NAMES_TO_CHECK = {
-    '中島健志': 'Takeshi Nakajima', '光永哲子': 'Tetsuko Mitsunaga', '大森崇博': 'Takahiro Omori', '中出絵里': 'Eri Nakade',
-    '野口洋江': 'Hiroe Noguchi', '今成匡志': 'Tadashi Imanari', '植原一充': 'Kazumitsu Uehara', '秀谷和則': 'Kazunori Hideya',
-    '宮内文人': 'Fumito Miyauchi', '久保一也': 'Kazuya Kubo', '金原貴史': 'Takashi Kanehara', '上野亮作': 'Ryosaku Ueno',
-    '進藤澄子': 'Sumiko Shindo', '流石野孝': 'Takashi Sasugano', '八谷賢一': 'Kenichi Hachiya', '東潤一': 'Junichi Higashi',
-    '秋吉育子': 'Ikuko Akiyoshi', '浦田武治': 'Takeharu Urata', '諫川弘': 'Hiroshi Isagawa', '安楽春一': 'Shunichi Anraku',
-    '安西武': 'Takeshi Anzai', '童夢': 'Domu', '秋山奈津': 'Natsu Akiyama', '高樹リオ': 'Rio Takagi', '関将': 'Masaru Seki',
-    '小西真理': 'Mari Konishi', '井内正博': 'Masahiro Iuchi', 'さゆ鈴': 'Sayurin', '青柳文恵': 'Fumie Aoyagi',
+    '中島健志': 'Takeshi Nakajima', '光永哲子': 'Tetsuko Mitsunaga', '久保一也': 'Kazuya Kubo', '流石野孝': 'Takashi Sasugano',
+    '浦田武治': 'Takeharu Urata', '安楽春一': 'Shunichi Anraku', '秋山奈津': 'Natsu Akiyama', '高樹リオ': 'Rio Takagi',
+    '関将': 'Show Seki', '小西真理': 'Mari Konishi', '井内正博': 'Masahiro Iuchi', 'さゆ鈴': 'Sayurin', '青柳文恵': 'Fumie Aoyagi',
     '青木健志': 'Kenji Aoki', '木皿拓紀': 'Hiroki Kisara', '椙田佳生': 'Yoshio Sugita', '古本剛之': 'Takeyuki Furumoto',
     '松永丈典': 'Takenori Matsunaga', '横田和光': 'Kazumitsu Yokota', '二瓶朋史': 'Tomofumi Nihei', '佐野和久': 'Kazuhisa Sano',
-    '津田昌宏': 'Masahiro Tsuda', '斉木隆': 'Takashi Saiki', '久保智和': 'Tomokazu Kubo', '福武茂': 'Shigeru Fukutake',
-    '新谷早苗': 'Sanae Shintani', 'リトルバッハ': 'Little Bach', 'すたじおガッシュ': 'Studio Gash', 'スタジオポッケ': 'Studio Pocke',
+    '津田昌宏': 'Masahiro Tsuda', '斉木隆': 'Takashi Saiki', '久保智和': 'Tomokazu Kubo',
 }
