@@ -15,7 +15,8 @@ Steps (see docs/game-internals.md):
   5. Graphics: credits, title subtitle, cast cards, name-entry tabs, marathon HUD (tools/gfx_en.py),
      and the staff roll after the ending (translations/staff_roll.py, tools/roll_en.py).
      Insert Disc screens (tools/diskchange.py) and the logo in the opening movie (tools/movie_logo.py).
-  6. Minigame messages kept inside the programs in PROG.DPK (translations/minigames.tsv, tools/progtext.py).
+  6. Minigame messages kept inside the programs in PROG.DPK (translations/minigames.tsv, tools/progtext.py),
+     and the backup-memory messages there (translations/system.tsv, tools/sysmsg.py).
 """
 import argparse, collections, os, re, shutil, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -108,7 +109,7 @@ def build(orig, out, tl=None, log=print):
                 fallback = [E.get(w2i.get(w)) for w in cl['lines']]
                 # voice.tsv wins (looked up by the clip's own text below); else head + continuation lines
                 voice_jobs.setdefault(cl['clip'], ' '.join(x for x in fallback if x) if all(fallback) else None)
-            data, rep = reinsert.rebuild(data, E)
+            data, rep = reinsert.rebuild(data, E, reinsert.LIST_LINES.get(name, ()))
             report.append((name, len(E), rep))
         elif name.endswith('.SZ'):
             code, strings, _ = sz.parse(data)
@@ -182,6 +183,9 @@ def build(orig, out, tl=None, log=print):
     # 6: minigame messages inside the programs (guitar, marathon, album editor)
     import progtext
     log('  minigame messages: %d' % progtext.apply(out, os.path.join(tl, 'minigames.tsv'), T, log))
+
+    import sysmsg
+    log('  save and memory messages: %d' % sysmsg.apply(out, os.path.join(tl, 'system.tsv'), T, log))
 
     # 7: longer player names (name entry + dialogue overlays in PROG.DPK)
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names'))

@@ -99,7 +99,7 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `--tl DIR` | Use other translation files than `translations/` |
 
 The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release: it is
-v0.7.1 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
+v0.7.2 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
 xdelta patches, or run the patcher from the `v0.6` tag.
 
 ## Playing
@@ -127,7 +127,7 @@ These apply to v0.6, the current release.
 
 ### Fixed since v0.6
 
-These are in this repository's patcher (v0.7.1) but not in a release yet:
+These are in this repository's patcher (v0.7.2) but not in a release yet:
 
 - All 90 date and place cards in English on both discs ("Sat, Feb 13 / My Room", "Central Park", "After School").
 - The staff roll in English for both endings. It hasn't been seen in game yet, and some staff name readings are
@@ -139,12 +139,15 @@ These are in this repository's patcher (v0.7.1) but not in a release yet:
   seen in game, and one other was checked by showing it on the start menu.
 - The `1999年 冬` card at the start of a new game is "Winter, 1999", and the closing `終` card is "The End"
   (the closing one hasn't been seen in game yet).
+- The backup-memory messages (memory full, erase all data, and so on) are in English, on the title, menu and main programs.
+- Five short option labels that had no room for English: `藤崎` ("Fujisaki") in GAME01 #112 and GAME23 #17, and the
+  three speed settings in GAME37. The labels around them read like the developers' test menus, so you may never see them.
 
 ## Helping improve the translation
 
 Everything a translator edits is in [`translations/`](translations/): `script.tsv` (all story text, one row per
 unique Japanese line), `voice.tsv` (voiced-line subtitles), `names.tsv` (speaker tabs), `articles.py` (the
-proofreading minigame) and `staff_roll.py` (the staff roll). Edit the `english` column in a spreadsheet or text editor, rebuild with `patch.py`,
+proofreading minigame), `minigames.tsv` and `system.tsv` (messages inside the programs) and `staff_roll.py` (the staff roll). Edit the `english` column in a spreadsheet or text editor, rebuild with `patch.py`,
 and play. [docs/translating.md](docs/translating.md) explains the columns, the formatting rules, the style
 guide and how to start a fresh translation (for example a human one) from empty sheets.
 
