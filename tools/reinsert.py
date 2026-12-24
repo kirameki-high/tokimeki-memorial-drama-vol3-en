@@ -17,6 +17,9 @@ from wrap import wrap, px
 MAX_SZ = 101900   # largest GAMExx.SZ proven to load (note 08)
 TEXT_OP = re.compile(rb'\xc0[\x6a\x6b\x6e]\xe3..(..)', re.S)
 MENU_OP = re.compile(rb'\x9f\x00\x13.(..)\x09', re.S)
+# Short labels in option lists that have no room for English in place. Checked by hand: the only place each
+# one's position appears in the code is its option-list entry, so it can move like a text line.
+LIST_LINES = {'GAME01.SZ': (112,), 'GAME23.SZ': (17,), 'GAME37.SZ': (11, 12, 13)}
 ALIASES = {'{SURNAME}': '#高見#', '{NAME}': '#公人#'}
 def ALIASES_APPLY(text):
     """Voice subtitles are plain ASCII; name variables are not supported there yet (reported, not dropped)."""
@@ -59,8 +62,8 @@ def offsets(strings):
     for x in strings: offs.append(o); o += len(x) + 1
     return offs
 
-def rebuild(data, english):
-    """english: {string_index: english_text}. Returns (new file bytes, report dict)."""
+def rebuild(data, english, list_lines=()):
+    """english: {string_index: english_text}; list_lines: indexes from LIST_LINES. Returns (new file bytes, report dict)."""
     code, strings, trailer = sz.parse(data)
     table = bytearray(data[4 + len(code):4 + len(code) + struct.unpack('>H', data[2:4])[0]])
     offs = offsets(strings)
@@ -74,6 +77,10 @@ def rebuild(data, english):
     for m in MENU_OP.finditer(code):
         w = int.from_bytes(m.group(1), 'big')
         if w in w2i: fields.setdefault(w2i[w], []).append(m.start(1))
+    for i in list_lines:
+        w = ((offs[i] + 1) // 2).to_bytes(2, 'big'); at = code.find(w)
+        assert at >= 0 and code.find(w, at + 1) < 0, 'option %d: not exactly one reference' % i
+        fields[i] = [at]
     # other commands that take a line position: c0 00 W (letters), c0 51 W (file names), c0 71 W W.. (choices)
     other = set(int.from_bytes(m.group(1), 'big') for m in re.finditer(rb'\xc0[\x00\x51](..)', code, re.S))
     for m in re.finditer(rb'\xc0\x71((?:..){2,6})', code, re.S):

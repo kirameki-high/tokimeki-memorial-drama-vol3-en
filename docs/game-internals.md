@@ -561,3 +561,23 @@ TKOPEN.AVI (the same file on both discs) is 288x200 Duck TrueMotion 1, 24 fps, w
 - `opening.py` encodes frames 452-601 again and rebuilds the AVI index. The rest of the movie is unchanged.
 tools/movie_logo.py picks the finest quality that fits the old file's sectors and writes it in place. In Yabause the
 movie plays through with the English logo.
+
+---
+
+## Backup-memory messages (v0.7.2)
+
+The messages about save memory (full, unusable, erase all data, choose console or cartridge RAM) are not in the
+scene scripts. OPEN.BIN, MENU.BIN and ITP.BIN in PROG.DPK each hold the same 0x55c-byte block, at file offsets 0xd134,
+0x4900 and 0x11fe4 (these three load at 0x06056680, unlike SUBS1 and DISPLAY). Only the pointer tables to the device
+names (block + 0x2d8 and + 0x558) differ.
+
+- Encoding: the voice-subtitle codes for Japanese, plus single plain ASCII bytes ("RAM", "(72", "%s", "%d"). English is
+  written as plain ASCII, one byte a letter, and `|` (0x7c) breaks a line.
+- `translations/system.tsv` holds each message once; `tools/sysmsg.py` writes it to all three programs, in place, and leaves
+  a message in Japanese if it is too long, too wide or loses its %s / %d.
+- They use the dialogue box. Keep them to 3 lines: test strings longer than one page never appeared.
+- To see them in Yabause, boot with a backup RAM file that is nearly full. The "memory is full" message comes after
+  PRESS START; answering No leads to the memory-manager instructions.
+
+Option lists: some labels sit in bytecode lists where the line position W is followed by `08` or `09`. `LIST_LINES` in
+tools/reinsert.py names the five short ones that are moved to make room (GAME01, GAME23, GAME37).
