@@ -130,13 +130,15 @@ def build(orig, out, tl=None, log=print):
     vbase = {p: l for p, l, _ in iso.files(out)}['NAUTS/PN_VOX%s.PAC' % disc]
     with open(out, 'rb') as f:
         secs = {v: iso.sector(f, vbase + v, 1) for v in voice_jobs}
-    done, bad = 0, []
+    done, bad, left = 0, [], []
     for v, en in sorted(voice_jobs.items()):
         try:
             _, old = vox.parse(secs[v])
             vt = ' / '.join(vox.decode(e['text'], T) for e in old)
             en = voice_en.get(vt, en)
-            if not en: continue
+            if not en:
+                if JP_TEXT.search(vt): left.append(hex(v))
+                continue
             if not vt.strip() or old[-1]['start'] + old[-1]['length'] <= old[0]['start']:
                 continue  # clip shows no subtitle in the original (e.g. a sniffle): leave it as it is
             new = vox.build(secs[v], vox.english_entries(old, reinsert.ALIASES_APPLY(en)))
@@ -144,6 +146,7 @@ def build(orig, out, tl=None, log=print):
         except Exception as e:
             if en: bad.append((hex(v), str(e)))
     log('  voice clips with English subtitles: %d%s' % (done, '  failed: %d %s' % (len(bad), bad[:5]) if bad else ''))
+    if left: log('  voice clips left in Japanese (no row in voice.tsv): %d %s' % (len(left), left[:10]))
 
     # 4: proofreading articles and the date cards (both live in the scene files of DATA.DPK)
     import articles_dpk, draw_articles, datecards, titlecards

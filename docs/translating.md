@@ -8,7 +8,7 @@ internals: edit the English, rebuild, play.
 | File | What it holds |
 |---|---|
 | `script.tsv` | All story text, menus, choices and letters: **one row per unique Japanese line** (16,038 rows). The same English is used everywhere that Japanese line appears, on both discs. |
-| `voice.tsv` | The subtitles of **voiced lines**. A voiced line shows the text stored in its voice clip, not the script line, so it has its own sheet: one row per unique clip text (4,791 rows). |
+| `voice.tsv` | The subtitles of **voiced lines**. A voiced line shows the text stored in its voice clip, not the script line, so it has its own sheet: one row per unique clip text (4,800 rows). |
 | `names.tsv` | The speaker name tabs shown above the text box (Japanese tile → English name). |
 | `articles.py` | The school newspaper articles in the proofreading minigame, with their deliberate typos. |
 | `staff_roll.py` | The staff roll after the ending: every role and name, placed on the rows of the original. |
@@ -33,7 +33,7 @@ or in any text editor. Save them back as tab-separated UTF-8, with the same colu
 `id`, `voice_text` (the clip's Japanese subtitle, ` / ` between its pages; don't edit), `english`,
 `speaker`, `clips` (how many clips show it), `script_text` (the script line(s) it belongs to), `first_seen`.
 Rows whose id is `d2` are clip texts that only exist on Disc 2. A voiced clip with no English here falls
-back to the English of its script line(s).
+back to the English of its script line(s), if all of them have English. The build lists any clip left in Japanese.
 
 ## Writing the English
 
