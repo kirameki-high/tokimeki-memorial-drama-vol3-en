@@ -3,10 +3,10 @@
 Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol. 3: Tabidachi no Uta*
 (ときめきメモリアル ドラマシリーズ Vol.3 旅立ちの詩, Konami, 1999, two discs) into English. The game's own
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines, the
-speaker name tabs and the proofreading minigame's newspaper articles, and translates the credits, title,
-cast cards, name entry and marathon screens.
+speaker name tabs and the proofreading minigame's newspaper articles, and translates the date cards, title,
+cast cards, staff roll, name entry, marathon and disc-change screens.
 
-**Version 0.6 (beta).** The whole script is translated, but the game hasn't been played through from start
+**Version 0.7.4 (beta).** The whole script is translated, but the game hasn't been played through from start
 to finish yet: see [Known issues](#known-issues). The translation was made with Claude (Anthropic), scene
 by scene, following a glossary and style guide, and edited by Craig. Corrections are very welcome: see
 [Helping improve the translation](#helping-improve-the-translation).
@@ -49,19 +49,19 @@ The easiest way, with no Python and no terminal.
 
 1. **Download the patches** from the
    [Releases](https://github.com/kirameki-high/tokimeki-memorial-drama-vol3-en/releases) page:
-   `Tabidachi_no_Uta_EN_Disc1.xdelta` and `Tabidachi_no_Uta_EN_Disc2.xdelta`.
+   `Tabidachi_no_Uta_EN_v0.7.4_Disc1.xdelta` and `Tabidachi_no_Uta_EN_v0.7.4_Disc2.xdelta`.
 2. **Check your discs.** The CRC32 of each disc's `(Track 1).bin` must match the table above (on Windows,
    7-Zip shows it: right-click the file → *7-Zip → CRC SHA → CRC-32*). If it doesn't, use the Python
    patcher below instead.
 3. **Apply each patch to its disc's `(Track 1).bin`** with any xdelta tool:
    - [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) on Windows, macOS or Linux;
    - or xdelta3 on the command line:
-     `xdelta3 -d -s "original (Track 1).bin" "Tabidachi_no_Uta_EN_Disc1.xdelta" "English (Track 1).bin"`.
+     `xdelta3 -d -s "original (Track 1).bin" "Tabidachi_no_Uta_EN_v0.7.4_Disc1.xdelta" "English (Track 1).bin"`.
 4. **Keep the file names.** Put each patched Track 1 in a new folder under **the same name as the
    original**, and copy the original `.cue` and `(Track 2).bin` next to it: the `.cue` then works as it is.
 
 The patched Track 1 is about 67 MB bigger than the original; that's expected (the English script is added
-after the end of the data track). Patched Track 1 CRC32: Disc 1 `87C6EAD5`, Disc 2 `9B7B1ECC`.
+after the end of the data track). Patched Track 1 CRC32: Disc 1 `FB627379`, Disc 2 `A1DCACB4`.
 Full checksums are in [checksums.txt](checksums.txt).
 
 ## How to patch the game with Python
@@ -98,9 +98,8 @@ For translators, for testing changes to `translations/`, or if your discs don't 
 | `-f` | Replace English discs that are already there (re-patching after an update) |
 | `--tl DIR` | Use other translation files than `translations/` |
 
-The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release: it is
-v0.7.3 now (see [Fixed since v0.6](#fixed-since-v06)). For exactly the v0.6 release, use its
-xdelta patches, or run the patcher from the `v0.6` tag.
+The patcher builds the version in [`VERSION`](VERSION), which can be ahead of the latest release. For exactly
+the v0.7.4 release, use its xdelta patches, or run the patcher from the `v0.7.4` tag.
 
 ## Playing
 
@@ -112,27 +111,20 @@ xdelta patches, or run the patcher from the `v0.6` tag.
 
 ## Known issues
 
-These apply to v0.6, the current release.
+These apply to v0.7.4, the current release.
 
-- **The date cards are still in Japanese** (for example `2月13日(土) 自室`, "Sat, Feb 13 / My Room"), and so is
-  the `1999年 冬` ("Winter, 1999") card at the start of a new game.
-- The save/load messages (memory full, initialize data, and so on) are still in Japanese.
-- Still in Japanese: the disc-change screens and the staff roll, and two short name strings (`藤崎` in GAME01
-  #112 and GAME23 #17).
-- The series logo (ときめきメモリアル ドラマシリーズ) in the opening movie stays in Japanese. The movies are in a
-  video format that no existing tool can write.
-- **No full play-test yet.** Disc 1 is being played through; Disc 2 hasn't been played yet. In particular,
-  long names on Disc 2 and carrying a Disc 1 save over to Disc 2 haven't been tested.
-- The cast cards in the ending haven't been checked in game.
+- **No full play-test yet.** Disc 1 is being played through; Disc 2 hasn't been played from start to finish. An
+  8-letter name entered on Disc 1 shows correctly on Disc 2, but continuing the story on Disc 2 from a Disc 1 save
+  hasn't been tested. Keep a separate save before you change discs.
+- The staff roll, the cast cards and "The End" card in the ending haven't been checked in game.
+- 24 staff names in the credits couldn't be confirmed and use the usual reading of the kanji (`NAMES_TO_CHECK` in
+  `translations/staff_roll.py`).
+- The developers' test menus are partly in Japanese. You shouldn't see them in normal play.
 
 ### Fixed since v0.6
 
-These are in this repository's patcher (v0.7.3) but not in a release yet:
-
 - All 90 date and place cards in English on both discs ("Sat, Feb 13 / My Room", "Central Park", "After School").
-- The staff roll in English for both endings. It hasn't been seen in game yet. Staff name readings were
-  checked against published credits (v0.7.3); 24 that couldn't be confirmed are listed in `NAMES_TO_CHECK` in
-  `translations/staff_roll.py`.
+- The staff roll in English for both endings, with the name readings checked against published credits.
 - Name entry asks for the first name first, and the tab buttons have larger labels. The decline button says "NO!".
 - The translation version is shown on the title screen, so you can tell builds apart.
 - The series logo in the opening movie: "Tokimeki Memorial / Drama Series" (a new TrueMotion 1 encoder in `tools/movie`).
@@ -143,6 +135,7 @@ These are in this repository's patcher (v0.7.3) but not in a release yet:
 - The backup-memory messages (memory full, erase all data, and so on) are in English, on the title, menu and main programs.
 - Five short option labels that had no room for English: `藤崎` ("Fujisaki") in GAME01 #112 and GAME23 #17, and the
   three speed settings in GAME37. The labels around them read like the developers' test menus, so you may never see them.
+- Nine voiced lines that only play on Disc 2 (the marathon and sports center scenes) had kept their Japanese subtitles.
 
 ## Helping improve the translation
 
@@ -162,7 +155,7 @@ Report problems (untranslated text, cut-off lines, hangs) with the disc, the sce
 | `translations/` | The translation: Japanese and English side by side |
 | `tools/` | Disc, archive, script, voice-clip and graphics tools that the patcher uses, plus `extract_script.py` and `make_xdelta.py` |
 | `docs/` | [Translating](docs/translating.md) and [game internals](docs/game-internals.md) |
-| `checksums.txt` | Checksums of the original, patched and patch files for v0.6 |
+| `checksums.txt` | Checksums of the original, patched and patch files for v0.7.4 |
 
 ## Credits
 
