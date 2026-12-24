@@ -13,6 +13,25 @@ by scene, following a glossary and style guide, and edited by Craig. Corrections
 
 The tools were written with Claude.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/opening-movie-logo.png" alt="Series logo in English: Tokimeki Memorial Drama Series" width="400"><br>Series logo in the opening movie</td>
+    <td align="center" width="50%"><img src="docs/screenshots/name-entry.png" alt="Name entry screen with Kimihito Takami typed on the ABC tab" width="400"><br>Name entry, with up to 8 letters per name</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/dialogue-shiori.png" alt="Shiori says: I'll do my very best. I look forward to working with everyone." width="400"><br>Shiori</td>
+    <td align="center" width="50%"><img src="docs/screenshots/dialogue-yoshio.png" alt="Yoshio says: I nominate this guy! He's super into this kind of thing." width="400"><br>Yoshio</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/dialogue-classroom.png" alt="Shiori says: Oh, I see. I never knew you were interested in making anthologies, though." width="400"><br>Shiori and Yoshio</td>
+    <td align="center" width="50%"><img src="docs/screenshots/dialogue-memories.png" alt="Shiori says: But I'm sure it'll be fun. We can look back on all kinds of memories, too." width="400"><br>The anthology committee</td>
+  </tr>
+</table>
+
+Screenshots taken from v0.7.4 in an emulator, using scenes from the start of the game. Game images © Konami.
+
 ## Disclaimer
 
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami.
