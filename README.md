@@ -13,6 +13,14 @@ by scene, following a glossary and style guide, and edited by Craig. Corrections
 
 The tools were written with Claude.
 
+## Screenshots
+
+| ![Title screen: the Japanese logo with "Song of Departure" under it](docs/screenshots/title-screen.png) | ![Yoshio in class: "I nominate this guy! He's super into this kind of thing."](docs/screenshots/dialogue-yoshio.png) |
+|---|---|
+| ![Shiori in class: "Goodbye... Yoshio-kun's always so full of energy."](docs/screenshots/dialogue-shiori.png) | ![Marathon minigame: "Which training will you do?"](docs/screenshots/marathon-training.png) |
+
+Taken from v0.7.4 in Yabause.
+
 ## Disclaimer
 
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami.
