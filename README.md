@@ -17,20 +17,23 @@ The tools were written with Claude.
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/screenshots/opening-movie-logo.png" alt="Series logo in English: Tokimeki Memorial Drama Series" width="400"><br>Series logo in the opening movie</td>
-    <td align="center" width="50%"><img src="docs/screenshots/name-entry.png" alt="Name entry screen with Kimihito Takami typed on the ABC tab" width="400"><br>Name entry, with up to 8 letters per name</td>
+    <td align="center" width="33%"><img src="docs/screenshots/title-screen.png" alt="Title screen: the Japanese logo with &quot;Song of Departure&quot; under it" width="270"><br>Title screen</td>
+    <td align="center" width="33%"><img src="docs/screenshots/opening-movie-logo.png" alt="Series logo in English: Tokimeki Memorial Drama Series" width="270"><br>Series logo in the opening movie</td>
+    <td align="center" width="33%"><img src="docs/screenshots/name-entry.png" alt="Name entry screen with Kimihito Takami typed on the ABC tab" width="270"><br>Name entry, with up to 8 letters per name</td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="docs/screenshots/dialogue-shiori.png" alt="Shiori says: I'll do my very best. I look forward to working with everyone." width="400"><br>Shiori</td>
-    <td align="center" width="50%"><img src="docs/screenshots/dialogue-yoshio.png" alt="Yoshio says: I nominate this guy! He's super into this kind of thing." width="400"><br>Yoshio</td>
+    <td align="center" width="33%"><img src="docs/screenshots/dialogue-yoshio.png" alt="Yoshio says: I nominate this guy! He's super into this kind of thing." width="270"><br>Yoshio</td>
+    <td align="center" width="33%"><img src="docs/screenshots/dialogue-shiori.png" alt="Shiori says: I'll do my very best. I look forward to working with everyone." width="270"><br>Shiori</td>
+    <td align="center" width="33%"><img src="docs/screenshots/dialogue-goodbye.png" alt="Shiori says: Goodbye... Yoshio-kun's always so full of energy." width="270"><br>Shiori after class</td>
   </tr>
   <tr>
-    <td align="center" width="50%"><img src="docs/screenshots/dialogue-classroom.png" alt="Shiori says: Oh, I see. I never knew you were interested in making anthologies, though." width="400"><br>Shiori and Yoshio</td>
-    <td align="center" width="50%"><img src="docs/screenshots/dialogue-memories.png" alt="Shiori says: But I'm sure it'll be fun. We can look back on all kinds of memories, too." width="400"><br>The anthology committee</td>
+    <td align="center" width="33%"><img src="docs/screenshots/dialogue-classroom.png" alt="Shiori says: Oh, I see. I never knew you were interested in making anthologies, though." width="270"><br>Shiori and Yoshio</td>
+    <td align="center" width="33%"><img src="docs/screenshots/dialogue-memories.png" alt="Shiori says: But I'm sure it'll be fun. We can look back on all kinds of memories, too." width="270"><br>The anthology committee</td>
+    <td align="center" width="33%"><img src="docs/screenshots/marathon-training.png" alt="Marathon minigame: Which training will you do?" width="270"><br>Marathon minigame</td>
   </tr>
 </table>
 
-Screenshots taken from v0.7.4 in an emulator, using scenes from the start of the game. Game images © Konami.
+Screenshots taken from v0.7.4 in an emulator. Game images © Konami.
 
 ## Disclaimer
 
