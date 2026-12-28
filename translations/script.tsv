@@ -19,7 +19,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 18	放課後モード	After School		fixed	12	2	1/GAME00.SZ#30		
 19	秋穂の手紙	Minori Log		fixed	10	2	1/GAME00.SZ#31		
 20	虹色の卒業式	Rainbow Grad		fixed	12	2	1/GAME00.SZ#32		
-21	彩の卒業式	Aya's Grad		fixed	10	2	1/GAME00.SZ#33		
+21	彩の卒業式	Band Grad		fixed	10	2	1/GAME00.SZ#33		
 22	文集蘭覧	Stories		fixed	8	4	1/GAME00.SZ#34		
 23	ポケットステーション	PocketStation		fixed	20	2	1/GAME00.SZ#35		
 24	戻る	Back		fixed	4	38	1/GAME00.SZ#36		
@@ -1547,7 +1547,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1546	バンドコンテストかな。	The band contest, I guess.	You	dialogue		16	1/GAME02.SZ#844		
 1547	そうだね。メインのイベントだったもんね	Right. It was the main event.	Shiori	dialogue		16	1/GAME02.SZ#845	そうだね。メインのイベントだったもんね。	
 1548	優勝バンドは確か…。	The winning band was...	You	dialogue		16	1/GAME02.SZ#846		
-1549	「彩」だよ。学校を飛び出して、空漠からのライブ中継をしたんだよね	"Aya".||They left school and did a live broadcast from far away.	Shiori	dialogue		16	1/GAME02.SZ#847	{b00d}彩』だよ。 / 学校を飛び出して、空漠からのライブ中継をしたんだよね。	
+1549	「彩」だよ。学校を飛び出して、空漠からのライブ中継をしたんだよね	"Irodori".||They left school and did a live broadcast from far away.	Shiori	dialogue		16	1/GAME02.SZ#847	{b00d}彩』だよ。 / 学校を飛び出して、空漠からのライブ中継をしたんだよね。	
 1550	演劇部の舞台かな	Drama club play		fixed	16	16	1/GAME02.SZ#848		
 1551	演劇部の舞台かな。	The drama club's play, I guess.	You	dialogue		16	1/GAME02.SZ#849		
 1552	あ、九伊豆戦隊カルトマンだね	Oh, "Quiz Squadron Cultman".	Shiori	dialogue		16	1/GAME02.SZ#850	あ、九伊豆戦隊カルトマンだね。	
@@ -1574,9 +1574,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 1573	うん、本当はやりたかったんだけど、あの委員は2年生と1年生がメインなの。文化祭の時期って、3年生が受験で忙しくなる頃と重なってるから…	No. I really wanted to be, but that committee is mainly second- and first-years.||The festival comes right when third-years get busy with entrance exams...	Shiori	dialogue		16	1/GAME02.SZ#871	うん。本当はやりたかったんだけど、あの委員は{3292}{0290}?{2831}年生がメインなの。 / 文化祭の時期って、{3392}{0290}?{0c91}{aa92}{2b81}{2793}?{1781}{0f81}{2a81}{4b92}{0181}{2892}{3181}{2ac1}{2381}{2681}{4b81}{0b81}{49d5}{5dd0}{0300}	
 1574	あ、なるほど…。	Oh, I see...	You	dialogue		16	1/GAME02.SZ#872		
 1575	去年は見学しただけだったな。それはそれで楽しかったんだけど、少し物足りなかったかな…	Last year I just went to look around.||That was fun in its own way, but it felt like something was missing...	Shiori	dialogue		16	1/GAME02.SZ#873	去年は見学しただけだったな。 / それはそれで楽しかったんだけど、少し物足りなかったかな…。	
-1576	去年のバンド大会でも『彩』が優勝したんだったね。	"Aya" won the band contest last year too, didn't they?	You	dialogue		16	1/GAME02.SZ#874		
+1576	去年のバンド大会でも『彩』が優勝したんだったね。	"Irodori" won the band contest last year too, didn't they?	You	dialogue		16	1/GAME02.SZ#874		
 1577	美術部の片桐さんがボーカルに参加するようになって、ますます元気になった感じがしたもんね	Once Katagiri-san from the art club joined on vocals,||they seemed even more full of energy.	Shiori	dialogue		16	1/GAME02.SZ#875	美術部の片桐さんがボーカルに参加するようになって、 / ますます元気になった感じがしたもんね。	
-1578	『彩』のライブ、一度行ってみたいな。	I'd like to go to an "Aya" concert sometime.	You	dialogue		16	1/GAME02.SZ#876		
+1578	『彩』のライブ、一度行ってみたいな。	I'd like to go to an "Irodori" concert sometime.	You	dialogue		16	1/GAME02.SZ#876		
 1579	卒業式の前日にライブをやるって言ってたよ。あ、でも、マラソン大会と同じ日程だね…	They said they're playing a concert the day before graduation.||Oh, but that's the same day as the marathon...	Shiori	dialogue		16	1/GAME02.SZ#877	卒業式の前日にライブをやるって言ってたよ。 / あ、でも、マラソン大会と同じ日程だね…。	
 1580	残念だな…。	Too bad...	You	dialogue		16	1/GAME02.SZ#878		
 1581	去年の文化祭は盛り上がったな。	Last year's school festival was a blast.	You	dialogue		16	1/GAME02.SZ#879		
@@ -2794,12 +2794,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 2793	（放課後だから、あまり人はいないな…）	(It's after school, so there aren't many people around...)	You	dialogue		2	1/GAME04.SZ#112		
 2794	（やっちゃいけないんだけど、窓枠によく腰掛けたな…）	(We're not supposed to, but I used to sit on the window frame all the time...)	You	dialogue		2	1/GAME04.SZ#113		
 2795	（掲示プリントが貼ってある）	(There's a notice posted.)	You	dialogue		2	1/GAME04.SZ#114		
-2796	（…なになに…「来たれ!!-彩-卒業ライブ!!日時は〜」）	(...Let's see... "Come one, come all!! SAI's graduation concert!! Date and time...")	You	dialogue		2	1/GAME04.SZ#115		
+2796	（…なになに…「来たれ!!-彩-卒業ライブ!!日時は〜」）	(...Let's see... "Come one, come all!! Irodori's graduation concert!! Date and time...")	You	dialogue		2	1/GAME04.SZ#115		
 2797	（なんだ、チラシじゃないか）	(Oh, it's just a flyer.)	You	dialogue		2	1/GAME04.SZ#116		
 2798	（校内でよく活動してるバンドだな…）	(The band that plays around school a lot...)	You	dialogue		2	1/GAME04.SZ#117		
 2799	（一昨年の文化祭はすごかったな…）	(They were amazing at the school festival two years ago...)	You	dialogue		2	1/GAME04.SZ#118		
-2800	（これは、バンド「彩」のライブのチラシだな…）	(This is a flyer for the band SAI's concert...)	You	dialogue		2	1/GAME04.SZ#119		
-2801	（校内の人気バンド、「彩」の卒業ライブのチラシだ）	(A flyer for SAI's graduation concert. They're a popular band at school.)	You	dialogue		2	1/GAME04.SZ#120		
+2800	（これは、バンド「彩」のライブのチラシだな…）	(This is a flyer for the band Irodori's concert...)	You	dialogue		2	1/GAME04.SZ#119		
+2801	（校内の人気バンド、「彩」の卒業ライブのチラシだ）	(A flyer for Irodori's graduation concert. They're a popular band at school.)	You	dialogue		2	1/GAME04.SZ#120		
 2802	「風邪の予防を心がけましょう…	"Take care to prevent colds...	You	dialogue		2	1/GAME04.SZ#121		
 2803	この時期は、進路も決定し、気がゆるみがちです。	At this time of year, with your plans for the future settled, it's easy to let your guard down.	You	dialogue		2	1/GAME04.SZ#122		
 2804	病は気から、と言います。うがいや手洗い、身近なところから風邪の予防を心がけましょう」	As they say, illness starts in the mind. Gargle, wash your hands, and start preventing colds with the little things."	You	dialogue		2	1/GAME04.SZ#123		
@@ -3320,7 +3320,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 3319	お姉ちゃん、行こう!	Big sis, let's go!	Ken	dialogue		2	1/GAME04.SZ#671	おねえちゃん、行こう!	
 3320	ええ、そうね。行きましょう。	Yes, you're right. Let's go.	Mira	dialogue		2	1/GAME04.SZ#672	ええ、そうね。行きましょう。	
 3321	それじゃあ…。	Bye...	Mira,You	dialogue		4	1/GAME04.SZ#673	それじゃあ…。	
-3322	ええ。	No.	Minori,Mira	dialogue		6	1/GAME04.SZ#675	ええ。	
+3322	ええ。	Right.	Minori,Mira	dialogue		6	1/GAME04.SZ#675	ええ。	
 3323	（鏡さん、うまくいくといいな…）	(I hope it goes well for Kagami-san...)	You	dialogue		2	1/GAME04.SZ#676		
 3324	あっ。先輩、ちょっといいですか?	Ah. Senpai, do you have a minute?	Yumi	dialogue		2	1/GAME04.SZ#677	あっ。先輩、ちょっといいですか?	
 3325	あれ、優美ちゃん。どうしたの?	Huh, Yumi-chan. What's up?	You	dialogue		2	1/GAME04.SZ#678		
@@ -5039,14 +5039,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5038	ここはもう直ってーる…。	Already fiiixed...	You	dialogue		2	1/GAME06.SZ#268		
 5039	ひ、ひどい…。	Th-that's harsh...	You	dialogue		2	1/GAME06.SZ#269		
 5040	これは「アマチュアバンド」だな…。	This should be 'amateur bands'...	You	dialogue		2	1/GAME06.SZ#270		
-5041	おっと、バンドの「彩」は送りがなはいらないはずだ。	Whoa, the band's name is 'Aya'. No 'h' on the end.	You	dialogue		2	1/GAME06.SZ#271		
+5041	おっと、バンドの「彩」は送りがなはいらないはずだ。	Whoa, the band's name is 'Irodori'. No 'h' on the end.	You	dialogue		2	1/GAME06.SZ#271		
 5042	よく間違えられるんだよな…。	People get that wrong a lot...	You	dialogue		2	1/GAME06.SZ#272		
 5043	「し組」はないだろ…。	There's no Class O...	You	dialogue		2	1/GAME06.SZ#273		
 5044	「C組」だな…。	It's 'Class 2-C'...	You	dialogue		2	1/GAME06.SZ#274		
-5045	おっと、「彩」が「杉」になってるぜ。	Whoa, 'Aya' has turned into 'Ash'.	You	dialogue		2	1/GAME06.SZ#275		
+5045	おっと、「彩」が「杉」になってるぜ。	Whoa, 'Irodori' has turned into 'Ironing'.	You	dialogue		2	1/GAME06.SZ#275		
 5046	よく間違えられ…	People get that wro...	You	dialogue		2	1/GAME06.SZ#276		
 5047	…ることはないだろ。	...no, nobody gets that wrong.	You	dialogue		2	1/GAME06.SZ#277		
-5048	「杉」…。	'Ash'...	You	dialogue		2	1/GAME06.SZ#278		
+5048	「杉」…。	'Ironing'...	You	dialogue		2	1/GAME06.SZ#278		
 5049	どんなラブソングを歌うんだろう…。	What kind of love songs would they sing...	You	dialogue		2	1/GAME06.SZ#279		
 5050	今日は漫才大会の記事だな。	Today it's the comedy contest article.	You	dialogue		2	1/GAME06.SZ#280		
 5051	「会」と「回」が入れ替わってるな…。	'Contest' and 'second' have swapped places...	You	dialogue		2	1/GAME06.SZ#281		
@@ -5373,12 +5373,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5372	人の顔が?	Someone's face was?	You	dialogue		2	1/GAME06.SZ#612		
 5373	ううん、何でもないの。多分、私の見間違えね。あんなことが起こるはず無いもの…	...No, never mind. I probably saw it wrong. Something like that couldn't happen...	Shiori	dialogue		2	1/GAME06.SZ#613	…ううん、なんでもないの。多分、私の見間違えね。 / あんなことが起こるはずないもの…。	
 5374	そ、そう…。	O-okay...	You	dialogue		18	1/GAME06.SZ#614		
-5375	「彩」か…。卒業したらどうなるのかな…。	"Aya", huh... I wonder what'll happen to them after graduation...	Shiori	dialogue		2	1/GAME06.SZ#615		
+5375	「彩」か…。卒業したらどうなるのかな…。	"Irodori", huh... I wonder what'll happen to them after graduation...	Shiori	dialogue		2	1/GAME06.SZ#615		
 5376	あれ?	Huh?	Nozomi,You	dialogue		6	1/GAME06.SZ#616	あれ? + あれ?	
 5377	この写真の子、花壇で会ったことが…。	The girl in this photo... I met her at the flower bed...	You	dialogue		2	1/GAME06.SZ#617		
 5378	美咲さんだね。記事によると、2年C組ってなってるよ。	That's Misaki-san. The article says she's in Class 2-C.	Shiori	dialogue		2	1/GAME06.SZ#618		
 5379	2年C組か…（清川さんに教えてあげたら喜ぶかもな）	Class 2-C, huh... (Kiyokawa-san might be happy if I told her.)	You	dialogue		2	1/GAME06.SZ#619		
-5380	『彩』か…。	"Aya", huh...	You	dialogue		2	1/GAME06.SZ#620		
+5380	『彩』か…。	"Irodori", huh...	You	dialogue		2	1/GAME06.SZ#620		
 5381	卒業式の前日に卒業ライブをやるって聞いたわよ。	I heard they're doing a graduation concert the day before the ceremony.	Shiori	dialogue		2	1/GAME06.SZ#621		
 5382	へえ、卒業ライブか…。	Wow, a graduation concert...	You	dialogue		2	1/GAME06.SZ#622		
 5383	ライブハウス「ゼロ」でやるんだって、今までもクリスマスライブとか、そこでやってたみたい	It's at the club "Zero". They've played there before, like their Christmas show.	Shiori	dialogue		2	1/GAME06.SZ#623		
@@ -5731,20 +5731,20 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5730	うん…また明日	Okay... see you tomorrow.	Shiori	dialogue		4	1/GAME07.SZ#110	うん…また明日。 + うん…また明日。 + うん…また明日。	
 5731	それじゃあ、ここで。	Well, this is my stop.	You	dialogue		4	1/GAME07.SZ#111		
 5732	あ…もう着いちゃったんだ…	Oh... we're here already...	Shiori	dialogue		4	1/GAME07.SZ#114	あ…もう着いちゃったんだ…。	
-5733	じゃあ、ここで。	Well, see you here.	You	dialogue		4	1/GAME07.SZ#117		
+5733	じゃあ、ここで。	Well, I'll leave you here.	You	dialogue		4	1/GAME07.SZ#117		
 5734	明日の朝もタオルを持って待ってるね	I'll be waiting with a towel again tomorrow morning.	Shiori	dialogue		4	1/GAME07.SZ#118	明日の朝もタオルを持って待ってるね。	
 5735	毎朝大変じゃない?なんだか悪いよ。	Isn't that a lot of trouble every morning? I feel bad.	You	dialogue		4	1/GAME07.SZ#119		
 5736	ううん、それくらいさせてよ	No, let me do at least that much.	Shiori	dialogue		4	1/GAME07.SZ#120	ううん、それくらいさせてよ。	
 5737	そう…じゃ、お願いしよっかな。	Okay... then I'll take you up on it.	You	dialogue		4	1/GAME07.SZ#121		
 5738	あ…もう…	Oh... already...	Shiori	dialogue		4	1/GAME07.SZ#122	あ…もう…。	
 5739	ううん…何でもないの…	No... it's nothing...	Shiori	dialogue		4	1/GAME07.SZ#123	ううん…なんでもないの…。	
-5740	じゃあここで。	Well, see you here.	You	dialogue		4	1/GAME07.SZ#124		
+5740	じゃあここで。	Well, I'll leave you here.	You	dialogue		4	1/GAME07.SZ#124		
 5741	今日はお疲れさま	Good work today.	Shiori	dialogue		2	1/GAME07.SZ#125	今日はお疲れさま。 + 今日はお疲れさま。	
 5742	ああ、詩織もお疲れ。	Yeah, you too, Shiori.	You	dialogue		2	1/GAME07.SZ#126		
 5743	それじゃあ、また明日ね	Well then, see you tomorrow.	Shiori	dialogue		2	1/GAME07.SZ#127	それじゃあ、また明日ね。 + それじゃあ、また明日ね。	
 5744	それじゃあここで	Well, this is my stop.	Shiori	dialogue		2	1/GAME07.SZ#129	それじゃあここで。 + それじゃあここで。	
 5745	ああ、またね。	Yeah, see you.	You	dialogue		2	1/GAME07.SZ#130		
-5746	じゃあ、ここで…	Well, see you here...	Shiori	dialogue		4	1/GAME07.SZ#131	じゃあここで。	
+5746	じゃあ、ここで…	Well, I'll leave you here...	Shiori	dialogue		4	1/GAME07.SZ#131	じゃあここで。	
 5747	ああ、お疲れさま。	Yeah, good work today.	You	dialogue		4	1/GAME07.SZ#132		
 5748	それじゃあ、また明日、学校でね	Well then, see you tomorrow. At school.	Shiori	dialogue		4	1/GAME07.SZ#133	それじゃあ、また明日。学校でね。	
 5749	詩織、毎朝タオル持ってきてくれてありがとう。	Shiori, thanks for bringing a towel every morning.	You	dialogue		2	1/GAME07.SZ#134		
@@ -5994,11 +5994,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 5993	例の?…ああ、好きな人のこと?	That thing? ...Oh, the person you like?	You	dialogue		2	1/GAME08.SZ#177		
 5994	絶対みんなには内緒にしてくださいね?	You absolutely have to keep it a secret from everyone, okay?	Minori	dialogue		2	1/GAME08.SZ#178	絶対みんなには内緒にしてくださいね?	
 5995	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	You're a funny one, Senpai.||I've never told anyone about this before.	Minori	dialogue		2	1/GAME08.SZ#180	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	
-5996	先輩、『彩』っていうバンドの事知ってます?	Senpai, do you know the band called "Aya"?	Minori	dialogue		2	1/GAME08.SZ#181	先輩、{b00d}彩』っていうバンドのこと知ってます?	
+5996	先輩、『彩』っていうバンドの事知ってます?	Senpai, do you know the band called "Irodori"?	Minori	dialogue		2	1/GAME08.SZ#181	先輩、{b00d}彩』っていうバンドのこと知ってます?	
 5997	ああ、話くらいは。	Yeah, I've heard of them.	You	dialogue		2	1/GAME08.SZ#182		
-5998	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, Senpai.	Minori	dialogue		2	1/GAME08.SZ#183	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	
+5998	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	I'm close with their guitarist, and he's a great listener just like you,||but I still never told him.||You're a funny one, Senpai.	Minori	dialogue		2	1/GAME08.SZ#183	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	
 5999	そりゃどうも…ありがとう。	Well... thanks, I guess.	You	dialogue		2	1/GAME08.SZ#184		
-6000	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in her case she's so lovey-dovey herself, it'd just feel silly to tell her.	Minori	dialogue		2	1/GAME08.SZ#185	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	
+6000	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in his case he's so lovey-dovey himself, it'd just feel silly to tell him.	Minori	dialogue		2	1/GAME08.SZ#185	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	
 6001	うーむ。バンドマンってヤツは…。	Hmm. Musicians, I swear...	You	dialogue		2	1/GAME08.SZ#186		
 6002	ひがんでますねー。	Ooh, jealous!	Minori	dialogue		2	1/GAME08.SZ#187	ひがんでますねー。	
 6003	（…というような話をした）	(That's the kind of thing we talked about.)	You	dialogue		2	1/GAME08.SZ#188		
@@ -6024,7 +6024,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6023	そんなことないって。	That's not true.	You	dialogue		2	1/GAME08.SZ#209		
 6024	ううん。きっとそう。ホント感謝してます。	No. I'm sure of it. I'm really grateful.	Minori	dialogue		2	1/GAME08.SZ#210	ううん。きっとそう。ホント感謝してます。	
 6025	みのりちゃんに元気もらったのは俺も同じだから、お互い様だよ。	You cheered me up too, Minori-chan, so we're even.	You	dialogue		2	1/GAME08.SZ#211		
-6026	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" Senpai...||And you too, of course...	Minori	dialogue		2	1/GAME08.SZ#212	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	
+6026	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Irodori" Senpai...||And you too, of course...	Minori	dialogue		2	1/GAME08.SZ#212	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	
 6027	それから転校した先輩。	And the senpai who transferred.	You	dialogue		2	1/GAME08.SZ#213		
 6028	ふふ…そうですね。他にもクラスメートやクラブの仲間や先生や…一杯一杯いろんな人に出会えて、本当に嬉しかった。私、このきらめき高校で過ごしたこと、一生忘れないと思う。	That's right.||And my classmates, my club friends, the teachers...||I met so, so many people, and I'm really happy.||I'll never forget my time here at Kirameki High.	Minori	dialogue		2	1/GAME08.SZ#214	そうですね。 / 他にもクラスメートやクラブの仲間や先生や… / いっぱいいっぱい、いろんな人に出会えて本当にうれしかった。 / 私、このきらめき高校ですごしたこと、一生忘れないと思う。	
 6029	そう…。充実した2年間だったんだ。ちょっとうらやましいよ。	I see... So it's been two full years for you. I'm a little jealous.	You	dialogue		2	1/GAME08.SZ#215		
@@ -6542,7 +6542,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6541	水泳部のコーチ、ちょっと恐そうな感じだけど…。	The swim coach seems kind of scary...	You	dialogue		4	1/GAME09.SZ#516		
 6542	恐いっていうか、厳しい人だな。悪い人じゃないんだけど。	Not scary, strict. He's not a bad guy, though.	Nozomi	dialogue		4	1/GAME09.SZ#517	恐いっていうか、厳しい人だな。悪い人じゃないんだけど。	
 6543	桧音について	Misaki		fixed	12	4	1/GAME09.SZ#518		
-6544	美咲さんって、『彩』ってバンドでキーボードやってるらしいよ。	Apparently Misaki-san plays keyboard in a band called "Aya".	You	dialogue		4	1/GAME09.SZ#519		
+6544	美咲さんって、『彩』ってバンドでキーボードやってるらしいよ。	Apparently Misaki-san plays keyboard in a band called "Irodori".	You	dialogue		4	1/GAME09.SZ#519		
 6545	知ってるよ。私の友達がボーカルやってるから。	I know. A friend of mine sings in it.	Nozomi	dialogue		4	1/GAME09.SZ#520	知ってるよ。私の友達がボーカルやってるから。	
 6546	それって片桐さんのこと?	You mean Katagiri-san?	You	dialogue		4	1/GAME09.SZ#521		
 6547	よく知ってるな。彩子がいっつも言ってるんだ、桧音ちゃんは優しくって、しっかりしてるって。	You know your stuff.||Ayako's always saying||Suzune-chan is so kind and dependable.	Nozomi	dialogue		4	1/GAME09.SZ#522	よく知ってるな。 / 彩子がいっつも言ってるんだ。 / 桧音ちゃんは優しくって、しっかりしてるって。	
@@ -6735,7 +6735,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 6734	（あれ、花壇のところに誰かいるぞ）	(Huh, there's someone by the flowerbed.)	You	dialogue		2	1/GAME09.SZ#1183		
 6735	（清川さんじゃなさそうだな…）	(Doesn't look like Kiyokawa-san...)	You	dialogue		2	1/GAME09.SZ#1184		
 6736	ここの花壇、手入れしてくれてるの、君?	Are you the one taking care of this flowerbed?	You	dialogue		2	1/GAME09.SZ#1187		
-6737	…私は、最近始めたばかりなんです。最近、誰も手入れしてなかったみたいだから、気になって。	...I only just started recently.	Girl A	dialogue		2	1/GAME09.SZ#1188	…私は、最近始めたばかりなんです。	
+6737	…私は、最近始めたばかりなんです。最近、誰も手入れしてなかったみたいだから、気になって。	...I only just started recently.||Nobody seemed to be tending it lately, so I was worried.	Girl A	dialogue		2	1/GAME09.SZ#1188	…私は、最近始めたばかりなんです。	
 6738	ここの花壇好きなんだ?	You like this flowerbed?	You	dialogue		2	1/GAME09.SZ#1189		
 6739	はい。体育館の裏でバンドの練習してたから、毎日この花壇の前を通ってたんです。いつも綺麗に手入れされてて、本当にお花が好きなやさしい人が手入れしてるんだろうなって、感心してたんです。	Yes. Our band practices behind the gym, so I walked past this flowerbed every day.||It was always so well kept,||and I was so impressed, thinking someone kind who really loves flowers must be looking after it.	Girl A	dialogue		2	1/GAME09.SZ#1190	はい。体育館の裏でバンドの練習してたから、毎日この花壇の前を通ってたんです。 / いつもきれいに手入れされてて、 / 本当にお花が好きな優しい人が手入れしてるんだろうなって、感心してたんです。	
 6740	そっか…。うん、君の言う通り、とっても優しい人だよ。	I see... Yeah, you're right. She's a really kind person.	You	dialogue		2	1/GAME09.SZ#1191		
@@ -7196,7 +7196,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7195	やっぱり家の都合か何かで?	Because of family circumstances or something?	You	dialogue		4	1/GAME0A.SZ#776		
 7196	みたいです。	Seems like it.	Minori	dialogue		4	1/GAME0A.SZ#777	みたいです。	
 7197	そう…もう長いの?その先輩とは。	I see... Have you known that senpai long?	You	dialogue		4	1/GAME0A.SZ#778		
-7198	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Aya" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	dialogue		4	1/GAME0A.SZ#779	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	
+7198	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Irodori" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	dialogue		4	1/GAME0A.SZ#779	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	
 7199	2年になって…クラブとかすごく大変になってきたんだけど何かって言えば相談にのってもらってたな。	When I became a second-year... club stuff got really hard,||and whenever anything came up, he'd hear me out.	Minori	dialogue		4	1/GAME0A.SZ#780	{3292}{0281}{2b81}{2ac1}{2381}{26d5}{5d82}{0f82}{4982}{3681}{2881}{0b81}{1981}{1481}{0f90}{5290}閥{2b81}{2ac1}{2381}{2681}{0d81}{1f81}{5381}{2081}{1181}{29d0}{0200} / 何かっていえば相談にのってもらってたな。	
 7200	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	Once, I said "You're graduating this year, aren't you, Senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	dialogue		4	1/GAME0A.SZ#782	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	
 7201	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	It's not fair... Disappearing halfway like that.	Minori	dialogue		4	1/GAME0A.SZ#783	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	
@@ -7514,7 +7514,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7513	どれだけ打ち込んでるか、じゃないでしょうか。	Isn't it about how much you put into them?	Minori	dialogue		4	1/GAME0A.SZ#1103	どれだけ打ち込んでるか、じゃないでしょうか。	
 7514	みのりちゃんの誕生日はいつ?	When's your birthday, Minori-chan?	You	dialogue		4	1/GAME0A.SZ#1104		
 7515	4月16日です。	April 16th.	Minori	dialogue		4	1/GAME0A.SZ#1105	{3492}{5431}{3690}{3a81}{2781}{19d0}{0300}	
-7516	へえ。遅生まれなんだ。	Huh. So you were born late in the school year.	You	dialogue		4	1/GAME0A.SZ#1106		
+7516	へえ。遅生まれなんだ。	Huh. So you're one of the oldest in your year.	You	dialogue		4	1/GAME0A.SZ#1106		
 7517	そうですね。小学校の頃とか、同級生の男の子とか子供っぽく思えたのはそのせいかもしれません。	Yes.||Maybe that's why the boys in my class seemed so childish in elementary school.	Minori	dialogue		4	1/GAME0A.SZ#1107	そうですね。 / 小学校の頃とか、同級生の男の子が子供っぽく思えたのはそのせいかもしれません。	
 7518	みのりちゃんの誕生日は4月16日なんだ。もう2ヶ月ほどだね。	Your birthday's April 16th, Minori-chan. That's about two months away.	You	dialogue		4	1/GAME0A.SZ#1108		
 7519	別にプレゼントはいりませんよ、先輩。	You don't need to get me a present, Senpai.	Minori	dialogue		4	1/GAME0A.SZ#1109	別にプレゼントはいりませんよ、先輩。 + 別にプレゼントはいりませんよ、先輩。	
@@ -7690,17 +7690,17 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7689	（温水プールがあるから、この季節でも水泳部が練習できるんだな…）	(It's a heated pool, so the swim team can practice even this time of year...)	You	dialogue		2	1/GAME0B.SZ#46		
 7690	…あ、あの…どうかしましたか?	...Um... is something the matter?	Megumi	dialogue		2	1/GAME0B.SZ#47	…あ、あの…どうかしましたか?	
 7691	いや、室内プールなんだけど…温水だからこの時期練習できるんだなって。	No, it's the indoor pool... I was just thinking it's heated, so they can practice this time of year.	You	dialogue		2	1/GAME0B.SZ#48		
-7692	美樹原さんは水泳とか得意なの?	Are you good at swimming, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#49		
+7692	美樹原さんは水泳とか得意なの?	Are you good at swimming, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#49		
 7693	いえ…あまり…。	No... not really...	Megumi	dialogue		2	1/GAME0B.SZ#50	いえ…あまり…。	
 7694	こんな施設、普通の学校にはそうそうないよね。	Regular schools don't usually have facilities like this.	You	dialogue		2	1/GAME0B.SZ#51		
 7695	伊集院さんのおじいさんが理事長をしているお陰ですね。	It's thanks to Ijuin-san's grandfather being the school's chairman.	Megumi	dialogue		2	1/GAME0B.SZ#52	伊集院さんのおじいさんが、理事をしているお陰ですね。	
 7696	そのお陰で嫌味のきついことったら。	And that's exactly why he's so insufferable.	You	dialogue		2	1/GAME0B.SZ#53		
 7697	でも、施設を充実させてくれることはいいことだと思います。	But I think it's a good thing that he's improved the facilities.	Megumi	dialogue		2	1/GAME0B.SZ#54	でも、施設を充実させてくれることはいいことだと思います。	
 7698	ご、ごめんなさい…。偉そうなこと、言っちゃって…。	I-I'm sorry... I shouldn't have said something so presumptuous...	Megumi	dialogue		2	1/GAME0B.SZ#55	ご、ごめんなさい…。偉そうなこと、言っちゃって…。	
-7699	いや、確かに美樹原さんの言うとおりだよ。	No, you're absolutely right, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#56		
-7700	（美樹原さんがクロをかくまっているダンボールだ）	(The cardboard box Miharu-san is hiding Kuro in.)	You	dialogue		2	1/GAME0B.SZ#57		
+7699	いや、確かに美樹原さんの言うとおりだよ。	No, you're absolutely right, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#56		
+7700	（美樹原さんがクロをかくまっているダンボールだ）	(The cardboard box Mikihara-san is hiding Kuro in.)	You	dialogue		2	1/GAME0B.SZ#57		
 7701	（一体どこから持ってきたんだろう?）	(Where did she even get it?)	You	dialogue		2	1/GAME0B.SZ#58		
-7702	美樹原さん。	Miharu-san.	You	dialogue		2	1/GAME0B.SZ#59		
+7702	美樹原さん。	Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#59		
 7703	は、はい?	Y-yes?	Megumi	dialogue		2	1/GAME0B.SZ#60	は、はい?	
 7704	クロの家、よくできてるね。	Kuro's house is really well made.	You	dialogue		2	1/GAME0B.SZ#61		
 7705	あ…はい。ちょうど段ボールを見つけたので、クロの家にピッタリだと思って…。凍えないように中に新聞紙を敷いてあげたんです。	Oh... yes.||I happened to find a cardboard box, and I thought it'd make a perfect house for Kuro...||I put newspaper inside so he won't freeze.	Megumi	dialogue		2	1/GAME0B.SZ#62	あ…はい。 / ちょうどダンボールを見つけたので、クロの家にピッタリだと思って… / 凍えないように中に新聞紙を敷いてあげたんです。	
@@ -7712,13 +7712,13 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7711	すっかりクロの家に定着したみたいだね。	Looks like Kuro's really settled into his house.	You	dialogue		2	1/GAME0B.SZ#68		
 7712	そうですね…。気に入ってくれてるみたいです。	Yes... He seems to like it.	Megumi	dialogue		2	1/GAME0B.SZ#69	そうですね…。気に入ってくれてるみたいです。	
 7713	（カラスのクロだ…。ケガのところに包帯を巻いてある）	(Kuro the crow... There's a bandage wrapped around his injury.)	You	dialogue		2	1/GAME0B.SZ#70		
-7714	美樹原さん、クロちょっと落ち着きないね。	Miharu-san, Kuro seems a bit restless.	You	dialogue		2	1/GAME0B.SZ#71		
+7714	美樹原さん、クロちょっと落ち着きないね。	Mikihara-san, Kuro seems a bit restless.	You	dialogue		2	1/GAME0B.SZ#71		
 7715	はい…。まだ人間にはあまり慣れていないみたいです…。	Yes... He doesn't seem used to people yet...	Megumi	dialogue		2	1/GAME0B.SZ#72	まだ人間にはあまり慣れていないみたいです…。	
 7716	（カラスのクロだ…）	(Kuro the crow...)	You	dialogue		2	1/GAME0B.SZ#73		
 7717	クロに触るのちょっと、おっかないな。	I'm a little scared to touch Kuro.	You	dialogue		2	1/GAME0B.SZ#74		
 7718	…あ、あの…。今はやめておいた方がいいと思います。気が立ってるみたいですから。	...Um...||I think you'd better not right now. He seems on edge.	Megumi	dialogue		2	1/GAME0B.SZ#75	…あ、あの…。 / 今はやめておいた方がいいと思います。気が立ってるみたいですから。	
 7719	（カラスのクロだ…。包帯がとれたようだ）	(Kuro the crow... Looks like his bandage is off.)	You	dialogue		2	1/GAME0B.SZ#77		
-7720	クロも元気になってきたね。美樹原さん。	Kuro's getting his strength back, huh, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#78		
+7720	クロも元気になってきたね。美樹原さん。	Kuro's getting his strength back, huh, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#78		
 7721	はい。ちょっとのあいだなら、空飛べるんですよ…。	Yes. He can fly for a little while now...	Megumi	dialogue		2	1/GAME0B.SZ#79	ちょっとの間なら、空飛べるんですよ…。	
 7722	すっかりなついてくれたし、看病したかい、あったね。	He's really taken to you, too. All that nursing paid off.	You	dialogue		2	1/GAME0B.SZ#80		
 7723	（クロだ…）	(It's Kuro...)	You	dialogue		2	1/GAME0B.SZ#82		
@@ -7736,7 +7736,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7735	（体育館裏に戻ったぞ）	(I'm back behind the gym.)	You	dialogue		2	1/GAME0B.SZ#95		
 7736	…あ…戻ったんですか?	...Oh... you came back?	Megumi	dialogue		2	1/GAME0B.SZ#96	…あ…戻ったんですか?	
 7737	…あら、また来られたんですね。	...Oh, you came again.	Megumi	dialogue		2	1/GAME0B.SZ#97	…あ、また来られたんですね。	
-7738	（美樹原さんはいないか…）	(Miharu-san isn't here...)	You	dialogue		2	1/GAME0B.SZ#98		
+7738	（美樹原さんはいないか…）	(Mikihara-san isn't here...)	You	dialogue		2	1/GAME0B.SZ#98		
 7739	あの…。私、そろそろ…。	Um... I should get going soon...	Megumi	dialogue		2	1/GAME0B.SZ#99	あの…。私、そろそろ…。	
 7740	ごめんなさい、ちょっと、約束が…。	I'm sorry, I promised to meet someone...	Megumi	dialogue		2	1/GAME0B.SZ#101	ごめんなさい、ちょっと約束が…。	
 7741	そうなんだ。別に構わないよ。	Oh, okay. That's fine.	You	dialogue		2	1/GAME0B.SZ#102		
@@ -7756,46 +7756,46 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7755	うん、そうなんだ。	Yeah, that's right.	You	dialogue		2	1/GAME0B.SZ#121		
 7756	…あ、あの…頑張って下さいね。	...Um... good luck.	Megumi	dialogue		2	1/GAME0B.SZ#122	…あ、あの…がんばってくださいね。	
 7757	クロと話す	Crow Talk		fixed	10	2	1/GAME0B.SZ#125		
-7758	美樹原さん、話をしてみてもいいかな?	Miharu-san, mind if I try talking with him?	You	dialogue		2	1/GAME0B.SZ#126		
+7758	美樹原さん、話をしてみてもいいかな?	Mikihara-san, mind if I try talking with him?	You	dialogue		2	1/GAME0B.SZ#126		
 7759	…あ、はい…クロとお話しするんですね。	...Oh, yes... You want to talk with Kuro.	Megumi	dialogue		2	1/GAME0B.SZ#127	…あ、はい…クロとお話するんですね。	
-7760	（美樹原さんだ…。すごくおとなしくて、かわいい子だな…）	(It's Miharu-san... She's so quiet and cute...)	You	dialogue		2	1/GAME0B.SZ#129		
+7760	（美樹原さんだ…。すごくおとなしくて、かわいい子だな…）	(It's Mikihara-san... She's so quiet and cute...)	You	dialogue		2	1/GAME0B.SZ#129		
 7761	わ、私に何かついてますか?	I-is there something on me?	Megumi	dialogue		2	1/GAME0B.SZ#130	わ、私に何かついてますか?	
-7762	いや、美樹原さんて、かわいいなって思って。	No, I was just thinking how cute you are, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#131		
+7762	いや、美樹原さんて、かわいいなって思って。	No, I was just thinking how cute you are, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#131		
 7763	そ、そんな…はずかしい…。	Th-that's... so embarrassing...	Megumi	dialogue		2	1/GAME0B.SZ#132	そ、そんな…恥ずかしい…。	
 7764	（テレるところもかわいいな…）	(Even the way she gets flustered is cute...)	You	dialogue		2	1/GAME0B.SZ#133		
-7765	（美樹原さんだ…。おとなしい子だな…）	(It's Miharu-san... She's such a quiet girl...)	You	dialogue		2	1/GAME0B.SZ#134		
+7765	（美樹原さんだ…。おとなしい子だな…）	(It's Mikihara-san... She's such a quiet girl...)	You	dialogue		2	1/GAME0B.SZ#134		
 7766	ど、どうかしましたか?	I-is something wrong?	Megumi	dialogue		2	1/GAME0B.SZ#135	ど、どうかしましたか?	
-7767	美樹原さんって、おとなしいよね。	You're really quiet, aren't you, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#136		
+7767	美樹原さんって、おとなしいよね。	You're really quiet, aren't you, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#136		
 7768	そ、そうですか?…でもよく、言われます。	I-is that so?||...People do tell me that a lot.	Megumi	dialogue		2	1/GAME0B.SZ#137	そ、そうですか? / …でも、よく言われます。	
 7769	いい意味で言ってるんだよ。	I mean it in a good way.	You	dialogue		2	1/GAME0B.SZ#138		
-7770	（美樹原さんだ…。おとなしくてかわいいコだな…）	(It's Miharu-san... She's a quiet, cute girl...)	You	dialogue		2	1/GAME0B.SZ#140		
-7771	美樹原さんって、あまり喋らないね。	You don't talk much, do you, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#141		
+7770	（美樹原さんだ…。おとなしくてかわいいコだな…）	(It's Mikihara-san... She's a quiet, cute girl...)	You	dialogue		2	1/GAME0B.SZ#140		
+7771	美樹原さんって、あまり喋らないね。	You don't talk much, do you, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#141		
 7772	ご、ごめんなさい。…あの、男の子と、あまり話したことなくって…。	I-I'm sorry. I've never really talked with boys much...	Megumi	dialogue		2	1/GAME0B.SZ#142	ご、ごめんなさい。…あの、男の子と、あまり話したことなくって…。	
 7773	（綺麗にそろっている髪だな…）	(Her hair is so neatly done...)	You	dialogue		2	1/GAME0B.SZ#143		
 7774	あ、あの。私の髪が、何か…?	Um... is something wrong with my hair?	Megumi	dialogue		2	1/GAME0B.SZ#144	あ、あの。私の髪が、何か…?	
 7775	いや。綺麗な髪型だな、と思って。	No. I just thought it's a pretty hairstyle.	You	dialogue		2	1/GAME0B.SZ#145		
 7776	そ、そうですか?…ちょっと、子供っぽい髪型かな、って自分では思います。	R-really?||...I think it's a bit of a childish hairstyle, myself.	Megumi	dialogue		2	1/GAME0B.SZ#146	そ、そうですか? / …ちょっと子供っぽい髪型かなって、自分では思います。	
 7777	そんなことないよ。とっても似合ってるよ。	Not at all. It really suits you.	You	dialogue		2	1/GAME0B.SZ#147		
-7778	（美樹原さんの髪、綺麗に編んであるな…）	(Miharu-san's hair is braided so neatly...)	You	dialogue		2	1/GAME0B.SZ#148		
+7778	（美樹原さんの髪、綺麗に編んであるな…）	(Mikihara-san's hair is braided so neatly...)	You	dialogue		2	1/GAME0B.SZ#148		
 7779	わ、私の髪、気になりますか?	I-is my hair bothering you?	Megumi	dialogue		2	1/GAME0B.SZ#149	わ、私の髪、気になりますか?	
 7780	いや、綺麗に編むの、毎日大変でしょう?	No, I was just thinking it must be a lot of work braiding it so neatly every day.	You	dialogue		2	1/GAME0B.SZ#150		
 7781	そ、そうでもないです。…毎日のことですから…。	N-not really. ...I do it every day, so...	Megumi	dialogue		2	1/GAME0B.SZ#151	そ、そうでもないです…毎日のことですから…。	
-7782	（美樹原さんの髪、綺麗だな…）	(Miharu-san's hair is so pretty...)	You	dialogue		2	1/GAME0B.SZ#152		
-7783	（美樹原さんには制服のリボンがよく似合うな…）	(The ribbon on her uniform really suits Miharu-san...)	You	dialogue		2	1/GAME0B.SZ#153		
+7782	（美樹原さんの髪、綺麗だな…）	(Mikihara-san's hair is so pretty...)	You	dialogue		2	1/GAME0B.SZ#152		
+7783	（美樹原さんには制服のリボンがよく似合うな…）	(The ribbon on her uniform really suits Mikihara-san...)	You	dialogue		2	1/GAME0B.SZ#153		
 7784	あ、あの…。私の制服、変ですか?	Um... is something odd about my uniform?	Megumi	dialogue		2	1/GAME0B.SZ#154	あ、あの…。私の制服、変ですか?	
-7785	違う違う。美樹原さんにはそのリボンがよく似合うな、って。	No, no. I just think that ribbon really suits you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#155		
+7785	違う違う。美樹原さんにはそのリボンがよく似合うな、って。	No, no. I just think that ribbon really suits you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#155		
 7786	ありがとうございます。私もこのリボン、とても気に入ってるんです。	Thank you. I really like this ribbon too.	Megumi	dialogue		2	1/GAME0B.SZ#156	ありがとうございます。私もこのリボン、とても気に入ってるんです。	
-7787	（制服をかわいらしく着こなしているな。美樹原さんの私服も見てみたいな…）	(She wears her uniform so cutely. I'd like to see Miharu-san in her regular clothes too...)	You	dialogue		2	1/GAME0B.SZ#157		
+7787	（制服をかわいらしく着こなしているな。美樹原さんの私服も見てみたいな…）	(She wears her uniform so cutely. I'd like to see Mikihara-san in her regular clothes too...)	You	dialogue		2	1/GAME0B.SZ#157		
 7788	あ、あの…。	Um...	Megumi,Mio	dialogue		4	1/GAME0B.SZ#158	あ、あの…。	
 7789	うん。普段はどんな服着てるのかな、なんて。	Oh, I was just wondering what kind of clothes you usually wear.	You	dialogue		2	1/GAME0B.SZ#159		
 7790	…ふ、普段は普通の服です…あ…ごめんなさい、こんな答じゃ…ダメですよね…。	...N-normally I just wear normal clothes...||...Oh... I'm sorry, that's not much of an answer... is it...	Megumi	dialogue		2	1/GAME0B.SZ#160	…ふ、普段は普通の服です…。 / …あ…ごめんなさい、こんな答えじゃ…ダメですよね…。	
-7791	別に気にしなくていいよ。見てみたいな、美樹原さんの私服。	Don't worry about it. I'd like to see your regular clothes, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#161		
+7791	別に気にしなくていいよ。見てみたいな、美樹原さんの私服。	Don't worry about it. I'd like to see your regular clothes, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#161		
 7792	そ、そんな…特別な服じゃ…ないです。	Th-they're... nothing special...	Megumi	dialogue		2	1/GAME0B.SZ#162	そ、そんな…特別な服じゃ…ないです。	
-7793	（美樹原さんの制服、よく似合ってるな…）	(Miharu-san's uniform really suits her...)	You	dialogue		2	1/GAME0B.SZ#163		
+7793	（美樹原さんの制服、よく似合ってるな…）	(Mikihara-san's uniform really suits her...)	You	dialogue		2	1/GAME0B.SZ#163		
 7794	あの…、そんなに見つめられると、恥ずかしいです。	Um... it's embarrassing when you stare at me like that.	Megumi	dialogue		2	1/GAME0B.SZ#164	あの…、そんなに見つめられると、恥ずかしいです。	
 7795	あの…そんなに…見つめないでください…	Um... please don't... stare at me like that...	Megumi	dialogue		2	1/GAME0B.SZ#165	あの…そんなに…見つめないでください…。	
 7796	クロについて	About Kuro		fixed	12	2	1/GAME0B.SZ#166		
-7797	美樹原さんって、どうしてクロの看病をするようになったの?	Miharu-san, how did you end up nursing Kuro?	You	dialogue		2	1/GAME0B.SZ#167		
+7797	美樹原さんって、どうしてクロの看病をするようになったの?	Mikihara-san, how did you end up nursing Kuro?	You	dialogue		2	1/GAME0B.SZ#167		
 7798	…カラスのイタズラのことは知ってたんです。それで、男子が退治するって騒いでいたのも…。私、すごくそのカラスのことが心配だったんですけど、みんなが怒っているところにそんなこと言えなくって…。	...I knew about the crow's mischief.||And that the boys were making a fuss about getting rid of it...||I was really worried about the crow,||but I couldn't say so while everyone was so angry...	Megumi	dialogue		2	1/GAME0B.SZ#168	…カラスのイタズラのことは知ってたんです。 / それで、男子が退治するって騒いでいたのも…。 / 私、すごくそのカラスのことが心配だったんですけど、 / みんなが怒っているところにそんなこと言えなくって…。	
 7799	それで、どうしたの?	So what did you do?	You	dialogue		2	1/GAME0B.SZ#169		
 7800	…でも、じっとしていられなくて中庭を歩き回っていたんです。	...But I couldn't just sit still, so I was walking around the courtyard.	Megumi	dialogue		2	1/GAME0B.SZ#170	…でも、じっとしていられなくて中庭を歩き回っていたんです。	
@@ -7804,14 +7804,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7803	…はい。急いでここに連れてきたんです。みんなに見つからないように。	...Yes. I hurried and brought him here, so no one would find him.	Megumi	dialogue		2	1/GAME0B.SZ#173	…はい。急いでここに連れてきたんです。みんなに見つからないように。	
 7804	あの男子生徒達が探していたのは…クロ?	Those boys were looking for... Kuro?	You	dialogue		2	1/GAME0B.SZ#175		
 7805	…は、はい。クロのことだと思います。	...Y-yes. I think they meant Kuro.	Megumi	dialogue		2	1/GAME0B.SZ#176	…は、はい。クロのことだと思います。	
-7806	美樹原さん、あの後すぐにいなくなっちゃったのは、ここに来てたんだね?	Miharu-san, when you disappeared right after that, you came here, didn't you?	You	dialogue		2	1/GAME0B.SZ#177		
+7806	美樹原さん、あの後すぐにいなくなっちゃったのは、ここに来てたんだね?	Mikihara-san, when you disappeared right after that, you came here, didn't you?	You	dialogue		2	1/GAME0B.SZ#177		
 7807	今にもクロが見つかって、こらしめられるような気がして…いてもたってもいられなかったんです。	I felt like they'd find Kuro and punish him any second...||I just couldn't sit still.	Megumi	dialogue		2	1/GAME0B.SZ#178	今にもクロが見つかって、こらしめられるような気がして…。 / いてもたってもいられなかったんです。	
 7808	へえ。それであんなに慌ててたんだ。	Huh. So that's why you were in such a hurry.	You	dialogue		2	1/GAME0B.SZ#179		
 7809	…私とっさに『知らない』ってウソをついてしまいました…。	...Without thinking, I lied and said "I don't know"...	Megumi	dialogue		2	1/GAME0B.SZ#180	…私、とっさに{b00d}知らない』ってウソをついてしまいました…。	
 7810	そんなに気にする必要ないって。気持ち、わかるよ。	You don't need to worry about it that much. I understand how you felt.	You	dialogue		2	1/GAME0B.SZ#181		
 7811	クロのケガはどうなの?	How's Kuro's injury?	You	dialogue		2	1/GAME0B.SZ#183		
 7812	え、ええ、ちょっと羽を傷つけられたみたいです。…骨折してるわけじゃなかったのが幸いでした。	Oh, um, it looks like his wing got hurt a little.||...Luckily it wasn't broken.	Megumi	dialogue		2	1/GAME0B.SZ#184	え、ええ、ちょっと羽を傷つけられたみたいです。 / …骨折してるわけじゃなかったのが幸いでした。	
-7813	美樹原さん、カラスのケガの治し方なんて知ってるの?	Miharu-san, do you know how to treat a crow's injury?	You	dialogue		2	1/GAME0B.SZ#185		
+7813	美樹原さん、カラスのケガの治し方なんて知ってるの?	Mikihara-san, do you know how to treat a crow's injury?	You	dialogue		2	1/GAME0B.SZ#185		
 7814	あ、あの、ある程度は人と同じやり方で何とかなりそうかなって思って…。本当は獣医さんのところに連れていった方がいいんですけど…運ぼうとすると暴れるんです。	U-um, I thought treating him the same way as a person might work, to some extent...||Really I should take him to a vet... but he thrashes when I try to carry him.	Megumi	dialogue		2	1/GAME0B.SZ#186	あ、あの、ある程度は人と同じやり方でなんとかなりそうかなって思って…。 / 本当は獣医さんのところに連れて行った方がいいんですけど…運ぼうとすると暴れるんです。	
 7815	じゃあ、ダンボールに入れるときも大変だったろうね。	Then putting him in the cardboard box must have been tough too.	You	dialogue		2	1/GAME0B.SZ#187		
 7816	はい…。でも、今は段ボール、気に入ってくれたみたいです…。	Yes... But he seems to like the box now...	Megumi	dialogue		2	1/GAME0B.SZ#188	でも、今はダンボール、気に入ってくれたみたいです…。	
@@ -7822,11 +7822,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7821	クワァー	Caaaw		fixed	8	2	1/GAME0B.SZ#194		
 7822	カラスに言葉か…。本当に理解できるんだろうか…。	Talking to a crow... Can he really understand...?	You	dialogue		2	1/GAME0B.SZ#195		
 7823	ひょっとして…私達の顔の表情を見ているのかも知れませんね。	Maybe... he's watching the expressions on our faces.	Megumi	dialogue		2	1/GAME0B.SZ#196	ひょっとして…私達の顔の表情を見ているのかもしれませんね。	
-7824	なるほど…美樹原さん、すごいね。いちいち納得させられるよ。	I see... You're amazing, Miharu-san. You always win me over.	You	dialogue		2	1/GAME0B.SZ#197		
+7824	なるほど…美樹原さん、すごいね。いちいち納得させられるよ。	I see... You're amazing, Mikihara-san. You always win me over.	You	dialogue		2	1/GAME0B.SZ#197		
 7825	そ、そんな…そうじゃないかなって思っただけですから…。	Th-that's not... I just thought it might be so...	Megumi	dialogue		2	1/GAME0B.SZ#198	そ、そんな…そうじゃないかなって思っただけですから…。	
 7826	クロ、元気になってきたね。	Kuro's getting better, huh.	You	dialogue		2	1/GAME0B.SZ#199		
 7827	この子、とてもいい子なんです。	He's a really good boy.	Megumi	dialogue		2	1/GAME0B.SZ#200	この子、とてもいい子なんです。	
-7828	美樹原さんによくなついてるみたい。	He seems really attached to you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#201		
+7828	美樹原さんによくなついてるみたい。	He seems really attached to you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#201		
 7829	あの…別の人にもなついてるみたいです…。	Um... he seems attached to someone else too...	Megumi	dialogue		2	1/GAME0B.SZ#202	あの…別の人にも、なついてるみたいです…。	
 7830	え?…俺のこと?	Huh? ...You mean me?	You	dialogue		2	1/GAME0B.SZ#203		
 7831	…そ、そうです。	...Y-yes.	Megumi	dialogue		2	1/GAME0B.SZ#204	…そ、そうです。	
@@ -7839,7 +7839,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7838	あ…ゴメン。余計なこと言って…。	Oh... sorry. I shouldn't have said that...	You	dialogue		2	1/GAME0B.SZ#212		
 7839	…い、いえ、いいんです…。	...N-no, it's okay...	Megumi	dialogue		2	1/GAME0B.SZ#213	…い、いえ、いいんです…。	
 7840	きっと今頃、元気にやってるよ。	I'm sure he's doing fine out there right now.	You	dialogue		2	1/GAME0B.SZ#214		
-7841	クロ、美樹原さんみたいなかわいい子に看病してもらえたなんて、うらやましい奴だな…。	Getting nursed by a cute girl like Miharu-san... Kuro, you lucky guy...	You	dialogue		2	1/GAME0B.SZ#215		
+7841	クロ、美樹原さんみたいなかわいい子に看病してもらえたなんて、うらやましい奴だな…。	Getting nursed by a cute girl like Mikihara-san... Kuro, you lucky guy...	You	dialogue		2	1/GAME0B.SZ#215		
 7842	そ、そんな…。	Th-that's...	Megumi,You	dialogue		6	1/GAME0B.SZ#216	そ、そんな…。 + そ、そんな…。	
 7843	クロ、あの後また来てたんだね…。	So Kuro came back after that, huh...	You	dialogue		2	1/GAME0B.SZ#217		
 7844	…は、はい…	...Y-yes...	Megumi	dialogue		2	1/GAME0B.SZ#218	…は、はい…。	
@@ -7850,14 +7850,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7849	…そうだと…いいんですけど…。	...I hope... he is...	Megumi	dialogue		2	1/GAME0B.SZ#225	…そうだと…いいんですけど…。	
 7850	クロと美樹原さんって、本当に仲が良さそうだったな。	You and Kuro really did seem close.	You	dialogue		2	1/GAME0B.SZ#226		
 7851	動物について	Animals		fixed	12	2	1/GAME0B.SZ#227		
-7852	美樹原さんって、クロの手当が手慣れているかんじだけど、他に動物とか飼ってるの?	Miharu-san, you seem used to treating Kuro. Do you have any other pets?	You	dialogue		2	1/GAME0B.SZ#228		
+7852	美樹原さんって、クロの手当が手慣れているかんじだけど、他に動物とか飼ってるの?	Mikihara-san, you seem used to treating Kuro. Do you have any other pets?	You	dialogue		2	1/GAME0B.SZ#228		
 7853	…はい、ムクっていう大を飼ってます。…私の大の仲良しなんです。	...Yes, I have a dog called "Muku."||...He's my best friend.	Megumi	dialogue		2	1/GAME0B.SZ#229	…はい、{b00d}ムク』っていう大を飼ってます。 / …私の大の仲良しなんです。	
 7854	へえ。かわいがってるんだ。	Huh. You must love him a lot.	You	dialogue		2	1/GAME0B.SZ#230		
 7855	…はい…ときどき、夜も一緒のベッドで眠るんですよ。	...Yes... sometimes he even sleeps in my bed with me at night.	Megumi	dialogue		2	1/GAME0B.SZ#231	…はい…ときどき、夜も一緒のベッドで眠るんですよ。	
 7856	（い、一緒のベッドで…）	(I-in the same bed...)	You	dialogue		2	1/GAME0B.SZ#232		
 7857	あの…なにか?	Um... what is it?	Megumi	dialogue		2	1/GAME0B.SZ#233	あの…何か?	
 7858	い、いや…なんでもないよ。へえ、仲いいんだね。	N-nothing... Wow, you two are close.	You	dialogue		2	1/GAME0B.SZ#234		
-7859	美樹原さんって、動物のこと、好きなんだ。	You really like animals, don't you, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#235		
+7859	美樹原さんって、動物のこと、好きなんだ。	You really like animals, don't you, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#235		
 7860	…え、ええ…。	...Y-yes...	Megumi	dialogue		2	1/GAME0B.SZ#236	…え、ええ…。	
 7861	どうして、って聞き方は変かもしれないけど…どうして?	It might be a weird way to ask, but... why?	You	dialogue		2	1/GAME0B.SZ#237		
 7862	あ、あの…笑わないですか?	Um... you won't laugh?	Megumi	dialogue		2	1/GAME0B.SZ#238	あ、あの…笑わないですか?	
@@ -7867,29 +7867,29 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7866	ちょっと子供っぽいですよね…。	It's a little childish, isn't it...	Megumi	dialogue		2	1/GAME0B.SZ#242	ちょっと子供っぽいですよね…。	
 7867	クロと話すときもそんな感じだね。	You're like that when you talk with Kuro too.	You	dialogue		2	1/GAME0B.SZ#243		
 7868	でもクロがあんな風にしゃべるとは思いませんでした。	But I never thought Kuro would talk like that.	Megumi	dialogue		2	1/GAME0B.SZ#244	でも、クロがあんなふうにしゃべるとは思いませんでした。	
-7869	美樹原さんは動物園も好きだったりする?	Do you like zoos too, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#245		
+7869	美樹原さんは動物園も好きだったりする?	Do you like zoos too, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#245		
 7870	え?…あの…はい…高校生にもなって動物園が好きだなんて…子供っぽいですよね…。	Huh? ...Um... yes...||...Liking zoos when I'm already in high school... it's childish, isn't it...	Megumi	dialogue		2	1/GAME0B.SZ#246	え?…あの…はい…。 / …高校生にもなって動物園が好きだなんて…子供っぽいですよね…。	
 7871	そんなことないよ。俺も、動物園好きだよ。	Not at all. I like zoos too.	You	dialogue		2	1/GAME0B.SZ#247		
 7872	そ、そうなんですか?…うれしいです…。	R-really? ...I'm so happy...	Megumi	dialogue		2	1/GAME0B.SZ#248	そ、そうなんですか?…うれしいです…。	
-7873	美樹原さんって、どんな動物が好きなの?	What kind of animals do you like, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#249		
+7873	美樹原さんって、どんな動物が好きなの?	What kind of animals do you like, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#249		
 7874	あの…どんな動物でも好きですけど…コアラとかって、…かわいいと思いませんか?	Um... I like all animals, but... don't you think koalas are cute?	Megumi	dialogue		2	1/GAME0B.SZ#250	あの…どんな動物でも好きですけど…コアラとかって、かわいいと思いませんか?	
 7875	すげー、かわいくねぇ	Totally not cute		fixed	20	2	1/GAME0B.SZ#251		
 7876	本当、かわいいよね	They're so cute		fixed	18	2	1/GAME0B.SZ#252		
 7877	でも目が怖いよ	But scary eyes		fixed	14	2	1/GAME0B.SZ#253		
-7878	美樹原さんて、動物が好きなんだね。	You really like animals, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#254		
+7878	美樹原さんて、動物が好きなんだね。	You really like animals, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#254		
 7879	は、はい…ウソをつかないところが一番。	Y-yes... Best of all, they never lie.	Megumi	dialogue		2	1/GAME0B.SZ#255	は、はい…ウソをつかないところが一番。	
 7880	ムクについて	About Muku		fixed	12	2	1/GAME0B.SZ#256		
-7881	美樹原さんは大を飼ってるんだよね?	You have a dog, right, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#257		
+7881	美樹原さんは大を飼ってるんだよね?	You have a dog, right, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#257		
 7882	あ…はい…『ムク』っていう名前なんです。	Oh... yes... His name is "Muku."	Megumi	dialogue		2	1/GAME0B.SZ#258	あ…はい…{b00d}ムク』っていう名前なんです。	
 7883	かわいがってるんだ。	You must love him.	You	dialogue		2	1/GAME0B.SZ#259		
 7884	…は、はい…かわいがっているというよりは、仲の良い相談相手、ってかんじなんです…。	...Y-yes... More than a pet, he's like a close friend I can confide in...	Megumi	dialogue		2	1/GAME0B.SZ#260	…は、はい…かわいがっているというよりは、仲のいい相談相手、って感じなんです…。	
-7885	ムクも美樹原さんに似て、おとなしいんだろうね…。	I bet Muku's quiet like you, Miharu-san...	You	dialogue		2	1/GAME0B.SZ#261		
+7885	ムクも美樹原さんに似て、おとなしいんだろうね…。	I bet Muku's quiet like you, Mikihara-san...	You	dialogue		2	1/GAME0B.SZ#261		
 7886	とっても優しい子なんです。…ただ、私とお話しする男の子にかみついたことがあって…どうしてあんなことしたのか、私にもわからないんです。	He's a really gentle boy.||...But he once bit a boy who was talking with me...||I don't understand why he did that.	Megumi	dialogue		2	1/GAME0B.SZ#262	とっても優しい子なんです。 / …ただ、私とお話する男の子に噛みついたことがあって…。 / どうしてあんなことしたのか、私にもわからないんです。	
 7887	『ムク』は、ひょっとして…オス?	Muku isn't... a male, by any chance?	You	dialogue		2	1/GAME0B.SZ#263		
 7888	…は、はい…そうですけど。	...Y-yes... he is.	Megumi	dialogue		2	1/GAME0B.SZ#264	…は、はい…そうですけど。	
 7889	だからだ…（くわばら、くわばら…）	That explains it... (Yikes...)	You	dialogue		2	1/GAME0B.SZ#265		
 7890	?…どういうことでしょうか…	? ...What do you mean...?	Megumi	dialogue		2	1/GAME0B.SZ#266	?…どういうことでしょうか…。	
-7891	いや、美樹原さんのことを守ってくれてるんだと思うよ。	Oh, I just think he's protecting you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#267		
+7891	いや、美樹原さんのことを守ってくれてるんだと思うよ。	Oh, I just think he's protecting you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#267		
 7892	…そ、そうだったんですか…	...I-is that so...	Megumi	dialogue		2	1/GAME0B.SZ#268	…そ、そうだったんですか…。	
 7893	美樹原さんとムクは仲がいいんだ…。	You and Muku really get along...	You	dialogue		2	1/GAME0B.SZ#269		
 7894	はい。…今度、よかったら会いますか?	Yes. ...Would you like to meet him sometime?	Megumi	dialogue		2	1/GAME0B.SZ#270	はい。…今度、よかったら会いますか?	
@@ -7899,14 +7899,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7898	はい。とっても。	Yes. Very.	Megumi	dialogue		2	1/GAME0B.SZ#274	はい。とっても。	
 7899	学校について	About school		fixed	12	4	1/GAME0B.SZ#275		
 7900	体育館の裏について	Behind the gym		fixed	18	2	1/GAME0B.SZ#276		
-7901	美樹原さんって、この体育館の裏によく来るの?	Miharu-san, do you come behind the gym a lot?	You	dialogue		2	1/GAME0B.SZ#277		
+7901	美樹原さんって、この体育館の裏によく来るの?	Mikihara-san, do you come behind the gym a lot?	You	dialogue		2	1/GAME0B.SZ#277		
 7902	…いえ、今までは…全然。この子のことがあってからは、毎日来るようになりましたけど。	...No, not at all... until now. Ever since this boy came along, I've been coming every day.	Megumi	dialogue		2	1/GAME0B.SZ#278	クロを見つけたとき、急いでたからあまり贅沢は言えなかったんですけど、 / どうにか快適な家を作ってあげられました。	
 7903	そうだね。俺も来る機会なんて全然なかったよ。	Right. I never had any reason to come here either.	You	dialogue		2	1/GAME0B.SZ#279		
 7904	こんなところにカラスの隠し場所がよく見つかったね。	You sure found a good place to hide a crow.	You	dialogue		2	1/GAME0B.SZ#280		
 7905	クロをみつけたとき、急いでたからあまり贅沢は言えなかったんですけど、どうにか快適な家を作ってあげられました。	When I found Kuro I was in a hurry, so I couldn't be picky,||but somehow I managed to make him a comfy home.	Megumi	dialogue		2	1/GAME0B.SZ#281	あ、ありがとうございます。	
 7906	クロも喜んでるみたいだね。	Kuro seems happy with it.	You	dialogue		2	1/GAME0B.SZ#282		
 7907	みんなには黙っていないとね。クロの隠れ家が体育館の裏にあるってこと。	We have to keep it secret from everyone. That Kuro's hideout is behind the gym.	You	dialogue		2	1/GAME0B.SZ#283		
-7908	美樹原さんは何組だっけ?	What class are you in, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#285		
+7908	美樹原さんは何組だっけ?	What class are you in, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#285		
 7909	はい、J組です…。	Um, Class J...	Megumi	dialogue		2	1/GAME0B.SZ#286	{4a90}{4181}{2781}{19d5}{5dd0}{0300}	
 7910	クラスメートとは、仲いいの?	Do you get along with your classmates?	You	dialogue		2	1/GAME0B.SZ#287		
 7911	女の子とは仲がいいんですけど…。	I get along with the girls, but...	Megumi	dialogue		2	1/GAME0B.SZ#288	女の子とは仲がいいんですけど…。	
@@ -7914,7 +7914,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7913	男の子と話すのが、少し苦手で…。	I'm not very good at talking with boys...	Megumi	dialogue		2	1/GAME0B.SZ#290	男の子と話すのが、少し苦手で…。	
 7914	俺は平気なの?	But you're okay with me?	You	dialogue		2	1/GAME0B.SZ#291		
 7915	…あ、あの、…話を聞いてくれるし、優しいから…。	...Um... you listen to me, and you're kind, so...	Megumi	dialogue		2	1/GAME0B.SZ#292	…あ、あの…話を聞いてくれるし、優しいから…。	
-7916	それじゃ、俺は美樹原さんと話ができる数少ない男子の一人なんだ。なんだかうれしいな。	So I'm one of the few boys who can talk with you, Miharu-san. That makes me kind of happy.	You	dialogue		2	1/GAME0B.SZ#293		
+7916	それじゃ、俺は美樹原さんと話ができる数少ない男子の一人なんだ。なんだかうれしいな。	So I'm one of the few boys who can talk with you, Mikihara-san. That makes me kind of happy.	You	dialogue		2	1/GAME0B.SZ#293		
 7917	そんな…私の方がお礼を言わなきゃいけないのに…。	Oh no... I'm the one who should be thanking you...	Megumi	dialogue		2	1/GAME0B.SZ#294	そんな…私の方がお礼を言わなきゃいけないのに…。	
 7918	クラスが3年間一緒だと、卒業して別れるのも余計辛いね…。	When you're in the same class for three years, parting at graduation is extra hard...	You	dialogue		2	1/GAME0B.SZ#295		
 7919	で、でも、また新しい出会いがあるって、言ってもらえたから…。	B-but you told me there'd be new people to meet, so...	Megumi	dialogue		2	1/GAME0B.SZ#296	で、でも、また新しい出会いがあるって、言ってもらえたから…。	
@@ -7942,7 +7942,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7941	二人ではしゃぎすぎた、って少し反省しました…。	We both got carried away... I feel a little bad about it...	Megumi	dialogue		2	1/GAME0B.SZ#322	二人ではしゃぎすぎたって、少し反省しました…。	
 7942	お食事会か。クロは幸せものだな…。	A lunch party, huh. Kuro's a lucky guy...	You	dialogue		2	1/GAME0B.SZ#323		
 7943	はい。とっても喜んでました。	Yes. He was really happy.	Megumi	dialogue		2	1/GAME0B.SZ#324	はい。とっても喜んでました。	
-7944	美樹原さん、詩織とは仲がいいんだよね。	You and Shiori are close, right, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#326		
+7944	美樹原さん、詩織とは仲がいいんだよね。	You and Shiori are close, right, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#326		
 7945	女の子とは大体仲がいいんですけど…詩織ちゃんとは、特に。	I get along with most girls, but... especially Shiori-chan.	Megumi	dialogue		2	1/GAME0B.SZ#327	女の子とは大体仲がいいんですけど…詩織ちゃんとは、特に。	
 7946	詩織ちゃん、誰とでもわけ隔てなく接してくれるから…とっても話しやすいんです。	Shiori-chan treats everyone the same... so she's really easy to talk to.	Megumi	dialogue		2	1/GAME0B.SZ#328	詩織ちゃん、誰とでもわけへだてなく接してくれるから…とっても話しやすいんです。	
 7947	ふうん。お互いにいろいろ相談に乗ったりするの?	Huh. Do you two go to each other for advice?	You	dialogue		2	1/GAME0B.SZ#329		
@@ -7969,14 +7969,14 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7968	…は、はい。中学校から、ずっと。	...Y-yes. Ever since junior high.	Megumi	dialogue		2	1/GAME0B.SZ#350	…は、はい。中学校から、ずっと。	
 7969	詩織ちゃんにだと何でも相談できる気がして…。私の大事なお友達です。	With Shiori-chan, I feel like I can talk about anything...||She's a precious friend.	Megumi	dialogue		2	1/GAME0B.SZ#351	詩織ちゃんにだと、なんでも相談できる気がして…。 / 私の大事なお友達です。	
 7970	卒業してからも、仲良しでいたいです…。	I want us to stay close after graduation too...	Megumi	dialogue		2	1/GAME0B.SZ#352	卒業してからも、仲良しでいたいです…。	
-7971	美樹原さん、好雄のことは知ってるの?	Miharu-san, do you know Yoshio?	You	dialogue		2	1/GAME0B.SZ#354		
+7971	美樹原さん、好雄のことは知ってるの?	Mikihara-san, do you know Yoshio?	You	dialogue		2	1/GAME0B.SZ#354		
 7972	…早乙女さんのことですか?…は、はい…知ってます…。私と詩織ちゃんが話していると、ときどき話に入ってくるんです。	...You mean Saotome-san?||...Y-yes... I know him...||When Shiori-chan and I are talking, he sometimes joins in.	Megumi	dialogue		2	1/GAME0B.SZ#355	…早乙女さんのことですか? / …は、はい…知ってます…。 / 私と詩織ちゃんが話していると、ときどき話に入ってくるんです。	
 7973	まったく好雄の奴、節操がないというか、厚かましいというか…。	Honestly, Yoshio has no shame... or should I say, he's got some nerve...	You	dialogue		2	1/GAME0B.SZ#356		
 7974	…あっ、でも、早乙女さんは私に対してもとても優しいから。べつに迷惑じゃないです…。	...Oh, but Saotome-san is really nice to me too... It's not like he bothers me...	Megumi	dialogue		2	1/GAME0B.SZ#357	…あっ、でも、早乙女さんは私に対してもとても優しいから…べ、別に迷惑じゃないです…。	
 7975	あいつは女の子には誰に対しても優しいの。見境がないんだから。	He's nice to every girl. He doesn't discriminate at all.	You	dialogue		2	1/GAME0B.SZ#358		
 7976	…そ、そうなんですか…。でも、誰に対しても優しいって、すごいと思います…。	...I-is that so...||But being nice to everyone is pretty amazing, I think...	Megumi	dialogue		2	1/GAME0B.SZ#359	…そ、そうなんですか…。 / でも、誰に対しても優しいって、すごいと思います…。	
 7977	好雄のいいところは誰に対しても優しいことか…。	So Yoshio's good point is that he's nice to everyone...	You	dialogue		2	1/GAME0B.SZ#360		
-7978	確かに美樹原さんの言うとおりかもしれない。すごいな、美樹原さん。	Maybe you're right, Miharu-san. You're amazing.	You	dialogue		2	1/GAME0B.SZ#361		
+7978	確かに美樹原さんの言うとおりかもしれない。すごいな、美樹原さん。	Maybe you're right, Mikihara-san. You're amazing.	You	dialogue		2	1/GAME0B.SZ#361		
 7979	…そ、そんな…。	...Th-that's not...	Megumi	dialogue		2	1/GAME0B.SZ#362	…そ、そんな…。	
 7980	でも、実際に会うと好雄のいいところなんかは、微塵も感じなくなるんだよな…。	But when you actually meet him, you can't see a single good point in Yoshio...	You	dialogue		2	1/GAME0B.SZ#363		
 7981	ふふ…。仲いいんですね…。	You two are good friends, aren't you...	Megumi	dialogue		2	1/GAME0B.SZ#364	ふふ…。仲いいんですね…。	
@@ -7984,7 +7984,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7983	い、いえ…なんだかただの悪口には聞こえなかったから…。	W-well... it didn't sound like you were just badmouthing him...	Megumi	dialogue		2	1/GAME0B.SZ#366	い、いえ…なんだか、ただの悪口には聞こえなかったから…。	
 7984	誰に聞いても好雄のことを知ってるな…。みんなに迷惑かけてるのかな…。	Everyone I ask knows about Yoshio... Is he bothering everyone...?	You	dialogue		2	1/GAME0B.SZ#367		
 7985	そんなことないです。私のこと、励ましてくれたりします。…と、とっても優しい人だと思います。	Not at all. He encourages me sometimes.||...I-I think he's a really kind person.	Megumi	dialogue		2	1/GAME0B.SZ#368	そんなことないです。私のこと、励ましてくれたりします。 / …と、とっても、優しい人だと思います。	
-7986	美樹原さんの身長って、いくつくらい?	How tall are you, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#371		
+7986	美樹原さんの身長って、いくつくらい?	How tall are you, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#371		
 7987	…あの…150cmです…。	...Um... 150 cm...	Megumi	dialogue		2	1/GAME0B.SZ#372	…あの…{3135}{3082}{1b82}{5382}{2181}{2781}{19d5}{5dd0}{0300}	
 7988	低いんだね	So short		fixed	10	2	1/GAME0B.SZ#373		
 7989	へえ、低いんだね。	Huh, you're short.	You	dialogue		2	1/GAME0B.SZ#374		
@@ -7998,37 +7998,37 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 7997	え…どうしてですか…?	Huh... why's that...?	Megumi	dialogue		2	1/GAME0B.SZ#382	え…どうしてですか?	
 7998	いや、だって極端に高いか、極端に低い方が特徴あっていいじゃない。覚えやすそうだし。	Well, being really tall or really short makes you stand out. You'd be easy to remember.	You	dialogue		2	1/GAME0B.SZ#383		
 7999	…そ、そういうものですか…?	...I-is that how it works...?	Megumi	dialogue		2	1/GAME0B.SZ#384	…そ、そういうものですか…?	
-8000	美樹原さんの身長は150センチなんだ。	So Miharu-san is 150 centimeters tall.	You	dialogue		2	1/GAME0B.SZ#385		
+8000	美樹原さんの身長は150センチなんだ。	So Mikihara-san is 150 centimeters tall.	You	dialogue		2	1/GAME0B.SZ#385		
 8001	…は、はい…。自分では、もうちょっと高かったら、って思います…。	...Y-yes... I wish I were a little taller...	Megumi	dialogue		2	1/GAME0B.SZ#386	自分では、もうちょっと高かったらいいな、って思います…。	
 8002	一度、遊園地で子供に間違われたから…。	I was once mistaken for a child at an amusement park...	Megumi	dialogue		2	1/GAME0B.SZ#387	一度、遊園地で子供に間違われたから…。	
-8003	美樹原さんの体重は?	How much do you weigh, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#389		
+8003	美樹原さんの体重は?	How much do you weigh, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#389		
 8004	ゴメン。答えられるわけないよね。聞いた俺が悪かったよ。	Sorry. There's no way you'd answer that. My bad for asking.	You	dialogue		2	1/GAME0B.SZ#391		
-8005	美樹原さんの体重は…。	Miharu-san's weight is...	You	dialogue		2	1/GAME0B.SZ#392		
+8005	美樹原さんの体重は…。	Mikihara-san's weight is...	You	dialogue		2	1/GAME0B.SZ#392		
 8006	…は、はい?…	...Y-yes...?	Megumi	dialogue		2	1/GAME0B.SZ#393	…は、はい…?	
 8007	ゴメン…なんでもないよ…。	Sorry... it's nothing...	You	dialogue		2	1/GAME0B.SZ#394		
 8008	（スタイルのことを聞いたりするのはよくないな…）	(Asking about her figure isn't a good idea...)	You	dialogue		2	1/GAME0B.SZ#395		
-8009	美樹原さんのスリーサイズは…。	Miharu-san's three sizes are...	You	dialogue		2	1/GAME0B.SZ#397		
+8009	美樹原さんのスリーサイズは…。	Mikihara-san's three sizes are...	You	dialogue		2	1/GAME0B.SZ#397		
 8010	ゴメン、なんでもないんだ…。	Sorry, it's nothing...	You	dialogue		2	1/GAME0B.SZ#398		
-8011	美樹原さんの血液型は何?	What's your blood type, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#400		
+8011	美樹原さんの血液型は何?	What's your blood type, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#400		
 8012	…あの…A型です…。	...Um... Type A...	Megumi	dialogue		2	1/GAME0B.SZ#401	…あの…{4191}{7981}{2781}{19d5}{5dd0}{0300}	
 8013	A型って、マジメでコツコツ型なんだっけ。	Type A people are the earnest, hardworking type, right?	You	dialogue		2	1/GAME0B.SZ#402		
 8014	あの…そうなんですか?	Um... is that so?	Megumi	dialogue		2	1/GAME0B.SZ#403	あの…そうなんですか?	
-8015	美樹原さんも、すごくマジメだものね。	You're really earnest too, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#404		
+8015	美樹原さんも、すごくマジメだものね。	You're really earnest too, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#404		
 8016	…。でも、マジメすぎるのもつまらないですよね…。	...But being too earnest is boring, isn't it...	Megumi	dialogue		2	1/GAME0B.SZ#405	でも…マジメすぎるのもつまらないですよね…。	
 8017	そんなことないって。なかなか簡単にはできないことだと思うよ。	Not at all. I think it's something not many people can manage.	You	dialogue		2	1/GAME0B.SZ#406		
 8018	ありがとうございます…。や、優しいんですね…。	Thank you... Y-you're kind...	Megumi	dialogue		2	1/GAME0B.SZ#407	ありがとうございます…。や、優しいんですね…。	
-8019	美樹原さんはA型か…。	So Miharu-san is type A...	You	dialogue		2	1/GAME0B.SZ#408		
+8019	美樹原さんはA型か…。	So Mikihara-san is type A...	You	dialogue		2	1/GAME0B.SZ#408		
 8020	私、やっぱりマジメに見えますよね…。	I do look earnest, don't I...	Megumi	dialogue		2	1/GAME0B.SZ#409	私、やっぱりマジメに見えますよね…。 + 私、やっぱりマジメに見えますよね…。	
 8021	マジメというよりは、素直と言った方がピッタリだね。	More than earnest, I'd say "sincere" fits you better.	You	dialogue		2	1/GAME0B.SZ#410		
 8022	ありがとうございます…。	Thank you...	Megumi	dialogue		2	1/GAME0B.SZ#411	ありがとうございます…。 + ありがとうございます…。	
-8023	美樹原さんって、学校終わったらどんなことしてるの?	Miharu-san, what do you do after school?	You	dialogue		2	1/GAME0B.SZ#413		
+8023	美樹原さんって、学校終わったらどんなことしてるの?	Mikihara-san, what do you do after school?	You	dialogue		2	1/GAME0B.SZ#413		
 8024	ムクとお散歩したり…あ、あとときどき学校帰り、詩織ちゃんと遊びにいったりします。	I walk Muku... oh, and sometimes I go out with Shiori-chan after school.	Megumi	dialogue		2	1/GAME0B.SZ#414	ムクとお散歩したり…あ、あと、ときどき学校帰り、詩織ちゃんと遊びに行ったりします。	
 8025	へえ。遊びに行くって、どこに?	Huh. Where do you go?	You	dialogue		2	1/GAME0B.SZ#415		
 8026	喫茶店でおしゃべりしたり…。公園なんかもよく行きますよ。お話ししてるとすぐ時間が経ってしまうんです。	We chat at a cafe...||We often go to the park too. When we're talking, time just flies.	Megumi	dialogue		2	1/GAME0B.SZ#416	喫茶店でおしゃべりしたり…。公園なんかもよく行きますよ。 / お話してると、すぐ時間がたってしまうんです。	
 8027	あ、じゃあ最近は詩織、俺と一緒に帰ってるから、美樹原さんとは帰ってないんだね。	Oh, so lately Shiori's been walking home with me, so she hasn't been going home with you.	You	dialogue		2	1/GAME0B.SZ#418		
 8028	ゴメンね。	Sorry.	You	dialogue		2	1/GAME0B.SZ#419		
 8029	そんな…。仕方がないです。文集のお仕事だから。	Oh no... It can't be helped. It's anthology work.	Megumi	dialogue		2	1/GAME0B.SZ#420	そんな…仕方がないです。文集のお仕事だから。	
-8030	美樹原さんの趣味は何?	What are your hobbies, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#421		
+8030	美樹原さんの趣味は何?	What are your hobbies, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#421		
 8031	あの…笑いませんか?	Um... you won't laugh?	Megumi	dialogue		2	1/GAME0B.SZ#422	あの…笑いませんか?	
 8032	もちろん、約束するよ。	Of course, I promise.	You	dialogue		2	1/GAME0B.SZ#423		
 8033	動物と…遊ぶことです。	Playing... with animals.	Megumi	dialogue		2	1/GAME0B.SZ#424	動物と…遊ぶことです。	
@@ -8036,19 +8036,19 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8035	そうですか?…高校生にもなって、そんなこと言ったら笑われそうで…。	Really?||...I thought people would laugh at me for saying that in high school...	Megumi	dialogue		2	1/GAME0B.SZ#426	そうですか? / …高校生にもなって、そんなこと言ったら笑われそうで…。	
 8036	そんなことないよ。胸張っていいって。	Not at all. You can be proud of it.	You	dialogue		2	1/GAME0B.SZ#427		
 8037	あ、ありがとうございます…。優しいんですね…。	Th-thank you... You're kind...	Megumi	dialogue		2	1/GAME0B.SZ#428	あ、ありがとうございます…。優しいんですね…。	
-8038	美樹原さんの趣味は動物と遊ぶことか…。	So Miharu-san's hobby is playing with animals...	You	dialogue		2	1/GAME0B.SZ#429		
+8038	美樹原さんの趣味は動物と遊ぶことか…。	So Mikihara-san's hobby is playing with animals...	You	dialogue		2	1/GAME0B.SZ#429		
 8039	…自分でも、ちょっと子供っぽいかなって思ってるから、人前で言うの…恥ずかしいんです。	...I think it's a bit childish myself, so it's embarrassing to say in front of people.	Megumi	dialogue		2	1/GAME0B.SZ#430	…自分でも、ちょっと子供っぽいかなって思ってるから、人前で言うの…恥ずかしいんです。	
-8040	美樹原さんの誕生日って、いつなの?	When's your birthday, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#432		
+8040	美樹原さんの誕生日って、いつなの?	When's your birthday, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#432		
 8041	…あの…9月5日です…。	...Um... September 5th...	Megumi	dialogue		2	1/GAME0B.SZ#433	…あの…{3992}{5435}日です…。	
 8042	へえ。じゃあ、星座は…。	Huh. Then your sign is...	You	dialogue		2	1/GAME0B.SZ#434		
 8043	乙女座です…。	Virgo...	Megumi	dialogue		2	1/GAME0B.SZ#435	乙女座です…。	
-8044	そうなんだ。なんだか、美樹原さんにピッタリの星座だね。	I see. That sign really suits you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#436		
+8044	そうなんだ。なんだか、美樹原さんにピッタリの星座だね。	I see. That sign really suits you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#436		
 8045	そ…そうですか?…ありがとうございます…。	R-really...? Thank you...	Megumi	dialogue		2	1/GAME0B.SZ#437	そ…そうですか?…ありがとうございます…。	
-8046	美樹原さんの誕生日は9月5日か。	So Miharu-san's birthday is September 5th.	You	dialogue		2	1/GAME0B.SZ#438		
+8046	美樹原さんの誕生日は9月5日か。	So Mikihara-san's birthday is September 5th.	You	dialogue		2	1/GAME0B.SZ#438		
 8047	あ、あの…乙女座に…なるみたいです。	Um... that seems to make me a Virgo.	Megumi	dialogue		2	1/GAME0B.SZ#439	あ、あの…乙女座に…なるみたいです。	
 8048	文集について	Anthology		fixed	12	2	1/GAME0B.SZ#440		
 8049	文集…何書こうかな…。	The anthology... what should I write...	You	dialogue		2	1/GAME0B.SZ#441		
-8050	ゴメン。美樹原さんも悩んでたんだよね。…俺もまだ、書き始めたわけじゃないんだ…。	Sorry. You were struggling with it too, Miharu-san. ...I haven't actually started writing yet either...	You	dialogue		2	1/GAME0B.SZ#442		
+8050	ゴメン。美樹原さんも悩んでたんだよね。…俺もまだ、書き始めたわけじゃないんだ…。	Sorry. You were struggling with it too, Mikihara-san. ...I haven't actually started writing yet either...	You	dialogue		2	1/GAME0B.SZ#442		
 8051	いえ、大丈夫です。…大事なのは今からだ、って言ってくれたじゃないですか。	No, it's alright.||...You told me that what matters is from now on, didn't you?	Megumi	dialogue		2	1/GAME0B.SZ#443	いえ、大丈夫です。 / …大事なのは今からだって、言ってくれたじゃないですか。	
 8052	私も今からでも探してみようと思ってます。	I'm going to start looking for something, even now.	Megumi	dialogue		2	1/GAME0B.SZ#445	私、今からでも探してみようと思ってます。	
 8053	うん、そうだね。がんばろう。	Yeah, that's right. Let's do our best.	You	dialogue		2	1/GAME0B.SZ#446		
@@ -8057,17 +8057,17 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8056	わかった。この文集委員に任せておいて。	Got it. Leave it to this anthology committee member.	You	dialogue		2	1/GAME0B.SZ#449		
 8057	って、俺もがんばらなきゃ…。	Wait, I have to get going on mine too...	You	dialogue		2	1/GAME0B.SZ#450		
 8058	はい、がんばりましょう。	Yes, let's do our best.	Megumi	dialogue		2	1/GAME0B.SZ#451	はい、がんばりましょう。	
-8059	そうか。美樹原さん、文集にはクロのことを書くんだ…。	I see. So you're writing about Kuro for the anthology, Miharu-san...	You	dialogue		2	1/GAME0B.SZ#452		
+8059	そうか。美樹原さん、文集にはクロのことを書くんだ…。	I see. So you're writing about Kuro for the anthology, Mikihara-san...	You	dialogue		2	1/GAME0B.SZ#452		
 8060	はい…。やっぱり、迷惑がかかった人を怒らせてしまうでしょうか…。	Yes... Do you think it'll upset the people he caused trouble for...?	Megumi	dialogue		2	1/GAME0B.SZ#453	はい…。やっぱり、迷惑がかかった人を怒らせてしまうでしょうか…。	
 8061	いや、そんなことないと思うよ。美樹原さんのクロへの愛情を見たら、文句を言う人なんていないさ。	No, I don't think so. Once they see how much you love Kuro, nobody will complain.	You	dialogue		2	1/GAME0B.SZ#454		
 8062	そうだといいんですけど…。	I hope so...	Megumi	dialogue		2	1/GAME0B.SZ#455	そうだといいんですけど…。	
 8063	大丈夫。少なくとも俺は美樹原さんの味方だから。	Don't worry. At the very least, I'm on your side.	You	dialogue		2	1/GAME0B.SZ#456		
-8064	文集にはクロのことか…。確かに美樹原さん、輝いていたよな…。	Kuro for the anthology, huh... You really were shining, Miharu-san...	You	dialogue		2	1/GAME0B.SZ#457		
+8064	文集にはクロのことか…。確かに美樹原さん、輝いていたよな…。	Kuro for the anthology, huh... You really were shining, Mikihara-san...	You	dialogue		2	1/GAME0B.SZ#457		
 8065	そんなにほめられると、恥ずかしいです…。	It's embarrassing when you praise me that much...	Megumi	dialogue		2	1/GAME0B.SZ#458	そんなにほめられると、恥ずかしいです…。	
 8066	…はい…。なんだかアッと言う間の3年間でした。	...Yes... The three years went by in the blink of an eye.	Megumi	dialogue		2	1/GAME0B.SZ#461	なんだか、あっという間の{3392}{0290}?{2781}{1781}{1fd0}{0300}	
 8067	みんな、それぞれの道を進むんだね…。	Everyone's going their own way, huh...	You	dialogue		2	1/GAME0B.SZ#462		
 8068	そうですね…やっぱり、ちょっと寂しいです。	Yes... It's a little lonely, after all.	Megumi	dialogue		2	1/GAME0B.SZ#463	そうですね…やっぱり、ちょっと寂しいです。	
-8069	（そういえば、美樹原さんの進路を聞いてなかったな…）	(Come to think of it, I never asked Miharu-san what she's doing after graduation...)	You	dialogue		2	1/GAME0B.SZ#464		
+8069	（そういえば、美樹原さんの進路を聞いてなかったな…）	(Come to think of it, I never asked Mikihara-san what she's doing after graduation...)	You	dialogue		2	1/GAME0B.SZ#464		
 8070	卒業したら、みんな離ればなれなんだね…。	After graduation, everyone will be scattered, huh...	You	dialogue		2	1/GAME0B.SZ#465		
 8071	はい…。当たり前のことなんですけど、寂しいです…。	Yes... It's only natural, but it's lonely...	Megumi	dialogue		2	1/GAME0B.SZ#466	当たり前のことなんですけど、寂しいです…。	
 8072	新しい出会いがあるよ	New friends await		fixed	20	2	1/GAME0B.SZ#467		
@@ -8085,38 +8085,38 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8084	なんだか偉そうなこと言っちゃったね…。	I kind of got preachy there...	You	dialogue		2	1/GAME0B.SZ#479		
 8085	そんなこと、ないです。とっても勇気づけられました。	Not at all. You really encouraged me.	Megumi	dialogue		2	1/GAME0B.SZ#480	そんなこと、ないです。とっても勇気づけられました。	
 8086	卒業してからも、友達とは仲良くしていたいですね…。	I want to stay close with my friends after graduation too...	Megumi	dialogue		2	1/GAME0B.SZ#482	卒業してからも、友達とは仲良くしていたいですね…。	
-8087	美樹原さんは卒業したらどうするの?	What are you doing after graduation, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#484		
+8087	美樹原さんは卒業したらどうするの?	What are you doing after graduation, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#484		
 8088	あの…。就職が決まってるんです。	Um... I've already got a job lined up.	Megumi	dialogue		2	1/GAME0B.SZ#485	あの…就職が決まってるんです。	
 8089	あの…。どうなさるんですか?	Um... what are you going to do?	Megumi	dialogue		2	1/GAME0B.SZ#487	あの…どうなさるんですか?	
 8090	俺?…俺は一応、進学することになってるけど。	Me? ...I'm going on to college, I guess.	You	dialogue		2	1/GAME0B.SZ#488		
-8091	でも、美樹原さんは社会人か…。なんだか自分が子供っぽい気がするな…。	But you'll be a working adult, Miharu-san... Makes me feel like a kid...	You	dialogue		2	1/GAME0B.SZ#489		
+8091	でも、美樹原さんは社会人か…。なんだか自分が子供っぽい気がするな…。	But you'll be a working adult, Mikihara-san... Makes me feel like a kid...	You	dialogue		2	1/GAME0B.SZ#489		
 8092	そ、そんなことないと思います…。進学するのだって、立派だと思いますよ…。	Th-that's not true... Going on to college is admirable too...	Megumi	dialogue		2	1/GAME0B.SZ#490	そ、そんなことないと思います…。進学するのだって、立派だと思いますよ…。	
-8093	美樹原さんは就職か…。	So Miharu-san's getting a job...	You	dialogue		2	1/GAME0B.SZ#491		
+8093	美樹原さんは就職か…。	So Mikihara-san's getting a job...	You	dialogue		2	1/GAME0B.SZ#491		
 8094	俺はまだ親のスネをかじってるってことだからな…。	That means I'm still living off my parents...	You	dialogue		2	1/GAME0B.SZ#492		
 8095	就職だなんて尊敬するよ。自立してるってことじゃない。	I really respect you getting a job. That means you're independent.	You	dialogue		2	1/GAME0B.SZ#493		
 8096	…そ、そんな…。私もまだ実家で暮らすから、そんな自立、ってほどのことじゃないんです。…でも、お仕事は一生懸命頑張ろうと思います。	...Th-that's not...||I'll still be living with my family, so it's not really independence...||...But I'm going to work as hard as I can at my job.	Megumi	dialogue		2	1/GAME0B.SZ#494	…そ、そんな…。 / 私もまだ実家で暮らすから、そんな自立ってほどのことじゃないんです。 / …でも、お仕事は一生懸命がんばろうと思います。	
 8097	…は、はい。がんばろうと思います。	...Y-yes. I'm going to do my best.	Megumi	dialogue		2	1/GAME0B.SZ#495	…は、はい。がんばろうと思います。	
 8098	あの…。私、失礼します…。	Um... I'll be going now...	Megumi	dialogue		2	1/GAME0B.SZ#496	あの…。私、失礼します…。	
 8099	はい…それじゃ…。	Yes... well then...	Megumi	dialogue		2	1/GAME0B.SZ#497	あの…。私、失礼します…。	
-8100	あっ、美樹原さん。	Ah, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#498		
+8100	あっ、美樹原さん。	Ah, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#498		
 8101	全然、かわいくなんかないよ。	They're not cute at all.	You	dialogue		2	1/GAME0B.SZ#500		
 8102	本当、かわいいよね。	Yeah, they're really cute.	You	dialogue		2	1/GAME0B.SZ#501		
 8103	本当ですか?…良かった…。	Really? ...I'm so glad...	Megumi	dialogue		2	1/GAME0B.SZ#502	本当ですか?…よかった…。	
 8104	でもこの前、動物園に行ったら、目が怖いコアラがいたよ。	But the other day at the zoo, there was a koala with scary eyes.	You	dialogue		2	1/GAME0B.SZ#503		
 8105	?…そ、そうなんですか…?	? ...I-is that so...?	Megumi	dialogue		2	1/GAME0B.SZ#504	?…そ、そうなんですか…?	
 8106	（体育館裏に着いたぞ）	(I've arrived behind the gym.)	You	dialogue		2	1/GAME0B.SZ#527		
-8107	（あれ?美樹原さんは…）	(Huh? Where's Miharu-san...)	You	dialogue		2	1/GAME0B.SZ#528		
+8107	（あれ?美樹原さんは…）	(Huh? Where's Mikihara-san...)	You	dialogue		2	1/GAME0B.SZ#528		
 8108	…それじゃもう一回。いいてんきですね。	...Okay, one more time.||Nice weather today.	Megumi	dialogue		2	1/GAME0B.SZ#529	…それじゃもう一回。 / いいてんきですね。	
 8109	ふふ。上手上手。	Very good, very good.	Megumi	dialogue		2	1/GAME0B.SZ#530	上手上手。	
-8110	美樹原さん?	Miharu-san?	You	dialogue		2	1/GAME0B.SZ#531		
+8110	美樹原さん?	Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#531		
 8111	あ。こ、こんにちは…。	Oh. H-hello...	Megumi	dialogue		2	1/GAME0B.SZ#532	あ。こ、こんにちは…。	
 8112	クロを腕になんか乗せて、大丈夫?	Is it okay to have Kuro on your arm like that?	You	dialogue		2	1/GAME0B.SZ#533		
 8113	は、はい。少しだけ怪我が治って、動けるようになったんです。	Y-yes. His injury healed a little, so he can move now.	Megumi	dialogue		2	1/GAME0B.SZ#534	は、はい。少しだけケガが治って、動けるようになったんです。	
 8114	そうじゃなくて、この前は暴れてたみたいだったから…。	I mean, last time he seemed to be thrashing around...	You	dialogue		2	1/GAME0B.SZ#535		
 8115	あのときは、ケガしたばかりで怯えてたんです。もう、暴れたりしないと思います。	He'd just been hurt then, so he was scared. I don't think he'll thrash anymore.	Megumi	dialogue		2	1/GAME0B.SZ#536	あのときは、ケガしたばかりで怯えてたんです。もう、暴れたりしないと思います。	
-8116	へえ。ずいぶん美樹原さんになついてきたんだね。	Wow. He's really gotten attached to you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#537		
+8116	へえ。ずいぶん美樹原さんになついてきたんだね。	Wow. He's really gotten attached to you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#537		
 8117	はい…そうみたいです。	Yes... It seems so.	Megumi	dialogue		2	1/GAME0B.SZ#538	はい…そうみたいです。	
-8118	あ、ところで美樹原さん、さっき誰かとしゃべってたみたいだけど…。	Oh, by the way, Miharu-san, it sounded like you were talking with someone just now...	You	dialogue		2	1/GAME0B.SZ#539		
+8118	あ、ところで美樹原さん、さっき誰かとしゃべってたみたいだけど…。	Oh, by the way, Mikihara-san, it sounded like you were talking with someone just now...	You	dialogue		2	1/GAME0B.SZ#539		
 8119	え…あの…。	Oh... um...	Megumi	dialogue		2	1/GAME0B.SZ#540	え…あの…。	
 8120	実はクロと…。	Actually, with Kuro...	Megumi	dialogue		2	1/GAME0B.SZ#542	実はクロと…。	
 8121	…そ、その、クロが…私の言っていることをマネするんです。	...W-well, Kuro... imitates what I say.	Megumi	dialogue		2	1/GAME0B.SZ#544	…そ、その、クロが…私の言っていることをマネするんです。	
@@ -8129,20 +8129,20 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8128	何となく話しかけてたら返されて…この子は、人間に構ってもらいたかったんじゃないでしょうか。	I was just talking to him, and he said it back...||I think maybe he wanted people to pay attention to him.	Megumi	dialogue		2	1/GAME0B.SZ#551	なんとなく、話しかけてたら返されて…。 / 私、この子は、人間に構ってもらいたかったんじゃないのかなって思うんです。	
 8129	こんなにすぐに懐いたのも…クロ、友達が欲しかったからじゃないかと思うんです。だからイタズラしたのだって、人間と仲良くなりたくって…気を引こうとしてのことじゃないかって…。	I think the reason he warmed up to me so fast... is that Kuro wanted a friend.||Maybe even the mischief was because he wanted to get along with people...||and was trying to get their attention...	Megumi	dialogue		2	1/GAME0B.SZ#553	こんなにすぐになついたのも…クロ、友達が欲しかったからじゃないかと思うんです。 / イタズラしたのだって、人間と仲良くなりたくって…気を引こうとしてたんじゃないかって…。	
 8130	たぶん、ですけど…。	That's just my guess, though...	Megumi	dialogue		2	1/GAME0B.SZ#555	たぶん、ですけど…。	
-8131	いや、説得力あるよ。すごいな、美樹原さん。	No, that's convincing. You're amazing, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#556		
+8131	いや、説得力あるよ。すごいな、美樹原さん。	No, that's convincing. You're amazing, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#556		
 8132	お話してるとクロの気持ちが何となくわかる気がして…。そうだ、あなたも話相手してあげて下さい。きっと喜びます。	When I talk with him, I feel like I can sort of understand how Kuro feels...||Oh, I know, you should talk with him too. I'm sure he'll be happy.	Megumi	dialogue		2	1/GAME0B.SZ#557	お話してるとクロの気持ちが、なんとなくわかる気がして…。 / そうだ、あなたも話相手してあげてください。きっと喜びます。	
 8133	話相手って…クロの?	Talk with... Kuro?	You	dialogue		2	1/GAME0B.SZ#558		
 8134	…は、はい。…もしよかったら…ですけど。	...Y-yes. ...Only if you'd like to, though.	Megumi	dialogue		2	1/GAME0B.SZ#559	…は、はい。…もしよかったら…ですけど。	
 8135	うーん。まあ、おもしろそうだし、やってみるかな?	Hmm. Well, it sounds fun, so maybe I'll give it a try.	You	dialogue		2	1/GAME0B.SZ#560		
 8136	はい。クロとお話しするときは私に言って下さい。	Okay. When you want to talk with Kuro, just tell me.	Megumi	dialogue		2	1/GAME0B.SZ#561	はい。クロとお話するときは私に言ってください。	
-8137	（あ、美樹原さんがいるな…声をかけてみよう）	(Oh, there's Miharu-san... Let me say hi.)	You	dialogue		2	1/GAME0B.SZ#562		
+8137	（あ、美樹原さんがいるな…声をかけてみよう）	(Oh, there's Mikihara-san... Let me say hi.)	You	dialogue		2	1/GAME0B.SZ#562		
 8138	みーきーはーらーさん。	Mi-ki-ha-ra-saaan.	You	dialogue		2	1/GAME0B.SZ#563		
 8139	あ。こんにちは…。	Oh. Hello...	Megumi	dialogue		2	1/GAME0B.SZ#564	あ。こんにちは…。	
 8140	どう?患者さんのお加減は。	So, how's our patient doing?	You	dialogue		2	1/GAME0B.SZ#565		
 8141	そうですね。順調に回復しています。包帯もとれたし…まだフラフラですけど、クロが飛べるようになったんです。	Let's see. He's recovering well.||The bandage is off... he's still wobbly, but Kuro can fly now.	Megumi	dialogue		2	1/GAME0B.SZ#566	そうですね。順調に回復しています。 / 包帯もとれたし…まだフラフラですけど、クロが飛べるようになったんです。	
 8142	それはよかった。退院も間近でしょうか?	That's great. Will he be discharged soon?	You	dialogue		2	1/GAME0B.SZ#567		
 8143	…そ、そうですね。もうそろそろ…ですね。	...Y-yes. Pretty soon... I think.	Megumi	dialogue		2	1/GAME0B.SZ#568	…そ、そうですね。もうそろそろ…ですね。	
-8144	美樹原さん…も?	Miharu-san... you too?	You	dialogue		2	1/GAME0B.SZ#570		
+8144	美樹原さん…も?	Mikihara-san... you too?	You	dialogue		2	1/GAME0B.SZ#570		
 8145	…はい。	...Yes.	Megumi,You	dialogue		4	1/GAME0B.SZ#571	…はい。	
 8146	やっぱり気になるよね。一緒に行ってみようか。	You're worried too, huh. Let's go together.	You	dialogue		2	1/GAME0B.SZ#572		
 8147	（体育館の裏に着いたぞ）	(We've arrived behind the gym.)	You	dialogue		2	1/GAME0B.SZ#574		
@@ -8157,23 +8157,23 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8156	これは天然だよ。ほら、カットされてないだろう?だから、盗んできたものとは違うと思う。	This is natural. See, it's not cut, right? So I don't think it's something he stole.	You	dialogue		2	1/GAME0B.SZ#584		
 8157	でも、何で…。	But why...	Megumi	dialogue		2	1/GAME0B.SZ#585	でも、なんで…。	
 8158	…クロのお礼、かな?	...Kuro's way of saying thanks, maybe?	You	dialogue		2	1/GAME0B.SZ#586		
-8159	きっとそうだよ。看病してくれた美樹原さんのためにクロが置いていったんだよ。	I'm sure that's it. Kuro left it for you, Miharu-san, because you took care of him.	You	dialogue		2	1/GAME0B.SZ#588		
+8159	きっとそうだよ。看病してくれた美樹原さんのためにクロが置いていったんだよ。	I'm sure that's it. Kuro left it for you, Mikihara-san, because you took care of him.	You	dialogue		2	1/GAME0B.SZ#588		
 8160	クロ…やっぱり、クロにはわかってもらえたんですね…。	Kuro... So Kuro did understand...	Megumi	dialogue		2	1/GAME0B.SZ#589	クロ…やっぱり、クロにはわかってもらえたんですね…。	
 8161	…今考えたんですけど…卒業文集、クロのことを書こうと思うんです。	...I was just thinking... I'd like to write about Kuro for the graduation anthology.	Megumi	dialogue		2	1/GAME0B.SZ#591	…今考えたんですけど…卒業文集、クロのことを書こうと思うんです。	
 8162	クロのこと?	About Kuro?	You	dialogue		2	1/GAME0B.SZ#592		
 8163	クロと一緒にいられた時間…とても幸せでした。…本当に素敵な時間だったから…。	The time I got to spend with Kuro... I was really happy.||...It was such a wonderful time...	Megumi	dialogue		2	1/GAME0B.SZ#593	クロと一緒にいられた時間…とても幸せでした。 / …本当に素敵な時間だったから…。	
-8164	へえ。あ…でも、そんなことを書いたら、美樹原さん、かくまってたってバレるんじゃ…。	Huh. Oh... but if you write that, won't everyone find out you were hiding him, Miharu-san...?	You	dialogue		2	1/GAME0B.SZ#594		
+8164	へえ。あ…でも、そんなことを書いたら、美樹原さん、かくまってたってバレるんじゃ…。	Huh. Oh... but if you write that, won't everyone find out you were hiding him, Mikihara-san...?	You	dialogue		2	1/GAME0B.SZ#594		
 8165	…ええ。でも…どうしても書きたいんです。…本当は人なつっこくて、かわいいクロのことをみんなに知ってもらいたいんです。	...Yes. But... I really want to write it.||...I want everyone to know how friendly and sweet Kuro really is.	Megumi	dialogue		2	1/GAME0B.SZ#595	…ええ。でも…どうしても書きたいんです。 / …本当は人なつっこくて、かわいいクロのことをみんなに知ってもらいたいんです。	
 8166	…そうか…うん。それ、いいと思う。きっとみんな、わかってくれるよ。	...I see... Yeah. I think that's great. I'm sure everyone will understand.	You	dialogue		2	1/GAME0B.SZ#596		
 8167	はい…文集の課題には…『輝いたとき』なんて言うには、大げさすぎますけど…。	Yes... Though for the anthology theme, calling it "When I Shone" is a bit of an exaggeration...	Megumi	dialogue		2	1/GAME0B.SZ#597	はい…文集の課題には…{b00d}輝いたとき』なんて言うには、大げさすぎますけど…。	
-8168	そんなことないよ。クロの看病をしているときの美樹原さん、とっても輝いていたと思うよ。	That's not true. When you were nursing Kuro, I think you were really shining, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#599		
+8168	そんなことないよ。クロの看病をしているときの美樹原さん、とっても輝いていたと思うよ。	That's not true. When you were nursing Kuro, I think you were really shining, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#599		
 8169	はい…ありがとうございます…。	Yes... thank you...	Megumi	dialogue		2	1/GAME0B.SZ#601	…はい…ありがとうございます…。	
 8170	（俺もがんばらないとな…）	(I've got to do my best too...)	You	dialogue		2	1/GAME0B.SZ#602		
 8171	そろそろ、俺は行くよ。	I should get going.	You	dialogue		2	1/GAME0B.SZ#603		
 8172	…私、もう少しここにいます。	...I'll stay here a little longer.	Megumi	dialogue		2	1/GAME0B.SZ#604	…私、もう少しここにいます。	
-8173	そう。それじゃあね、美樹原さん。	Okay. See you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#605		
+8173	そう。それじゃあね、美樹原さん。	Okay. See you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#605		
 8174	ハイ。さようなら。	Yes. Goodbye.	Megumi	dialogue		2	1/GAME0B.SZ#606	はい。さようなら。	
-8175	美樹原さん、どこ行くの?	Where are you headed, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#608		
+8175	美樹原さん、どこ行くの?	Where are you headed, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#608		
 8176	…あ…はい。クロのところに行こうかと…。	...Oh... yes. I was going to see Kuro...	Megumi	dialogue		2	1/GAME0B.SZ#609	…あ…はい。クロの所に行こうかと…。	
 8177	ちょうどよかった。俺も体育館裏に行こうと思ってたとこなんだ。	Perfect timing. I was just about to head behind the gym too.	You	dialogue		2	1/GAME0B.SZ#610		
 8178	そうなんですか…あ、あの…	Is that so... um...	Megumi	dialogue		2	1/GAME0B.SZ#611	あ…そうなんですか…あ、あの…。	
@@ -8185,8 +8185,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8184	黒いから、すぐわかるはずだよ。	It's black, so we should spot it right away.	Boy B	dialogue		2	1/GAME0B.SZ#636	黒いから、すぐわかるはずだよ。	
 8185	…い、いえ…私、知りません…。	...N-no... I don't know anything...	Megumi	dialogue		2	1/GAME0B.SZ#637	…い、いえ…私、知りません…。	
 8186	おっかしいなあ。	That's weird.	Boy A	dialogue		2	1/GAME0B.SZ#638	おっかしいなあ。	
-8187	（あれは…美樹原さん?それに男子生徒が二人…）	(Is that... Miharu-san? And two boys...)	You	dialogue		2	1/GAME0B.SZ#639		
-8188	やあ、美樹原さん。	Hey, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#640		
+8187	（あれは…美樹原さん?それに男子生徒が二人…）	(Is that... Mikihara-san? And two boys...)	You	dialogue		2	1/GAME0B.SZ#639		
+8188	やあ、美樹原さん。	Hey, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#640		
 8189	あ、こ、こんにちは…。	Oh, h-hello...	Megumi	dialogue		2	1/GAME0B.SZ#641	あ、こ、こんにちは…。	
 8190	い、いえ…それが…。	N-no... well...	Megumi	dialogue		2	1/GAME0B.SZ#643	い、いえ…それが…。	
 8191	あ、君、君…。	Oh, hey, you...	Boy A	dialogue		2	1/GAME0B.SZ#644	あ、君、君…。	
@@ -8204,22 +8204,22 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8203	ほ、本当です。私、本当に…。	R-really. I really didn't...	Megumi	dialogue		2	1/GAME0B.SZ#658	ほ、本当です。私、本当に…。	
 8204	知らないって言ってるんだから、これ以上聞いても仕方ないだろう。	She says she doesn't know, so there's no point asking any more.	You	dialogue		2	1/GAME0B.SZ#659		
 8205	…そうだね。時間が惜しい、捜しに行こう。	...Guess so. We're wasting time. Let's go look for it.	Boy B	dialogue		2	1/GAME0B.SZ#660	…そうだね。時間が惜しい、捜しに行こう。 / あ、ああ。それじゃあ。	
-8206	なんだったんだろうね、美樹原さん。	What was that about, Miharu-san?	You	dialogue		2	1/GAME0B.SZ#661		
+8206	なんだったんだろうね、美樹原さん。	What was that about, Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#661		
 8207	す、すみません。失礼します。	I-I'm sorry. Excuse me.	Megumi	dialogue		2	1/GAME0B.SZ#662	す、すみません。失礼します。	
-8208	あ、美樹原さん!	Ah, Miharu-san!	You	dialogue		2	1/GAME0B.SZ#663		
-8209	（どうしたんだろう、美樹原さん。走って行っちゃったけど）	(What's with Miharu-san? She ran off...)	You	dialogue		2	1/GAME0B.SZ#664		
+8208	あ、美樹原さん!	Ah, Mikihara-san!	You	dialogue		2	1/GAME0B.SZ#663		
+8209	（どうしたんだろう、美樹原さん。走って行っちゃったけど）	(What's with Mikihara-san? She ran off...)	You	dialogue		2	1/GAME0B.SZ#664		
 8210	（あ、あそこにいるのは…）	(Oh, that's...)	You	dialogue		2	1/GAME0B.SZ#665		
-8211	美樹原さんだ。美樹原さーん。	It's Miharu-san. Miharu-saaan.	You	dialogue		2	1/GAME0B.SZ#666		
-8212	（美樹原さん、聞こえないみたいだな…）	(Looks like Miharu-san can't hear me...)	You	dialogue		2	1/GAME0B.SZ#667		
+8211	美樹原さんだ。美樹原さーん。	It's Mikihara-san. Mikihara-saaan.	You	dialogue		2	1/GAME0B.SZ#666		
+8212	（美樹原さん、聞こえないみたいだな…）	(Looks like Mikihara-san can't hear me...)	You	dialogue		2	1/GAME0B.SZ#667		
 8213	追いかけて声をかける	Go after her		fixed	20	2	1/GAME0B.SZ#668		
 8214	（よし、ちょっと追いかけて声かけてみよう）	(Okay, I'll chase after her and call out.)	You	dialogue		2	1/GAME0B.SZ#669		
 8215	声をかけるのをあきらめる	Don't call out		fixed	24	2	1/GAME0B.SZ#670		
 8216	（まあ、今はいいか…）	(Well, never mind for now...)	You	dialogue		2	1/GAME0B.SZ#671		
-8217	（ここは…体育館の裏?美樹原さんは…）	(This is... behind the gym? Where's Miharu-san...)	You	dialogue		2	1/GAME0B.SZ#672		
+8217	（ここは…体育館の裏?美樹原さんは…）	(This is... behind the gym? Where's Mikihara-san...)	You	dialogue		2	1/GAME0B.SZ#672		
 8218	クーロ。私のいない間、いい子にしてた?誰にも見つからなかったでしょうね。	Kuu-ro. Were you a good boy while I was gone?||Nobody found you, did they?	Megumi	dialogue		2	1/GAME0B.SZ#673	クーロ。私のいない間、いい子にしてた? / 誰にも見つからなかったでしょうね。	
 8219	もう、暴れないの。傷が悪くなっちゃうでしょ。いい子だから、静かになさい。	Now, stop thrashing. You'll make your wound worse.||Be a good boy and settle down.	Megumi	dialogue		2	1/GAME0B.SZ#674	もう、暴れないの。傷が悪くなっちゃうでしょ。 / いい子だから、静かになさい。	
-8220	（あれ?美樹原さん…しゃがみ込んで何やってるんだろう?）	(Huh? Miharu-san... what's she doing crouched down there?)	You	dialogue		2	1/GAME0B.SZ#675		
-8221	あの…美樹原さん?	Um... Miharu-san?	You	dialogue		2	1/GAME0B.SZ#676		
+8220	（あれ?美樹原さん…しゃがみ込んで何やってるんだろう?）	(Huh? Mikihara-san... what's she doing crouched down there?)	You	dialogue		2	1/GAME0B.SZ#675		
+8221	あの…美樹原さん?	Um... Mikihara-san?	You	dialogue		2	1/GAME0B.SZ#676		
 8222	きゃっ。	Eek!	Megumi	dialogue		2	1/GAME0B.SZ#677	きゃっ。	
 8223	ご、ごめん。ビックリさせちゃったみたいだね。	S-sorry. Looks like I startled you.	You	dialogue		2	1/GAME0B.SZ#678		
 8224	い、いえ。あの…。	N-no. Um...	Megumi	dialogue		2	1/GAME0B.SZ#679	い、いえ。あの…。	
@@ -8236,16 +8236,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8235	と、とにかく今は動かさないで、怪我を治す必要があるんです。誰かが世話をしないときっと死んでしまいます…だから…お願いです…。	A-anyway, right now he needs to stay still and let his injury heal.||If no one takes care of him, he'll surely die... so... please...	Megumi	dialogue		2	1/GAME0B.SZ#691	と、とにかく今は動かさないで、ケガを治す必要があるんです。 / 誰かが世話をしないと、きっと死んでしまいます…だから…お願いです…。	
 8236	お願いします。	Please.	Megumi,You	dialogue		4	1/GAME0B.SZ#693	お願いします。	
 8237	そっか、わかったよ。	Okay, I understand.	You	dialogue		2	1/GAME0B.SZ#694		
-8238	美樹原さん、安心していいよ。このことは誰にも言わないから。	Don't worry, Miharu-san. I won't tell anyone about this.	You	dialogue		2	1/GAME0B.SZ#695		
+8238	美樹原さん、安心していいよ。このことは誰にも言わないから。	Don't worry, Mikihara-san. I won't tell anyone about this.	You	dialogue		2	1/GAME0B.SZ#695		
 8239	…あ…ありがとうございます。	...Th-thank you so much.	Megumi	dialogue		2	1/GAME0B.SZ#696	…あ…ありがとうございます。	
 8240	そのカラス、クロって名前なんだ。	So that crow's name is Kuro.	You	dialogue		2	1/GAME0B.SZ#697		
-8241	美樹原さんに助けられるなんて、運のいい奴だな。おいクロ、美樹原さんに感謝しろよ。	Lucky guy, getting rescued by Miharu-san. Hey Kuro, you'd better thank her.	You	dialogue		2	1/GAME0B.SZ#699		
+8241	美樹原さんに助けられるなんて、運のいい奴だな。おいクロ、美樹原さんに感謝しろよ。	Lucky guy, getting rescued by Mikihara-san. Hey Kuro, you'd better thank her.	You	dialogue		2	1/GAME0B.SZ#699		
 8242	うわっ。怒ってるぞ。	Whoa. He's mad.	You	dialogue		2	1/GAME0B.SZ#700		
 8243	…ケガしているせいで気が立ってるみたいです…だから、しばらく動かせなくって。	...He's on edge because he's hurt... that's why I can't move him for a while.	Megumi	dialogue		2	1/GAME0B.SZ#701	…ケガしてるせいで気が立ってるみたいです…だから、しばらく動かせなくって。	
-8244	美樹原さん、カラス恐くないの?暴れると迫力あるけど…。	Miharu-san, aren't you scared of crows? He's pretty intimidating when he thrashes around...	You	dialogue		2	1/GAME0B.SZ#702		
+8244	美樹原さん、カラス恐くないの?暴れると迫力あるけど…。	Mikihara-san, aren't you scared of crows? He's pretty intimidating when he thrashes around...	You	dialogue		2	1/GAME0B.SZ#702		
 8245	いえ…カワイイと思います。目なんてクリクリしていて…。	No... I think he's cute. His eyes are so round and bright...	Megumi	dialogue		2	1/GAME0B.SZ#703	いえ…カワイイと思います。目なんてクリクリしていて…。	
-8246	へえ…うれしそうに話すね、美樹原さん。	Huh... You sound so happy talking about him, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#704		
-8247	美樹原さん、クロのこと好きなんだね。	You really like Kuro, don't you, Miharu-san.	You	dialogue		2	1/GAME0B.SZ#705		
+8246	へえ…うれしそうに話すね、美樹原さん。	Huh... You sound so happy talking about him, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#704		
+8247	美樹原さん、クロのこと好きなんだね。	You really like Kuro, don't you, Mikihara-san.	You	dialogue		2	1/GAME0B.SZ#705		
 8248	…もし、俺も何かできることがあったら言ってよ。役に立てるかわからないけど。	...If there's anything I can do, let me know. I don't know if I'll be any help, though.	You	dialogue		2	1/GAME0B.SZ#707		
 8249	あ、ありがとうございます。良かったね、クロ…優しい人に見つかって。	Th-thank you.||Aren't you lucky, Kuro... being found by such a kind person.	Megumi	dialogue		2	1/GAME0B.SZ#708	あ、ありがとうございます。 / よかったね、クロ…優しい人に見つかって。	
 8250	…あ、あの…これから、操作の説明をしますね…。	...Um... now I'll explain how to play...	Megumi	dialogue		2	1/GAME0B.SZ#709	…あ、あの…これから、操作の説明をしますね…。	
@@ -8578,7 +8578,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 8577	みのりちゃん…がんばれ。	Minori-chan... good luck.	You	dialogue		2	1/GAME0C.SZ#346		
 8578	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	How are you?||It's already been three months since you transferred out of Kirameki High, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#347	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	
 8579	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, Senpai, I'm sure you're fine on that front.	Minori	dialogue		2	1/GAME0C.SZ#348	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	
-8580	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Aya" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	dialogue		2	1/GAME0C.SZ#349	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	
+8580	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Irodori" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	dialogue		2	1/GAME0C.SZ#349	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	
 8581	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ?でも…そんなの無理ですよね。私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	Actually, this morning Yumi and I promised we wouldn't cry and would see everyone off with a smile.||But... that was impossible, wasn't it.||I bawled every time I saw someone today, and now my eyes are all red.	Minori	dialogue		2	1/GAME0C.SZ#350	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ? / でも…そんなの無理ですよね。 / 私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	
 8582	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, Senpai.	Minori	dialogue		2	1/GAME0C.SZ#351	…本当は…この中に、先輩もいるはずだったんですよね。	
 8583	3ヶ月前のクリスマスの日。先輩がいきなり転校するって言った時は本当にビックリしました。ううん、ビックリしただけじゃなくて…すごく悲しかった。まるで私の一部が先輩と一緒に遠くにいってしまったみたいに寂しくて、つらくて…自分でもどうしていいかわからなかった。	Three months ago, on Christmas Day.||When you suddenly said you were transferring, I was really shocked.||No, not just shocked... I was so sad.||Like part of me had gone far away with you... I was lonely and it hurt so much...||I didn't know what to do with myself.	Minori	dialogue		2	1/GAME0C.SZ#352	{33c2}{5692}{5490}{2b81}{2e82}{0f82}{4a82}{1982}{3e82}{1981}{2e90}{3ad0}{0300} / 先輩がいきなり転校するって言ったときは本当にビックリしました。 / ううん、ビックリしただけじゃなくて…すごく悲しかった。 / まるで私の一部が、先輩と一緒に遠くに行ってしまったみたいに…寂しくて、つらくて… / 自分でもどうしていいかわからなかった。	
@@ -9444,7 +9444,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9443	じゃあさ、ちょっとだけ、私たちの練習見ていってよ。おねが〜い。	Then come on, watch us practice for just a bit. Pleeease?	Yuko	dialogue		2	1/GAME10.SZ#181		
 9444	よろしくお願いいたします。	We would be most grateful.	Yukari	dialogue		2	1/GAME10.SZ#182		
 9445	練習って、何のための練習なの?	Practice for what?	You	dialogue		2	1/GAME10.SZ#183		
-9446	実はね、今度、「彩」の卒業ライブがあるんだけどぉ。	Well, you see, Aya's having a graduation live soon.	Yuko	dialogue		2	1/GAME10.SZ#184		
+9446	実はね、今度、「彩」の卒業ライブがあるんだけどぉ。	Well, you see, Irodori's having a graduation live soon.	Yuko	dialogue		2	1/GAME10.SZ#184		
 9447	私たち、その前座を務めさせていただくことになったのです。	And we have been given the honor of being the opening act.	Yukari	dialogue		2	1/GAME10.SZ#185		
 9448	へえ、前座…。	Huh, the opening act...	You	dialogue		2	1/GAME10.SZ#186		
 9449	だから、人に見てもらって、ちょっとだけ感覚を思いだしときたくて。	So we want someone to watch, just to get our feel for it back.	Yuko	dialogue		2	1/GAME10.SZ#187		
@@ -9723,8 +9723,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9722	あ!	Ah!	You	dialogue		4	1/GAME10.SZ#495		
 9723	今日はきらめき高校の卒業式。「きらめき高校の3年生」…俺がそう言えるのも今日で最後か…。	Today is Kirameki High's graduation. "A third-year at Kirameki High"... Today's the last day I can say that...	You	dialogue		2	1/GAME10.SZ#496		
 9724	卒業後の進路は二流大学に行くことが決まっている。	After graduation, I'm going to a second-rate college.	You	dialogue		2	1/GAME10.SZ#497		
-9725	昨日、俺がギターを担当するバンド、「彩」の卒業ライブを開いた…。	Yesterday, my band "Aya," where I play guitar, held its graduation live...	You	dialogue		2	1/GAME10.SZ#498		
-9726	もちろん「彩」の活動はこれからも続けていくつもりなんだけど…	Of course, I plan to keep "Aya" going from here on, but...	You	dialogue		2	1/GAME10.SZ#499		
+9725	昨日、俺がギターを担当するバンド、「彩」の卒業ライブを開いた…。	Yesterday, my band "Irodori," where I play guitar, held its graduation live...	You	dialogue		2	1/GAME10.SZ#498		
+9726	もちろん「彩」の活動はこれからも続けていくつもりなんだけど…	Of course, I plan to keep "Irodori" going from here on, but...	You	dialogue		2	1/GAME10.SZ#499		
 9727	昨日のライブは俺の中で一つの区切りだったような気がする…。	I feel like yesterday's live marked the end of a chapter for me...	You	dialogue		2	1/GAME10.SZ#500		
 9728	最後のホームルームも終わったな…。あとは卒業式を待つだけだ。	The last homeroom's over... Now I just have to wait for the ceremony.	You	dialogue		2	1/GAME10.SZ#501		
 9729	3年か…何かあっと言う間だったな。	Three years, huh... Went by in a flash.	Yoshio	dialogue		2	1/GAME10.SZ#502	{3392}{0281}{0bd5}{5d81}{2a81}{5381}{0b81}{02c1}{2381}{2881}{0481}{0690}?{20c1}{2381}{1f81}{2ad0}{0300}	
@@ -9849,7 +9849,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9848	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	Just having you listen cheers me up.||You're a strange one, Senpai.	Minori	dialogue		2	1/GAME10.SZ#628	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	
 9849	そうです。	That's right.	Minori	dialogue		2	1/GAME10.SZ#630	そうです。	
 9850	あ、いけない。期末試験のプリント…。私、もう行かないと。	Oh no, the final exam handouts... I have to go.	Minori	dialogue		2	1/GAME10.SZ#632	あ、いけない。期末試験のプリント…。私、もう行かないと。	
-9851	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, Senpai?	Minori	dialogue		2	1/GAME10.SZ#634	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	
+9851	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Irodori" live, right, Senpai?	Minori	dialogue		2	1/GAME10.SZ#634	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	
 9852	今度会うときは、私の最高に幸せなとこ、見せられるようになってますから。	Next time we meet, I'll be able to show you me at my absolute happiest.	Minori	dialogue		2	1/GAME10.SZ#635	今度会うときには、私の最高に幸せなとこ、見せられるようになってますから。	
 9853	期待して待ってるよ。	I'll be looking forward to it.	You	dialogue		2	1/GAME10.SZ#636		
 9854	それじゃあね。先輩。	Bye then, Senpai.	Minori	dialogue		2	1/GAME10.SZ#637	それじゃあね。先輩。	
@@ -9898,7 +9898,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9897	如月さん、演劇に前向きに取り組もうとしてるんだな。	Kisaragi-san's really taking on acting with a positive attitude.	You	dialogue		2	1/GAME10.SZ#683		
 9898	がんばってほしいな…。	I hope she does well...	You	dialogue		2	1/GAME10.SZ#684		
 9899	体育館裏だ。	Behind the gym.	You	dialogue		2	1/GAME10.SZ#685		
-9900	俺達の、「彩」の練習場所…。	Our practice spot. "Aya"'s...	You	dialogue		2	1/GAME10.SZ#686		
+9900	俺達の、「彩」の練習場所…。	Our practice spot. "Irodori"'s...	You	dialogue		2	1/GAME10.SZ#686		
 9901	さすがにこの寒い時期はここではやらないけど…	We don't practice here in this cold season, of course, but...	You	dialogue		2	1/GAME10.SZ#687		
 9902	スタジオ代もかからないし、メンバーの集まりもいいから結構いい練習場所だったんだよな。	No studio fees, and the members always showed up, so it was a pretty good practice spot.	You	dialogue		2	1/GAME10.SZ#688		
 9903	この3年間、いろいろあったよな…。	So much happened these three years...	You	dialogue		2	1/GAME10.SZ#689		
@@ -9910,8 +9910,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9909	いよいよ、今日ですね。卒業式。	It's finally today, isn't it? Graduation.	Misaki	dialogue		2	1/GAME10.SZ#695	いよいよ、今日ですね。卒業式。	
 9910	ああ、俺としては昨日の卒業ライブで燃え尽きたって感じもするけどね。	Yeah, though I feel like I burned out at yesterday's graduation live.	You	dialogue		2	1/GAME10.SZ#696		
 9911	ふふ。盛り上がりましたもんね。	It was really exciting.	Misaki	dialogue		2	1/GAME10.SZ#697	盛り上がりましたもんね。	
-9912	なんか『彩』の解散ライブだって、勘違いしてた人も多かったみたいだね。	Seems like a lot of people thought it was "Aya"'s farewell show.	You	dialogue		2	1/GAME10.SZ#698		
-9913	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Aya" must be too...||I think that's what most people thought.	Misaki	dialogue		2	1/GAME10.SZ#699	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	
+9912	なんか『彩』の解散ライブだって、勘違いしてた人も多かったみたいだね。	Seems like a lot of people thought it was "Irodori"'s farewell show.	You	dialogue		2	1/GAME10.SZ#698		
+9913	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Irodori" must be too...||I think that's what most people thought.	Misaki	dialogue		2	1/GAME10.SZ#699	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	
 9914	片桐さんの存在がそれだけ大きかったってことだね。	Goes to show how big a presence Katagiri-san was.	You	dialogue		2	1/GAME10.SZ#700		
 9915	先輩にとってはどうですか?	What about for you, Senpai?	Misaki	dialogue		2	1/GAME10.SZ#701	先輩にとっては、どうですか?	
 9916	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, Senpai?	Misaki	dialogue		2	1/GAME10.SZ#702	先輩にとっても、彩子さんは大きな存在ですか?	
@@ -9955,7 +9955,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9954	ねえねえ、昨日の私たちの前座どうだった?	Hey, hey, how was our opening act yesterday?	Yuko	dialogue		2	1/GAME10.SZ#744	ねえねえ、昨日の私達の前座どうだった?	
 9955	うん、最高だったよ。客席が暖まったって感じで、俺達もステージに出やすかったよ。	Yeah, it was the best. You warmed up the crowd, so it was easier for us to come out on stage.	You	dialogue		2	1/GAME10.SZ#745		
 9956	へえ、今回はちゃんと練習したんだ。	Huh, so you actually practiced this time.	You	dialogue		2	1/GAME10.SZ#747		
-9957	だって、記念すべき「彩」の卒業ライブの前座をやらせてもらうんだもん。きっちりお役目を果たさないと、申し訳ないでしょ。	Well, we got to open for "Aya"'s graduation live. It's a big deal.||We had to do our job properly, or it wouldn't be fair.	Yuko	dialogue		2	1/GAME10.SZ#748	だって、記念すべき{b00d}彩』の卒業ライブの前座をやらせてもらうんだもん。 / きっちりお役目を果たさないと、申し訳ないでしょ。	
+9957	だって、記念すべき「彩」の卒業ライブの前座をやらせてもらうんだもん。きっちりお役目を果たさないと、申し訳ないでしょ。	Well, we got to open for "Irodori"'s graduation live. It's a big deal.||We had to do our job properly, or it wouldn't be fair.	Yuko	dialogue		2	1/GAME10.SZ#748	だって、記念すべき{b00d}彩』の卒業ライブの前座をやらせてもらうんだもん。 / きっちりお役目を果たさないと、申し訳ないでしょ。	
 9958	はは、律儀だな。	Ha ha, how dutiful.	You	dialogue		2	1/GAME10.SZ#749		
 9959	この教室で、クラスの方に見ていただきながら練習したんですよ。	We practiced in this classroom with our classmates watching.	Yukari	dialogue		2	1/GAME10.SZ#750	この教室で、クラスの方に見ていただきながら練習したんですよ。	
 9960	って言っても、相変わらず、ゆかりはネタを覚えられないから、練習までアドリブになっちゃうんだもん。やるだけ無駄って感じだったんだけど、ま、私のツッコミの勘を取り戻すための練習にはなったかな。	Then again, Yukari still can't remember any of our material,||so even our practice turned into improv.||It felt kind of pointless,||but I guess it helped me get my feel for the straight-man lines back.	Yuko	dialogue		2	1/GAME10.SZ#751	って言っても、相変わらず、ゆかりはネタを覚えられないから、 / 練習までアドリブになっちゃうんだもん。 / やるだけ無駄って感じだったんだけど、 / ま、私のツッコミの勘を取り戻すための練習にはなったかな。	
@@ -9965,11 +9965,11 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 9964	あ、ひょっとして、あの一番前で腕組みして気むずかしそうな顔した和服の人?	Oh, were they the ones in the front row, the man in a kimono with his arms folded and a grumpy look?	You	dialogue		2	1/GAME10.SZ#757		
 9965	そう、あれがゆかりのお父さん。	Yep, that's Yukari's dad.	Yuko	dialogue		2	1/GAME10.SZ#758	そう、あれがゆかりのお父さん。	
 9966	ずっと、むすっとしてたけど…楽しくなかったんじゃないのかな…。	He looked sullen the whole time... Maybe he didn't enjoy it...	You	dialogue		2	1/GAME10.SZ#759		
-9967	いえ、私たちの漫才も、「彩」の皆さんの演奏も、大変素晴らしく、とても楽しかったと申しておりましたよ。	Oh no, he said our comedy and "Aya"'s performance||were both wonderful, and he enjoyed them very much.	Yukari	dialogue		2	1/GAME10.SZ#760	いえ、私達の漫才も、{b00d}彩』の皆さんの演奏も、 / 大変素晴らしく、とても楽しかったと申しておりましたよ。	
+9967	いえ、私たちの漫才も、「彩」の皆さんの演奏も、大変素晴らしく、とても楽しかったと申しておりましたよ。	Oh no, he said our comedy and "Irodori"'s performance||were both wonderful, and he enjoyed them very much.	Yukari	dialogue		2	1/GAME10.SZ#760	いえ、私達の漫才も、{b00d}彩』の皆さんの演奏も、 / 大変素晴らしく、とても楽しかったと申しておりましたよ。	
 9968	え…あの顔で楽しんでたのか?	Huh... He was enjoying it with that face?	You	dialogue		2	1/GAME10.SZ#761		
 9969	お父さまは、いつもあのようなお顔なのです。	Father always has that face.	Yukari	dialogue		2	1/GAME10.SZ#762	お父さまは、いつもあのようなお顔なのです。	
 9970	ねえ、相方君。	Hey, Partner-kun.	Yuko	dialogue		2	1/GAME10.SZ#764	ねえ、相方君。	
-9971	片桐さんはいなくなっちゃうけど、「彩」はこれからも活動を続けて行くんだよね?	Katagiri-san's leaving, but "Aya"'s going to keep going, right?	Yuko	dialogue		2	1/GAME10.SZ#765	片桐さんはいなくなっちゃうけど、{b00d}彩』はこれからも活動を続けていくんだよね?	
+9971	片桐さんはいなくなっちゃうけど、「彩」はこれからも活動を続けて行くんだよね?	Katagiri-san's leaving, but "Irodori"'s going to keep going, right?	Yuko	dialogue		2	1/GAME10.SZ#765	片桐さんはいなくなっちゃうけど、{b00d}彩』はこれからも活動を続けていくんだよね?	
 9972	もちろん、そのつもりだよ。	Of course, that's the plan.	You	dialogue		2	1/GAME10.SZ#766		
 9973	だったらさ、私たちのこと、また前座に使ってよ。私たち、いい仕事するから。ね、ゆかり。	Then use us as your opening act again.||We do good work. Right, Yukari?	Yuko	dialogue		2	1/GAME10.SZ#767	だったらさ、私達のこと、また前座に使ってよ。 / 私達、いい仕事するから。ね、ゆかり。 / はい。お仕事いたします。	
 9974	もちろん、最高の前座だもん。こっちからお願いしたいくらいだよ。	Of course, you're the best opening act there is. I should be the one asking you.	You	dialogue		2	1/GAME10.SZ#768		
@@ -10046,7 +10046,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 10045	清川さん!	Kiyokawa-san!	You	dialogue		2	1/GAME10.SZ#848		
 10046	あ、この人が…。	Oh, so this is...	Misaki	dialogue		2	1/GAME10.SZ#849	あ、この人が…。	
 10047	清川さん、この人だよ。この美咲桧音さんが、花壇の世話をしてくれてたんだ。	Kiyokawa-san, this is her. Suzune Misaki-san here has been looking after the flowerbed.	You	dialogue		2	1/GAME10.SZ#851		
-10048	え!美咲さんって…「彩」の?あなただったの?	What! Misaki-san... from "Aya"? That was you?	Nozomi	dialogue		2	1/GAME10.SZ#852	え!美咲さんって…{b00d}彩』の?あなただったの?	
+10048	え!美咲さんって…「彩」の?あなただったの?	What! Misaki-san... from "Irodori"? That was you?	Nozomi	dialogue		2	1/GAME10.SZ#852	え!美咲さんって…{b00d}彩』の?あなただったの?	
 10049	あ、はい…。	Ah, yes...	Misaki	dialogue		2	1/GAME10.SZ#853	あ、はい…。	
 10050	ありがとう。私、心配してたんだ。私が卒業した後、あの花壇どうなっちゃうんだろうって。	Thanks.||I was worried. About what would happen to that flowerbed after I graduate.	Nozomi	dialogue		2	1/GAME10.SZ#854	ありがとう。 / 私、心配してたんだ。私が卒業した後、あの花壇どうなっちゃうんだろうって。	
 10051	あ…でも、私、清川さんみたいにちゃんとやっていけるかどうか…。	Oh... but I don't know if I can take care of it as well as you, Kiyokawa-san...	Misaki	dialogue		2	1/GAME10.SZ#855	あ…でも、私、清川さんみたいにちゃんとやっていけるかどうか…。	
@@ -11927,7 +11927,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 11926	『仕方がない』…か…。	"It can't be helped"... huh...	You	dialogue		2	1/GAME1A.SZ#95		
 11927	あるとしたら…ここに…。	If there's a way... it's here...	You	dialogue		2	1/GAME1A.SZ#96		
 11928	これだ…。	This is it...	You	dialogue		2	1/GAME1A.SZ#97		
-11929	じゃあここで	See you here, then.	Shiori	dialogue		4	1/GAME1A.SZ#98	じゃあここで。	
+11929	じゃあここで	I'll leave you here, then.	Shiori	dialogue		4	1/GAME1A.SZ#98	じゃあここで。	
 11930	文集も完成した。	The anthology is finished.	You	dialogue		2	1/GAME1A.SZ#101		
 11931	後は明日のマラソン大会だな…。	All that's left is tomorrow's marathon...	You	dialogue		2	1/GAME1A.SZ#102		
 11932	ちょっと自信が無いな…。	I'm not very confident...	You	dialogue		2	1/GAME1A.SZ#103		
@@ -13480,7 +13480,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13479	ホント、急に親近感が湧くもんだね。	Really, I suddenly feel closer to you.	You	dialogue		2	1/GAME21.SZ#229		
 13480	ねえ。明日も一緒に帰ろうね	Hey. Let's walk home together tomorrow too.	Miharu	dialogue		2	1/GAME21.SZ#230		
 13481	え?…うん。	Huh? ...Sure.	You	dialogue		2	1/GAME21.SZ#231		
-13482	じゃあ、今日は、ここで	Well, see you here today.	Miharu	dialogue		2	1/GAME21.SZ#232		
+13482	じゃあ、今日は、ここで	Well, I'll say goodbye here today.	Miharu	dialogue		2	1/GAME21.SZ#232		
 13483	あ…ねえ、ちょっと、座っていかない?	Oh... hey, want to sit for a bit?	Miharu	dialogue		2	1/GAME21.SZ#233	 + 	
 13484	え?座るって?	Huh? Sit?	You	dialogue		2	1/GAME21.SZ#234		
 13485	そこそこ	Right there.	Miharu	dialogue		2	1/GAME21.SZ#235		
@@ -13507,7 +13507,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13506	頑張ってね。マラソン	Good luck. With the marathon.	Miharu	dialogue		2	1/GAME21.SZ#257		
 13507	ありがとう。明日から、練習のときもこれ持ってくよ。	Thanks. Starting tomorrow, I'll bring this to practice too.	You	dialogue		2	1/GAME21.SZ#258		
 13508	うん!それじゃあ、そろそろ行きましょう?	Okay! Well, shall we go?	Miharu	dialogue		2	1/GAME21.SZ#259		
-13509	それじゃあ、ここで	Well, see you here.	Miharu	dialogue		2	1/GAME21.SZ#260		
+13509	それじゃあ、ここで	Well, I'll leave you here.	Miharu	dialogue		2	1/GAME21.SZ#260		
 13510	お守り、本当にありがとう。	Thanks so much for the charm.	You	dialogue		2	1/GAME21.SZ#261		
 13511	無くしちゃ、ダメだよ	Don't lose it.	Miharu	dialogue		2	1/GAME21.SZ#262		
 13512	うん。絶対に無くさないよ。	Yeah. I'll never lose it.	You	dialogue		2	1/GAME21.SZ#263		
@@ -13544,7 +13544,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 13543	…私、きっとその人に怒られちゃう	...I'm sure he'd get angry with me.	Miharu	dialogue		2	1/GAME21.SZ#298		
 13544	怒られる?どうして?	Angry? Why?	You	dialogue		2	1/GAME21.SZ#299		
 13545	（無理に明るく）今日はもう帰ろう…?	Let's go home for today...?	Miharu	dialogue		2	1/GAME21.SZ#302		
-13546	それじゃ…ここで	Well... see you here.	Miharu	dialogue		2	1/GAME21.SZ#303		
+13546	それじゃ…ここで	Well... I'll leave you here.	Miharu	dialogue		2	1/GAME21.SZ#303		
 13547	#館林さん#…あのさ…。	#館林さん#... um...	You	dialogue		2	1/GAME21.SZ#304		
 13548	その…さっきの話だけど…。	About... what we talked about earlier...	You	dialogue		2	1/GAME21.SZ#305		
 13549	私のことなんか気にしないで、マラソン頑張ってね	Don't worry about me. Good luck with the marathon.	Miharu	dialogue		2	1/GAME21.SZ#307		
@@ -14870,7 +14870,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 14869	ああ…気にしないでいいよ。それじゃあね。	Oh... don't worry about it. See you.	You	dialogue		2	1/GAME30.SZ#217		
 14870	そうそう、今日虹野さんに会ったよ。	Oh yeah, I ran into Nijino-san today.	You	dialogue		2	1/GAME30.SZ#218		
 14871	え?虹野先輩に?	Huh? Nijino-senpai?	Minori	dialogue		2	1/GAME30.SZ#219	え?虹野先輩に?	
-14872	虹野さんが部室に来るのは、みのりちゃんが心配だからじゃないって言ってたよ。	She said she doesn't come to the clubroom because she's worried about you, Minori-chan.	You	dialogue		2	1/GAME30.SZ#220		
+14872	虹野さんが部室に来るのは、みのりちゃんが心配だからじゃないって言ってたよ。	She said it's not because she's worried about you that she comes to the clubroom, Minori-chan.	You	dialogue		2	1/GAME30.SZ#220		
 14873	そうなんですか…。でも虹野先輩、気をつかってるのかもしれない。	Really... But maybe Nijino-senpai is just being considerate.	Minori	dialogue		2	1/GAME30.SZ#221	そうなんですか…。 / でも虹野先輩、気を遣ってるのかもしれない。	
 14874	うん、それがね…。	Well, about that...	You	dialogue		2	1/GAME30.SZ#222		
 14875	（俺達はしばらく、虹野さんについて話した。そして…）	(We talked about Nijino-san for a while. And then...)	You	dialogue		2	1/GAME30.SZ#223		
@@ -15641,9 +15641,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15640	後半開始5分後には遂に逆転されてしまう。その後はリズムに乗ることが出来ず、	and five minutes in, they finally fell behind. After that they couldn't find their rhythm,	speaker 4095	dialogue		2	1/GAME35.SZ#93		
 15641	結局、54ー60で敗れた。試合後のミーティングで「この経験を活かしてほしい」と、	and lost 54-60 in the end. At the post-game meeting, the third-years retiring after this game told	speaker 4095	dialogue		2	1/GAME35.SZ#94		
 15642	この試合で引退する3年生は後に残る後輩達に語った。夢は後輩達に託された。	the younger players they leave behind, "Make use of this experience." The dream now rests with them.	speaker 4095	dialogue		2	1/GAME35.SZ#95		
-15643	「バンドコンテスト、彩が2連覇」	"Band Contest: Aya Wins Two in a Row"	speaker 4095	dialogue		2	1/GAME35.SZ#96		
+15643	「バンドコンテスト、彩が2連覇」	"Band Contest: Irodori Wins Two in a Row"	speaker 4095	dialogue		2	1/GAME35.SZ#96		
 15644	おととしから始まった文化祭の目玉イベント、バンドコンテスト。	The band contest, the school festival's star event since it began two years ago.	speaker 4095	dialogue		2	1/GAME35.SZ#97		
-15645	去年の優勝は前大会に引き続き『彩』がさらい、『彩』は2連覇を達成した。	Last year, Aya swept the title again, following their win at the previous contest, for two in a row.	speaker 4095	dialogue		2	1/GAME35.SZ#98		
+15645	去年の優勝は前大会に引き続き『彩』がさらい、『彩』は2連覇を達成した。	Last year, Irodori swept the title again, following their win at the previous contest, for two in a row.	speaker 4095	dialogue		2	1/GAME35.SZ#98		
 15646	このコンテストは、グラウンドに設置された屋外ステージに、	In this contest, bands made up of Kirameki High students gather on an outdoor stage set up on the field	speaker 4095	dialogue		2	1/GAME35.SZ#99		
 15647	きらめき高校の生徒たちによるバンドが集い、お互いの腕とセンスを競い合うという催しだ。	and compete with their skill and style.	speaker 4095	dialogue		2	1/GAME35.SZ#100		
 15648	去年の文化祭では、おととしの3倍に参加者が膨れあがり、いずれ劣らぬ熱い演奏で盛り上がった。	At last year's festival, the number of entrants swelled to three times that of the year before, and every band played their hearts out.	speaker 4095	dialogue		2	1/GAME35.SZ#101		
@@ -15654,9 +15654,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15653	雨天用ドームや、ステージを移動するための大型ヘリなども用意された。	complete with a dome for rain and even a large helicopter to move the stage.	speaker 4095	dialogue		2	1/GAME35.SZ#106		
 15654	不屈の運営体制は下級生にも受け継がれ、	This indomitable organization has been passed down to the younger students,	speaker 4095	dialogue		2	1/GAME35.SZ#107		
 15655	バンドコンテストはきらめき高校文化祭の定番イベントとなりそう。	and the band contest looks set to become a fixture of the Kirameki High festival.	speaker 4095	dialogue		2	1/GAME35.SZ#108		
-15656	2連覇達成を果たした『彩』は、文化祭のコンテスト以外でもライブを行っている。	Two-time champions Aya also play live shows outside the festival contest.	speaker 4095	dialogue		2	1/GAME35.SZ#109		
-15657	学外での人気も高く、アマチュアバンドの間でも有名だ。『彩』のメンバーのうち、	They are popular off campus too, and well known among amateur bands. All of Aya's members except	speaker 4095	dialogue		2	1/GAME35.SZ#110		
-15658	美咲桧音さん（2年C組）以外は皆、今年で卒業となるが、その後も『彩』の活動は続けるという。	Suzune Misaki (Class 2-C) graduate this year, but they say Aya will keep going afterward.	speaker 4095	dialogue		2	1/GAME35.SZ#111		
+15656	2連覇達成を果たした『彩』は、文化祭のコンテスト以外でもライブを行っている。	Two-time champions Irodori also play live shows outside the festival contest.	speaker 4095	dialogue		2	1/GAME35.SZ#109		
+15657	学外での人気も高く、アマチュアバンドの間でも有名だ。『彩』のメンバーのうち、	They are popular off campus too, and well known among amateur bands. All of Irodori's members except	speaker 4095	dialogue		2	1/GAME35.SZ#110		
+15658	美咲桧音さん（2年C組）以外は皆、今年で卒業となるが、その後も『彩』の活動は続けるという。	Suzune Misaki (Class 2-C) graduate this year, but they say Irodori will keep going afterward.	speaker 4095	dialogue		2	1/GAME35.SZ#111		
 15659	今後も、確かなテクニックと、心に響く歌で、大いに活躍して欲しい。	We hope they continue to shine with their solid technique and songs that touch the heart.	speaker 4095	dialogue		2	1/GAME35.SZ#112		
 15660	「御曹司ここにあり!」	"Behold, the Young Master!"	speaker 4095	dialogue		2	1/GAME35.SZ#113		
 15661	伊集院レイさん（3年A組）は在学3年間、イベントといえば積極的に参加し、	Over his three years here, Rei Ijuin (Class 3-A) eagerly joined every event	speaker 4095	dialogue		2	1/GAME35.SZ#114		
@@ -15759,7 +15759,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen	voice_text	voi
 15758	市立美術館の「金展」で木内蓑さん（3年H組）の油彩画が金賞を受賞するなど、	Minoru Kiuchi (Class 3-H) won the gold prize for an oil painting at the city art museum's Kinten,	speaker 4095	dialogue		2	1/GAME35.SZ#211		
 15759	いくつかの成果をあげた。そして、その中でもひときわ輝くのは、	among other achievements. But shining brightest among them	speaker 4095	dialogue		2	1/GAME35.SZ#212		
 15760	全国規模で作品が集まる目展（もくてん）で片桐彩子さん（3年D組）が入選したことだ。	was Ayako Katagiri (Class 3-D) being selected for the Mokuten, which gathers works from all over the country.	speaker 4095	dialogue		2	1/GAME35.SZ#213		
-15761	文化祭バンドコンテストの優勝バンド『彩』のボーカルをつとめた事で知られる片桐さんは、	Katagiri-san, known as the vocalist of Aya, winners of the festival band contest,	speaker 4095	dialogue		2	1/GAME35.SZ#214		
+15761	文化祭バンドコンテストの優勝バンド『彩』のボーカルをつとめた事で知られる片桐さんは、	Katagiri-san, known as the vocalist of Irodori, winners of the festival band contest,	speaker 4095	dialogue		2	1/GAME35.SZ#214		
 15762	「歌を歌うのも絵を描くのも大好き。	says, "I love singing and I love painting.	speaker 4095	dialogue		2	1/GAME35.SZ#215		
 15763	やりたいことはなんでもやらないと気がすまない。」と、目を輝かせて話す。	I'm not satisfied unless I do everything I want to do," her eyes sparkling.	speaker 4095	dialogue		2	1/GAME35.SZ#216		
 15764	この3年間、毎日のようにキャンバスに向かい、沢山の作品を描き上げてきたが、	Over these three years she faced the canvas almost every day and finished many works,	speaker 4095	dialogue		2	1/GAME35.SZ#217		
