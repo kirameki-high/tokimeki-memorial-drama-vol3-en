@@ -289,7 +289,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 288	文化祭が終わったときは、涙が出ちゃったな…。	When the festival ended, I cried...	Shiori	8	文化祭が終わったときは、涙が出ちゃったな…	1/GAME02.SZ@0x16c83
 289	バンドコンテストや、漫才大会みたいに新しいイベントが目白押しで… / それに運動部が参加できるようになったのも、あの年からだったね。	There were so many new events, like the band contest and the comedy contest...||And that was also the first year the sports clubs could take part.	Shiori	8	バンドコンテストや、漫才大会みたいに新しいイベントが目白押しで…それに運動部が参加できるようになったのも、あの年からだったね	1/GAME02.SZ@0x13b92
 290	そうだね。メインのイベントだったもんね。	Right. It was the main event.	Shiori	8	そうだね。メインのイベントだったもんね	1/GAME02.SZ@0x1145e
-291	{b00d}彩』だよ。 / 学校を飛び出して、空漠からのライブ中継をしたんだよね。	"Aya".||They left school and did a live broadcast from far away.	Shiori	8	「彩」だよ。学校を飛び出して、空漠からのライブ中継をしたんだよね	1/GAME02.SZ@0x24f9b
+291	{b00d}彩』だよ。 / 学校を飛び出して、空漠からのライブ中継をしたんだよね。	"Irodori".||They left school and did a live broadcast from far away.	Shiori	8	「彩」だよ。学校を飛び出して、空漠からのライブ中継をしたんだよね	1/GAME02.SZ@0x24f9b
 292	あ、九伊豆戦隊カルトマンだね。	Oh, "Quiz Squadron Cultman".	Shiori	8	あ、九伊豆戦隊カルトマンだね	1/GAME02.SZ@0x229d5
 293	あのときの演劇部の部長さんが、ヒーローものが大好きだったらしいの。 / 自分で脚本を書いたそうよ。	Apparently the drama club captain back then loved hero shows. He wrote the script himself.	Shiori	8	あの時の演劇部の部長さんが、ヒーロー物が大好きだったらしいの。自分で脚本を書いたそうよ	1/GAME02.SZ@0x202c7
 294	確かレーザーアートだったよね。	It was laser art, wasn't it?	Shiori	8	確かレーザーアートだったよね	1/GAME02.SZ@0x1de42
@@ -546,7 +546,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 545	気持ちよかったね。	That felt great.	Shiori	1	気持ちよかったね	1/GAME03.SZ@0x21409
 546	スキーは苦手だ…。	I'm no good at skiing...	Yoshio	1	スキーは苦手だ…。	1/GAME03.SZ@0x132b6
 547	おい、いい加減プールに誘おうぜ。	Hey, it's about time we invited them to the pool.	Yoshio	2	（ささやき）おい、いい加減プールに誘おうぜ。	1/GAME03.SZ@0x411d
-548	あ。 / え、どうしたの?藤崎さん。 / もうすぐバスの時間だよ。 / え! / あ、本当だ。そろそろ準備しないと間に合わないよ。 / そ、そんな…。	Oh.	Shiori	1	あ。	1/GAME03.SZ@0x18b61
+548	あ。 / え、どうしたの?藤崎さん。 / もうすぐバスの時間だよ。 / え! / あ、本当だ。そろそろ準備しないと間に合わないよ。 / そ、そんな…。	Oh.||Huh? What's wrong, Fujisaki-san?||It's almost time for the bus.||What!||Oh, you're right. We won't make it unless we get ready.||N-no way...	Shiori	1	あ。	1/GAME03.SZ@0x18b61
 549	俺のプールがぁ!!!!!	My poooool!!!!!	Yoshio	1	俺のプールがぁ!!!!!	1/GAME03.SZ@0x1103f
 550	ん?どこ行ってたんだ?	Hm? Where'd you go?	Yoshio	3	ん?どこ行ってたんだ?	1/GAME03.SZ@0x1d972
 551	は?何言ってんだ、お前?	Huh? What are you talking about?	Yoshio	1	は?何言ってんだ、お前?	1/GAME03.SZ@0x8540
@@ -915,7 +915,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 914	おねえちゃん、行こう!	Big sis, let's go!	Ken	1	お姉ちゃん、行こう!	1/GAME04.SZ@0x1ab58
 915	ええ、そうね。行きましょう。	Yes, you're right. Let's go.	Mira	1	ええ、そうね。行きましょう。	1/GAME04.SZ@0x25bdb
 916	それじゃあ…。	Bye...	Mira	1	それじゃあ…。	1/GAME04.SZ@0x2356d
-917	ええ。	No.	Minori,Mira	5	ええ。	1/GAME04.SZ@0x20e98
+917	ええ。	Right.	Minori,Mira	5	ええ。	1/GAME04.SZ@0x20e98
 918	あっ。先輩、ちょっといいですか?	Ah. Senpai, do you have a minute?	Yumi	1	あっ。先輩、ちょっといいですか?	1/GAME04.SZ@0x11d6e
 919	あのね、今日も料理の特訓してたんですけど、ハンバーグがすっごくおいしくできたの。	So, Yumi was doing her cooking training again today, and her hamburger steak came out super yummy.	Yumi	1	あのね、今日も料理の特訓してたんですけど、ハンバーグがすっごくおいしくできたの。	1/GAME04.SZ@0x258e0
 920	先輩、調理室まで一緒に来てください。先輩にも食べてもらいたいから。	Senpai, come to the home ec room with me. Yumi wants you to try some too.	Yumi	1	先輩、調理室まで一緒に来て下さい。先輩にも食べてもらいたいから。	1/GAME04.SZ@0x2325f
@@ -1464,9 +1464,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1463	私、その…少し内気な性格なものですから…。 / その、何かに一生懸命になったりとか、そういうことが今まで一度も無くって…。 / 何かを始めても…すぐにあきらめてしまって…。 / 最後までやりとげたことが何も無いんです…。	I'm... well... a bit shy, you see... so I've never really thrown myself into anything... Whenever I start something... I give up right away... I've never seen anything through to the end...	Megumi	1	私、その…少し内気な性格なものですから…、その、何かに一生懸命になったりとか、そういうことが今まで一度も無くって…何かを始めても…すぐに諦めてしまって…最後までやり遂げたことが何も無いんです…	1/GAME06.SZ@0xa050
 1464	詩織ちゃんに相談したら、誰でも必ず輝いたときはあるはずだって、そう言ってくれたんです…。 / だから、私もいろいろ考えてみたんですけど、やっぱり何も見つからなくて…。	When I asked Shiori-chan, she said everyone has a time when they shone... So I've been thinking about it, but I still can't find anything...	Megumi	1	詩織ちゃんに相談したら、誰でも必ず輝いたときはあるはずだって、そう言ってくれたんです…。だから、私も色々考えてみたんですけど、やっぱり何も見つからなくて…	1/GAME06.SZ@0x5cbd
 1465	そしたら、私の高校生活って、なんだったのかな…って、そんなふうに考え始めてしまって…。 / 私のことなんて…みんなすぐ忘れちゃうんだろうなって…。 / そしたら…なんだか、とても悲しくなってきて…それで…私…。	And then I started wondering... what my high school life was even for... That everyone would forget about me right away... And then I got so sad... and so... I...	Megumi	1	そしたら、私の高校生活って、なんだったのかな…って、そんな風に考えはじめてしまって…。私のことなんてみんなすぐ忘れちゃうんだろうなって…。そしたら何だか、とても悲しくなってきて…、それで、私…	1/GAME06.SZ@0x269c
-1466	ご、ごめんなさい…。こんな話されても迷惑なだけですよね…。 / 今さら仕方がないことなのに…。	I-I'm sorry... You don't want to hear all this, do you... It's too late to do anything about it now... But I wanted someone to listen...	Megumi	1	ご、ごめんなさい…。こんな話されても迷惑なだけですよね…。今さら仕方がないことなのに…でも、誰かに聞いてもらいたくて…	1/GAME06.SZ@0x1053
-1467	でも、誰かに聞いてもらいたくて…。	I'm sorry for telling you such a strange story... I'm going home.	Megumi	1	変な話聞かせてしまってごめんなさい…私、帰ります	1/GAME06.SZ@0xfdbe
-1468	変な話聞かせてしまって、ごめんなさい…私、帰ります。	Well then...	Megumi	1	それじゃあ…	1/GAME06.SZ@0xe865
+1466	ご、ごめんなさい…。こんな話されても迷惑なだけですよね…。 / 今さら仕方がないことなのに…。	I-I'm sorry... You don't want to hear all this, do you... It's too late to do anything about it now...	Megumi	1	ご、ごめんなさい…。こんな話されても迷惑なだけですよね…。今さら仕方がないことなのに…でも、誰かに聞いてもらいたくて…	1/GAME06.SZ@0x1053
+1467	でも、誰かに聞いてもらいたくて…。	But I wanted someone to listen...	Megumi	1	変な話聞かせてしまってごめんなさい…私、帰ります	1/GAME06.SZ@0xfdbe
+1468	変な話聞かせてしまって、ごめんなさい…私、帰ります。	I'm sorry for telling you such a strange story... I'm going home.	Megumi	1	それじゃあ…	1/GAME06.SZ@0xe865
 1469	先に帰ります。何かあったの?|元気出してね。	I'm going home first. Did something happen? Cheer up.	Shiori	1	（手紙の中身）先に帰ります。何かあったの?元気だしてね。藤崎	1/GAME06.SZ@0x1b239
 1470	それじゃあ、そろそろ帰りましょうか。	Well then, shall we head home?	Shiori	2	それじゃあ、そろそろ帰りましょうか?	1/GAME06.SZ@0xa34e
 1471	それじゃあ、そろそろ帰りましょうか?	Well then, shall we head home?	Shiori	1	それじゃあ、そろそろ帰りましょうか?	1/GAME06.SZ@0x12468
@@ -1540,7 +1540,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1539	今日はお疲れさま。	Good work today.	Shiori	2	今日はお疲れさま	1/GAME07.SZ@0x18924
 1540	それじゃあ、また明日ね。	Well then, see you tomorrow.	Shiori	2	それじゃあ、また明日ね	1/GAME07.SZ@0x14d30
 1541	それじゃあここで。	Well, this is my stop.	Shiori	2	それじゃあここで	1/GAME07.SZ@0x124d2
-1542	じゃあここで。	Well, see you here...	Shiori	3	じゃあ、ここで…	1/GAME07.SZ@0x1eed7
+1542	じゃあここで。	Well, I'll leave you here...	Shiori	3	じゃあ、ここで…	1/GAME07.SZ@0x1eed7
 1543	それじゃあ、また明日。学校でね。	Well then, see you tomorrow. At school.	Shiori	2	それじゃあ、また明日、学校でね	1/GAME07.SZ@0x18930
 1544	あら、今帰りなの?	Oh my, heading home now?	Mira	1	あら、今帰りなの?	1/GAME08.SZ@0x2300c
 1545	そうね…。別に構わなくてよ。	Let me see... I suppose I don't mind.	Mira	1	そうね…。別にかまわなくてよ。	1/GAME08.SZ@0x209ac
@@ -1624,9 +1624,9 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1623	先輩?例の話ですけど…。	Senpai? About, you know, that thing...	Minori	1	先輩?例の話ですけど…。	1/GAME08.SZ@0x12914
 1624	絶対みんなには内緒にしてくださいね?	You absolutely have to keep it a secret from everyone, okay?	Minori	1	絶対みんなには内緒にしてくださいね?	1/GAME08.SZ@0x1027d
 1625	先輩って不思議ですね。 / 私、こんな話誰にもしたことなかったのに。	You're a funny one, Senpai.||I've never told anyone about this before.	Minori	1	ふふ…先輩って不思議ですね。私、こんな話誰にもしたことなかったのに。	1/GAME08.SZ@0x23f2a
-1626	先輩、{b00d}彩』っていうバンドのこと知ってます?	Senpai, do you know the band called "Aya"?	Minori	1	先輩、『彩』っていうバンドの事知ってます?	1/GAME08.SZ@0x2178d
-1627	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	I'm close with their guitarist, and she's a great listener just like you,||but I still never told her.||You're a funny one, Senpai.	Minori	1	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	1/GAME08.SZ@0x1f21e
-1628	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in her case she's so lovey-dovey herself, it'd just feel silly to tell her.	Minori	1	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	1/GAME08.SZ@0x1cd17
+1626	先輩、{b00d}彩』っていうバンドのこと知ってます?	Senpai, do you know the band called "Irodori"?	Minori	1	先輩、『彩』っていうバンドの事知ってます?	1/GAME08.SZ@0x2178d
+1627	そこのギターの人と仲良くって、その人も丁度先輩みたいに聞き上手なんですけど、 / それでも言わなかった。 / 不思議な先輩。	I'm close with their guitarist, and he's a great listener just like you,||but I still never told him.||You're a funny one, Senpai.	Minori	1	そこのギターの人と仲よくって、その人も丁度先輩みたいに聞き上手なんですけど、それでも言わなかった…ふふ…不思議な先輩。	1/GAME08.SZ@0x1f21e
+1628	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	Well, in his case he's so lovey-dovey himself, it'd just feel silly to tell him.	Minori	1	ま、その人の場合、すっかりラブラブだから、ばかばかしくって言えないだけなんですけどね。	1/GAME08.SZ@0x1cd17
 1629	ひがんでますねー。	Ooh, jealous!	Minori	1	ひがんでますねー。	1/GAME08.SZ@0x70f3
 1630	先輩。 / この前の先輩、格好よかったですよ。	Senpai.||You looked really cool the other day.	Minori	1	先輩。あのときの先輩、すごく格好良かったですよ?	1/GAME08.SZ@0x1365e
 1631	あ、そっか…。やっぱり訂正。先輩、ちょびっとだけ格好よかったですよ。	Oh, right... I take it back. You looked a teeny bit cool, Senpai.	Minori	1	ふふ。それもそうですね…。先輩、ちょびっとだけ格好良かったですよ。	1/GAME08.SZ@0x1100d
@@ -1639,7 +1639,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 1638	はい…。なんだか実感湧かないです。 / もう、ホントに誰も頼れないんですよね。	Yeah... It doesn't feel real yet.||I really won't have anyone to lean on anymore.	Minori	1	はい…。なんだか実感わかないです。もう、ホントに誰も頼れないんですよね。	1/GAME08.SZ@0x1905c
 1639	先輩?部外者なのに、いろいろ迷惑かけてどうもすいませんでした。 / お弁当作りとかも手伝わせちゃって…。 / 私、先輩がいなかったら、きっと今でもまだ悩んでて、 / きっと、そのまま卒業しちゃってたと思うんです。	Senpai? You're not even in the club, and I caused you so much trouble. I'm really sorry.||I even got you helping make bento...||If it weren't for you, I'm sure I'd still be agonizing,||and I'd have just let it go until graduation.	Minori	1	先輩?部外者なのに、いろいろ迷惑かけてどうもすいませんでした。お弁当づくりとかも手伝わせちゃって…。私、先輩がいなかったら、きっと今でもまだ悩んでて、きっと、そのまま卒業しちゃってたと思んです。	1/GAME08.SZ@0x15107
 1640	ううん。きっとそう。ホント感謝してます。	No. I'm sure of it. I'm really grateful.	Minori	1	ううん。きっとそう。ホント感謝してます。	1/GAME08.SZ@0x128d5
-1641	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Aya" Senpai...||And you too, of course...	Minori	1	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	1/GAME08.SZ@0x101c8
+1641	私ね、この高校に入って本当によかったって思ってるんです。 / 虹野先輩や、補欠の先輩、沢渡君に優美に{b00d}彩』の先輩… / もちろん先輩もそうですし…。	You know, I'm really glad I came to this school.||Nijino-senpai, the bench-warmer senpai, Sawatari-kun, Yumi, the "Irodori" Senpai...||And you too, of course...	Minori	1	私ね、この高校に入って本当によかったって思ってるんです。虹野先輩や、補欠の先輩、沢渡くんに優美に『彩』の先輩…もちろん先輩もそうですし…。	1/GAME08.SZ@0x101c8
 1642	そうですね。 / 他にもクラスメートやクラブの仲間や先生や… / いっぱいいっぱい、いろんな人に出会えて本当にうれしかった。 / 私、このきらめき高校ですごしたこと、一生忘れないと思う。	That's right.||And my classmates, my club friends, the teachers...||I met so, so many people, and I'm really happy.||I'll never forget my time here at Kirameki High.	Minori	1	ふふ…そうですね。他にもクラスメートやクラブの仲間や先生や…一杯一杯いろんな人に出会えて、本当に嬉しかった。私、このきらめき高校で過ごしたこと、一生忘れないと思う。	1/GAME08.SZ@0x23e7c
 1643	先輩は違うんですか?	Wasn't it the same for you, Senpai?	Minori	1	先輩は違うんですか?	1/GAME08.SZ@0x21743
 1644	そんなことありませんよ。 / 先輩だってきっと素敵な{3392}{0290}?{20c1}{2381}{1f81}{2f81}{1a81}{2781}{19c0}{2100}	That's not true.||I'm sure your three years were wonderful too, Senpai.	Minori	1	…。そんなことありえませんよ。先輩だってきっと素敵な3年間だったはずです	1/GAME08.SZ@0x1ccbc
@@ -2165,7 +2165,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2164	ハイ。次は先輩の番ですよ?	Yes. Next it's your turn, Senpai.	Minori	2	ハイ。次は先輩の番ですよ?	1/GAME0A.SZ@0x1292a
 2165	この前の冬休みに…突然にね。	Over winter break... all of a sudden.	Minori	2	つい先日…突然にね。	1/GAME0A.SZ@0x1f298
 2166	みたいです。	Seems like it.	Minori	2	みたいです。	1/GAME0A.SZ@0x1cda6
-2167	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Aya" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	2	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	1/GAME0A.SZ@0x7149
+2167	出会ったのは、私が入学してすぐくらいだから…もう{3292}{0281}{2781}{1981}{4881}{2dd0}{0300} / その頃は別になんとも思ってなかったんです…。 / って言うか、別に好きな人もいたし。 / ああ、例の補欠の先輩のことですけど…。 / それから、補欠の先輩に好きな人ができて…あきらめきれなくて… / その頃{b00d}彩』っていうバンドのギターの人とかに相談したりして、 / なんとかあきらめがついた頃から…少しづつ…。	We met right after I started here... so two years now.||Back then I didn't think anything of him...||I mean, I liked someone else.||Oh, the bench-warmer senpai I mentioned...||Then the bench-warmer senpai fell for someone... and I couldn't let go...||Back then I talked it over with the guitarist from that band "Irodori" and people like that,||and around when I'd finally gotten over it... little by little...	Minori	2	出会ったのは、私が入学してすぐくらいだから…もう2年ですよね。その頃は別になんとも思ってなかったんです…っていうか、別に好きな人もいたし、ああ、例の補欠の先輩のことですけど…。それから、補欠の先輩に好きな人ができて…あきらめきれなくて…その頃「彩」っていうバンドのギターの人とかに相談したりして、なんとかあきらめがついた頃から…少しづつ…。	1/GAME0A.SZ@0x7149
 2168	{3292}{0281}{2b81}{2ac1}{2381}{26d5}{5d82}{0f82}{4982}{3681}{2881}{0b81}{1981}{1481}{0f90}{5290}閥{2b81}{2ac1}{2381}{2681}{0d81}{1f81}{5381}{2081}{1181}{29d0}{0200} / 何かっていえば相談にのってもらってたな。	When I became a second-year... club stuff got really hard,||and whenever anything came up, he'd hear me out.	Minori	2	2年になって…クラブとかすごく大変になってきたんだけど何かって言えば相談にのってもらってたな。	1/GAME0A.SZ@0x2ec1
 2169	あるときに{b00d}先輩今年で卒業しちゃうんですよね』って言ったら、 / {b00d}留年するから来年一緒に卒業しようよ』って言ってたんですよ。 / …それなのに…。	Once, I said "You're graduating this year, aren't you, Senpai?"||and he said "I'll get held back, so let's graduate together next year."||...And yet...	Minori	2	ふふ…ある時に「先輩今年で卒業しちゃうんですよね」って言ったら「留年するから来年一緒に卒業しようよ」って言ってたんですよ?…それなのに…。	1/GAME0A.SZ@0x191fa
 2170	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	It's not fair... Disappearing halfway like that.	Minori	2	ずるいですよ…こんな中途半端にいなくなっちゃうなんて。	1/GAME0A.SZ@0x152de
@@ -2848,7 +2848,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 2847	それじゃ、先輩!バイバイ!	Well then, Senpai! Bye-bye!	Minori	1	それじゃ、先輩!バイバイ!	1/GAME0C.SZ@0x12cea
 2848	お元気ですか? / 先輩がきらめき高校を転校して、もう{33c2}{5692}{5481}{0c81}{1f81}{2181}{3e81}{1781}{1fd0}{0300}	How are you?||It's already been three months since you transferred out of Kirameki High, Senpai.	Minori	1	お元気ですか?先輩がきらめき高校を転校して、もう3ヶ月がたちました。	1/GAME0C.SZ@0x16918
 2849	卒業までのたった{33c2}{5692}{5490}?{2081}{1181}{2e91}{e390}{2981}{2a81}{5381}{26d0}{0292}{8881}{1781}{0481}{2081}{1181}{3f81}{1f81}{0481}{2a90}{5881}{0c81}{1781}{3e81}{1981}{1181}{29d0}{0200} / 新しい学校はどうでしたか?友達はたくさんできましたか? / 先輩のことだから、その辺りは大丈夫ですよね、きっと。	Transferring for just the three months before graduation sounds like nothing but lonely,||but how's your new school? Have you made lots of friends?||Knowing you, Senpai, I'm sure you're fine on that front.	Minori	1	卒業までのたった3ヶ月間だけの転校なんて寂しいだけみたいな気がしますけど、新しい学校はどうでしたか?友達はたくさんできましたか?ふふ。先輩のことだから、そのあたりは大丈夫ですよね、きっと。	1/GAME0C.SZ@0x168b0
-2850	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Aya" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	1	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	1/GAME0C.SZ@0x137bc
+2850	きらめき高校では、今日卒業式がありました。 / 虹野先輩や{b00d}補欠の先輩』、{b00d}彩』のギターの先輩に、サッカー部の先輩達。 / 他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。 / 一年上の先輩達とは、言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので… / 私にとって、こんなに寂しい卒業式は生まれて初めてでした。	Today was graduation day at Kirameki High.||Nijino-senpai, the bench-warmer senpai, the "Irodori" guitar senpai, the soccer club seniors...||and lots of other senpai I know all graduated today.||I have so, so many precious memories with the class above me that I can't put them into words...||so this was the loneliest graduation of my whole life.	Minori	1	きらめき高校では、今日卒業式がありました。虹野先輩や「補欠の先輩」、「彩」のギターの先輩に、サッカー部の先輩達。他にもたくさんの知り合いの先輩達が、今日卒業式を迎えられました。一年上の先輩達とは言葉では言い表せないくらい大事な思い出がたくさんたくさんあったので…私にとってこんなに寂しい卒業式は生まれて初めてでした。	1/GAME0C.SZ@0x137bc
 2851	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ? / でも…そんなの無理ですよね。 / 私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	Actually, this morning Yumi and I promised we wouldn't cry and would see everyone off with a smile.||But... that was impossible, wasn't it.||I bawled every time I saw someone today, and now my eyes are all red.	Minori	1	実は今朝優美と、今日は泣かないで笑顔でお見送りしようね、って約束してたんですよ?でも…そんなの無理ですよね。私は今日一日中、人に会う度にわんわん泣いて、目が真っ赤になっちゃいました。	1/GAME0C.SZ@0x11177
 2852	…本当は…この中に、先輩もいるはずだったんですよね。	...You should have been one of them too, Senpai.	Minori	1	…本当は…この中に、先輩もいるはずだったんですよね。	1/GAME0C.SZ@0x24cbb
 2853	{33c2}{5692}{5490}{2b81}{2e82}{0f82}{4a82}{1982}{3e82}{1981}{2e90}{3ad0}{0300} / 先輩がいきなり転校するって言ったときは本当にビックリしました。 / ううん、ビックリしただけじゃなくて…すごく悲しかった。 / まるで私の一部が、先輩と一緒に遠くに行ってしまったみたいに…寂しくて、つらくて… / 自分でもどうしていいかわからなかった。	Three months ago, on Christmas Day.||When you suddenly said you were transferring, I was really shocked.||No, not just shocked... I was so sad.||Like part of me had gone far away with you... I was lonely and it hurt so much...||I didn't know what to do with myself.	Minori	1	3ヶ月前のクリスマスの日。先輩がいきなり転校するって言った時は本当にビックリしました。ううん、ビックリしただけじゃなくて…すごく悲しかった。まるで私の一部が先輩と一緒に遠くにいってしまったみたいに寂しくて、つらくて…自分でもどうしていいかわからなかった。	1/GAME0C.SZ@0x22648
@@ -3422,7 +3422,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3421	ううん、話聞いてもらうだけで元気になれちゃうんです。 / 不思議な人ですよね、先輩って。	Just having you listen cheers me up.||You're a strange one, Senpai.	Minori	1	話聞いてもらうだけで、元気になれちゃうんです…不思議な人ですね、先輩って。	1/GAME10.SZ@0x2486f
 3422	そうです。	That's right.	Minori	1	そうです。	1/GAME10.SZ@0x220f0
 3423	あ、いけない。期末試験のプリント…。私、もう行かないと。	Oh no, the final exam handouts... I have to go.	Minori	1	あ、いけない。期末試験のプリント…。私、もう行かないと。	1/GAME10.SZ@0x1fb60
-3424	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Aya" live, right, Senpai?	Minori	1	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	1/GAME10.SZ@0x801d
+3424	先輩には{b00d}彩』のライブに行けば、いつでも会えますよね。	I can always see you if I go to an "Irodori" live, right, Senpai?	Minori	1	先輩には『彩（いろどり）』のライブに行けば、いつでも会えますよね。	1/GAME10.SZ@0x801d
 3425	今度会うときには、私の最高に幸せなとこ、見せられるようになってますから。	Next time we meet, I'll be able to show you me at my absolute happiest.	Minori	1	今度会うときは、私の最高に幸せなとこ、見せられるようになってますから。	1/GAME10.SZ@0x3c9f
 3426	それじゃあね。先輩。	Bye then, Senpai.	Minori	1	それじゃあね。先輩。	1/GAME10.SZ@0x1a0c7
 3427	ふふふ。まさか。 / 文芸部の資料を整理してたんです。後輩のみんなが困るといけませんから。	Of course not.||I was organizing the literature club's materials. I wouldn't want the underclassmen to have trouble.	Mio	1	ふふふ。まさか。文芸部の資料を整理してたんです。後輩のみんなが困るといけませんから。	1/GAME10.SZ@0x894c
@@ -3443,7 +3443,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3442	さようなら。 / カルトブルーさん。	Goodbye.||Mr. Cult Blue.	Mio	1	さようなら。カルトブルーさん。	1/GAME10.SZ@0xc772
 3443	いよいよ、今日ですね。卒業式。	It's finally today, isn't it? Graduation.	Misaki	1	いよいよ、今日ですね。卒業式。	1/GAME10.SZ@0x1930
 3444	盛り上がりましたもんね。	It was really exciting.	Misaki	1	ふふ。盛り上がりましたもんね。	1/GAME10.SZ@0x31f
-3445	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Aya" must be too...||I think that's what most people thought.	Misaki	1	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	1/GAME10.SZ@0xefb7
+3445	彩子さんが留学するって、みんな知ってますからね。 / 彩子さんがいなくなるんなら{b00d}彩』も…って、 / そういうふうに思ってる人がほとんどだったんだと思います。	Everyone knows Ayako-san is going abroad to study.||If Ayako-san's leaving, then "Irodori" must be too...||I think that's what most people thought.	Misaki	1	彩子さんが留学するって、みんな知ってますからね。彩子さんがいなくなるんなら、「彩」も…って、そういう風に思ってる人がほとんどだったんだと思います。	1/GAME10.SZ@0xefb7
 3446	先輩にとっては、どうですか?	What about for you, Senpai?	Misaki	1	先輩にとってはどうですか?	1/GAME10.SZ@0xd84c
 3447	先輩にとっても、彩子さんは大きな存在ですか?	Is Ayako-san a big presence for you too, Senpai?	Misaki	1	先輩にとっても、彩子さんは大きな存在ですか?	1/GAME10.SZ@0xc29f
 3448	離ればなれになるの、辛いですね…。	Being apart will be hard, won't it...	Misaki	1	離ればなれになるの、辛いですね…。	1/GAME10.SZ@0xad08
@@ -3469,16 +3469,16 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3468	卒業…おめでとうございます…。	Congratulations on graduating...	Misaki	1	卒業おめでとうございます…。	1/GAME10.SZ@0x15c45
 3469	あ、相方君!	Oh, Partner-kun!	Yuko	1	あ、相方君!	1/GAME10.SZ@0x28f4
 3470	ねえねえ、昨日の私達の前座どうだった?	Hey, hey, how was our opening act yesterday?	Yuko	1	ねえねえ、昨日の私たちの前座どうだった?	1/GAME10.SZ@0x1123
-3471	だって、記念すべき{b00d}彩』の卒業ライブの前座をやらせてもらうんだもん。 / きっちりお役目を果たさないと、申し訳ないでしょ。	Well, we got to open for "Aya"'s graduation live. It's a big deal.||We had to do our job properly, or it wouldn't be fair.	Yuko	1	だって、記念すべき「彩」の卒業ライブの前座をやらせてもらうんだもん。きっちりお役目を果たさないと、申し訳ないでしょ。	1/GAME10.SZ@0xe8f4
+3471	だって、記念すべき{b00d}彩』の卒業ライブの前座をやらせてもらうんだもん。 / きっちりお役目を果たさないと、申し訳ないでしょ。	Well, we got to open for "Irodori"'s graduation live. It's a big deal.||We had to do our job properly, or it wouldn't be fair.	Yuko	1	だって、記念すべき「彩」の卒業ライブの前座をやらせてもらうんだもん。きっちりお役目を果たさないと、申し訳ないでしょ。	1/GAME10.SZ@0xe8f4
 3472	この教室で、クラスの方に見ていただきながら練習したんですよ。	We practiced in this classroom with our classmates watching.	Yukari	1	この教室で、クラスの方に見ていただきながら練習したんですよ。	1/GAME10.SZ@0xdc46
 3473	って言っても、相変わらず、ゆかりはネタを覚えられないから、 / 練習までアドリブになっちゃうんだもん。 / やるだけ無駄って感じだったんだけど、 / ま、私のツッコミの勘を取り戻すための練習にはなったかな。	Then again, Yukari still can't remember any of our material,||so even our practice turned into improv.||It felt kind of pointless,||but I guess it helped me get my feel for the straight-man lines back.	Yuko	1	って言っても、相変わらず、ゆかりはネタを覚えられないから、練習までアドリブになっちゃうんだもん。やるだけ無駄って感じだったんだけど、ま、私のツッコミの勘を取り戻すための練習にはなったかな。	1/GAME10.SZ@0xd155
 3474	あ、そうそう。昨日は、ゆかりのお父さんとお母さんも見に来てたんだよね。	Oh, right. Yukari's mom and dad came to watch yesterday.	Yuko	1	あ、そうそう。昨日は、ゆかりのお父さんと、お母さんも見に来てたんだよね。	1/GAME10.SZ@0x1c506
 3475	はい、私の晴れ姿を一目見たいと、 / わざわざお仕事をお休みにして見に来てくださったんですよ。	Yes, they wanted to see my big moment,||so they took the day off work specially to come.	Yukari	1	はい、私の晴れ姿を一目見たいと、わざわざお仕事をお休みにして見に来てくださったんですよ。	1/GAME10.SZ@0x1aa6b
 3476	そう、あれがゆかりのお父さん。	Yep, that's Yukari's dad.	Yuko	1	そう、あれがゆかりのお父さん。	1/GAME10.SZ@0x18878
-3477	いえ、私達の漫才も、{b00d}彩』の皆さんの演奏も、 / 大変素晴らしく、とても楽しかったと申しておりましたよ。	Oh no, he said our comedy and "Aya"'s performance||were both wonderful, and he enjoyed them very much.	Yukari	1	いえ、私たちの漫才も、「彩」の皆さんの演奏も、大変素晴らしく、とても楽しかったと申しておりましたよ。	1/GAME10.SZ@0x16b36
+3477	いえ、私達の漫才も、{b00d}彩』の皆さんの演奏も、 / 大変素晴らしく、とても楽しかったと申しておりましたよ。	Oh no, he said our comedy and "Irodori"'s performance||were both wonderful, and he enjoyed them very much.	Yukari	1	いえ、私たちの漫才も、「彩」の皆さんの演奏も、大変素晴らしく、とても楽しかったと申しておりましたよ。	1/GAME10.SZ@0x16b36
 3478	お父さまは、いつもあのようなお顔なのです。	Father always has that face.	Yukari	1	お父さまは、いつもあのようなお顔なのです。	1/GAME10.SZ@0x87d8
 3479	ねえ、相方君。	Hey, Partner-kun.	Yuko	1	ねえ、相方君。	1/GAME10.SZ@0xa2fa
-3480	片桐さんはいなくなっちゃうけど、{b00d}彩』はこれからも活動を続けていくんだよね?	Katagiri-san's leaving, but "Aya"'s going to keep going, right?	Yuko	1	片桐さんはいなくなっちゃうけど、「彩」はこれからも活動を続けて行くんだよね?	1/GAME10.SZ@0x6078
+3480	片桐さんはいなくなっちゃうけど、{b00d}彩』はこれからも活動を続けていくんだよね?	Katagiri-san's leaving, but "Irodori"'s going to keep going, right?	Yuko	1	片桐さんはいなくなっちゃうけど、「彩」はこれからも活動を続けて行くんだよね?	1/GAME10.SZ@0x6078
 3481	だったらさ、私達のこと、また前座に使ってよ。 / 私達、いい仕事するから。ね、ゆかり。 / はい。お仕事いたします。	Then use us as your opening act again.||We do good work. Right, Yukari?||Yes. We shall do our work.	Yuko	1	だったらさ、私たちのこと、また前座に使ってよ。私たち、いい仕事するから。ね、ゆかり。	1/GAME10.SZ@0x2901
 3482	だって、私達卒業しちゃったら、そうそう漫才できる機会なんてないんだもん。 / せっかくの私達の晴れ舞台なのに。	Well, once we graduate, we won't have many chances to do comedy.||And it's our big moment.	Yuko	1	だって、私たち卒業しちゃったら、そうそう漫才できる機会なんてないんだもん。せっかくの私たちの晴れ舞台なのに。	1/GAME10.SZ@0xfe89
 3483	私達、{b00d}もう漫才はできないのか』と…二人で困っていたところだったのです。	We were both troubled, thinking, "Will we never do comedy again?"	Yukari	1	私たち、「もう漫才はできないのか」と…二人で困っていたところだったのです。	1/GAME10.SZ@0x6d0
@@ -3514,7 +3514,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3513	はい。じゃあ、喜んで。	...Okay, then. I'd be happy to.	Misaki	1	…。はい、じゃあ、喜んで。	1/GAME10.SZ@0xd70b
 3514	今日もプールに来るのか?	You coming to the pool again today?	Nozomi	1	今日もプールに来るのか?	1/GAME10.SZ@0xdadc
 3515	あ、この人が…。	Oh, so this is...	Misaki	1	あ、この人が…。	1/GAME10.SZ@0xc1a2
-3516	え!美咲さんって…{b00d}彩』の?あなただったの?	What! Misaki-san... from "Aya"? That was you?	Nozomi	1	え!美咲さんって…「彩」の?あなただったの?	1/GAME10.SZ@0xaff4
+3516	え!美咲さんって…{b00d}彩』の?あなただったの?	What! Misaki-san... from "Irodori"? That was you?	Nozomi	1	え!美咲さんって…「彩」の?あなただったの?	1/GAME10.SZ@0xaff4
 3517	あ、はい…。	Ah, yes...	Misaki	1	あ、はい…。	1/GAME10.SZ@0xac1c
 3518	ありがとう。 / 私、心配してたんだ。私が卒業した後、あの花壇どうなっちゃうんだろうって。	Thanks.||I was worried. About what would happen to that flowerbed after I graduate.	Nozomi	1	ありがとう。私、心配してたんだ。私が卒業した後、あの花壇どうなっちゃうんだろうって。	1/GAME10.SZ@0x1a47c
 3519	あ…でも、私、清川さんみたいにちゃんとやっていけるかどうか…。	Oh... but I don't know if I can take care of it as well as you, Kiyokawa-san...	Misaki	1	あ…でも、私、清川さんみたいにちゃんとやっていけるかどうか…。	1/GAME10.SZ@0x19add
@@ -3715,7 +3715,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3714	小さい頃は、いつも二人一緒にいたよね…。	When we were little, we were always together...	Shiori	1	小さい頃は、いつも二人一緒にいたよね…。	1/GAME13.SZ@0x26372
 3715	小さい頃だけじゃない。中学も高校もずっと一緒だった…。 / 小さい頃みたいに一緒に遊んだりはしなくなったけど、 / 新しいクラス、新しい学校に行ってもあなたがいるとなぜかほっとしたの。 / 今までと、砂場で遊んでたあの頃と変わらないんだって…。	And not just when we were little. Middle school, high school, we were always together...||We stopped playing together like when we were little, but||whenever I went to a new class or a new school, somehow I felt relieved when you were there.||Like nothing had changed since those days in the sandbox...	Shiori	1	小さい頃だけじゃない。中学も高校もずっと一緒だった…。 小さい頃みたいに一緒に遊んだりはしなくなったけど、新しいクラス、新しい学校に行ってもあなたがいるとなぜかほっとしたの。 今までと…、砂場で遊んだあの頃と何も変わらないんだって…	1/GAME13.SZ@0x23c9e
 3716	卒業したら、私達初めて離ればなれになっちゃうんだね。 / やっぱり…ちょっと寂しいな…。	After graduation, we'll be apart for the first time, won't we?||I guess... I'm a little lonely...	Shiori	1	卒業したら、私たち初めて離ればなれになっちゃうんだね… やっぱり、ちょっと淋しいな…	1/GAME13.SZ@0x2158e
-3717	ねえ…。 / 離ればなれになっても、ずっと、ずっと…。	Hey...	Shiori	1	ねえ…	1/GAME13.SZ@0x1f103
+3717	ねえ…。 / 離ればなれになっても、ずっと、ずっと…。	Hey...||Even if we're apart, always, always...	Shiori	1	ねえ…	1/GAME13.SZ@0x1f103
 3718	仲のいい幼なじみでいようね。	Let's stay good childhood friends.	Shiori	1	仲のいい幼なじみでいようね	1/GAME13.SZ@0xa76e
 3719	私、何変なこと言ってるんだろうね?	What am I saying? That was weird, wasn't it?	Shiori	1	（照れ）私、何変なこと言ってるんだろうね?	1/GAME13.SZ@0x1ca29
 3720	それと…これ。	And also... this.	Shiori	1	それと…これ	1/GAME13.SZ@0x18d60
@@ -3820,7 +3820,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 3819	どうしたの?顔色が良くないみたいだけど…大丈夫?	What's wrong? You look pale... Are you okay?	Shiori	1	どうしたの?顔色が良くないみたいだけど…大丈夫?	1/GAME15.SZ@0xb11
 3820	なんだか元気もないみたいだけど…。	You don't seem to have much energy either...	Shiori	1	何だか元気もないみたい…	1/GAME15.SZ@0xf7b0
 3821	ふはぁー、ぎりぎりセーフだな。	Phew, just made it.	Yoshio	1	ふはぁー、ぎりぎりセーフだな	1/GAME15.SZ@0x15f8e
-3822	おはよう、好雄君。	Good morning, Saotome-kun.	Shiori	1	おはよう。早乙女君	1/GAME15.SZ@0x14ffe
+3822	おはよう、好雄君。	Good morning, Yoshio-kun.	Shiori	1	おはよう。早乙女君	1/GAME15.SZ@0x14ffe
 3823	おはよう。藤崎さん。	Good morning, Fujisaki-san.	Yoshio	1	おはよう。藤崎さん	1/GAME15.SZ@0x13251
 3824	それじゃあ、またあとでね。	Well, see you later.	Shiori	1	それじゃあ。また後でね	1/GAME15.SZ@0xcaea
 3825	またあとでね〜か。いいなぁ、おい。 / よう。昨日はどうしたんだ?電話待ってたんだぞ。	"See you later," huh. Must be nice. Hey, what happened yesterday? I was waiting for your call.	Yoshio	1	また後でね〜か。いいなぁ、おい。よう。昨日はどうしたんだ?電話待ってたんだぞ	1/GAME15.SZ@0x10bc5
@@ -4138,7 +4138,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4137	腹が痛くて休んでるとかなんとか言ってさ。 / じゃ、まかせたぜ。じゃあな。	Say I've got a stomachache and I'm resting or whatever. I'm counting on you. See ya.	Yoshio	1	腹が痛くて休んでるとかなんとか言ってさ。じゃ、まかせたぜ。じゃあな。	1/GAME19.SZ@0x1d4e1
 4138	どうですか?先輩?	How do I look, Senpai?	Yumi	1	どうですか?先輩?	1/GAME19.SZ@0x12357
 4139	それじゃあ、早速遊びましょう。 / あれ、お兄ちゃんは? / 本当だ。 / 好雄君、まだ着替えてるの?	Okay, let's go have fun.||Huh, where's big bro?||You're right.||Is Yoshio-kun still changing?	Yumi	1	それじゃあ、早速遊びましょう。あれ、お兄ちゃんは?	1/GAME19.SZ@0x25f3d
-4140	え、そうなんですか? / 大丈夫なの?	Huh, really?	Yumi	1	え、そうなんですか?	1/GAME19.SZ@0x238d6
+4140	え、そうなんですか? / 大丈夫なの?	Huh, really?||Is he okay?	Yumi	1	え、そうなんですか?	1/GAME19.SZ@0x238d6
 4141	もう、お兄ちゃんったら言いだしっぺのくせに…。 / 仕方がないですね。私達だけで遊んでましょう。	Geez, big bro, and it was his idea... Oh well. Let's just have fun on our own.	Yumi	1	もう、お兄ちゃんったら言いだしっぺのくせに…。仕方がないですね。私たちだけで遊んでましょう。	1/GAME19.SZ@0x211b4
 4142	じゃあ、泳ぎに行きましょう。 / うん。あなたはどうするの?	Okay, let's go swim.||Okay. What about you?	Yumi	1	じゃあ、泳ぎに行きましょう。	1/GAME19.SZ@0x1ed58
 4143	大丈夫?朝からずっと運動してるんだよ。	Are you okay? You've been exercising since this morning.	Shiori	1	大丈夫?朝からずっと運動してるんだよ。	1/GAME19.SZ@0x6d19
@@ -4285,7 +4285,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4284	なんだか、なつかしい…。 / これが、あなたと私の最初の思い出…。 / 私達の、スタート地点なんだね…。 / きっと、いつまでも色あせずに、思い出の中に残っていくんだろうな…。 / これからもずっと… / …あなたと私の中に…。	It brings back memories...||This is our very first memory together...||Our starting line...||I'm sure it'll stay in our memories forever, without ever fading...||Always...||...in you and me...	Ayako,Miharu,Shiori	1	音声	1/GAME1E.SZ@0xa79b
 4285	あ、藤崎さんだね。これは文集委員に選ばれたときなのかな?	Oh, it's Fujisaki-san. Is this from when you were picked for the anthology committee?	Ayako	1	藤崎	1/GAME1E.SZ@0x10121
 4286	ごゆっくりどうぞ。	Please enjoy.	Waitress	1	ごゆっくりどうぞ	1/GAME20.SZ@0xf47d
-4287	じゃあ、ここで…。	Well, see you here...	Shiori	1	じゃあ、ここで…	1/GAME22.SZ@0x6126
+4287	じゃあ、ここで…。	Well, I'll leave you here...	Shiori	1	じゃあ、ここで…	1/GAME22.SZ@0x6126
 4288	今日はなつかしいお話ができて、楽しかった。	It was fun to talk about old times today.	Shiori	1	今日はなつかしいお話ができて楽しかった	1/GAME22.SZ@0x1c65a
 4289	最初は寒いんですけど、練習始まるとどんどん暖かくなってきて、最後には暑いくらいなんです。	It's cold at first, but once practice starts it gets warmer and warmer, and by the end it's almost hot.	Yumi	1	最初は寒いんですけど、練習始まるとどんどん暖かくなってきて、最後には暑いくらいなんです。	1/GAME2E.SZ@0x1e47b
 4290	ホントだってば。先輩も、一緒に練習してみます?	It's true! Senpai, do you want to practice with us?	Yumi	1	ホントだってば。先輩も、一緒に練習してみます?	1/GAME2E.SZ@0x9545
@@ -4752,7 +4752,7 @@ id	voice_text	english	speaker	clips	script_text	first_seen
 4751	それじゃあ、また明日学校で。	Well then, see you at school tomorrow.	Shiori	1	それじゃあ、また明日学校で	1/GAME32.SZ@0x22a55
 
 d2	大好きだよ!!	I love you!!				
-d2	本当?やったね、ゆかり。 / はい。当日は、お父様も見にいらっしゃいますので、大変楽しみです。 / え!ゆかりのお父さん…見に来るの? / はい。{b00d}必ず一番前の席で見る』と、お父様もとても楽しみにしているんですよ。 / そ、そうなんだ…。 / あ、そうだ、あなたも見に来てよ、{b00d}彩』の卒業ライブ。 / {b00d}ゼロ』っていうライブハウスだから。	Really? We did it, Yukari.||Yes. My father is coming to watch on the day, so I'm very much looking forward to it.||What! Yukari's dad... is coming to watch?||Yes. He says he'll "be sure to watch from the very front row," and he's very much looking forward to it.||O-oh, really...||Oh, I know, you should come watch too. Aya's graduation live.||It's at a live house called Zero.				
+d2	本当?やったね、ゆかり。 / はい。当日は、お父様も見にいらっしゃいますので、大変楽しみです。 / え!ゆかりのお父さん…見に来るの? / はい。{b00d}必ず一番前の席で見る』と、お父様もとても楽しみにしているんですよ。 / そ、そうなんだ…。 / あ、そうだ、あなたも見に来てよ、{b00d}彩』の卒業ライブ。 / {b00d}ゼロ』っていうライブハウスだから。	Really? We did it, Yukari.||Yes. My father is coming to watch on the day, so I'm very much looking forward to it.||What! Yukari's dad... is coming to watch?||Yes. He says he'll "be sure to watch from the very front row," and he's very much looking forward to it.||O-oh, really...||Oh, I know, you should come watch too. Irodori's graduation live.||It's at a live house called Zero.				
 d2	ふーん。残念。 / 絶対、ライブの方が面白いと思うけどな。 / 朝日奈さん、そろそろまいりませんと。 / あん、そうだった。衣装を見に行くんだったよね。	Hmm. Too bad. I bet the live would be way more fun.||Asahina-san, we really must be going.||Oh, right. We were going to look at costumes.				
 d2	がんばろうぜ。	Let's do our best.				
 d2	交通安全? / あっははは、なんだそれ?	Traffic safety? Ah ha ha, what's that?				
